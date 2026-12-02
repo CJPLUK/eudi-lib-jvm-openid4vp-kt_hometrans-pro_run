@@ -1,0 +1,20 @@
+{
+  "schema": "module-placement/1",
+  "groups": {
+    "activity:MainActivity": {
+      "module": "features/apiworkbench",
+      "reason": "The module semantics in project_design.md explicitly assign catalog search and API call details to pages; the product Ability, routing, and window remain in products/vpworkbench."
+    },
+    "activity:ApiActivity": {
+      "module": "features/apiworkbench",
+      "reason": "The module semantics in project_design.md explicitly assign catalog search and API call details to pages; the product Ability, routing, and window remain in products/vpworkbench."
+    }
+  },
+  "unassigned": {
+    "products/vpworkbench": "Hosts only UIAbility, routing, and product assembly; does not accept independent page groups.",
+    "features/presentationprotocol": "Implements the protocol logic. No page groups are assigned.",
+    "common/runtimeservices": "Shared platform capabilities, with no independent page groups."
+  },
+  "design": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/project_design.md",
+  "ui_module": "products/vpworkbench"
+}

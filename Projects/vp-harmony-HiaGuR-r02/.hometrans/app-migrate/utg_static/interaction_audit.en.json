@@ -1,0 +1,44 @@
+{
+  "status": "reviewed",
+  "count": 2,
+  "unresolved": 0,
+  "ownerless": 0,
+  "by_category": {
+    "navigation": 1,
+    "action": 1
+  },
+  "prescreened": 0,
+  "limitations": [
+    "Inventory covers XML onClick and setOnClickListener, not every event API.",
+    "Bounded source windows are evidence candidates, not a call-graph proof.",
+    "Resolve includes, binding expressions, inherited handlers and shared factories manually when ambiguous."
+  ],
+  "items": [
+    {
+      "key": "2df9975bc282ed2ae9c7",
+      "trigger_at": "vpapp/src/main/kotlin/Activities.kt:58",
+      "category": "navigation",
+      "reason": "The catalog button callback constructs an Intent using the current api.id and launches ApiActivity; this page transition has already been extracted through covered_by, so do not generate a duplicate transition.",
+      "evidence": [
+        "vpapp/src/main/kotlin/Activities.kt:56",
+        "vpapp/src/main/kotlin/Activities.kt:58",
+        "vpapp/src/main/kotlin/Activities.kt:59"
+      ]
+    },
+    {
+      "key": "fd6865f862ac0ffddd0e",
+      "trigger_at": "vpapp/src/main/kotlin/Activities.kt:108",
+      "category": "action",
+      "reason": "The Run button parses the current JSON and then calls api.run; during execution, it disables the button and updates the running text, then outputs the result or exception and restores the button when execution ends. This executes work and updates values without opening a new interaction area or establishing a stable interaction mode, so no new page is added.",
+      "evidence": [
+        "vpapp/src/main/kotlin/Activities.kt:108",
+        "vpapp/src/main/kotlin/Activities.kt:109",
+        "vpapp/src/main/kotlin/Activities.kt:112",
+        "vpapp/src/main/kotlin/Activities.kt:115",
+        "vpapp/src/main/kotlin/Activities.kt:124",
+        "vpapp/src/main/kotlin/Activities.kt:127",
+        "vpapp/src/main/kotlin/Activities.kt:128"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+The native VP run remains at `waiting_external` and is currently `logic.spec_pipeline`. The coding task and native waker have started; continue the same run after receiving the completion notification.
+
+The Runner has recorded UI capture issues and missing signing as soft failures. The four external development issuance items remain paused, and VCI has not been started.

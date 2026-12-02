@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "build": "SUCCESS",
+  "commit": null,
+  "fixes": 0,
+  "report": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/wave_1/build/build-fix-report.md",
+  "note": "This run's main-project devecocli build exit0, 1 rounds of 0 fixes; unsigned HAP copied and verified, build-profile unchanged; G1 was not merged; this does not constitute protocol or device acceptance."
+}

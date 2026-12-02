@@ -1,0 +1,3658 @@
+{
+  "status": "completed",
+  "failures": [],
+  "pages": {
+    "activity:ApiActivity": {
+      "coverage_status": "complete",
+      "authoring_status": "passed",
+      "delivery_status": "delivered-complete",
+      "counts": {
+        "specified": 44,
+        "waived": 2,
+        "unknown": 0,
+        "conflicted": 0
+      },
+      "dispositions": [
+        {
+          "assertion_id": "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8",
+          "status": "specified",
+          "scenario": 1,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_d4295abedc7bcda49b2cce0fcdaf88883ff7e2ee95e70b038c245a4f309f6d32",
+          "status": "specified",
+          "scenario": 2,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_d4abbe4922dc23016f9a2552f8e4c0cf50f42087b6bf17ad7f094924a90e71d1",
+          "status": "specified",
+          "scenario": 3,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_3c1146455b40b3c618052a17e4cf3e6d7abccc2c1a7a5623740e39aec7f9919d",
+          "status": "specified",
+          "scenario": 4,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_e7787a0159668cbee1155235332b7d0659a7465db12e4bf7a2fae7e82c636a06",
+          "status": "specified",
+          "scenario": 5,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_d751dbab8973bdcec44962f5487a6863c5dce5012b292b6cb19f3f446f7becc3",
+          "status": "specified",
+          "scenario": 6,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_5db80a0847a7198459cc7eeae2b16025293321ba3605c511794752861dae3aa2",
+          "status": "specified",
+          "scenario": 7,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_1f4513ac17ea2de363bdfa952a65d1649c18e4952bacce8a940baaacce141237",
+          "status": "specified",
+          "scenario": 8,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c02b447891e7a560bcdeb3c1ceb9bd1eb49541d206010eb0c4cdb5fdf3566181",
+          "status": "specified",
+          "scenario": 9,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_017bc6024b128084c7451f77c52c1442caa57bae67ab26e29b44adddf57967b0",
+          "status": "specified",
+          "scenario": 10,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_b21c2163766fc20b0d4bbec0ff17d6d8994ecbdef21c561ca28a437ffd792e7f",
+          "status": "specified",
+          "scenario": 11,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_54bba95e49eeecefb81d0db93a09dd23208baa04ba6630f1e4d45d62d0cacf8f",
+          "status": "specified",
+          "scenario": 12,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c0f8e58874ee8b897135f8d7620051e4782823495308f0beae94a93047f4ad72",
+          "status": "specified",
+          "scenario": 13,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_0bd2664c82debb09f8111e7568efcfdafdc52c46acd348744f1bb32024b89f23",
+          "status": "specified",
+          "scenario": 14,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_67f3c5e6ecefe84c08b6b3e91524cc5558ce53888c3a3498272dfa057071b031",
+          "status": "specified",
+          "scenario": 15,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_08981f383aa4b0b03fb2acb0e82a32514b504727a6d23c489feba4d003acfb8a",
+          "status": "specified",
+          "scenario": 16,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_f74c514527eedad0aae9659c1cb9ebc121ca99e1ccbcb82673ff30b06bb773b4",
+          "status": "specified",
+          "scenario": 17,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_949054e18b9d581c79ffcdf9706080f9b105c9aee83770d2a95ba55c92f14456",
+          "status": "specified",
+          "scenario": 18,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_91c1d8645d38f71c365bb36c7fd0dc576e1d5587a5bb01f6d842395753db3ba6",
+          "status": "specified",
+          "scenario": 19,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c0a265452454024522d95f35e57617a1a21b92879400f070e3e5f12fed1df2d7",
+          "status": "specified",
+          "scenario": 20,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_f418940140befcb1a9f2d02baf5f4985e61d400d98a4ef81452aa2867f266a1e",
+          "status": "specified",
+          "scenario": 21,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_8f32b9cd25d7387ba6a0853ceb99f78d2a5916b357448df95efbf7c15706f091",
+          "status": "specified",
+          "scenario": 22,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c95f17c418320f93bf8b8f0b9477f1f94bb016088f849957296e00247972c284",
+          "status": "specified",
+          "scenario": 23,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c461dee5dc4f603f0d7711193363a485d167dc43beff8ead62883959bb0cad46",
+          "status": "specified",
+          "scenario": 24,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_811afa5feddd2e27cc534acbefa6567ed5838ff1c8cb282790e6a4a72d72e449",
+          "status": "specified",
+          "scenario": 25,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_d94085118338d1785d732c5ea0584ead736407b90d4412095087e9dab9405998",
+          "status": "specified",
+          "scenario": 26,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c560da7be2a02dfb3c8fff79455be08ab79cb4a40960fa534e8fde182c6ca185",
+          "status": "specified",
+          "scenario": 27,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_76295230b5a3fd6e1b213e652da95e767bc0236dcca1aab181df1de0fec79c73",
+          "status": "specified",
+          "scenario": 28,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c95105d24f3a9a49ebeb7c87b9994f2a6fbc36aba234c960955135c6e1c34749",
+          "status": "specified",
+          "scenario": 29,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_2914d6183da1e2e76d15fbab103043a404c7748a54b95bfd958e1c71478b06d7",
+          "status": "specified",
+          "scenario": 30,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_8ed36473c514542b5d789efe3b70ddbdfa92461290a449f9913306e355cbd0f6",
+          "status": "specified",
+          "scenario": 31,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_b7c91890b9f8360f096c73df2fed5ee4717e52226750da7b569f11f736bcc19f",
+          "status": "specified",
+          "scenario": 32,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_6790992d517f40a98a3027a8c82ffb34d59c46d153e81cb8ace07955a73db77e",
+          "status": "specified",
+          "scenario": 33,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_0087bac48849b009a60f83ad88e5a2e9c633cc501c579d60adb3da4fe217cff3",
+          "status": "specified",
+          "scenario": 34,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_0055f21316f173f721a93b41a7be1a226270ac634eebac66ff771d0b2f85f160",
+          "status": "specified",
+          "scenario": 35,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_94097fc00de5f53c0a1f4f81f2eb91c5d0d5720782e2cfe5b099cfbf65ad8728",
+          "status": "specified",
+          "scenario": 36,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_67273bf883b012aa09e7aa14f655f43b9d72f494d6beeb19bed6882eb127eb76",
+          "status": "specified",
+          "scenario": 37,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_265ebb2c09bf87db06571b669491ad222a9b892687a632cda256b49af488861e",
+          "status": "specified",
+          "scenario": 38,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_4e6ca18acb4954e98dfb3a0827b8b29449ec5440bd5bd7f6006b4829792a8d0e",
+          "status": "specified",
+          "scenario": 39,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_faeb6d0c2b662ca6490d43e3dae2c77f6d988a7e643ce1e4d3a51b6453bdbe21",
+          "status": "specified",
+          "scenario": 40,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_8e5f831987c8cf0fb4a3cccdf6c84362c75efbfc629ff6895b24d6a71660063a",
+          "status": "specified",
+          "scenario": 41,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_d7d83d930f704a2ee132a1217038dd8bad95ef93580b32e874609a373f8c491f",
+          "status": "specified",
+          "scenario": 42,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_fc837b5a33f5c6f29656d80138cd4b030394d659d9ccfcb6ea8bd7a7aadac011",
+          "status": "specified",
+          "scenario": 43,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c400c541883dac298b78eef5e8d5291f0cd91b85249ca239f60a0a6ae695567b",
+          "status": "specified",
+          "scenario": 44,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_4eb9aa270b37a1ffeb6d701d4fcb6afd35a3b4a70566c809994f31438929fc82",
+          "status": "waived",
+          "reason": "out-of-scope",
+          "scope_rule": "external-surface",
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 29,
+                "end": 74
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_4e89e49db447b3c51b24d0c995ae11a7c6dc2ccdb47d6271b341b810ebeb4dc5",
+          "status": "waived",
+          "reason": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/androidTest/kotlin/bench/tests/ButtonInstrumentedTest.kt",
+              "span": {
+                "start": 19,
+                "end": 19
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_b135bfff20b1178a92551f7fe650384b81249bb8a710b5b96ba06a02c40bd711",
+          "assertion_id": "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8",
+          "status": "promoted",
+          "review_status": "reviewed"
+        }
+      ],
+      "unknowns": [],
+      "source_units": [
+        {
+          "id": "su_6dec757fa321ec566ca4f8e58cc4b02386d7c3d5d14ae6b77c3f3027b55c81ce",
+          "role": "shared-content",
+          "locator": "openid4vp/build.gradle.kts",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "45e8006fc34e95a3d792cb1ea269597c5bdcd6c29f4d59195335350c3ce4c832",
+          "line_count": 145,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "fab9c47d105bb97574c76c4e698dd1ed028d70e49ded2dd240b5f16d239fd20b",
+          "line_count": 733,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "9ed9ac76daaf739c854b94a1c7547240c558e3399caf92431411d7cfec3c491d",
+          "line_count": 625,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "e71c98c2b2f11af7b5bc589edd2942064ee5c6d8d7fb353037b3252ae0e6c50b",
+          "line_count": 37,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "60c16a0dad8f81abe0f487e0461e0f4b54ea478152b5fd8ed1fc74908f37239a",
+          "line_count": 172,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "d007a410f61a4e8a90ed54cd5abf7575c8a3be838b83de4b8868bf2009a39ce0",
+          "line_count": 129,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "48364a1a3548d64228d64dcfe7a9a1d98057ebf4423f85e0a6c8ccf2035f866d",
+          "line_count": 430,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Util.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "cc463db278982a35fad41c15fb3fd459cf7531f627f6d54ec03ba2aff2a1c1f9",
+          "line_count": 28,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "1f87a840e18e62690d1967d8849c086d7cdda2d41f3c4ed74fb30ff34bfcb018",
+          "line_count": 244,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "a8605d2d1655cf9f3948efeed6e07454d47b948b63a93ca5132eb2022c895fc5",
+          "line_count": 583,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "8cb0f5aaeaf4c86dc5c76b645ddc8b8920a6d422c02c0f3d7c2fb97bf14a62b5",
+          "line_count": 21,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_c4e841e8ad14137493b635d2ea1a65531f67c1ee78058ab9f58a119fe0fba530",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/DID.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "992fd5ca3575d01a6f8162612816aef9854f1e993531aef9f5f31c1197483484",
+          "line_count": 75,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/JWSAlgorithmSerializer.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "e09b60f964e0615a14d63b3f8f251633915ccc96207cddd9b110e13ab2dee22a",
+          "line_count": 38,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Json.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "cf6f04a39d3b28489377c53686fb495b11ddb5c9653ddc2e1ebdc14c19bd526f",
+          "line_count": 54,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "6e560cdf7574d079c99af664598997a03de52b1a733b8fa2f28a1320d0d36c2b",
+          "line_count": 167,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/ResultOps.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "8d9827b1c98ad99ff214d54e6035c989cd5842f2476a01ef0f241a61fcaaf853",
+          "line_count": 49,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_1b6efc88e7f507cbf87c38d9ef55f74f47fb229e27dbeb964233c25c99ba60e0",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/X509SubjectAlternativeName.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "077b6f25322eea6b779eace3a12c124662d718e58f0016b6b277a8ee18505835",
+          "line_count": 48,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/AuthorizationRequest.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "ce0c5fda9d6840cba905401c36d35212d0f11db0a7f8db6b0e61a5bc245e4ea7",
+          "line_count": 87,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "27423fe331cdeec2756f0bfc1e1233e69f7fd4495fa7e54693e532e0dcf363c8",
+          "line_count": 278,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "0613b5198d9827c7ab434a6b62246accd8d42ffe3ea557ee027e05e942f894c8",
+          "line_count": 127,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "083ea2a3da6b3b9cc45c4bb324b23c359f7fbadb07a7e511db66d12eab911ea1",
+          "line_count": 475,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "54b30321b1777295c2d00dbe0dab7dcaea0c06c13b51fae7e18cc4238fafb994",
+          "line_count": 588,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "ec80e8e2bc5ea39e51edc82fdb67c106774f769ba0140e00eef3e229b3ea5f60",
+          "line_count": 269,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "feae1146f1b45ff15fb1f71a81d2cb907616f76c7a61f1d835e2cbcc0fcf8e26",
+          "line_count": 509,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/UriSupport.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "ac286c6a470303c4e33536ac041e239b7e248046b94244688461c3238df37f55",
+          "line_count": 56,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "fff5e2a800be992368efee2b50aec2f3ba9208f1238f6ab1b1b2e4443285f7a9",
+          "line_count": 276,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "a58c66e0b6861305dbbd1c058c7dcbb43d5edb86d64e70bbcae2f958a3a98ae1",
+          "line_count": 159,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+          "role": "shared-content",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/ClientTest.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "3de61e1098ff698271c65b46f76f284a3578d05283c128124aca3db72446b046",
+          "line_count": 43,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+          "role": "shared-content",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "4560e16a207ffe593ac95e38b08d7f78299cd5e88ee3a2abe9f601678469b8c1",
+          "line_count": 534,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+          "role": "shared-content",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/HttpClient.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "3d8add144ad425813d71c0bc22e7d1b9d4d0eeb584eaf98e1e52664aace46290",
+          "line_count": 93,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+          "role": "shared-content",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcherTest.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "bd9c828167fca9ffcd8c5f0da154e6dafadc5ff69aaecc8b10db55af78623e31",
+          "line_count": 411,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_e98bc3faa9a40ca7cb8a2e0d5789f0de0bfa70cfe08d4210fc93b7c0673d00b3",
+          "role": "required-evidence",
+          "locator": "vpapp/src/androidTest/kotlin/bench/tests/ButtonInstrumentedTest.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "380f88ffa0aa0c93977ca16bdf338f95b78a021f3f0ec71316a99a6b1e1562f8",
+          "line_count": 277,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_2b6772e7abab1cec2c3f48e2cebff398b0efac443f556bc44080771d17d5b936",
+          "role": "required-evidence",
+          "locator": "vpapp/src/main/AndroidManifest.xml",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "adcfab22790820769adaa8e3d0ef1597532f10933ab4bc67601d0f28ff638c32",
+          "line_count": 1,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+          "role": "page-body",
+          "locator": "vpapp/src/main/kotlin/Activities.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "c41b3671c2ffc34052b88a39c60d36ccdb54bd0b98627807ce096c7153cb68a8",
+          "line_count": 147,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+          "role": "shared-content",
+          "locator": "vpapp/src/main/kotlin/BenchBindings0.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "e8c3ab78648355fa630b16c054f572e4075a5192db005c8205e0d71a4b15bea5",
+          "line_count": 471,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+          "role": "shared-content",
+          "locator": "vpapp/src/main/kotlin/BenchBindings8.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "01239d6c3df20abd5a712db320f8feb3d90e05fe51b6d3fe3634047b4922c2f9",
+          "line_count": 54,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+          "role": "shared-content",
+          "locator": "vpapp/src/main/kotlin/Catalog.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "8a5358760f7ec0679ac5c99baf0947483a5aab58d4e612a7c599f58c15390b2f",
+          "line_count": 3,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+          "role": "shared-content",
+          "locator": "vpapp/src/main/kotlin/Runtime.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "ae90ccec09e10ca6e6db5e518a6def4e5563d70c64825ebf2e42c79bb566f330",
+          "line_count": 144,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+          "role": "shared-content",
+          "locator": "vpapp/src/main/kotlin/TypeCatalog.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "4fbe7a5c979d5e5e085326516697f05592edb0b7b3179e919c186f195adbaa11",
+          "line_count": 230,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+          "role": "shared-content",
+          "locator": "vpapp/src/test/kotlin/bench/ClaimBindingTests.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "aa130681ac3341f01678d88e336cee7d5673ed5db93b81570718bcd65ef48614",
+          "line_count": 99,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+          "role": "shared-content",
+          "locator": "vpapp/src/test/kotlin/bench/P1PresentationContractsTest.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "d5ab12a4bff09a223e0d68b6278b322a4e4f6d3b332548035608dcfc94cfbf0b",
+          "line_count": 214,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+          "role": "shared-content",
+          "locator": "vpapp/src/test/kotlin/bench/P1PresentationProtocolTest.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "af7436ff2187724b90882aa46d6ba2f707e263bc361a8317f21bbd219befca43",
+          "line_count": 251,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+          "role": "shared-content",
+          "locator": "vpapp/src/test/kotlin/bench/PublicApiTest.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "acda8aeaf5f68ff0df8eb5dccf523c5a2fb572416331fe9ee19edb39de21b2f1",
+          "line_count": 28,
+          "unknown_reasons": []
+        }
+      ],
+      "source_unit_reviews": [
+        {
+          "source_unit_id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+          "status": "reviewed",
+          "reviewed_digest": "27423fe331cdeec2756f0bfc1e1233e69f7fd4495fa7e54693e532e0dcf363c8",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_fc837b5a33f5c6f29656d80138cd4b030394d659d9ccfcb6ea8bd7a7aadac011"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+          "status": "reviewed",
+          "reviewed_digest": "8cb0f5aaeaf4c86dc5c76b645ddc8b8920a6d422c02c0f3d7c2fb97bf14a62b5",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_c461dee5dc4f603f0d7711193363a485d167dc43beff8ead62883959bb0cad46"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+          "status": "reviewed",
+          "reviewed_digest": "cf6f04a39d3b28489377c53686fb495b11ddb5c9653ddc2e1ebdc14c19bd526f",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_c461dee5dc4f603f0d7711193363a485d167dc43beff8ead62883959bb0cad46"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+          "status": "reviewed",
+          "reviewed_digest": "6e560cdf7574d079c99af664598997a03de52b1a733b8fa2f28a1320d0d36c2b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_1b6efc88e7f507cbf87c38d9ef55f74f47fb229e27dbeb964233c25c99ba60e0",
+          "status": "reviewed",
+          "reviewed_digest": "077b6f25322eea6b779eace3a12c124662d718e58f0016b6b277a8ee18505835",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+          "status": "reviewed",
+          "reviewed_digest": "a58c66e0b6861305dbbd1c058c7dcbb43d5edb86d64e70bbcae2f958a3a98ae1",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_4e6ca18acb4954e98dfb3a0827b8b29449ec5440bd5bd7f6006b4829792a8d0e",
+            "ba_8e5f831987c8cf0fb4a3cccdf6c84362c75efbfc629ff6895b24d6a71660063a",
+            "ba_d7d83d930f704a2ee132a1217038dd8bad95ef93580b32e874609a373f8c491f"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_2b6772e7abab1cec2c3f48e2cebff398b0efac443f556bc44080771d17d5b936",
+          "status": "reviewed",
+          "reviewed_digest": "adcfab22790820769adaa8e3d0ef1597532f10933ab4bc67601d0f28ff638c32",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+          "status": "reviewed",
+          "reviewed_digest": "e09b60f964e0615a14d63b3f8f251633915ccc96207cddd9b110e13ab2dee22a",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_949054e18b9d581c79ffcdf9706080f9b105c9aee83770d2a95ba55c92f14456"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+          "status": "reviewed",
+          "reviewed_digest": "ac286c6a470303c4e33536ac041e239b7e248046b94244688461c3238df37f55",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+          "status": "reviewed",
+          "reviewed_digest": "fff5e2a800be992368efee2b50aec2f3ba9208f1238f6ab1b1b2e4443285f7a9",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_67273bf883b012aa09e7aa14f655f43b9d72f494d6beeb19bed6882eb127eb76",
+            "ba_265ebb2c09bf87db06571b669491ad222a9b892687a632cda256b49af488861e",
+            "ba_4e6ca18acb4954e98dfb3a0827b8b29449ec5440bd5bd7f6006b4829792a8d0e",
+            "ba_faeb6d0c2b662ca6490d43e3dae2c77f6d988a7e643ce1e4d3a51b6453bdbe21",
+            "ba_8e5f831987c8cf0fb4a3cccdf6c84362c75efbfc629ff6895b24d6a71660063a",
+            "ba_d7d83d930f704a2ee132a1217038dd8bad95ef93580b32e874609a373f8c491f"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+          "status": "reviewed",
+          "reviewed_digest": "af7436ff2187724b90882aa46d6ba2f707e263bc361a8317f21bbd219befca43",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+          "status": "reviewed",
+          "reviewed_digest": "ce0c5fda9d6840cba905401c36d35212d0f11db0a7f8db6b0e61a5bc245e4ea7",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+          "status": "reviewed",
+          "reviewed_digest": "4560e16a207ffe593ac95e38b08d7f78299cd5e88ee3a2abe9f601678469b8c1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+          "status": "reviewed",
+          "reviewed_digest": "9ed9ac76daaf739c854b94a1c7547240c558e3399caf92431411d7cfec3c491d",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_c560da7be2a02dfb3c8fff79455be08ab79cb4a40960fa534e8fde182c6ca185",
+            "ba_76295230b5a3fd6e1b213e652da95e767bc0236dcca1aab181df1de0fec79c73",
+            "ba_c95105d24f3a9a49ebeb7c87b9994f2a6fbc36aba234c960955135c6e1c34749",
+            "ba_8ed36473c514542b5d789efe3b70ddbdfa92461290a449f9913306e355cbd0f6",
+            "ba_c400c541883dac298b78eef5e8d5291f0cd91b85249ca239f60a0a6ae695567b"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+          "status": "reviewed",
+          "reviewed_digest": "8d9827b1c98ad99ff214d54e6035c989cd5842f2476a01ef0f241a61fcaaf853",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_d751dbab8973bdcec44962f5487a6863c5dce5012b292b6cb19f3f446f7becc3"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+          "status": "reviewed",
+          "reviewed_digest": "e8c3ab78648355fa630b16c054f572e4075a5192db005c8205e0d71a4b15bea5",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8",
+            "ba_3c1146455b40b3c618052a17e4cf3e6d7abccc2c1a7a5623740e39aec7f9919d"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+          "status": "reviewed",
+          "reviewed_digest": "ec80e8e2bc5ea39e51edc82fdb67c106774f769ba0140e00eef3e229b3ea5f60",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_2914d6183da1e2e76d15fbab103043a404c7748a54b95bfd958e1c71478b06d7",
+            "ba_8ed36473c514542b5d789efe3b70ddbdfa92461290a449f9913306e355cbd0f6"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+          "status": "reviewed",
+          "reviewed_digest": "01239d6c3df20abd5a712db320f8feb3d90e05fe51b6d3fe3634047b4922c2f9",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_3c1146455b40b3c618052a17e4cf3e6d7abccc2c1a7a5623740e39aec7f9919d",
+            "ba_67f3c5e6ecefe84c08b6b3e91524cc5558ce53888c3a3498272dfa057071b031",
+            "ba_c0a265452454024522d95f35e57617a1a21b92879400f070e3e5f12fed1df2d7"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+          "status": "reviewed",
+          "reviewed_digest": "e71c98c2b2f11af7b5bc589edd2942064ee5c6d8d7fb353037b3252ae0e6c50b",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_d751dbab8973bdcec44962f5487a6863c5dce5012b292b6cb19f3f446f7becc3"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_6dec757fa321ec566ca4f8e58cc4b02386d7c3d5d14ae6b77c3f3027b55c81ce",
+          "status": "reviewed",
+          "reviewed_digest": "45e8006fc34e95a3d792cb1ea269597c5bdcd6c29f4d59195335350c3ce4c832",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+          "status": "reviewed",
+          "reviewed_digest": "d007a410f61a4e8a90ed54cd5abf7575c8a3be838b83de4b8868bf2009a39ce0",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_8f32b9cd25d7387ba6a0853ceb99f78d2a5916b357448df95efbf7c15706f091"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+          "status": "reviewed",
+          "reviewed_digest": "ae90ccec09e10ca6e6db5e518a6def4e5563d70c64825ebf2e42c79bb566f330",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_3c1146455b40b3c618052a17e4cf3e6d7abccc2c1a7a5623740e39aec7f9919d",
+            "ba_c02b447891e7a560bcdeb3c1ceb9bd1eb49541d206010eb0c4cdb5fdf3566181",
+            "ba_017bc6024b128084c7451f77c52c1442caa57bae67ab26e29b44adddf57967b0",
+            "ba_b21c2163766fc20b0d4bbec0ff17d6d8994ecbdef21c561ca28a437ffd792e7f",
+            "ba_54bba95e49eeecefb81d0db93a09dd23208baa04ba6630f1e4d45d62d0cacf8f",
+            "ba_c0f8e58874ee8b897135f8d7620051e4782823495308f0beae94a93047f4ad72",
+            "ba_0bd2664c82debb09f8111e7568efcfdafdc52c46acd348744f1bb32024b89f23",
+            "ba_67f3c5e6ecefe84c08b6b3e91524cc5558ce53888c3a3498272dfa057071b031",
+            "ba_08981f383aa4b0b03fb2acb0e82a32514b504727a6d23c489feba4d003acfb8a"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+          "status": "reviewed",
+          "reviewed_digest": "c41b3671c2ffc34052b88a39c60d36ccdb54bd0b98627807ce096c7153cb68a8",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8",
+            "ba_d4295abedc7bcda49b2cce0fcdaf88883ff7e2ee95e70b038c245a4f309f6d32",
+            "ba_d4abbe4922dc23016f9a2552f8e4c0cf50f42087b6bf17ad7f094924a90e71d1",
+            "ba_3c1146455b40b3c618052a17e4cf3e6d7abccc2c1a7a5623740e39aec7f9919d",
+            "ba_e7787a0159668cbee1155235332b7d0659a7465db12e4bf7a2fae7e82c636a06",
+            "ba_d751dbab8973bdcec44962f5487a6863c5dce5012b292b6cb19f3f446f7becc3",
+            "ba_5db80a0847a7198459cc7eeae2b16025293321ba3605c511794752861dae3aa2",
+            "ba_1f4513ac17ea2de363bdfa952a65d1649c18e4952bacce8a940baaacce141237",
+            "ba_017bc6024b128084c7451f77c52c1442caa57bae67ab26e29b44adddf57967b0",
+            "ba_f74c514527eedad0aae9659c1cb9ebc121ca99e1ccbcb82673ff30b06bb773b4",
+            "ba_949054e18b9d581c79ffcdf9706080f9b105c9aee83770d2a95ba55c92f14456",
+            "ba_91c1d8645d38f71c365bb36c7fd0dc576e1d5587a5bb01f6d842395753db3ba6",
+            "ba_265ebb2c09bf87db06571b669491ad222a9b892687a632cda256b49af488861e"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+          "status": "reviewed",
+          "reviewed_digest": "3d8add144ad425813d71c0bc22e7d1b9d4d0eeb584eaf98e1e52664aace46290",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+          "status": "reviewed",
+          "reviewed_digest": "083ea2a3da6b3b9cc45c4bb324b23c359f7fbadb07a7e511db66d12eab911ea1",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_2914d6183da1e2e76d15fbab103043a404c7748a54b95bfd958e1c71478b06d7",
+            "ba_b7c91890b9f8360f096c73df2fed5ee4717e52226750da7b569f11f736bcc19f",
+            "ba_6790992d517f40a98a3027a8c82ffb34d59c46d153e81cb8ace07955a73db77e"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+          "status": "reviewed",
+          "reviewed_digest": "a8605d2d1655cf9f3948efeed6e07454d47b948b63a93ca5132eb2022c895fc5",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_949054e18b9d581c79ffcdf9706080f9b105c9aee83770d2a95ba55c92f14456",
+            "ba_91c1d8645d38f71c365bb36c7fd0dc576e1d5587a5bb01f6d842395753db3ba6",
+            "ba_8f32b9cd25d7387ba6a0853ceb99f78d2a5916b357448df95efbf7c15706f091",
+            "ba_c95f17c418320f93bf8b8f0b9477f1f94bb016088f849957296e00247972c284"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+          "status": "reviewed",
+          "reviewed_digest": "fab9c47d105bb97574c76c4e698dd1ed028d70e49ded2dd240b5f16d239fd20b",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_c461dee5dc4f603f0d7711193363a485d167dc43beff8ead62883959bb0cad46",
+            "ba_811afa5feddd2e27cc534acbefa6567ed5838ff1c8cb282790e6a4a72d72e449",
+            "ba_d94085118338d1785d732c5ea0584ead736407b90d4412095087e9dab9405998",
+            "ba_c400c541883dac298b78eef5e8d5291f0cd91b85249ca239f60a0a6ae695567b"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+          "status": "reviewed",
+          "reviewed_digest": "3de61e1098ff698271c65b46f76f284a3578d05283c128124aca3db72446b046",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+          "status": "reviewed",
+          "reviewed_digest": "aa130681ac3341f01678d88e336cee7d5673ed5db93b81570718bcd65ef48614",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+          "status": "reviewed",
+          "reviewed_digest": "8a5358760f7ec0679ac5c99baf0947483a5aab58d4e612a7c599f58c15390b2f",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8",
+            "ba_3c1146455b40b3c618052a17e4cf3e6d7abccc2c1a7a5623740e39aec7f9919d"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_c4e841e8ad14137493b635d2ea1a65531f67c1ee78058ab9f58a119fe0fba530",
+          "status": "reviewed",
+          "reviewed_digest": "992fd5ca3575d01a6f8162612816aef9854f1e993531aef9f5f31c1197483484",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+          "status": "reviewed",
+          "reviewed_digest": "48364a1a3548d64228d64dcfe7a9a1d98057ebf4423f85e0a6c8ccf2035f866d",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_94097fc00de5f53c0a1f4f81f2eb91c5d0d5720782e2cfe5b099cfbf65ad8728",
+            "ba_67273bf883b012aa09e7aa14f655f43b9d72f494d6beeb19bed6882eb127eb76",
+            "ba_4e6ca18acb4954e98dfb3a0827b8b29449ec5440bd5bd7f6006b4829792a8d0e"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+          "status": "reviewed",
+          "reviewed_digest": "acda8aeaf5f68ff0df8eb5dccf523c5a2fb572416331fe9ee19edb39de21b2f1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+          "status": "reviewed",
+          "reviewed_digest": "60c16a0dad8f81abe0f487e0461e0f4b54ea478152b5fd8ed1fc74908f37239a",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_67273bf883b012aa09e7aa14f655f43b9d72f494d6beeb19bed6882eb127eb76",
+            "ba_faeb6d0c2b662ca6490d43e3dae2c77f6d988a7e643ce1e4d3a51b6453bdbe21",
+            "ba_8e5f831987c8cf0fb4a3cccdf6c84362c75efbfc629ff6895b24d6a71660063a",
+            "ba_d7d83d930f704a2ee132a1217038dd8bad95ef93580b32e874609a373f8c491f"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+          "status": "reviewed",
+          "reviewed_digest": "cc463db278982a35fad41c15fb3fd459cf7531f627f6d54ec03ba2aff2a1c1f9",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_d751dbab8973bdcec44962f5487a6863c5dce5012b292b6cb19f3f446f7becc3"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+          "status": "reviewed",
+          "reviewed_digest": "feae1146f1b45ff15fb1f71a81d2cb907616f76c7a61f1d835e2cbcc0fcf8e26",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_2914d6183da1e2e76d15fbab103043a404c7748a54b95bfd958e1c71478b06d7",
+            "ba_0087bac48849b009a60f83ad88e5a2e9c633cc501c579d60adb3da4fe217cff3",
+            "ba_94097fc00de5f53c0a1f4f81f2eb91c5d0d5720782e2cfe5b099cfbf65ad8728",
+            "ba_fc837b5a33f5c6f29656d80138cd4b030394d659d9ccfcb6ea8bd7a7aadac011"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+          "status": "reviewed",
+          "reviewed_digest": "4fbe7a5c979d5e5e085326516697f05592edb0b7b3179e919c186f195adbaa11",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_c0f8e58874ee8b897135f8d7620051e4782823495308f0beae94a93047f4ad72"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_e98bc3faa9a40ca7cb8a2e0d5789f0de0bfa70cfe08d4210fc93b7c0673d00b3",
+          "status": "reviewed",
+          "reviewed_digest": "380f88ffa0aa0c93977ca16bdf338f95b78a021f3f0ec71316a99a6b1e1562f8",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+          "status": "reviewed",
+          "reviewed_digest": "54b30321b1777295c2d00dbe0dab7dcaea0c06c13b51fae7e18cc4238fafb994",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_2914d6183da1e2e76d15fbab103043a404c7748a54b95bfd958e1c71478b06d7",
+            "ba_b7c91890b9f8360f096c73df2fed5ee4717e52226750da7b569f11f736bcc19f"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+          "status": "reviewed",
+          "reviewed_digest": "d5ab12a4bff09a223e0d68b6278b322a4e4f6d3b332548035608dcfc94cfbf0b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+          "status": "reviewed",
+          "reviewed_digest": "bd9c828167fca9ffcd8c5f0da154e6dafadc5ff69aaecc8b10db55af78623e31",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+          "status": "reviewed",
+          "reviewed_digest": "1f87a840e18e62690d1967d8849c086d7cdda2d41f3c4ed74fb30ff34bfcb018",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_949054e18b9d581c79ffcdf9706080f9b105c9aee83770d2a95ba55c92f14456",
+            "ba_c0a265452454024522d95f35e57617a1a21b92879400f070e3e5f12fed1df2d7",
+            "ba_f418940140befcb1a9f2d02baf5f4985e61d400d98a4ef81452aa2867f266a1e"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+          "status": "reviewed",
+          "reviewed_digest": "0613b5198d9827c7ab434a6b62246accd8d42ffe3ea557ee027e05e942f894c8",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_0087bac48849b009a60f83ad88e5a2e9c633cc501c579d60adb3da4fe217cff3",
+            "ba_0055f21316f173f721a93b41a7be1a226270ac634eebac66ff771d0b2f85f160"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        }
+      ],
+      "interaction_scans": [
+        {
+          "source_unit_id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Util.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_c4e841e8ad14137493b635d2ea1a65531f67c1ee78058ab9f58a119fe0fba530",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/DID.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/JWSAlgorithmSerializer.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Json.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/ResultOps.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_1b6efc88e7f507cbf87c38d9ef55f74f47fb229e27dbeb964233c25c99ba60e0",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/X509SubjectAlternativeName.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/AuthorizationRequest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/UriSupport.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/ClientTest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/HttpClient.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcherTest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+          "locator": "vpapp/src/main/kotlin/Activities.kt",
+          "status": "ok",
+          "signal_count": 1,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+          "locator": "vpapp/src/main/kotlin/BenchBindings0.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+          "locator": "vpapp/src/main/kotlin/BenchBindings8.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+          "locator": "vpapp/src/main/kotlin/Catalog.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+          "locator": "vpapp/src/main/kotlin/Runtime.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+          "locator": "vpapp/src/main/kotlin/TypeCatalog.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+          "locator": "vpapp/src/test/kotlin/bench/ClaimBindingTests.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+          "locator": "vpapp/src/test/kotlin/bench/P1PresentationContractsTest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+          "locator": "vpapp/src/test/kotlin/bench/P1PresentationProtocolTest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+          "locator": "vpapp/src/test/kotlin/bench/PublicApiTest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        }
+      ],
+      "lifecycle_scans": [
+        {
+          "source_unit_id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Util.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_c4e841e8ad14137493b635d2ea1a65531f67c1ee78058ab9f58a119fe0fba530",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/DID.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/JWSAlgorithmSerializer.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Json.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/ResultOps.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_1b6efc88e7f507cbf87c38d9ef55f74f47fb229e27dbeb964233c25c99ba60e0",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/X509SubjectAlternativeName.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/AuthorizationRequest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/UriSupport.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/ClientTest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/HttpClient.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcherTest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+          "locator": "vpapp/src/main/kotlin/Activities.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+          "locator": "vpapp/src/main/kotlin/BenchBindings0.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+          "locator": "vpapp/src/main/kotlin/BenchBindings8.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+          "locator": "vpapp/src/main/kotlin/Catalog.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+          "locator": "vpapp/src/main/kotlin/Runtime.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+          "locator": "vpapp/src/main/kotlin/TypeCatalog.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+          "locator": "vpapp/src/test/kotlin/bench/ClaimBindingTests.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+          "locator": "vpapp/src/test/kotlin/bench/P1PresentationContractsTest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+          "locator": "vpapp/src/test/kotlin/bench/P1PresentationProtocolTest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+          "locator": "vpapp/src/test/kotlin/bench/PublicApiTest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        }
+      ],
+      "composition_roots": [
+        "vpapp/src/main/kotlin/Activities.kt"
+      ],
+      "inventory_status": "partial",
+      "unresolved_references": [
+        {
+          "referring_file": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+          "locator": "eu.europa.ec.eudi.openid4vp.SupportedClientIdPrefix.X509SanDns",
+          "target_node_id": "namespace:e577236b8916fb2348e2f5798570b1af",
+          "kind": "imports",
+          "line": 29,
+          "col": 0,
+          "status": "failed",
+          "reason": "unresolved-source-unit"
+        },
+        {
+          "referring_file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+          "locator": "eu.europa.ec.eudi.openid4vp.RequestValidationError.NoMatchingClientPrefixInMultiSignedRequest",
+          "target_node_id": "namespace:96c27cf59056e6e459946d0942a5e940",
+          "kind": "imports",
+          "line": 35,
+          "col": 0,
+          "status": "failed",
+          "reason": "unresolved-source-unit"
+        },
+        {
+          "referring_file": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+          "locator": "Base64",
+          "target_node_id": "method:7181544d79f83d904a3abc8b18cee347",
+          "kind": "references",
+          "line": 461,
+          "col": 48,
+          "status": "failed",
+          "reason": "unresolved-source-unit"
+        },
+        {
+          "referring_file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+          "locator": "eu.europa.ec.eudi.openid4vp.SupportedClientIdPrefix.Preregistered",
+          "target_node_id": "namespace:96c27cf59056e6e459946d0942a5e940",
+          "kind": "imports",
+          "line": 36,
+          "col": 0,
+          "status": "failed",
+          "reason": "unresolved-source-unit"
+        },
+        {
+          "referring_file": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+          "locator": "eu.europa.ec.eudi.openid4vp.SupportedClientIdPrefix.X509Hash",
+          "target_node_id": "namespace:e577236b8916fb2348e2f5798570b1af",
+          "kind": "imports",
+          "line": 28,
+          "col": 0,
+          "status": "failed",
+          "reason": "unresolved-source-unit"
+        },
+        {
+          "referring_file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+          "locator": "eu.europa.ec.eudi.openid4vp.ResponseEncryptionConfiguration.NotSupported",
+          "target_node_id": "namespace:dbb1a933453846cb1698bd2905ee81e3",
+          "kind": "imports",
+          "line": 27,
+          "col": 0,
+          "status": "failed",
+          "reason": "unresolved-source-unit"
+        },
+        {
+          "referring_file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+          "locator": "eu.europa.ec.eudi.openid4vp.internal.request.UnvalidatedRequest.JwtSecured.PassByReference",
+          "target_node_id": "namespace:a58b3d1230f1b2426a6cb1c5d200a361",
+          "kind": "imports",
+          "line": 23,
+          "col": 0,
+          "status": "failed",
+          "reason": "unresolved-source-unit"
+        },
+        {
+          "referring_file": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+          "locator": "Base64",
+          "target_node_id": "method:7181544d79f83d904a3abc8b18cee347",
+          "kind": "references",
+          "line": 461,
+          "col": 21,
+          "status": "failed",
+          "reason": "unresolved-source-unit"
+        },
+        {
+          "referring_file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+          "locator": "eu.europa.ec.eudi.openid4vp.internal.request.UnvalidatedRequest.JwtSecured.PassByValue",
+          "target_node_id": "namespace:a58b3d1230f1b2426a6cb1c5d200a361",
+          "kind": "imports",
+          "line": 24,
+          "col": 0,
+          "status": "failed",
+          "reason": "unresolved-source-unit"
+        }
+      ],
+      "pre_audit_status": "completed",
+      "post_audit_status": "completed"
+    },
+    "activity:MainActivity": {
+      "coverage_status": "complete",
+      "authoring_status": "passed",
+      "delivery_status": "delivered-complete",
+      "counts": {
+        "specified": 7,
+        "waived": 0,
+        "unknown": 0,
+        "conflicted": 0
+      },
+      "dispositions": [
+        {
+          "assertion_id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+          "status": "specified",
+          "scenario": 6,
+          "steps": [
+            1,
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73",
+          "status": "specified",
+          "scenario": 1,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c551b4edd644b31f3df26b045d39efab9003fe36b3d8cd2e097df3b1751821f9",
+          "status": "specified",
+          "scenario": 2,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_ac26b64a5f21f23d8c356e8ff3bb494b134938b94a60d5fe420a4b09eef35667",
+          "status": "specified",
+          "scenario": 3,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_e99883d1b4ea197145d810adbf0e8032bf4c18b7d90ee4ea2cabe051a5c49590",
+          "status": "specified",
+          "scenario": 4,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_3f9454a78752674ec7c98d595bd7d8dae82e0b59e90f08980a0deea40eb20c93",
+          "status": "specified",
+          "scenario": 5,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_2397331bcc46fb087de5a78327b58df9e86f514774268d5425d306b50b35e17f",
+          "status": "specified",
+          "scenario": 7,
+          "steps": [
+            1,
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_8153054eca500fe998f599291f92c3869db1e5cd6b4f36015884056c6847731f",
+          "assertion_id": "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73",
+          "status": "promoted",
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_6babbcc81425b6722d57119b80da308331f53d49e7758b0cad9b25a679d09622",
+          "assertion_id": "ba_ac26b64a5f21f23d8c356e8ff3bb494b134938b94a60d5fe420a4b09eef35667",
+          "status": "promoted",
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_965e36059d0152c39c1859ad8f56746663cf30eb79ff669303cd92adb853775e",
+          "assertion_id": "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73",
+          "status": "promoted",
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_712dd75b5b158ed4729d27b3cddb2be167cd75a5c96772cdc828f8703f2dc689",
+          "assertion_id": "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73",
+          "status": "promoted",
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_b9bd4d8a2ebd0ce878e354665858de0561b4564d31583225448fd4c6c8e4a83f",
+          "assertion_id": "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73",
+          "status": "promoted",
+          "review_status": "reviewed"
+        }
+      ],
+      "unknowns": [],
+      "source_units": [
+        {
+          "id": "su_6dec757fa321ec566ca4f8e58cc4b02386d7c3d5d14ae6b77c3f3027b55c81ce",
+          "role": "shared-content",
+          "locator": "openid4vp/build.gradle.kts",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "45e8006fc34e95a3d792cb1ea269597c5bdcd6c29f4d59195335350c3ce4c832",
+          "line_count": 145,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "fab9c47d105bb97574c76c4e698dd1ed028d70e49ded2dd240b5f16d239fd20b",
+          "line_count": 733,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "9ed9ac76daaf739c854b94a1c7547240c558e3399caf92431411d7cfec3c491d",
+          "line_count": 625,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "e71c98c2b2f11af7b5bc589edd2942064ee5c6d8d7fb353037b3252ae0e6c50b",
+          "line_count": 37,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "60c16a0dad8f81abe0f487e0461e0f4b54ea478152b5fd8ed1fc74908f37239a",
+          "line_count": 172,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "d007a410f61a4e8a90ed54cd5abf7575c8a3be838b83de4b8868bf2009a39ce0",
+          "line_count": 129,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "48364a1a3548d64228d64dcfe7a9a1d98057ebf4423f85e0a6c8ccf2035f866d",
+          "line_count": 430,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Util.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "cc463db278982a35fad41c15fb3fd459cf7531f627f6d54ec03ba2aff2a1c1f9",
+          "line_count": 28,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "1f87a840e18e62690d1967d8849c086d7cdda2d41f3c4ed74fb30ff34bfcb018",
+          "line_count": 244,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "a8605d2d1655cf9f3948efeed6e07454d47b948b63a93ca5132eb2022c895fc5",
+          "line_count": 583,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "8cb0f5aaeaf4c86dc5c76b645ddc8b8920a6d422c02c0f3d7c2fb97bf14a62b5",
+          "line_count": 21,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_c4e841e8ad14137493b635d2ea1a65531f67c1ee78058ab9f58a119fe0fba530",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/DID.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "992fd5ca3575d01a6f8162612816aef9854f1e993531aef9f5f31c1197483484",
+          "line_count": 75,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/JWSAlgorithmSerializer.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "e09b60f964e0615a14d63b3f8f251633915ccc96207cddd9b110e13ab2dee22a",
+          "line_count": 38,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Json.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "cf6f04a39d3b28489377c53686fb495b11ddb5c9653ddc2e1ebdc14c19bd526f",
+          "line_count": 54,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "6e560cdf7574d079c99af664598997a03de52b1a733b8fa2f28a1320d0d36c2b",
+          "line_count": 167,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/ResultOps.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "8d9827b1c98ad99ff214d54e6035c989cd5842f2476a01ef0f241a61fcaaf853",
+          "line_count": 49,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_1b6efc88e7f507cbf87c38d9ef55f74f47fb229e27dbeb964233c25c99ba60e0",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/X509SubjectAlternativeName.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "077b6f25322eea6b779eace3a12c124662d718e58f0016b6b277a8ee18505835",
+          "line_count": 48,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/AuthorizationRequest.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "ce0c5fda9d6840cba905401c36d35212d0f11db0a7f8db6b0e61a5bc245e4ea7",
+          "line_count": 87,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "27423fe331cdeec2756f0bfc1e1233e69f7fd4495fa7e54693e532e0dcf363c8",
+          "line_count": 278,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "0613b5198d9827c7ab434a6b62246accd8d42ffe3ea557ee027e05e942f894c8",
+          "line_count": 127,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "083ea2a3da6b3b9cc45c4bb324b23c359f7fbadb07a7e511db66d12eab911ea1",
+          "line_count": 475,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "54b30321b1777295c2d00dbe0dab7dcaea0c06c13b51fae7e18cc4238fafb994",
+          "line_count": 588,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "ec80e8e2bc5ea39e51edc82fdb67c106774f769ba0140e00eef3e229b3ea5f60",
+          "line_count": 269,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "feae1146f1b45ff15fb1f71a81d2cb907616f76c7a61f1d835e2cbcc0fcf8e26",
+          "line_count": 509,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/UriSupport.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "ac286c6a470303c4e33536ac041e239b7e248046b94244688461c3238df37f55",
+          "line_count": 56,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "fff5e2a800be992368efee2b50aec2f3ba9208f1238f6ab1b1b2e4443285f7a9",
+          "line_count": 276,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "a58c66e0b6861305dbbd1c058c7dcbb43d5edb86d64e70bbcae2f958a3a98ae1",
+          "line_count": 159,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+          "role": "shared-content",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/ClientTest.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "3de61e1098ff698271c65b46f76f284a3578d05283c128124aca3db72446b046",
+          "line_count": 43,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+          "role": "shared-content",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "4560e16a207ffe593ac95e38b08d7f78299cd5e88ee3a2abe9f601678469b8c1",
+          "line_count": 534,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+          "role": "shared-content",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/HttpClient.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "3d8add144ad425813d71c0bc22e7d1b9d4d0eeb584eaf98e1e52664aace46290",
+          "line_count": 93,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+          "role": "shared-content",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcherTest.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "bd9c828167fca9ffcd8c5f0da154e6dafadc5ff69aaecc8b10db55af78623e31",
+          "line_count": 411,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_2b6772e7abab1cec2c3f48e2cebff398b0efac443f556bc44080771d17d5b936",
+          "role": "required-evidence",
+          "locator": "vpapp/src/main/AndroidManifest.xml",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "adcfab22790820769adaa8e3d0ef1597532f10933ab4bc67601d0f28ff638c32",
+          "line_count": 1,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+          "role": "page-body",
+          "locator": "vpapp/src/main/kotlin/Activities.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "c41b3671c2ffc34052b88a39c60d36ccdb54bd0b98627807ce096c7153cb68a8",
+          "line_count": 147,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+          "role": "shared-content",
+          "locator": "vpapp/src/main/kotlin/BenchBindings0.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "e8c3ab78648355fa630b16c054f572e4075a5192db005c8205e0d71a4b15bea5",
+          "line_count": 471,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+          "role": "shared-content",
+          "locator": "vpapp/src/main/kotlin/BenchBindings8.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "01239d6c3df20abd5a712db320f8feb3d90e05fe51b6d3fe3634047b4922c2f9",
+          "line_count": 54,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+          "role": "shared-content",
+          "locator": "vpapp/src/main/kotlin/Catalog.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "8a5358760f7ec0679ac5c99baf0947483a5aab58d4e612a7c599f58c15390b2f",
+          "line_count": 3,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+          "role": "shared-content",
+          "locator": "vpapp/src/main/kotlin/Runtime.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "ae90ccec09e10ca6e6db5e518a6def4e5563d70c64825ebf2e42c79bb566f330",
+          "line_count": 144,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+          "role": "shared-content",
+          "locator": "vpapp/src/main/kotlin/TypeCatalog.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "4fbe7a5c979d5e5e085326516697f05592edb0b7b3179e919c186f195adbaa11",
+          "line_count": 230,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+          "role": "shared-content",
+          "locator": "vpapp/src/test/kotlin/bench/ClaimBindingTests.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "aa130681ac3341f01678d88e336cee7d5673ed5db93b81570718bcd65ef48614",
+          "line_count": 99,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+          "role": "shared-content",
+          "locator": "vpapp/src/test/kotlin/bench/P1PresentationContractsTest.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "d5ab12a4bff09a223e0d68b6278b322a4e4f6d3b332548035608dcfc94cfbf0b",
+          "line_count": 214,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+          "role": "shared-content",
+          "locator": "vpapp/src/test/kotlin/bench/P1PresentationProtocolTest.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "af7436ff2187724b90882aa46d6ba2f707e263bc361a8317f21bbd219befca43",
+          "line_count": 251,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+          "role": "shared-content",
+          "locator": "vpapp/src/test/kotlin/bench/PublicApiTest.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "acda8aeaf5f68ff0df8eb5dccf523c5a2fb572416331fe9ee19edb39de21b2f1",
+          "line_count": 28,
+          "unknown_reasons": []
+        }
+      ],
+      "source_unit_reviews": [
+        {
+          "source_unit_id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+          "status": "reviewed",
+          "reviewed_digest": "27423fe331cdeec2756f0bfc1e1233e69f7fd4495fa7e54693e532e0dcf363c8",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+          "status": "reviewed",
+          "reviewed_digest": "8cb0f5aaeaf4c86dc5c76b645ddc8b8920a6d422c02c0f3d7c2fb97bf14a62b5",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+          "status": "reviewed",
+          "reviewed_digest": "cf6f04a39d3b28489377c53686fb495b11ddb5c9653ddc2e1ebdc14c19bd526f",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+          "status": "reviewed",
+          "reviewed_digest": "6e560cdf7574d079c99af664598997a03de52b1a733b8fa2f28a1320d0d36c2b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_1b6efc88e7f507cbf87c38d9ef55f74f47fb229e27dbeb964233c25c99ba60e0",
+          "status": "reviewed",
+          "reviewed_digest": "077b6f25322eea6b779eace3a12c124662d718e58f0016b6b277a8ee18505835",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+          "status": "reviewed",
+          "reviewed_digest": "a58c66e0b6861305dbbd1c058c7dcbb43d5edb86d64e70bbcae2f958a3a98ae1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_2b6772e7abab1cec2c3f48e2cebff398b0efac443f556bc44080771d17d5b936",
+          "status": "reviewed",
+          "reviewed_digest": "adcfab22790820769adaa8e3d0ef1597532f10933ab4bc67601d0f28ff638c32",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+          "status": "reviewed",
+          "reviewed_digest": "e09b60f964e0615a14d63b3f8f251633915ccc96207cddd9b110e13ab2dee22a",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+          "status": "reviewed",
+          "reviewed_digest": "ac286c6a470303c4e33536ac041e239b7e248046b94244688461c3238df37f55",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+          "status": "reviewed",
+          "reviewed_digest": "fff5e2a800be992368efee2b50aec2f3ba9208f1238f6ab1b1b2e4443285f7a9",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+          "status": "reviewed",
+          "reviewed_digest": "af7436ff2187724b90882aa46d6ba2f707e263bc361a8317f21bbd219befca43",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+          "status": "reviewed",
+          "reviewed_digest": "ce0c5fda9d6840cba905401c36d35212d0f11db0a7f8db6b0e61a5bc245e4ea7",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+          "status": "reviewed",
+          "reviewed_digest": "4560e16a207ffe593ac95e38b08d7f78299cd5e88ee3a2abe9f601678469b8c1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+          "status": "reviewed",
+          "reviewed_digest": "9ed9ac76daaf739c854b94a1c7547240c558e3399caf92431411d7cfec3c491d",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+          "status": "reviewed",
+          "reviewed_digest": "8d9827b1c98ad99ff214d54e6035c989cd5842f2476a01ef0f241a61fcaaf853",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+          "status": "reviewed",
+          "reviewed_digest": "e8c3ab78648355fa630b16c054f572e4075a5192db005c8205e0d71a4b15bea5",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+          "status": "reviewed",
+          "reviewed_digest": "ec80e8e2bc5ea39e51edc82fdb67c106774f769ba0140e00eef3e229b3ea5f60",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+          "status": "reviewed",
+          "reviewed_digest": "01239d6c3df20abd5a712db320f8feb3d90e05fe51b6d3fe3634047b4922c2f9",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+          "status": "reviewed",
+          "reviewed_digest": "e71c98c2b2f11af7b5bc589edd2942064ee5c6d8d7fb353037b3252ae0e6c50b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_6dec757fa321ec566ca4f8e58cc4b02386d7c3d5d14ae6b77c3f3027b55c81ce",
+          "status": "reviewed",
+          "reviewed_digest": "45e8006fc34e95a3d792cb1ea269597c5bdcd6c29f4d59195335350c3ce4c832",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+          "status": "reviewed",
+          "reviewed_digest": "d007a410f61a4e8a90ed54cd5abf7575c8a3be838b83de4b8868bf2009a39ce0",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+          "status": "reviewed",
+          "reviewed_digest": "ae90ccec09e10ca6e6db5e518a6def4e5563d70c64825ebf2e42c79bb566f330",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+          "status": "reviewed",
+          "reviewed_digest": "c41b3671c2ffc34052b88a39c60d36ccdb54bd0b98627807ce096c7153cb68a8",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+            "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73",
+            "ba_c551b4edd644b31f3df26b045d39efab9003fe36b3d8cd2e097df3b1751821f9",
+            "ba_ac26b64a5f21f23d8c356e8ff3bb494b134938b94a60d5fe420a4b09eef35667",
+            "ba_e99883d1b4ea197145d810adbf0e8032bf4c18b7d90ee4ea2cabe051a5c49590",
+            "ba_3f9454a78752674ec7c98d595bd7d8dae82e0b59e90f08980a0deea40eb20c93",
+            "ba_2397331bcc46fb087de5a78327b58df9e86f514774268d5425d306b50b35e17f"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+          "status": "reviewed",
+          "reviewed_digest": "3d8add144ad425813d71c0bc22e7d1b9d4d0eeb584eaf98e1e52664aace46290",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+          "status": "reviewed",
+          "reviewed_digest": "083ea2a3da6b3b9cc45c4bb324b23c359f7fbadb07a7e511db66d12eab911ea1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+          "status": "reviewed",
+          "reviewed_digest": "a8605d2d1655cf9f3948efeed6e07454d47b948b63a93ca5132eb2022c895fc5",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+          "status": "reviewed",
+          "reviewed_digest": "fab9c47d105bb97574c76c4e698dd1ed028d70e49ded2dd240b5f16d239fd20b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+          "status": "reviewed",
+          "reviewed_digest": "3de61e1098ff698271c65b46f76f284a3578d05283c128124aca3db72446b046",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+          "status": "reviewed",
+          "reviewed_digest": "aa130681ac3341f01678d88e336cee7d5673ed5db93b81570718bcd65ef48614",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+          "status": "reviewed",
+          "reviewed_digest": "8a5358760f7ec0679ac5c99baf0947483a5aab58d4e612a7c599f58c15390b2f",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73",
+            "ba_3f9454a78752674ec7c98d595bd7d8dae82e0b59e90f08980a0deea40eb20c93"
+          ],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_c4e841e8ad14137493b635d2ea1a65531f67c1ee78058ab9f58a119fe0fba530",
+          "status": "reviewed",
+          "reviewed_digest": "992fd5ca3575d01a6f8162612816aef9854f1e993531aef9f5f31c1197483484",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+          "status": "reviewed",
+          "reviewed_digest": "48364a1a3548d64228d64dcfe7a9a1d98057ebf4423f85e0a6c8ccf2035f866d",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+          "status": "reviewed",
+          "reviewed_digest": "acda8aeaf5f68ff0df8eb5dccf523c5a2fb572416331fe9ee19edb39de21b2f1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+          "status": "reviewed",
+          "reviewed_digest": "60c16a0dad8f81abe0f487e0461e0f4b54ea478152b5fd8ed1fc74908f37239a",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+          "status": "reviewed",
+          "reviewed_digest": "cc463db278982a35fad41c15fb3fd459cf7531f627f6d54ec03ba2aff2a1c1f9",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+          "status": "reviewed",
+          "reviewed_digest": "feae1146f1b45ff15fb1f71a81d2cb907616f76c7a61f1d835e2cbcc0fcf8e26",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+          "status": "reviewed",
+          "reviewed_digest": "4fbe7a5c979d5e5e085326516697f05592edb0b7b3179e919c186f195adbaa11",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+          "status": "reviewed",
+          "reviewed_digest": "54b30321b1777295c2d00dbe0dab7dcaea0c06c13b51fae7e18cc4238fafb994",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+          "status": "reviewed",
+          "reviewed_digest": "d5ab12a4bff09a223e0d68b6278b322a4e4f6d3b332548035608dcfc94cfbf0b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+          "status": "reviewed",
+          "reviewed_digest": "bd9c828167fca9ffcd8c5f0da154e6dafadc5ff69aaecc8b10db55af78623e31",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+          "status": "reviewed",
+          "reviewed_digest": "1f87a840e18e62690d1967d8849c086d7cdda2d41f3c4ed74fb30ff34bfcb018",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        },
+        {
+          "source_unit_id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+          "status": "reviewed",
+          "reviewed_digest": "0613b5198d9827c7ab434a6b62246accd8d42ffe3ea557ee027e05e942f894c8",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The current byte digest has been rechecked in this pass, with no source drift. The source semantic review already completed in the same run was reused to reassess attribution for this page."
+        }
+      ],
+      "interaction_scans": [
+        {
+          "source_unit_id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Util.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_c4e841e8ad14137493b635d2ea1a65531f67c1ee78058ab9f58a119fe0fba530",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/DID.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/JWSAlgorithmSerializer.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Json.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/ResultOps.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_1b6efc88e7f507cbf87c38d9ef55f74f47fb229e27dbeb964233c25c99ba60e0",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/X509SubjectAlternativeName.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/AuthorizationRequest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/UriSupport.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/ClientTest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/HttpClient.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcherTest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+          "locator": "vpapp/src/main/kotlin/Activities.kt",
+          "status": "ok",
+          "signal_count": 1,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+          "locator": "vpapp/src/main/kotlin/BenchBindings0.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+          "locator": "vpapp/src/main/kotlin/BenchBindings8.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+          "locator": "vpapp/src/main/kotlin/Catalog.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+          "locator": "vpapp/src/main/kotlin/Runtime.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+          "locator": "vpapp/src/main/kotlin/TypeCatalog.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+          "locator": "vpapp/src/test/kotlin/bench/ClaimBindingTests.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+          "locator": "vpapp/src/test/kotlin/bench/P1PresentationContractsTest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+          "locator": "vpapp/src/test/kotlin/bench/P1PresentationProtocolTest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+          "locator": "vpapp/src/test/kotlin/bench/PublicApiTest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        }
+      ],
+      "lifecycle_scans": [
+        {
+          "source_unit_id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Util.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_c4e841e8ad14137493b635d2ea1a65531f67c1ee78058ab9f58a119fe0fba530",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/DID.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/JWSAlgorithmSerializer.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Json.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/ResultOps.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_1b6efc88e7f507cbf87c38d9ef55f74f47fb229e27dbeb964233c25c99ba60e0",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/X509SubjectAlternativeName.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/AuthorizationRequest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/UriSupport.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/ClientTest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/HttpClient.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcherTest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+          "locator": "vpapp/src/main/kotlin/Activities.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+          "locator": "vpapp/src/main/kotlin/BenchBindings0.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+          "locator": "vpapp/src/main/kotlin/BenchBindings8.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+          "locator": "vpapp/src/main/kotlin/Catalog.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+          "locator": "vpapp/src/main/kotlin/Runtime.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+          "locator": "vpapp/src/main/kotlin/TypeCatalog.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+          "locator": "vpapp/src/test/kotlin/bench/ClaimBindingTests.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+          "locator": "vpapp/src/test/kotlin/bench/P1PresentationContractsTest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+          "locator": "vpapp/src/test/kotlin/bench/P1PresentationProtocolTest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        },
+        {
+          "source_unit_id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+          "locator": "vpapp/src/test/kotlin/bench/PublicApiTest.kt",
+          "status": "ok",
+          "signal_count": 0,
+          "truncated": false
+        }
+      ],
+      "composition_roots": [
+        "vpapp/src/main/kotlin/Activities.kt"
+      ],
+      "inventory_status": "partial",
+      "unresolved_references": [
+        {
+          "referring_file": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+          "locator": "eu.europa.ec.eudi.openid4vp.SupportedClientIdPrefix.X509SanDns",
+          "target_node_id": "namespace:e577236b8916fb2348e2f5798570b1af",
+          "kind": "imports",
+          "line": 29,
+          "col": 0,
+          "status": "failed",
+          "reason": "unresolved-source-unit"
+        },
+        {
+          "referring_file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+          "locator": "eu.europa.ec.eudi.openid4vp.RequestValidationError.NoMatchingClientPrefixInMultiSignedRequest",
+          "target_node_id": "namespace:96c27cf59056e6e459946d0942a5e940",
+          "kind": "imports",
+          "line": 35,
+          "col": 0,
+          "status": "failed",
+          "reason": "unresolved-source-unit"
+        },
+        {
+          "referring_file": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+          "locator": "Base64",
+          "target_node_id": "method:7181544d79f83d904a3abc8b18cee347",
+          "kind": "references",
+          "line": 461,
+          "col": 48,
+          "status": "failed",
+          "reason": "unresolved-source-unit"
+        },
+        {
+          "referring_file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+          "locator": "eu.europa.ec.eudi.openid4vp.SupportedClientIdPrefix.Preregistered",
+          "target_node_id": "namespace:96c27cf59056e6e459946d0942a5e940",
+          "kind": "imports",
+          "line": 36,
+          "col": 0,
+          "status": "failed",
+          "reason": "unresolved-source-unit"
+        },
+        {
+          "referring_file": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+          "locator": "eu.europa.ec.eudi.openid4vp.SupportedClientIdPrefix.X509Hash",
+          "target_node_id": "namespace:e577236b8916fb2348e2f5798570b1af",
+          "kind": "imports",
+          "line": 28,
+          "col": 0,
+          "status": "failed",
+          "reason": "unresolved-source-unit"
+        },
+        {
+          "referring_file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+          "locator": "eu.europa.ec.eudi.openid4vp.ResponseEncryptionConfiguration.NotSupported",
+          "target_node_id": "namespace:dbb1a933453846cb1698bd2905ee81e3",
+          "kind": "imports",
+          "line": 27,
+          "col": 0,
+          "status": "failed",
+          "reason": "unresolved-source-unit"
+        },
+        {
+          "referring_file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+          "locator": "eu.europa.ec.eudi.openid4vp.internal.request.UnvalidatedRequest.JwtSecured.PassByReference",
+          "target_node_id": "namespace:a58b3d1230f1b2426a6cb1c5d200a361",
+          "kind": "imports",
+          "line": 23,
+          "col": 0,
+          "status": "failed",
+          "reason": "unresolved-source-unit"
+        },
+        {
+          "referring_file": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+          "locator": "Base64",
+          "target_node_id": "method:7181544d79f83d904a3abc8b18cee347",
+          "kind": "references",
+          "line": 461,
+          "col": 21,
+          "status": "failed",
+          "reason": "unresolved-source-unit"
+        },
+        {
+          "referring_file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+          "locator": "eu.europa.ec.eudi.openid4vp.internal.request.UnvalidatedRequest.JwtSecured.PassByValue",
+          "target_node_id": "namespace:a58b3d1230f1b2426a6cb1c5d200a361",
+          "kind": "imports",
+          "line": 24,
+          "col": 0,
+          "status": "failed",
+          "reason": "unresolved-source-unit"
+        }
+      ],
+      "pre_audit_status": "completed",
+      "post_audit_status": "completed"
+    }
+  },
+  "counts": {
+    "specified": 51,
+    "waived": 2,
+    "unknown": 0,
+    "conflicted": 0
+  },
+  "discovery_digest": "d690696b0984d25f9373f5de8302fcb6540ca45da3b4f2bda29cb10860da788e",
+  "coverage_status": "complete",
+  "attempt": 2
+}

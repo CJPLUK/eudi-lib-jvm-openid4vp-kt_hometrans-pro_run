@@ -1,0 +1,1 @@
+host_env check: host=unknown background_ready=false action=enable; orchestration auto has prereplied with a refusal to restart, so dispatch proceeds in blocked waves; the host provides native collaboration sub-agent tools, maintaining continuity through real report files.

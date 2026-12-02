@@ -1,0 +1,15 @@
+[Chinese original](module_design.md) · [English document index](../../../../../../../../DOCUMENTS.en.md)
+
+## Module Structure
+
+```text
+./
+└── ets/
+    └── components/
+```
+
+## File Semantics
+
+| File Path | File Function |
+|---|---|
+

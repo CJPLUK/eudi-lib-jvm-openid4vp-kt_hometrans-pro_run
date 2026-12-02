@@ -1,0 +1,365 @@
+[
+  {
+    "spec": 1,
+    "n": 6,
+    "title": "Returning from the parameter page preserves the original catalog filter",
+    "steps": [
+      "- 1. Open a capability’s parameter page from the catalog page with search text already entered.",
+      "- 2. Use the back action to close the parameter page and see the original catalog page again, with its existing search text and matching buttons."
+    ],
+    "evidence": "MainPage:31,41,63,91–122; MainVM:6–18；search4-before.json → detail4.json → search4-after-back.json",
+    "entry": "Catalog search Client.Preregistered.legalName → sole openid4vp_3 button → details → system Back",
+    "gap": "Fully executed in practice; input Client.Preregistered.legalName, count 1210/1 both before and after, and sole matching button openid4vp_3; the intervening details view displayed Client.Preregistered.legalName and val legalName: String.",
+    "verdict": "PASS"
+  },
+  {
+    "spec": 2,
+    "n": 7,
+    "title": "Display a timeout failure when a call exceeds thirty seconds",
+    "steps": [
+      "- 1. From the public API catalog, open the parameter page for a capability whose execution lasts longer than 30 seconds.",
+      "- 2. After Run is clicked, limit public capability execution and result storage to 30000 milliseconds, and terminate this task when the limit expires.",
+      "- 3. The result displays “调用失败：” (Call failed:) followed by the actual timeout error details, and the Run button is re-enabled."
+    ],
+    "evidence": "ApiVM:65–93; Context:13–30; Transport:21–33",
+    "entry": "Any real asynchronous API; no built-in delay API/timeout fixture entry point",
+    "gap": "Not executed; missing a controlled operation that remains suspended for more than 30000ms, cancellation observations, and recovery button evidence. Static responses return immediately and cannot produce a timeout.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 8,
+    "title": "Closing the parameter page cancels an unfinished call",
+    "steps": [
+      "- 1. Click Run on the parameter page and wait while the actual call is still executing.",
+      "- 2. When the parameter page closes, cancel its task; ordinary cancellation is not converted into a call failure.",
+      "- 3. The details page closes, and the canceled task does not continue updating results on that details page."
+    ],
+    "evidence": "ApiPage:21; ApiVM:24,65–93; Context:24–30; Transport:21",
+    "entry": "Any real asynchronous API; the original details page has a Back cancellation entry point",
+    "gap": "Not executed; missing a controllable in-flight call and observations of its completion/no write-back after cancellation. Back on an idle page does not cover this item.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 19,
+    "title": "Parse time, URL, and binary input according to the conventions",
+    "steps": [
+      "- 1. From the public API catalog, open the parameter page for a capability with time, URL, or binary parameters.",
+      "- 2. After Run is clicked, URLs default to https://issuer.example, instants default to the current time, durations default to PT5M, clocks default to the UTC system clock or are fixed to the input time, and byte input is decoded using URL-safe Base64.",
+      "- 3. The capability receives the parsed values; invalid formats display the actual parsing failure message."
+    ],
+    "evidence": "Decoder:128–142; Encoding:12; Time:3–29; ApiVM:82–89; ApiPage:84",
+    "entry": "openid4vp_7 Client.RedirectUri(); other types are supplied through the corresponding construction/configuration APIs",
+    "gap": "Partially executed in practice; {} → call completed @1, clientId=https://issuer.example; {\"clientId\":\"not a uri\"} → call completed @2, literal text not a uri. The invalid URI did not fail; see D1; Instant/Duration/Clock/ByteArray was not run.",
+    "verdict": "PARTIAL"
+  },
+  {
+    "spec": 2,
+    "n": 20,
+    "title": "Parse cryptographic parameters by name and key content",
+    "steps": [
+      "- 1. From the public API catalog, open the parameter page for a capability with cryptographic algorithm or key parameters.",
+      "- 2. After Run is clicked, the signature algorithm defaults to ES256, the key management algorithm defaults to ECDH-ES, the content encryption method defaults to A256GCM, and keys are parsed from input text or JSON content.",
+      "- 3. The capability executes using the actual cryptographic parameters; if the key content cannot be parsed, display the actual failure details."
+    ],
+    "evidence": "Decoder:152–164; Jose:22–63,103–145",
+    "entry": "Existing parameter entry points such as openid4vp_585 ResponseEncryptionSpecification()",
+    "gap": "Not executed; missing complete valid/invalid JWK text and JSON comparisons, expected algorithms/public keys, and real operation vectors. The default algorithm source code path does not substitute for actual execution with cryptographic parameters.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 29,
+    "title": "Use the real network when no mock responses are configured",
+    "steps": [
+      "- 1. From the public API catalog, open the parameter page for a capability whose HTTP client parameter does not specify responses.",
+      "- 2. After Run is clicked, create a real network client, ignore unknown fields during JSON decoding, and do not automatically treat unsuccessful HTTP status codes as exceptions.",
+      "- 3. Perform actual network interactions only after the relevant capability is clicked, and display the actual execution result."
+    ],
+    "evidence": "Decoder:144–145; Transport:11–33",
+    "entry": "openid4vp_244/439; leave responses unspecified in HttpClient",
+    "gap": "Not executed; missing an approved, controlled real HTTPS endpoint, request records, and verifiable responses. The existing fixture service has stopped and its directory contains no files; only old Android records of an HTTP service serving an empty directory remain.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 37,
+    "title": "Read the verifier's legal name from the corresponding source",
+    "steps": [
+      "- 1. From the public API catalog, open the parameter page for the verifier legal name capability.",
+      "- 2. After Run is clicked, use the registered name for a preregistered verifier and the first nonblank common name in the certificate subject for a certificate verifier; redirect, decentralized, attestation, and origin verifiers have no name.",
+      "- 3. The result displays the name used or null, without generating a missing name."
+    ],
+    "evidence": "Invocation:70–79; Certificates:5–9,35–49",
+    "entry": "openid4vp_36 certificate legalName / _37 client legalName; _3 is a property getter",
+    "gap": "Only the _3 details view was opened for Back; legal name execution was not clicked. Missing DER certificate sets (normal/empty/missing/multiple CNs with expected order) and inputs for each client type; reachable details do not prove this item's result.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 116,
+    "title": "Use the GET method to fetch referenced requests by default",
+    "steps": [
+      "- 1. Open the parameter page for the capability whose request_uri_method is omitted or is get from the public API catalog.",
+      "- 2. After clicking Run, confirm that the wallet supports get, then send a GET request to the complete HTTPS address specified by request_uri, with the Accept request header set to application/oauth-authz-req+jwt, and read the response body directly as the signed request. Accept uses the fixed accepted type application/oauth-authz-req+jwt.",
+      "- 3. Continue validating the fetched request content and display the actual parsing result."
+    ],
+    "evidence": "Resolver:23–31,45–62; Transport:18–33",
+    "entry": "openid4vp_244 resolveRequestUri()",
+    "gap": "Not executed; missing a complete trusted signed request, GET support configuration, a controlled HTTPS request_uri, and server method/Accept records. A network error alone cannot close this item.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 118,
+    "title": "Fall back to GET when an explicitly selected POST method lacks support",
+    "steps": [
+      "- 1. Open the parameter page for a referenced request that selects post when there is no post configuration and get is supported from the public API catalog.",
+      "- 2. After clicking Run, fall back to GET according to the original fetching rules, send a GET request to the complete HTTPS address specified by request_uri, and declare acceptance of application/oauth-authz-req+jwt. Accept uses the fixed accepted type application/oauth-authz-req+jwt.",
+      "- 3. Display the actual parsing result for the content obtained through the GET fallback."
+    ],
+    "evidence": "Resolver:29–31,45–62",
+    "entry": "openid4vp_244 resolveRequestUri()",
+    "gap": "Not executed; missing configurations for absent post configuration/get support and a valid signed request returned over controlled HTTPS. Actual GET and Accept must be checked before validating the parsing conclusion.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 119,
+    "title": "Send wallet metadata and a nonce using POST",
+    "steps": [
+      "- 1. Open the parameter page for a referenced request that selects post and has support configured from the public API catalog.",
+      "- 2. After clicking Run, generate wallet_nonce according to the configuration and send a POST form to the complete HTTPS address specified by request_uri, with the Accept request header set to application/oauth-authz-req+jwt. The form includes only wallet_nonce text and wallet_metadata JSON text, according to which fields are enabled. Accept uses the fixed accepted type application/oauth-authz-req+jwt.",
+      "- 3. After reading the response body, validate the audience against the issuer in the metadata sent or the default https://self-issued.me/v2."
+    ],
+    "evidence": "Resolver:33–57; Jose:64; WalletMetadata:walletMetadata",
+    "entry": "openid4vp_244 resolveRequestUri()",
+    "gap": "Not executed; missing a controlled peer that allows POST, wallet configuration/issuer, request form records, and a valid signed request echoing matching nonce and aud. No POST was replayed.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 120,
+    "title": "Publish an ephemeral public key and decrypt content in request encryption mode",
+    "steps": [
+      "- 1. Open the parameter page for a referenced request that selects post and requires request encryption from the public API catalog.",
+      "- 2. After clicking Run, generate an ephemeral elliptic curve key for encryption using the configured curve. Send only the public key in wallet_metadata's jwks, require the received content to have cty set to JWT and both alg and enc in their configured sets, and perform actual decryption using the ephemeral private key.",
+      "- 3. Continue validating the signed request obtained through decryption, and display the actual parsing outcome in the results area."
+    ],
+    "evidence": "Resolver:35–48; Jose:160–216",
+    "entry": "openid4vp_244 resolveRequestUri()",
+    "gap": "Not executed; missing a controlled peer that dynamically reads the ephemeral public key and generates a JWE for that instance's private key, a curve/alg/enc/cty contract, an inner signed request, and a decryption reference. Static responses cannot cover fresh random key agreement.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 122,
+    "title": "Fail upon receiving content that cannot be decrypted using the current ephemeral private key",
+    "steps": [
+      "- 1. Open the parameter page for the encrypted request fetching capability whose response uses the wrong key from the public API catalog.",
+      "- 2. After clicking Run, perform actual decryption using the current ephemeral private key, and abort subsequent validation if cryptographic verification fails.",
+      "- 3. The results area shows “调用失败：” (“Call failed:”) and the actual cryptographic processing failure details."
+    ],
+    "evidence": "Resolver:35,48; Jose:174–216; ApiVM:84–89",
+    "entry": "openid4vp_244 resolveRequestUri()",
+    "gap": "Not executed; missing a valid JWE corresponding to an incorrect private key, wallet configuration requiring encryption, and a peer with controllable responses. Execution must reach an actual decryption validation failure; non-JSON/missing-field errors are not equivalent.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 131,
+    "title": "Authenticate preregistered clients using their registration information",
+    "steps": [
+      "- 1. Open the parameter page for the request parsing capability that uses a preregistered identifier from the public API catalog.",
+      "- 2. After clicking Run, look for an exactly matching client registration in the trust configuration. A signed request also requires a signature configuration in that registration; then validate the request using the registered algorithm and public key set.",
+      "- 3. After validation passes, retain the registered client ID and legal name, and continue content validation."
+    ],
+    "evidence": "Authenticator:23–34,75–80; Jose:40–45,81–95",
+    "entry": "openid4vp_244 or _245 request parsing",
+    "gap": "Not executed; missing matching registered clientId/legalName, jarConfig algorithms/JWKSet, and corresponding signed request vectors; no signature verification output using the corresponding public key.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 135,
+    "title": "Check the trust chain and domain name for a client identified by a certificate DNS name",
+    "steps": [
+      "- 1. From the public API catalog, open the parameter page for resolving requests from clients identified by a certificate DNS name.",
+      "- 2. After the user taps Run, require a signed request and a nonempty x5c. Parse the certificate chain and invoke the configured trust callback. Check that the original client domain name appears in the leaf certificate’s DNS subject alternative names.",
+      "- 3. After the checks pass, validate the request signature using the leaf certificate's public key, and retain the client domain name and leaf certificate."
+    ],
+    "evidence": "Authenticator:42–51,75–78; Certificates:5–25; Jose:81–90",
+    "entry": "openid4vp_244 or _245 request parsing",
+    "gap": "Not executed; missing a x5c DER chain, a trusted response, a leaf certificate containing the target DNS SAN, and a request signed with the corresponding private key. Static input with trust=true cannot substitute for signature observations.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 138,
+    "title": "Check the leaf certificate digest for certificate hash clients",
+    "steps": [
+      "- 1. Open the parameter page for the request parsing capability for certificate hash clients from the public API catalog.",
+      "- 2. After clicking Run, require a signed request and a trusted certificate chain, hash the leaf certificate's DER bytes using SHA-256, encode the result using URL-safe unpadded Base64, and compare it character for character with the original client identifier.",
+      "- 3. After the checks pass, retain the leaf certificate and validate the request signature using its public key."
+    ],
+    "evidence": "Authenticator:42–51,75–78; Jose:65–66,81–90",
+    "entry": "openid4vp_244 or _245 request parsing",
+    "gap": "The test did not run. It lacked a trusted x5c chain, the expected SHA-256/Base64URL identifier for the DER-encoded leaf certificate and the matching signed request. Neither digest comparison nor signature verification took place.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 140,
+    "title": "For a client identified by a DID, check the key subresource and retrieve its public key",
+    "steps": [
+      "- 1. From the public API catalog, open the parameter page for resolving requests from clients identified by a DID.",
+      "- 2. After the user taps Run, require a signed request and a valid decentralized identifier (DID). The kid must be an absolute URL for a subresource of that DID. Obtain the public key through the configured key lookup callback.",
+      "- 3. After finding the public key, use it to validate the signature and retain the client identifier."
+    ],
+    "evidence": "Authenticator:53–61,75–78; Jose:47–63,81–90",
+    "entry": "openid4vp_244 or _245 request parsing",
+    "gap": "Not executed; missing valid DID/kid subresources, a public key from the key lookup callback, a matching signed request, and negative examples. No actual signature verification conclusion was obtained.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 143,
+    "title": "Check the signature, time, subject, and public key of the verifier attestation",
+    "steps": [
+      "- 1. Open the parameter page for verifier attestation client request parsing from the public API catalog.",
+      "- 2. After clicking Run, require a signed request, read the jwt text from the header, require the attestation typ to be verifier-attestation+jwt, perform the configured actual signature verification and time validation, require iss, sub, exp, and cnf.jwk to be present, require cnf.jwk to be an asymmetric public key, and require sub to match the original client identifier.",
+      "- 3. Authentication retains the public key, redirect_uris, and response_uris from the attestation; the public key is subsequently used to verify the request signature."
+    ],
+    "evidence": "Authenticator:62–78; Jose:69–95",
+    "entry": "openid4vp_244 or _245 request parsing",
+    "gap": "Not executed; missing a signed request with attestation, a verifiable JWSVerifier trust response/public key, iss/sub/exp/cnf.jwk, and fixed-clock expectations. Attestation and request validation were not executed.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 145,
+    "title": "Request signature checks cover type, signature, and validity period",
+    "steps": [
+      "- 1. Open the parameter page for request parsing for any supported signed client from the public API catalog.",
+      "- 2. After clicking Run, require the request type to be oauth-authz-req+jwt, perform actual signature verification using the public key obtained through client authentication, and validate any provided exp and nbf against the wallet clock and clock skew in whole seconds.",
+      "- 3. On success, obtain the authenticated request content without requiring time fields that the source code does not mandate."
+    ],
+    "evidence": "Authenticator:75–78; Jose:81–95",
+    "entry": "openid4vp_244 or _245 request parsing",
+    "gap": "Not executed; missing valid/tampered signed requests for supported clients, authentication public keys, exp/nbf boundaries, and fixed-clock vectors. Source code cannot prove successful SDK signature verification.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 151,
+    "title": "Multi-signature requests select the first signature matching an expected prefix",
+    "steps": [
+      "- 1. Open the parameter page for a digital credential request with the multi-signature policy enabled from the public API catalog.",
+      "- 2. After clicking Run, read client_id from the protected headers in the original signature order, select the first supported signature matching a prefix expected by the policy, authenticate the corresponding client, and perform actual signature verification.",
+      "- 3. Continue content validation using the selected signature's payload, and process the verifier attestation information in that signature's header according to the implementation."
+    ],
+    "evidence": "Resolver:77–97; Authenticator:13–80",
+    "entry": "openid4vp_245 resolveRequestObject()",
+    "gap": "Not executed; missing multi-signature JSON containing multiple protected client_id headers in sequence, an Expect policy, and matching public keys/signatures. First-entry selection and actual signature verification were not checked.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 185,
+    "title": "Retain the verifier's acceptance outcome after submitting a form response",
+    "steps": [
+      "- 1. Open the parameter page for the dispatch capability with the direct_post response mode from the public API catalog.",
+      "- 2. After clicking Run, send a POST to the full response_uri address in the request, with content type application/x-www-form-urlencoded and the form encoded as US-ASCII bytes; on consent, include vp_token JSON text and nullable state; on denial, include error text access_denied and nullable state.",
+      "- 3. Display an accepted result when the verifier's response status is in the success range; otherwise, display a rejected result, including a parseable redirect_uri."
+    ],
+    "evidence": "Dispatcher:10–18,43–56; Transport:18–33; Encoding:19–24",
+    "entry": "openid4vp_439 dispatch() / _440 post()",
+    "gap": "Not executed; missing a sendable direct_post request object, consensus/state, an approved response_uri peer, and request/status/body records; no POST was sent.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 186,
+    "title": "Do not generate a redirect address from an empty verifier response body",
+    "steps": [
+      "- 1. Open the parameter page for the response sending capability with a blank verifier response body from the public API catalog.",
+      "- 2. After clicking Run, read the complete response body; do not parse a blank body as JSON.",
+      "- 3. The result displays acceptance or rejection based on the actual HTTP status, with a null redirect address."
+    ],
+    "evidence": "Dispatcher:47–56",
+    "entry": "openid4vp_439/_440 existing sending entry point",
+    "gap": "Not executed; missing a controlled sending peer with a controllable blank response body and actual HTTP status. Configurable responses provide a simulation entry point, not the real sending evidence missing from the original report.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 187,
+    "title": "Parse the optional redirect address when a verifier response body is present",
+    "steps": [
+      "- 1. Open the parameter page for the response sending capability whose verifier response body is a valid object from the public API catalog.",
+      "- 2. After clicking Run, read the optional redirect_uri; if supplied, require it to be text that parses as a valid URI; no additional HTTPS restriction is required for this subsequent URI.",
+      "- 3. The result displays acceptance or rejection and the address actually parsed, or null."
+    ],
+    "evidence": "Dispatcher:49–56; Encoding:12",
+    "entry": "openid4vp_439/_440 existing sending entry point",
+    "gap": "Not executed; missing a controlled sending peer returning a valid object with an optional redirect_uri, and an expected URI; no POST was sent. The lenient URI handling in D1 indicates a risk, but this item was not executed and must not be reported as a confirmed failure of this item.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 191,
+    "title": "Generate ciphertext for encrypted responses using actual key agreement",
+    "steps": [
+      "- 1. Open the parameter page for the response dispatch or assembly capability that requires encryption from the public API catalog.",
+      "- 2. After clicking Run, generate the encryption header using the selected alg, enc, and kid; ECDH algorithms must provide Diffie-Hellman data, using apu as the sender data and the encoded nonce as apv; the payload contains a vp_token object or error and error_description, with state included when present.",
+      "- 3. Perform actual public key encryption and output compact encrypted text; fixed text must not substitute for the encryption result."
+    ],
+    "evidence": "Dispatcher:30–37; Jose:103–145",
+    "entry": "openid4vp_439/_441/_442 existing encrypted response entry point",
+    "gap": "Not executed; missing negotiated alg/enc/kid, a public key/reference private key, DH apu/nonce, a request and payload, and independent decryption expectations. No real compact ciphertext was generated and verified for interoperability.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 193,
+    "title": "Send only the encrypted response field in an encrypted form response",
+    "steps": [
+      "- 1. Open the parameter page for the direct_post.jwt response dispatch capability from the public API catalog.",
+      "- 2. After clicking Run, actually encrypt the response payload using the negotiated key, then send a POST form to response_uri with content type application/x-www-form-urlencoded, transmitting the encrypted text only through the response field.",
+      "- 3. The result displays acceptance or rejection as determined by the actual status and optional redirect_uri."
+    ],
+    "evidence": "Dispatcher:34–56; Jose:103–145",
+    "entry": "openid4vp_439/_440 existing direct_post.jwt entry point",
+    "gap": "Not executed; missing an encryption request/key/DH inputs and a controlled response_uri that allows POST; the response field alone and the actual status/redirect_uri must be recorded. No POST was sent.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 194,
+    "title": "Place ciphertext in the response field for an encrypted redirect response",
+    "steps": [
+      "- 1. Open the parameter page for the query.jwt or fragment.jwt address encoding capability from the public API catalog.",
+      "- 2. After clicking Run, actually encrypt the payload using the negotiated parameters, and use only response to represent the encrypted text in the corresponding query or fragment.",
+      "- 3. The result displays the complete address containing the encrypted response field without initiating a redirect."
+    ],
+    "evidence": "Dispatcher:34–37,58–67; Jose:103–145",
+    "entry": "openid4vp_441 encodeRedirectURI()",
+    "gap": "Not executed; additional verification is possible through the original API without network transmission, but specific query.jwt/fragment.jwt request objects, negotiated keys, and independent decryption expectations are missing. Random text with a compact serialization shape cannot be treated as correct encryption.",
+    "verdict": "UNABLE TO VERIFY"
+  },
+  {
+    "spec": 2,
+    "n": 196,
+    "title": "Assemble an encrypted digital credential response as a ciphertext field",
+    "steps": [
+      "- 1. Open the parameter page for the dc_api.jwt channel response assembly capability from the public API catalog.",
+      "- 2. After clicking Run, actually encrypt the consent or denial payload according to the encryption description in the request, using the response field to carry the compact ciphertext.",
+      "- 3. The result area displays a structured response containing only the corresponding ciphertext field, without initiating an HTTP request."
+    ],
+    "evidence": "Dispatcher:34–40; Jose:103–145",
+    "entry": "openid4vp_442 assembleResponse()",
+    "gap": "Not executed; the original API can run locally without HTTP; missing a dc_api.jwt request object, negotiated keys/parameters, and reference decryption expectations. No ciphertext vector suite entry point is configured.",
+    "verdict": "UNABLE TO VERIFY"
+  }
+]

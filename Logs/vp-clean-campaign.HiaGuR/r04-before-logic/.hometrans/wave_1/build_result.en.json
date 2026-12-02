@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "build": "SUCCESS",
+  "commit": null,
+  "fixes": 0,
+  "report": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/wave_1/build/build-fix-report.md",
+  "note": "G1 was not merged; successful compilation of the main tree does not mean the protocol is complete"
+}

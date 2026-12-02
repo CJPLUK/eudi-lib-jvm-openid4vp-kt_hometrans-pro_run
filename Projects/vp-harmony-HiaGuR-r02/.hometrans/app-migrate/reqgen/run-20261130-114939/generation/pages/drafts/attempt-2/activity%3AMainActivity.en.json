@@ -1,0 +1,231 @@
+{
+  "page_id": "activity:MainActivity",
+  "title": "Public API Catalog and Search",
+  "summary": "The public API call catalog provides access to all actual public API call entries in the application, displaying usage information, a search box, the total count, and the currently displayed count. Users can filter instantly by name or ID. The original search text is saved locally and restored on reentry; selecting an entry opens the call details with its corresponding ID. The catalog handles lookup and navigation, while execution is explicitly triggered by the user in the call details. Content remains readable when system edge insets change.",
+  "discovery_digest": "f95ab9ed818828f4df2a553e5d65d630b3705219ddacc236e6070a189f4b1db6",
+  "scenarios": [
+    {
+      "title": "Display the complete call catalog on first entry",
+      "steps": [
+        "Enter the public API call catalog from the application launch entry point. If the local catalog has no search_query string, create an empty-string record.",
+        "Show the title “EUDI OpenID4VP API 测试” (“EUDI OpenID4VP API Tests”) and the description “每个按钮调用对应的真实公开 API。输入支持 JSON；前次调用产生的 @编号可通过 {\"$ref\":\"@1\"} 传入。网络请求只在点击相关 API 后执行。” (“Each button invokes the corresponding public API. Enter parameters as JSON. To reuse an object from a previous call, pass its @ID using the $ref syntax shown. The app sends a network request only after you click the relevant API button.”).",
+        "Display the hint “搜索类型、方法或 API 编号” (“Search by type, method, or API ID”). Display all 1210 entries in the actual catalog order for this run, with the actual name on the first line of each button and the ID on the second line. The count text is “公开可调用项：1210；当前显示：1210” (“Publicly callable entries: total; currently displayed: count”)."
+      ],
+      "contracts": {
+        "stores": [
+          {
+            "name": "catalog",
+            "key": "search_query",
+            "type": "String",
+            "default": "Empty string",
+            "note": "Save the original search text; values are not limited to an enumeration."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Restore the saved search on reentry",
+      "steps": [
+        "Reenter the public API call catalog with a search_query string already saved in catalog; default to an empty string if no string is retrieved.",
+        "Display the saved original string in the search box with the cursor at the end, and restore the matching list using case-insensitive substring matching against titles or IDs.",
+        "The count area displays “公开可调用项：总数；当前显示：匹配数” (“Publicly callable entries: total; currently displayed: matching count”) based on the actual catalog and matching results. Each button continues to display its actual name and ID."
+      ],
+      "contracts": {
+        "stores": [
+          {
+            "name": "catalog",
+            "key": "search_query",
+            "type": "String",
+            "default": "Empty string",
+            "note": "Save the original search text; values are not limited to an enumeration."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Save and filter search input immediately",
+      "steps": [
+        "Enter search text in the public API call catalog, choosing text that matches an actual title or ID.",
+        "Write the input unchanged as a string to search_query in catalog, with an empty string as the default. Do not trim leading or trailing whitespace when matching; an entry matches if its title or ID contains the input, case-insensitively.",
+        "Immediately rebuild the matching button list and update “公开可调用项：总数；当前显示：匹配数” (“Publicly callable entries: total; currently displayed: matching count”). Catalog searches do not execute network requests."
+      ],
+      "contracts": {
+        "stores": [
+          {
+            "name": "catalog",
+            "key": "search_query",
+            "type": "String",
+            "default": "Empty string",
+            "note": "Save the original search text; values are not limited to an enumeration."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Display zero results for a search with no matches",
+      "steps": [
+        "Enter search text in the public API call catalog that matches none of the actual titles or IDs.",
+        "Save the original search text as a string to search_query in catalog, with an empty string as the default, and retain the text in the input box.",
+        "Display “公开可调用项：1210；当前显示：0” (“Publicly callable entries: total; currently displayed: count”). Display no call buttons in the list and add no extra empty-state message."
+      ],
+      "contracts": {
+        "stores": [
+          {
+            "name": "catalog",
+            "key": "search_query",
+            "type": "String",
+            "default": "Empty string",
+            "note": "Save the original search text; values are not limited to an enumeration."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Restore all call entries when the search is cleared",
+      "steps": [
+        "Clear all text from the search box in a filtered public API call catalog.",
+        "Save an empty string to the search_query string in catalog; an empty string is also the default value for this key.",
+        "Immediately restore all actual call buttons and display the count as “公开可调用项：1210；当前显示：1210” (“Publicly callable entries: total; currently displayed: count”)."
+      ],
+      "contracts": {
+        "stores": [
+          {
+            "name": "catalog",
+            "key": "search_query",
+            "type": "String",
+            "default": "Empty string",
+            "note": "Save the original search text; values are not limited to an enumeration."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Select a catalog entry to open call details",
+      "steps": [
+        "Click the button for the selected call entry in the public API call catalog. The source page is the public API call catalog, and the trigger is clicking that entry.",
+        "Pass the selected actual ID as api_id to the call details page, which displays the corresponding call title. Do not execute the call during navigation."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Details navigation data",
+            "fields": [
+              {
+                "name": "api_id",
+                "type": "String",
+                "nullable": false,
+                "note": "The actual public API call number of the selected entry."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Keep content readable when system edge insets change",
+      "steps": [
+        "After the public API call catalog is displayed, receive a change in the area obscured by system edges and add those insets to the content's original margins.",
+        "The title and description text support selection, the catalog list supports vertical scrolling, and content stays within the area unobscured by the system."
+      ]
+    }
+  ],
+  "coverage": {
+    "edges": [
+      {
+        "item": "activity:ApiActivity",
+        "source": "activity:MainActivity",
+        "trigger": "onClick@vpapp/src/main/kotlin/Activities.kt:59",
+        "by_scenario": 6
+      }
+    ],
+    "widgets": [],
+    "interactions": [
+      {
+        "item": "vpapp/src/main/kotlin/Activities.kt:64",
+        "by_scenario": 3
+      }
+    ],
+    "excluded": [],
+    "behaviors": [
+      {
+        "assertion_id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+        "status": "specified",
+        "scenario": 6,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73",
+        "status": "specified",
+        "scenario": 1,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_c551b4edd644b31f3df26b045d39efab9003fe36b3d8cd2e097df3b1751821f9",
+        "status": "specified",
+        "scenario": 2,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_ac26b64a5f21f23d8c356e8ff3bb494b134938b94a60d5fe420a4b09eef35667",
+        "status": "specified",
+        "scenario": 3,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_e99883d1b4ea197145d810adbf0e8032bf4c18b7d90ee4ea2cabe051a5c49590",
+        "status": "specified",
+        "scenario": 4,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_3f9454a78752674ec7c98d595bd7d8dae82e0b59e90f08980a0deea40eb20c93",
+        "status": "specified",
+        "scenario": 5,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_2397331bcc46fb087de5a78327b58df9e86f514774268d5425d306b50b35e17f",
+        "status": "specified",
+        "scenario": 7,
+        "steps": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "anchors": [
+    "vpapp/src/main/kotlin/Activities.kt:29",
+    "vpapp/src/main/kotlin/Activities.kt:36",
+    "vpapp/src/main/kotlin/Activities.kt:49",
+    "vpapp/src/main/kotlin/Activities.kt:59",
+    "vpapp/src/main/kotlin/Activities.kt:64",
+    "vpapp/src/main/kotlin/Activities.kt:16",
+    "vpapp/src/main/kotlin/Catalog.kt:2",
+    "vpapp/src/main/kotlin/BenchBindings0.kt:18"
+  ],
+  "spec_id": "activity:MainActivity"
+}

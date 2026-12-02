@@ -1,0 +1,372 @@
+{
+  "page_id": "activity:ApiActivity",
+  "title": "Public API Call Parameters and Results",
+  "summary": "The call page receives the public item selected in the catalog, displays its call information and parameter types, and generates an editable JSON sample. Users can execute a real call, reuse object references produced in the current session, or provide a sample for a serializer item to view encoding and round-trip results. The page clearly displays the in-progress state, successful output, and dynamic failure details, and re-enables the run action when the call ends.",
+  "discovery_digest": "9040dc6ffca9fe70885312b2c198cf5dc230e16173159adcbfb1875caa4db26f",
+  "scenarios": [
+    {
+      "title": "Open a Valid Call Item from the Catalog",
+      "steps": [
+        "The user selects a public API call item in the catalog and enters the call page with the selected ID.",
+        "The page uses the ID to read the title, signature, source code location, and parameter definitions from the catalog, then displays the title, signature, source location text, and parameter names and types line by line.",
+        "The input area generates formatted JSON in parameter order: _receiver and _extension use objects containing $ref with the value @1; types ending with a question mark after trimming leading and trailing whitespace use null; types beginning with String use an empty string, those beginning with Boolean use false, those beginning with Int or Long use 1, those beginning with List, Set, or Collection use an empty array, and all others use an empty object; a button labeled “运行 ” (“Run ”) followed by the item title is displayed, and the result area is initially empty."
+      ],
+      "contracts": {
+        "rules": [
+          {
+            "name": "Parameter sample generation",
+            "statement": "Reference parameters use $ref to point to @1; nullable types use null; text uses an empty string; booleans use false; integers use 1; lists and sets use empty arrays; all others use empty objects."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Close the Call Page When the Selected ID Is Missing",
+      "steps": [
+        "If the call page is entered without the selected item ID, it closes immediately."
+      ]
+    },
+    {
+      "title": "Click Run to Enter the Calling State",
+      "steps": [
+        "After editing the current JSON parameters, the user clicks the run button; the button is immediately disabled, and the result area is replaced with “运行中…” (“Running…”).",
+        "The system parses the input as a JSON object and executes the real public API call corresponding to the current item, with a time limit of 30 seconds per execution; the run button cannot be clicked again while execution is in progress."
+      ]
+    },
+    {
+      "title": "Display a Reusable Result After a Successful Ordinary Call",
+      "steps": [
+        "The user submits a valid JSON object and runs the current item, and the call returns a non-null ordinary result.",
+        "The system first unwraps the call result; it assigns the successful value an incrementing @ID within the session, stores the mapping between the ID and the object, and combines the fully qualified runtime type name with the object's text to form the result; if converting the object to text fails, the fully qualified runtime type name is used.",
+        "The result area displays “调用完成” (“Call completed”), followed on a new line by the reference ID, runtime type, and result text; the run button is re-enabled."
+      ]
+    },
+    {
+      "title": "Display Null Text When the Call Returns Null",
+      "steps": [
+        "The user submits a valid JSON object and runs the current item, and the call returns null.",
+        "The result area displays “调用完成” (“Call completed”), followed by null on a new line; no reference ID is assigned to the null value, and the run button is re-enabled."
+      ]
+    },
+    {
+      "title": "Expand a Limited Number of Elements When the Call Returns a List",
+      "steps": [
+        "The user submits a valid JSON object and runs the current item, and the call returns a list.",
+        "The result area displays “调用完成” (“Call completed”) and the list's own reference, runtime type, and text, followed by at most the first 20 elements in their original order; each element displays an index starting at 0 and its recursively generated reference, type, and text, with null elements displayed as null; the run button is re-enabled."
+      ]
+    },
+    {
+      "title": "Expand Child Items When the Call Returns a Pair",
+      "steps": [
+        "The user submits a valid JSON object and runs the current item, and the call returns a pair.",
+        "The result area displays “调用完成” (“Call completed”) and the result's own reference, runtime type, and text, followed by the recursive results for first and second in order; each non-null child item is stored with a new reference, null child items are displayed as null, and the run button is re-enabled."
+      ]
+    },
+    {
+      "title": "View Encoding and Round-Trip Results After Providing a Serialization Sample",
+      "steps": [
+        "The user opens a serializer retrieval item, and the page displays instructions explaining that providing a json sample shows encoding and round-trip results, while an empty object retrieves a reference.",
+        "The user enters a sample in the json field of the JSON object and clicks Run; the system uses the serializer obtained through the item to decode the sample, then encodes it and decodes the encoded result again.",
+        "The result area displays “调用完成” (“Call completed”) and formatted JSON; the encoded field contains the first encoding result, and the roundTrip field contains the result of re-encoding after the second decoding; the run button is re-enabled."
+      ],
+      "contracts": {
+        "rules": [
+          {
+            "name": "Serialization round trip",
+            "statement": "Read the json sample, then decode, encode, and decode again in sequence; encoded records the encoded value, roundTrip records the round-trip value, and the output is formatted JSON."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Retrieve an Object Reference When the Serialization Sample Is Omitted",
+      "steps": [
+        "The user opens a serializer retrieval item, enters a JSON object without a json field, and clicks Run.",
+        "The result area displays “调用完成” (“Call completed”) and the serializer object's incrementing reference ID, runtime type, and text; the reference can be used in subsequent calls, and the run button is re-enabled."
+      ]
+    },
+    {
+      "title": "Display a Parsing Failure When the Input Is Not a Valid Object",
+      "steps": [
+        "The user enters syntactically invalid JSON, empty text, or non-object JSON in the parameter input area and clicks Run.",
+        "The result area displays “调用失败：” (“Call failed:”) followed by the fully qualified name of the actual error type, then on a new line the underlying cause's message if available, otherwise the current error's message, and then on another new line at most the first 8 stack trace entries.",
+        "The run button is re-enabled, and the user's input remains in the editing area so it can be modified and run again."
+      ]
+    },
+    {
+      "title": "Display Error Details When a Call or Sample Conversion Fails",
+      "steps": [
+        "The user submits parsable parameters and clicks Run, but the selected call or the sample's decoding, encoding, or round-trip conversion does not complete successfully.",
+        "The result area displays “调用失败：” (“Call failed:”) followed by the fully qualified name of the actual error type, then on a new line the underlying cause's message if available, otherwise the current error's message, and then on another new line at most the first 8 stack trace entries.",
+        "The run button is re-enabled, and the user's input remains in the editing area so it can be modified and run again."
+      ]
+    },
+    {
+      "title": "Display Timeout Details When the Call Exceeds the Execution Time Limit",
+      "steps": [
+        "The user submits parameters and clicks Run, and the current execution exceeds the 30-second limit.",
+        "The system terminates this execution, and the result area displays “调用失败：” (“Call failed:”) followed by the fully qualified name of the actual timeout error type, then on a new line the underlying cause's message or the current message, and then on another new line at most the first 8 stack trace entries.",
+        "The run button is re-enabled, and the user's input remains in the editing area so it can be run again."
+      ],
+      "contracts": {
+        "rules": [
+          {
+            "name": "Time limit per execution",
+            "statement": "Each execution is limited to 30 seconds; on timeout, display dynamic failure details and then re-enable the Run (“运行”) button."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Execute a Call Using a Previously Generated Reference",
+      "steps": [
+        "The user enters a session object ID obtained from a previous call in the parameter object's $ref field and clicks Run.",
+        "The system resolves $ref first, retrieves the existing object corresponding to that ID, and checks that the object satisfies the type required by the current parameter.",
+        "If the reference is valid and the type is compatible, the object is used to execute the selected call; the result area displays “调用完成” (“Call completed”) and this call's result, and the run button is re-enabled."
+      ]
+    },
+    {
+      "title": "Display a Failure When a Reference Is Missing or Its Type Is Incompatible",
+      "steps": [
+        "The user enters a nonexistent session ID or the ID of an object with an incompatible type in the parameter object's $ref field and clicks Run.",
+        "The system terminates the call while retrieving the reference and checking the parameter type; the result area displays “调用失败：” (“Call failed:”) followed by the actual error type, the underlying cause's message or the current message, and at most the first 8 stack trace entries.",
+        "The run button is re-enabled, and the user's input remains in the editing area so the reference can be modified and the call run again."
+      ]
+    },
+    {
+      "title": "Call Using Complex Object Fields and Optional Defaults",
+      "steps": [
+        "The user fills in complex object fields in the parameters and clicks Run; the page explains that complex parameters support constructor fields, a concrete type specified by $type, or an existing object reference, and that omitted optional constructor parameters use library defaults.",
+        "The system interprets fields recursively: missing or null values for nullable types become null; strings default to empty, characters to a, booleans to false, and integers and decimals to 1; URI and URL default to https://issuer.example, durations to PT5M, instants to the current instant, clocks to the current UTC clock, and byte arrays to empty; the signature algorithm defaults to ES256, the encryption algorithm to ECDH-ES, and the encryption method to A256GCM.",
+        "Lists and sets are converted recursively according to their element types, with duplicates removed from sets; map keys and values are converted separately, and pair input uses an array containing two elements; enums are matched exactly by name, falling back to the first entry if no match is found; when $type specifies a registered, compatible concrete type, the remaining fields are converted, while singletons use the existing instance directly; ordinary complex objects use the public constructor with the fewest required parameters, and omitted optional fields use library defaults; nesting depth must be less than 16, and success displays “调用完成” (“Call completed”) and the result."
+      ]
+    },
+    {
+      "title": "Cancel In-Progress Work When the Call Page Is Destroyed",
+      "steps": [
+        "The user exits and destroys the current call page before the call completes.",
+        "The system cancels the current page's execution task; cancellation does not display call failure details on the page that has already closed."
+      ]
+    },
+    {
+      "title": "Match the Full URL After Configuring Mock Responses",
+      "steps": [
+        "The user supplies an object containing responses for the HTTP client parameter and clicks Run for the selected item.",
+        "When this call needs to make a request, the full request URL is used as the key in responses to retrieve the corresponding object; the text body is read as the response body, defaulting to {}; the integer status is read as the status, defaulting to 200; the response content type is application/json.",
+        "The call continues using the mock response; upon completion, the result area displays “调用完成” (“Call completed”) and this call's result, and the run button is re-enabled."
+      ],
+      "contracts": {
+        "rules": [
+          {
+            "name": "Mock response rules",
+            "statement": "responses matches the full request URL exactly; body defaults to {}, status defaults to 200, and the content type is application/json."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Use the Real Network When Mock Responses Are Not Configured",
+      "steps": [
+        "The user omits responses from the HTTP client parameter and clicks Run for an item that requires network access.",
+        "This call uses a real network client, and JSON decoding ignores unknown fields; network access occurs only when the selected item actually executes a request. On completion, “调用完成” (“Call complete”) and the current result are displayed, and the Run button is enabled again."
+      ]
+    }
+  ],
+  "coverage": {
+    "edges": [],
+    "widgets": [],
+    "interactions": [],
+    "excluded": [
+      {
+        "item": "vpapp/src/main/kotlin/Activities.kt:55",
+        "reason": "out-of-scope",
+        "scope_rule": "external-surface"
+      }
+    ],
+    "behaviors": [
+      {
+        "assertion_id": "ba_eb697a2338ddd732a067d2cace7f21beaad46746636abf7db5771d01fd98172f",
+        "status": "specified",
+        "scenario": 1,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_1df56c9c72eebb0fcfac2884f5e8cf397fa477c0307f77cd64d408c007192d2f",
+        "status": "specified",
+        "scenario": 2,
+        "steps": [
+          1
+        ]
+      },
+      {
+        "assertion_id": "ba_0731e3d05f7fede12cadf5d2dd3455d09f42c2f9cc1ee52e0c2ce2bd35d8fade",
+        "status": "specified",
+        "scenario": 3,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_3c6b7c7fd0e616b478a5e7d975d56c8240d7fd6608c790bfbeb7a7a032555484",
+        "status": "specified",
+        "scenario": 4,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_3547e69e4bfb47cb82dab82cfd58da17663bc1c066a2316aa6dc7f0df239290d",
+        "status": "specified",
+        "scenario": 5,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_9ae722a7b0ef93a02d7359725e924d58bdb54283a6018b87ae873073580c46e2",
+        "status": "specified",
+        "scenario": 6,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_82fee18ae4cf9eb14275ce0a44ed9bd30cc243bda04c3763f2a96e6bc6202f77",
+        "status": "specified",
+        "scenario": 7,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_85567246fde444c7f6426965d7ec114bfba2c981549ad886422fb2199e26f09a",
+        "status": "specified",
+        "scenario": 8,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_e7ab04554560a848f350363005f1484f243f47a71fa79ed834c3df73849ae879",
+        "status": "specified",
+        "scenario": 9,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_1968fe68d3daabb0ee738f3b77e3e93907b67d51794afd26065c36a9cba687be",
+        "status": "specified",
+        "scenario": 10,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_24723b42eb3714ce500411f4d21f4080a3b959ed878e82ccf192c535bf14858e",
+        "status": "specified",
+        "scenario": 11,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_0acd498625577c6bf65a2b49f4d21dfa06c700648a945fb6cf309588b9827568",
+        "status": "specified",
+        "scenario": 12,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_fb2e53ae5a5ee1c9d38ed139c6cb382d255102ee25f3b918bfbdf19ba9a4ab09",
+        "status": "specified",
+        "scenario": 13,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_b4cd27c2c2fe68835d26a51d28bfa62403bfa59b99f062413bc288f52687c5b6",
+        "status": "specified",
+        "scenario": 14,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_83cb4e94e41c4682bbd6e5480b4716318b59ad7705f362721607df0492c133cf",
+        "status": "specified",
+        "scenario": 15,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_87b422063fd7301c1ff8b7811212ec1a045d0ec46cc93f19183a80b3a063b288",
+        "status": "specified",
+        "scenario": 16,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_218bf1fbae4447acd59e8cb3bb07d4988d34ba0b73db194cd2bd3ba56ab5787c",
+        "status": "specified",
+        "scenario": 17,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_2b9596e93cd3ee65a5429e330da9ee5a1665d856859b78fa9e8b87e446a560e9",
+        "status": "specified",
+        "scenario": 18,
+        "steps": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "anchors": [
+    "vpapp/src/main/kotlin/Activities.kt:59",
+    "vpapp/src/main/kotlin/Activities.kt:65",
+    "vpapp/src/main/kotlin/Activities.kt:95",
+    "vpapp/src/main/kotlin/Activities.kt:119",
+    "vpapp/src/main/kotlin/Runtime.kt:28",
+    "vpapp/src/main/kotlin/Runtime.kt:56",
+    "vpapp/src/main/kotlin/Runtime.kt:88",
+    "vpapp/src/main/kotlin/Runtime.kt:136",
+    "vpapp/src/main/kotlin/Catalog.kt:2"
+  ],
+  "spec_id": "activity:ApiActivity"
+}

@@ -1,0 +1,10 @@
+The original process reached its terminal state, but **migration acceptance did not pass**: the UI was not converted, and business specification completion was **0/2**. The final template project build reported **SUCCESS**, and cold start reported **PASS**. 4 external issuance operations remain paused.
+
+Actual Artifacts:
+
+- [Final Report and Original Failure Causes](/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/logic-convert-report.md)
+- [Ledger](/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/stage-ledger.jsonl) · [Manifest](/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/migrate-manifest.md)
+- [Final Build Results](/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/final-build/build-fix-report.md)
+- [Business Acceptance Results](/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/spec-pipeline-report.md)
+
+No gates were bypassed; causes including UI documentation resolution failure, SPEC G4 failure, and missing UI anchors for business logic have all been recorded.

@@ -1,0 +1,139 @@
+{
+  "result": {
+    "ok": true,
+    "utg_workspace": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/app-migrate/utg_static",
+    "nodes": 2,
+    "edges": 1,
+    "view_interactions_answered": 2,
+    "nl_hints_answered": 1,
+    "state_guard_answered": 0,
+    "state_guard_abstained": 0,
+    "note": "sanity: []; hints_checked=1 hints_bad=0; 2 activity nodes, 1 startActivity-explicit edge; audit: non-entry orphan=0, unknown=0, unlabelled_edges=1 (executable any-row nl_hint supplied); activity_widgets no_source=2, widgets=0; dynamic inputs/parameter combinations and runtime-only widget coverage not statically verified; ui_elements reports 2 gaps. Structural completion is not runtime coverage."
+  },
+  "pipeline_summary": {
+    "project": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r03",
+    "package": "eu.eudi.bench.openid4vp",
+    "signals": {
+      "registry": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt:75"
+    },
+    "stages": [
+      {
+        "stage": "view_interactions-apply",
+        "returncode": 0,
+        "why": "merge reviewed custom panels and UI-state transitions",
+        "signals": [
+          "[view_interactions] reviewed=2 prescreened=0 nodes=0 edges=0 unresolved=0 ownerless=0"
+        ]
+      },
+      {
+        "stage": "state_guard-apply",
+        "returncode": 0,
+        "why": "merge guard verdicts into nodes.jsonl (gated)",
+        "signals": []
+      },
+      {
+        "stage": "assemble",
+        "returncode": 0,
+        "why": "refresh utg.json with the applied required_state",
+        "signals": []
+      },
+      {
+        "stage": "audit",
+        "returncode": 0,
+        "why": "audit refreshed graph and unresolved interactions",
+        "signals": [
+          "[audit] nodes=2 edges=1 orphans=1 (non-entry 0) kind_unknown=0 unlabelled_edges=1",
+          "[audit] by_kind={'activity': 2}",
+          "[audit] by_mechanism={'startActivity-explicit': 1}",
+          "[audit] by_provenance={'static:homegraph': 1}",
+          "[audit] interactions=2 unresolved_interactions=0 ownerless_interactions=0 interaction_review=reviewed",
+          "[audit] WARN: 1/1 edges carry no on-screen label (100%). Dynamic exploration navigates by label, so these edges are not actionable. Check that label resolution covered this project's label sources (menu XML android:title, layout contentDescription/text, manifest android:label)."
+        ]
+      },
+      {
+        "stage": "click_paths",
+        "returncode": 0,
+        "why": "regenerate from refreshed utg.json, BEFORE hints",
+        "signals": []
+      },
+      {
+        "stage": "nl_hints-apply",
+        "returncode": 0,
+        "why": "merge hints/overrides into click_paths.json",
+        "signals": []
+      },
+      {
+        "stage": "data_model",
+        "returncode": 0,
+        "why": "record instances / states each page path needs (reads final click_paths)",
+        "signals": [
+          "[data_model] entities=0 pages_with_requirements=0 state_requirements=0"
+        ]
+      },
+      {
+        "stage": "phase_plan",
+        "returncode": 0,
+        "why": "handoff (reads required_state)",
+        "signals": []
+      },
+      {
+        "stage": "_ui_elements",
+        "returncode": 0,
+        "why": "test-case generation handoff (Node converter)",
+        "signals": []
+      },
+      {
+        "stage": "utg_html",
+        "returncode": 0,
+        "why": "visualization",
+        "signals": []
+      }
+    ],
+    "phase": "complete",
+    "llm_stages": "applied",
+    "lang": "en"
+  },
+  "interaction_audit": {
+    "status": "reviewed",
+    "count": 2,
+    "unresolved": 0,
+    "ownerless": 0,
+    "by_category": {
+      "navigation": 1,
+      "action": 1
+    },
+    "prescreened": 0,
+    "limitations": [
+      "Inventory covers XML onClick and setOnClickListener, not every event API.",
+      "Bounded source windows are evidence candidates, not a call-graph proof.",
+      "Resolve includes, binding expressions, inherited handlers and shared factories manually when ambiguous."
+    ],
+    "items": [
+      {
+        "key": "2df9975bc282ed2ae9c7",
+        "trigger_at": "vpapp/src/main/kotlin/Activities.kt:58",
+        "category": "navigation",
+        "reason": "The catalog button callback uses an explicit Intent to pass the current api.id to ApiActivity as api_id and launch it. The existing covered_by edge fully expresses this navigation; no additional transformation is required.",
+        "evidence": [
+          "vpapp/src/main/kotlin/Activities.kt:59"
+        ]
+      },
+      {
+        "key": "fd6865f862ac0ffddd0e",
+        "trigger_at": "vpapp/src/main/kotlin/Activities.kt:108",
+        "category": "action",
+        "reason": "The run button reads JSON and calls the real api.run, stores a reference to the returned object or performs a serialization round trip, then writes the successful result or exception text to the same output label; it temporarily disables the button and restores it in finally, without hosting a new interaction panel or creating a stable interaction mode that requires separate modeling.",
+        "evidence": [
+          "vpapp/src/main/kotlin/Activities.kt:109",
+          "vpapp/src/main/kotlin/Activities.kt:112",
+          "vpapp/src/main/kotlin/Activities.kt:115",
+          "vpapp/src/main/kotlin/Activities.kt:118",
+          "vpapp/src/main/kotlin/Activities.kt:120",
+          "vpapp/src/main/kotlin/Activities.kt:124",
+          "vpapp/src/main/kotlin/Activities.kt:127",
+          "vpapp/src/main/kotlin/Activities.kt:128"
+        ]
+      }
+    ]
+  }
+}

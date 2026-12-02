@@ -1,0 +1,4598 @@
+{
+  "schema_version": "behavior-ledger-v3",
+  "attempt": 1,
+  "pages": [
+    {
+      "page_id": "activity:MainActivity",
+      "attempt": 1,
+      "assertions": [
+        {
+          "subject": {
+            "page_id": "activity:MainActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "startactivity-explicit",
+            "target": "activity:ApiActivity"
+          },
+          "preconditions": [],
+          "source_branch": "unconditional",
+          "outcomes": [
+            {
+              "kind": "navigation",
+              "description": "Navigate to activity:ApiActivity",
+              "target": "activity:ApiActivity"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 59,
+                "end": 59
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "provenance": {
+            "method": "structural",
+            "profile": "static-source-v2"
+          },
+          "candidate_ids": [],
+          "behavior_key": "bk_83523d3626b2fe9634dd6c86f4dc8d4aa0409044f3e694249e0fb7867ef444d2",
+          "id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a"
+        },
+        {
+          "subject": {
+            "page_id": "activity:MainActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "enter",
+            "target": "API catalog"
+          },
+          "preconditions": [],
+          "source_branch": "search_query absent",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Enter from the launcher, a cold start, or an explicit external entry point; if no search has been saved, create search_query in catalog as an empty string; display the title, the actual public API call catalog, the total count, and the current count, with buttons showing titles and IDs; entering the catalog does not perform network requests."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/AndroidManifest.xml",
+              "span": {
+                "start": 1,
+                "end": 1
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 29,
+                "end": 63
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Catalog.kt",
+              "span": {
+                "start": 2,
+                "end": 2
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [
+            "cand_8153054eca500fe998f599291f92c3869db1e5cd6b4f36015884056c6847731f",
+            "cand_965e36059d0152c39c1859ad8f56746663cf30eb79ff669303cd92adb853775e",
+            "cand_712dd75b5b158ed4729d27b3cddb2be167cd75a5c96772cdc828f8703f2dc689",
+            "cand_b9bd4d8a2ebd0ce878e354665858de0561b4564d31583225448fd4c6c8e4a83f"
+          ],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_d9892215e86f7a1b630afa9c468469fbf787be2c70d77205cfde1a8ee6011678",
+          "id": "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73"
+        },
+        {
+          "subject": {
+            "page_id": "activity:MainActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "reenter",
+            "target": "API catalog"
+          },
+          "preconditions": [],
+          "source_branch": "search_query present",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Read search_query from catalog and place the cursor at the end; restore the filtered results using the original string, and reuse the saved search when returning to the catalog."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 36,
+                "end": 54
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_f7bd5386e23fd5617cb1f1cbf3063de3490ecc01cfe6a760c41d7cb4da7f65e8",
+          "id": "ba_c551b4edd644b31f3df26b045d39efab9003fe36b3d8cd2e097df3b1751821f9"
+        },
+        {
+          "subject": {
+            "page_id": "activity:MainActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "input",
+            "target": "Enter a search query"
+          },
+          "preconditions": [],
+          "source_branch": "matching filter",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "After search input is entered, save search_query exactly as entered; an item matches if its title or ID contains the input, ignoring case; do not trim whitespace; immediately rebuild the list and update the count."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 49,
+                "end": 72
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [
+            "cand_6babbcc81425b6722d57119b80da308331f53d49e7758b0cad9b25a679d09622"
+          ],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_c363f8dc4b3d132b8bdbfdfa670a5748abfe8620e82344cb613ada854d0f2cb9",
+          "id": "ba_ac26b64a5f21f23d8c356e8ff3bb494b134938b94a60d5fe420a4b09eef35667"
+        },
+        {
+          "subject": {
+            "page_id": "activity:MainActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "input",
+            "target": "Enter a search query"
+          },
+          "preconditions": [],
+          "source_branch": "zero matching filter",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "After a string with no matches is entered, save the original input, display a current count of zero, and show no buttons in the list; there is no additional empty-state message."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 49,
+                "end": 72
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_8fc5b0bb787fface7bfaa7628ef153b4f737cbfc5782049f9da96875b81daf9e",
+          "id": "ba_e99883d1b4ea197145d810adbf0e8032bf4c18b7d90ee4ea2cabe051a5c49590"
+        },
+        {
+          "subject": {
+            "page_id": "activity:MainActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "clear",
+            "target": "Enter a search query"
+          },
+          "preconditions": [],
+          "source_branch": "empty filter",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "After the input is cleared, save an empty string, restore all catalog items, and display a count equal to the total."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 49,
+                "end": 72
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Catalog.kt",
+              "span": {
+                "start": 2,
+                "end": 2
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_e1b77e1be5d8b0457755094a0ff4331c195da932eb83f77d7d9aee48b9b0d706",
+          "id": "ba_3f9454a78752674ec7c98d595bd7d8dae82e0b59e90f08980a0deea40eb20c93"
+        },
+        {
+          "subject": {
+            "page_id": "activity:MainActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "apply-insets",
+            "target": "API catalog"
+          },
+          "preconditions": [],
+          "source_branch": "system insets delivered",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "When system edge insets change, add them to the initial margins; text is selectable, and the list area supports vertical scrolling."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 16,
+                "end": 28
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 47,
+                "end": 48
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_1081c7817c01bf78c6e7a36a06ca90e25db688f1f470639157ae34b3ccbf12c0",
+          "id": "ba_2397331bcc46fb087de5a78327b58df9e86f514774268d5425d306b50b35e17f"
+        }
+      ],
+      "source_unit_reviews": [
+        {
+          "source_unit_id": "su_6dec757fa321ec566ca4f8e58cc4b02386d7c3d5d14ae6b77c3f3027b55c81ce",
+          "status": "reviewed",
+          "reviewed_digest": "45e8006fc34e95a3d792cb1ea269597c5bdcd6c29f4d59195335350c3ce4c832",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+          "status": "reviewed",
+          "reviewed_digest": "fab9c47d105bb97574c76c4e698dd1ed028d70e49ded2dd240b5f16d239fd20b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+          "status": "reviewed",
+          "reviewed_digest": "9ed9ac76daaf739c854b94a1c7547240c558e3399caf92431411d7cfec3c491d",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+          "status": "reviewed",
+          "reviewed_digest": "e71c98c2b2f11af7b5bc589edd2942064ee5c6d8d7fb353037b3252ae0e6c50b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+          "status": "reviewed",
+          "reviewed_digest": "60c16a0dad8f81abe0f487e0461e0f4b54ea478152b5fd8ed1fc74908f37239a",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+          "status": "reviewed",
+          "reviewed_digest": "d007a410f61a4e8a90ed54cd5abf7575c8a3be838b83de4b8868bf2009a39ce0",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+          "status": "reviewed",
+          "reviewed_digest": "48364a1a3548d64228d64dcfe7a9a1d98057ebf4423f85e0a6c8ccf2035f866d",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+          "status": "reviewed",
+          "reviewed_digest": "cc463db278982a35fad41c15fb3fd459cf7531f627f6d54ec03ba2aff2a1c1f9",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+          "status": "reviewed",
+          "reviewed_digest": "1f87a840e18e62690d1967d8849c086d7cdda2d41f3c4ed74fb30ff34bfcb018",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+          "status": "reviewed",
+          "reviewed_digest": "a8605d2d1655cf9f3948efeed6e07454d47b948b63a93ca5132eb2022c895fc5",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+          "status": "reviewed",
+          "reviewed_digest": "8cb0f5aaeaf4c86dc5c76b645ddc8b8920a6d422c02c0f3d7c2fb97bf14a62b5",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_c4e841e8ad14137493b635d2ea1a65531f67c1ee78058ab9f58a119fe0fba530",
+          "status": "reviewed",
+          "reviewed_digest": "992fd5ca3575d01a6f8162612816aef9854f1e993531aef9f5f31c1197483484",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+          "status": "reviewed",
+          "reviewed_digest": "e09b60f964e0615a14d63b3f8f251633915ccc96207cddd9b110e13ab2dee22a",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+          "status": "reviewed",
+          "reviewed_digest": "cf6f04a39d3b28489377c53686fb495b11ddb5c9653ddc2e1ebdc14c19bd526f",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+          "status": "reviewed",
+          "reviewed_digest": "6e560cdf7574d079c99af664598997a03de52b1a733b8fa2f28a1320d0d36c2b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+          "status": "reviewed",
+          "reviewed_digest": "8d9827b1c98ad99ff214d54e6035c989cd5842f2476a01ef0f241a61fcaaf853",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_1b6efc88e7f507cbf87c38d9ef55f74f47fb229e27dbeb964233c25c99ba60e0",
+          "status": "reviewed",
+          "reviewed_digest": "077b6f25322eea6b779eace3a12c124662d718e58f0016b6b277a8ee18505835",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+          "status": "reviewed",
+          "reviewed_digest": "ce0c5fda9d6840cba905401c36d35212d0f11db0a7f8db6b0e61a5bc245e4ea7",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+          "status": "reviewed",
+          "reviewed_digest": "27423fe331cdeec2756f0bfc1e1233e69f7fd4495fa7e54693e532e0dcf363c8",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+          "status": "reviewed",
+          "reviewed_digest": "0613b5198d9827c7ab434a6b62246accd8d42ffe3ea557ee027e05e942f894c8",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+          "status": "reviewed",
+          "reviewed_digest": "083ea2a3da6b3b9cc45c4bb324b23c359f7fbadb07a7e511db66d12eab911ea1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+          "status": "reviewed",
+          "reviewed_digest": "54b30321b1777295c2d00dbe0dab7dcaea0c06c13b51fae7e18cc4238fafb994",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+          "status": "reviewed",
+          "reviewed_digest": "ec80e8e2bc5ea39e51edc82fdb67c106774f769ba0140e00eef3e229b3ea5f60",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+          "status": "reviewed",
+          "reviewed_digest": "feae1146f1b45ff15fb1f71a81d2cb907616f76c7a61f1d835e2cbcc0fcf8e26",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+          "status": "reviewed",
+          "reviewed_digest": "ac286c6a470303c4e33536ac041e239b7e248046b94244688461c3238df37f55",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+          "status": "reviewed",
+          "reviewed_digest": "fff5e2a800be992368efee2b50aec2f3ba9208f1238f6ab1b1b2e4443285f7a9",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+          "status": "reviewed",
+          "reviewed_digest": "a58c66e0b6861305dbbd1c058c7dcbb43d5edb86d64e70bbcae2f958a3a98ae1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+          "status": "reviewed",
+          "reviewed_digest": "3de61e1098ff698271c65b46f76f284a3578d05283c128124aca3db72446b046",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tests or examples only; not connected to the production catalog."
+        },
+        {
+          "source_unit_id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+          "status": "reviewed",
+          "reviewed_digest": "4560e16a207ffe593ac95e38b08d7f78299cd5e88ee3a2abe9f601678469b8c1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tests or examples only; not connected to the production catalog."
+        },
+        {
+          "source_unit_id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+          "status": "reviewed",
+          "reviewed_digest": "3d8add144ad425813d71c0bc22e7d1b9d4d0eeb584eaf98e1e52664aace46290",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tests or examples only; not connected to the production catalog."
+        },
+        {
+          "source_unit_id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+          "status": "reviewed",
+          "reviewed_digest": "bd9c828167fca9ffcd8c5f0da154e6dafadc5ff69aaecc8b10db55af78623e31",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tests or examples only; not connected to the production catalog."
+        },
+        {
+          "source_unit_id": "su_2b6772e7abab1cec2c3f48e2cebff398b0efac443f556bc44080771d17d5b936",
+          "status": "reviewed",
+          "reviewed_digest": "adcfab22790820769adaa8e3d0ef1597532f10933ab4bc67601d0f28ff638c32",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73"
+          ],
+          "note": "The observable behavior belonging to the main catalog has been verified."
+        },
+        {
+          "source_unit_id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+          "status": "reviewed",
+          "reviewed_digest": "c41b3671c2ffc34052b88a39c60d36ccdb54bd0b98627807ce096c7153cb68a8",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+            "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73",
+            "ba_c551b4edd644b31f3df26b045d39efab9003fe36b3d8cd2e097df3b1751821f9",
+            "ba_ac26b64a5f21f23d8c356e8ff3bb494b134938b94a60d5fe420a4b09eef35667",
+            "ba_e99883d1b4ea197145d810adbf0e8032bf4c18b7d90ee4ea2cabe051a5c49590",
+            "ba_3f9454a78752674ec7c98d595bd7d8dae82e0b59e90f08980a0deea40eb20c93",
+            "ba_2397331bcc46fb087de5a78327b58df9e86f514774268d5425d306b50b35e17f"
+          ],
+          "note": "The observable behavior belonging to the main catalog has been verified."
+        },
+        {
+          "source_unit_id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+          "status": "reviewed",
+          "reviewed_digest": "e8c3ab78648355fa630b16c054f572e4075a5192db005c8205e0d71a4b15bea5",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+          "status": "reviewed",
+          "reviewed_digest": "01239d6c3df20abd5a712db320f8feb3d90e05fe51b6d3fe3634047b4922c2f9",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+          "status": "reviewed",
+          "reviewed_digest": "8a5358760f7ec0679ac5c99baf0947483a5aab58d4e612a7c599f58c15390b2f",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73",
+            "ba_3f9454a78752674ec7c98d595bd7d8dae82e0b59e90f08980a0deea40eb20c93"
+          ],
+          "note": "The observable behavior belonging to the main catalog has been verified."
+        },
+        {
+          "source_unit_id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+          "status": "reviewed",
+          "reviewed_digest": "ae90ccec09e10ca6e6db5e518a6def4e5563d70c64825ebf2e42c79bb566f330",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+          "status": "reviewed",
+          "reviewed_digest": "4fbe7a5c979d5e5e085326516697f05592edb0b7b3179e919c186f195adbaa11",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "The shared protocol and binding units have been verified. The main catalog only lists metadata and does not trigger these runtime functions; execution behavior belongs to the details page."
+        },
+        {
+          "source_unit_id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+          "status": "reviewed",
+          "reviewed_digest": "aa130681ac3341f01678d88e336cee7d5673ed5db93b81570718bcd65ef48614",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tests or examples only; not connected to the production catalog."
+        },
+        {
+          "source_unit_id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+          "status": "reviewed",
+          "reviewed_digest": "d5ab12a4bff09a223e0d68b6278b322a4e4f6d3b332548035608dcfc94cfbf0b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tests or examples only; not connected to the production catalog."
+        },
+        {
+          "source_unit_id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+          "status": "reviewed",
+          "reviewed_digest": "af7436ff2187724b90882aa46d6ba2f707e263bc361a8317f21bbd219befca43",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tests or examples only; not connected to the production catalog."
+        },
+        {
+          "source_unit_id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+          "status": "reviewed",
+          "reviewed_digest": "acda8aeaf5f68ff0df8eb5dccf523c5a2fb572416331fe9ee19edb39de21b2f1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tests or examples only; not connected to the production catalog."
+        }
+      ],
+      "planned": [
+        {
+          "assertion_id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+          "status": "specified",
+          "scenario": 6,
+          "steps": [
+            1,
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73",
+          "status": "specified",
+          "scenario": 1,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c551b4edd644b31f3df26b045d39efab9003fe36b3d8cd2e097df3b1751821f9",
+          "status": "specified",
+          "scenario": 2,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_ac26b64a5f21f23d8c356e8ff3bb494b134938b94a60d5fe420a4b09eef35667",
+          "status": "specified",
+          "scenario": 3,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_e99883d1b4ea197145d810adbf0e8032bf4c18b7d90ee4ea2cabe051a5c49590",
+          "status": "specified",
+          "scenario": 4,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_3f9454a78752674ec7c98d595bd7d8dae82e0b59e90f08980a0deea40eb20c93",
+          "status": "specified",
+          "scenario": 5,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_2397331bcc46fb087de5a78327b58df9e86f514774268d5425d306b50b35e17f",
+          "status": "specified",
+          "scenario": 7,
+          "steps": [
+            1,
+            2
+          ],
+          "review_status": "reviewed"
+        }
+      ],
+      "evidence_reviews": [
+        {
+          "assertion_id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_c551b4edd644b31f3df26b045d39efab9003fe36b3d8cd2e097df3b1751821f9",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_ac26b64a5f21f23d8c356e8ff3bb494b134938b94a60d5fe420a4b09eef35667",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_e99883d1b4ea197145d810adbf0e8032bf4c18b7d90ee4ea2cabe051a5c49590",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_3f9454a78752674ec7c98d595bd7d8dae82e0b59e90f08980a0deea40eb20c93",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_2397331bcc46fb087de5a78327b58df9e86f514774268d5425d306b50b35e17f",
+          "status": "supported"
+        }
+      ],
+      "candidate_reviews": [
+        {
+          "candidate_id": "cand_8153054eca500fe998f599291f92c3869db1e5cd6b4f36015884056c6847731f",
+          "status": "supported"
+        },
+        {
+          "candidate_id": "cand_6babbcc81425b6722d57119b80da308331f53d49e7758b0cad9b25a679d09622",
+          "status": "supported"
+        },
+        {
+          "candidate_id": "cand_965e36059d0152c39c1859ad8f56746663cf30eb79ff669303cd92adb853775e",
+          "status": "supported"
+        },
+        {
+          "candidate_id": "cand_712dd75b5b158ed4729d27b3cddb2be167cd75a5c96772cdc828f8703f2dc689",
+          "status": "supported"
+        },
+        {
+          "candidate_id": "cand_b9bd4d8a2ebd0ce878e354665858de0561b4564d31583225448fd4c6c8e4a83f",
+          "status": "supported"
+        }
+      ],
+      "candidate_dispositions": [
+        {
+          "candidate_id": "cand_8153054eca500fe998f599291f92c3869db1e5cd6b4f36015884056c6847731f",
+          "assertion_id": "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73",
+          "status": "promoted",
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_6babbcc81425b6722d57119b80da308331f53d49e7758b0cad9b25a679d09622",
+          "assertion_id": "ba_ac26b64a5f21f23d8c356e8ff3bb494b134938b94a60d5fe420a4b09eef35667",
+          "status": "promoted",
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_965e36059d0152c39c1859ad8f56746663cf30eb79ff669303cd92adb853775e",
+          "assertion_id": "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73",
+          "status": "promoted",
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_712dd75b5b158ed4729d27b3cddb2be167cd75a5c96772cdc828f8703f2dc689",
+          "assertion_id": "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73",
+          "status": "promoted",
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_b9bd4d8a2ebd0ce878e354665858de0561b4564d31583225448fd4c6c8e4a83f",
+          "assertion_id": "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73",
+          "status": "promoted",
+          "review_status": "reviewed"
+        }
+      ],
+      "promotions": [
+        {
+          "candidate_id": "cand_8153054eca500fe998f599291f92c3869db1e5cd6b4f36015884056c6847731f",
+          "assertion_id": "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73"
+        },
+        {
+          "candidate_id": "cand_6babbcc81425b6722d57119b80da308331f53d49e7758b0cad9b25a679d09622",
+          "assertion_id": "ba_ac26b64a5f21f23d8c356e8ff3bb494b134938b94a60d5fe420a4b09eef35667"
+        },
+        {
+          "candidate_id": "cand_965e36059d0152c39c1859ad8f56746663cf30eb79ff669303cd92adb853775e",
+          "assertion_id": "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73"
+        },
+        {
+          "candidate_id": "cand_712dd75b5b158ed4729d27b3cddb2be167cd75a5c96772cdc828f8703f2dc689",
+          "assertion_id": "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73"
+        },
+        {
+          "candidate_id": "cand_b9bd4d8a2ebd0ce878e354665858de0561b4564d31583225448fd4c6c8e4a83f",
+          "assertion_id": "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73"
+        }
+      ],
+      "resolutions": [
+        {
+          "unknown_id": "unk_4f61c4e7b3dbd13bda41a6cb27d4603c2983bdccec63f4e2431003aef02ecad8",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 262,
+                "end": 262
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73"
+          ],
+          "review_status": "reviewed",
+          "note": "Nested declarations have been located within the listed current source units; the main catalog displays only binding metadata, while actual protocol execution belongs to the Run entry point on the detail page."
+        },
+        {
+          "unknown_id": "unk_0219f330a007d5037b82cc87e374b1ac03fef0e2c63879a7db716663d995bab4",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 135,
+                "end": 143
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73"
+          ],
+          "review_status": "reviewed",
+          "note": "Nested declarations have been located within the listed current source units; the main catalog displays only binding metadata, while actual protocol execution belongs to the Run entry point on the detail page."
+        },
+        {
+          "unknown_id": "unk_3a635a59ecd88fc9f721893f3e1ac84e24ac21664e763b9743e78f00e5b049e8",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/AndroidManifest.xml",
+              "span": {
+                "start": 1,
+                "end": 1
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 29,
+                "end": 72
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73"
+          ],
+          "review_status": "reviewed",
+          "note": "Nested declarations have been located within the listed current source units; the main catalog displays only binding metadata, while actual protocol execution belongs to the Run entry point on the detail page."
+        },
+        {
+          "unknown_id": "unk_99ec7744a07effd21e37b80a105bbc124106c58bc5fe01846b99282702793bdf",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 92,
+                "end": 96
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73"
+          ],
+          "review_status": "reviewed",
+          "note": "Nested declarations have been located within the listed current source units; the main catalog displays only binding metadata, while actual protocol execution belongs to the Run entry point on the detail page."
+        },
+        {
+          "unknown_id": "unk_be45cece0c6d1667ad8b2e53ae4d6cb4f629610290a610cbd6557604d25a8c80",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+              "span": {
+                "start": 61,
+                "end": 61
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73"
+          ],
+          "review_status": "reviewed",
+          "note": "The sample program explicitly imports Kotlin standard library encoding utilities; this is not a missing application page or interaction."
+        },
+        {
+          "unknown_id": "unk_be9ae1afc2af6d8e02e4553cb62346cc11891ad1d5d968c022b29eed584105f9",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/AndroidManifest.xml",
+              "span": {
+                "start": 1,
+                "end": 1
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 29,
+                "end": 72
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73"
+          ],
+          "review_status": "reviewed",
+          "note": "Nested declarations have been located within the listed current source units; the main catalog displays only binding metadata, while actual protocol execution belongs to the Run entry point on the detail page."
+        },
+        {
+          "unknown_id": "unk_085d3c077afa0c280d685225d1a4d32df7ee692ff88c06df01fe3377dd86d350",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+              "span": {
+                "start": 61,
+                "end": 61
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73"
+          ],
+          "review_status": "reviewed",
+          "note": "The sample program explicitly imports Kotlin standard library encoding utilities; this is not a missing application page or interaction."
+        },
+        {
+          "unknown_id": "unk_0939ce5d63bbb68d1eb2b83f1b1fb4e0a7f0a35ac26ea2fa841eb8bf380af7f0",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 73,
+                "end": 78
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73"
+          ],
+          "review_status": "reviewed",
+          "note": "Nested declarations have been located within the listed current source units; the main catalog displays only binding metadata, while actual protocol execution belongs to the Run entry point on the detail page."
+        },
+        {
+          "unknown_id": "unk_fdfce18e8b4d2d641b8b232c254804accc89f62fd1e4a8866c9a70626dfa625e",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 87,
+                "end": 90
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73"
+          ],
+          "review_status": "reviewed",
+          "note": "Nested declarations have been located within the listed current source units; the main catalog displays only binding metadata, while actual protocol execution belongs to the Run entry point on the detail page."
+        },
+        {
+          "unknown_id": "unk_4c113904df1637969f902fb7c1217a8e3155ef9258550dd4c7791cfc63196c81",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 152,
+                "end": 154
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73"
+          ],
+          "review_status": "reviewed",
+          "note": "Nested declarations have been located within the listed current source units; the main catalog displays only binding metadata, while actual protocol execution belongs to the Run entry point on the detail page."
+        },
+        {
+          "unknown_id": "unk_cfa1743951a1d624bdf5b720b3c9e6ce4029639ed98f1e525cec73b40bc06199",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/AndroidManifest.xml",
+              "span": {
+                "start": 1,
+                "end": 1
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 29,
+                "end": 72
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73"
+          ],
+          "review_status": "reviewed",
+          "note": "Nested declarations have been located within the listed current source units; the main catalog displays only binding metadata, while actual protocol execution belongs to the Run entry point on the detail page."
+        },
+        {
+          "unknown_id": "unk_cfb7501f44481ded49cbdb2ad216e5d201a823f254624994a8d73ecbc8c96024",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/AndroidManifest.xml",
+              "span": {
+                "start": 1,
+                "end": 1
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 59,
+                "end": 59
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73"
+          ],
+          "review_status": "reviewed",
+          "note": "Nested declarations have been located within the listed current source units; the main catalog displays only binding metadata, while actual protocol execution belongs to the Run entry point on the detail page."
+        },
+        {
+          "unknown_id": "unk_053772ce9bc7191e2b5983d49c52cec05ffc6c413f4e19bef39699e31cc9ae9f",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+              "span": {
+                "start": 552,
+                "end": 555
+              },
+              "snapshot_digest": "90fa0605acfaf2a5c81a8a21bf4d3c9430214cc5d43582a0e5977a2916c37757",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73"
+          ],
+          "review_status": "reviewed",
+          "note": "Nested declarations have been located within the listed current source units; the main catalog displays only binding metadata, while actual protocol execution belongs to the Run entry point on the detail page."
+        }
+      ]
+    },
+    {
+      "page_id": "activity:ApiActivity",
+      "attempt": 1,
+      "assertions": [
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Normal entry to details"
+          },
+          "preconditions": [],
+          "source_branch": "Normal entry to details",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "After a real api_id is selected in the catalog, display the matching item's title, full signature, source location, and parameter types. The details page does not execute the public API in advance."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 81,
+                "end": 87
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Catalog.kt",
+              "span": {
+                "start": 2,
+                "end": 2
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings0.kt",
+              "span": {
+                "start": 18,
+                "end": 19
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [
+            "cand_b135bfff20b1178a92551f7fe650384b81249bb8a710b5b96ba06a02c40bd711"
+          ],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_5b1dab9c1bb108ef6ba9c01c123648f0d8c63e99abad4f683736b4afc52c9e90",
+          "id": "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Details with a missing ID"
+          },
+          "preconditions": [],
+          "source_branch": "Details with a missing ID",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "When api_id is missing, close the details page without constructing execution controls."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 81,
+                "end": 83
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_da3a60425ca14449425436819f6325f965cdf378bc25f9fbb6a39572d412c9b3",
+          "id": "ba_d4295abedc7bcda49b2cce0fcdaf88883ff7e2ee95e70b038c245a4f309f6d32"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Sample parameters in details"
+          },
+          "preconditions": [],
+          "source_branch": "Sample parameters in details",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Generate editable JSON based on the actual parameter types; use $ref @1 for the receiver object, null for nullable values, an empty string for strings, false for Booleans, 1 for integers, empty arrays for collections, and empty objects for all other types."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 87,
+                "end": 104
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_183f34ed75c74f1a0392c104104659ee1be556f858f2f5d8e33f85679e56c652",
+          "id": "ba_d4abbe4922dc23016f9a2552f8e4c0cf50f42087b6bf17ad7f094924a90e71d1"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Real public API call"
+          },
+          "preconditions": [],
+          "source_branch": "Real public API call",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Immediately disable the button and display “运行中…” (“Running…”) after Run is clicked; after parsing the object input, bind the actual public implementation according to the selected id. On success, display “调用完成” (“Call completed”) and the actual result, without substituting metadata or a fixed success result."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 107,
+                "end": 136
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 26,
+                "end": 26
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Catalog.kt",
+              "span": {
+                "start": 2,
+                "end": 2
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings0.kt",
+              "span": {
+                "start": 18,
+                "end": 25
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings8.kt",
+              "span": {
+                "start": 19,
+                "end": 25
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_a6614f1bb8c573838af0b92fb2d7d9b31611de9ee289ac580d7b9ac9507512ca",
+          "id": "ba_3c1146455b40b3c618052a17e4cf3e6d7abccc2c1a7a5623740e39aec7f9919d"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Input syntax failure"
+          },
+          "preconditions": [],
+          "source_branch": "Input syntax failure",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Invalid JSON or a non-object top-level value produces an actual exception after execution starts; output “调用失败” (“Call failed”), the exception type, a message that prioritizes the cause, and at most eight stack frames, then re-enable the button."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 110,
+                "end": 134
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_8392db0cc585c533775fbe23c28de9aa06e2093b24a4ea70f1d10e118f0fff99",
+          "id": "ba_e7787a0159668cbee1155235332b7d0659a7465db12e4bf7a2fae7e82c636a06"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Actual library validation failure"
+          },
+          "preconditions": [],
+          "source_branch": "Actual library validation failure",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Validation exceptions from actual public API constructors must display the original exception message; a blank format returns Format cannot be blank, without fabricating protocol success."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 126,
+                "end": 134
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt",
+              "span": {
+                "start": 21,
+                "end": 30
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Util.kt",
+              "span": {
+                "start": 18,
+                "end": 28
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/ResultOps.kt",
+              "span": {
+                "start": 19,
+                "end": 49
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_fc0a69bd61308b636434a78c5dfab351c6a09b5f7223bd7f687978a7300d235c",
+          "id": "ba_d751dbab8973bdcec44962f5487a6863c5dce5012b292b6cb19f3f446f7becc3"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Execution timeout failure"
+          },
+          "preconditions": [],
+          "source_branch": "Execution timeout failure",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "A single call has an execution limit of 30000 milliseconds; a timeout is a visible call failure, and the button is re-enabled."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 114,
+                "end": 134
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_e91eaadbd99c4c026f79404f5bf820927894f5dce8e9cf0092ee8968029c5ff1",
+          "id": "ba_5db80a0847a7198459cc7eeae2b16025293321ba3605c511794752861dae3aa2"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Cancel execution on destruction"
+          },
+          "preconditions": [],
+          "source_branch": "Cancel execution on destruction",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Destroying the details page cancels its execution scope; ordinary cancellation is rethrown and is not rendered as call failure text. The button state is restored in all cases."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 76,
+                "end": 79
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 127,
+                "end": 134
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_516d4f9a83ffc5729d7c8fceb072b2e61e51d27e3a0706e6952b01bd25118719",
+          "id": "ba_1f4513ac17ea2de363bdfa952a65d1649c18e4952bacce8a940baaacce141237"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Execution result references"
+          },
+          "preconditions": [],
+          "source_branch": "Execution result references",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Display null as null; unwrap the actual value of a successful result and store it in the process object table under @ followed by an incrementing ID. Display pairs as first/second, and expand at most the first twenty items of a list; references must be usable in the next real call."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 27,
+                "end": 43
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 55,
+                "end": 64
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_2a04ac6326d8def6fde66cee252b6b2f095b1a4a23754b01720185654f8b1e7e",
+          "id": "ba_c02b447891e7a560bcdeb3c1ceb9bd1eb49541d206010eb0c4cdb5fdf3566181"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Unknown object reference"
+          },
+          "preconditions": [],
+          "source_branch": "Unknown object reference",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "A nonexistent $ref immediately raises Unknown object reference; no substitute object may be created, and the public API call must not proceed."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 55,
+                "end": 64
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 129,
+                "end": 134
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_0f3ea84eb270a1d2ba824d72d958f7a535756c19ecce2f5293ed66c3bf5a1566",
+          "id": "ba_017bc6024b128084c7451f77c52c1442caa57bae67ab26e29b44adddf57967b0"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Incorrect reference type"
+          },
+          "preconditions": [],
+          "source_branch": "Incorrect reference type",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "If an existing $ref does not match the required type, fail immediately with a message containing both the actual and required types."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 55,
+                "end": 64
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_a0da3b1382cf782c0ee37498d828565d9001cbb545c2ef0bcbd6e2bb286e0ada",
+          "id": "ba_b21c2163766fc20b0d4bbec0ff17d6d8994ecbdef21c561ca28a437ffd792e7f"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Recursive input boundary"
+          },
+          "preconditions": [],
+          "source_branch": "Recursive input boundary",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Reject input when its recursion depth reaches sixteen and prompt the user to use a reference to a previous object; check the depth before resolving references."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 55,
+                "end": 57
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_805b138d510ea9d0b9059aff844ae166a0ea480488e9d7c40a718678e95b05b3",
+          "id": "ba_54bba95e49eeecefb81d0db93a09dd23208baa04ba6630f1e4d45d62d0cacf8f"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Concrete object construction"
+          },
+          "preconditions": [],
+          "source_branch": "Concrete object construction",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Interfaces can use $type to select a compatible concrete type from the public catalog; leave omitted optional parameters unbound to preserve library defaults. Use the first enum entry if matching fails, and return the actual singleton for singleton types."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 114,
+                "end": 143
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/TypeCatalog.kt",
+              "span": {
+                "start": 1,
+                "end": 10
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_771287e22b2dd90ec3354df3db7d72e53f7ac2b93f2be3ee23f10548843a68f6",
+          "id": "ba_c0f8e58874ee8b897135f8d7620051e4782823495308f0beae94a93047f4ad72"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Default conversions for basic types"
+          },
+          "preconditions": [],
+          "source_branch": "Default conversions for basic types",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Missing nullable input becomes null; text defaults to an empty string, characters to a, Booleans to false, numbers to 1, URI/URL values to https://issuer.example, time values to the current time or a parsed value, durations to PT5M, and clocks to the current or a fixed clock. Byte arrays use Base64URL decoding; the signature algorithm is ES256, the key algorithm is ECDH-ES, and the encryption method is A256GCM. Collections are decoded recursively, with duplicates removed for set types."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 65,
+                "end": 113
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_e9ee12d1427e5449f4c706a15dd40b6ae0bd8556286d8da718180187b58f293b",
+          "id": "ba_0bd2664c82debb09f8111e7568efcfdafdc52c46acd348744f1bb32024b89f23"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Interface and function callbacks"
+          },
+          "preconditions": [],
+          "source_branch": "Interface and function callbacks",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Interface input requires an existing $ref, a compatible $type, or a $return callback; decode callback results according to the actual return type, and use existing callable references for functions. Unknown callback references produce an error."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 44,
+                "end": 53
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 124,
+                "end": 141
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings8.kt",
+              "span": {
+                "start": 39,
+                "end": 39
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_04a56319f1b7ff481fe25300d66a029f0a382dfb003f87dce736d10a61e3d38f",
+          "id": "ba_67f3c5e6ecefe84c08b6b3e91524cc5558ce53888c3a3498272dfa057071b031"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Mock network responses"
+          },
+          "preconditions": [],
+          "source_branch": "Mock network responses",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "The HTTP client uses the real network when responses is not provided; when it is provided, match mock responses exactly by the full request URL, with body defaulting to {}, status to 200, and content type to application/json. Throw an actual exception if no response matches the URL."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 84,
+                "end": 96
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_c239b647e311f278a5b7cd23a1252ce0e33d6a4373c64318e1a9819f07957143",
+          "id": "ba_08981f383aa4b0b03fb2acb0e82a32514b504727a6d23c489feba4d003acfb8a"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Serializer reference"
+          },
+          "preconditions": [],
+          "source_branch": "Serializer reference",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "When the serialization factory receives {} as input, it actually returns a serializer reference and displays sample guidance, rather than only outputting the factory name."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 103,
+                "end": 106
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 117,
+                "end": 124
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_fecee1e6d56f77f3b040d1731549b29b9c110850b874bf8c38e4dbfd7e56162b",
+          "id": "ba_f74c514527eedad0aae9659c1cb9ebc121ca99e1ccbcb82673ff30b06bb773b4"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Nested query serialization round trip"
+          },
+          "preconditions": [],
+          "source_branch": "Nested query serialization round trip",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "When the serialization factory receives a json sample, it actually decodes, encodes, and decodes it again, displaying encoded and roundTrip; preserve the semantics of the string/null/integer structures in nested credentials, credential_sets, claims, claim_sets, and path."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 137,
+                "end": 147
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+              "span": {
+                "start": 28,
+                "end": 109
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+              "span": {
+                "start": 200,
+                "end": 244
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/JWSAlgorithmSerializer.kt",
+              "span": {
+                "start": 22,
+                "end": 38
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_70bcddfa5a7eeea76ce5e0bbfb8bcd6154017bd701924ea9bcfc8a87b30ac280",
+          "id": "ba_949054e18b9d581c79ffcdf9706080f9b105c9aee83770d2a95ba55c92f14456"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Invalid query reference"
+          },
+          "preconditions": [],
+          "source_branch": "Invalid query reference",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "When credential_sets in a nested query references a credentials identifier that does not exist, return the original validation exception and the unknown identifier, without displaying successful round-trip data."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+              "span": {
+                "start": 71,
+                "end": 108
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 129,
+                "end": 134
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_edaf94a231ce15fa9c834afcd79b08ac961e7189a02a5c76838e68494ee67992",
+          "id": "ba_91c1d8645d38f71c365bb36c7fd0dc576e1d5587a5bb01f6d842395753db3ba6"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Actual claim path operations"
+          },
+          "preconditions": [],
+          "source_branch": "Actual claim path operations",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Public IDs 633 through 641, 645, 654, and 655 perform actual path appending, wildcard array containment checks, parent, first, and tail operations, and branch callbacks; the parent and tail of a single-element path are null, and a wildcard array can contain an integer index."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+              "span": {
+                "start": 40,
+                "end": 198
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings8.kt",
+              "span": {
+                "start": 19,
+                "end": 40
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_e0199f0323bdbc2ea6ebf7f52e46a16c2d59a51f0d726d0aa70bd2926df4b812",
+          "id": "ba_c0a265452454024522d95f35e57617a1a21b92879400f070e3e5f12fed1df2d7"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Claim path index rejection"
+          },
+          "preconditions": [],
+          "source_branch": "Claim path index rejection",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "The actual library rejects negative array indices and displays Index should be non-negative; serialized paths allow only strings, null, and non-negative integers."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+              "span": {
+                "start": 131,
+                "end": 140
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+              "span": {
+                "start": 200,
+                "end": 224
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_8b05ad3d02f441b9a5e06bb0e981fe530e2a0cb2c2024683b997a48396bee061",
+          "id": "ba_f418940140befcb1a9f2d02baf5f4985e61d400d98a4ef81452aa2867f266a1e"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Digital credential query defaults"
+          },
+          "preconditions": [],
+          "source_branch": "Digital credential query defaults",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Preserve id, format, meta, multiple, trusted_authorities, require_cryptographic_holder_binding, claims, and claim_sets when constructing a credential query; multiple defaults to false, holder binding defaults to true, and required in credential_sets defaults to true. Identifiers must be nonempty and contain only letters, digits, underscores, and hyphens."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+              "span": {
+                "start": 152,
+                "end": 310
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+              "span": {
+                "start": 345,
+                "end": 404
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+              "span": {
+                "start": 564,
+                "end": 583
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt",
+              "span": {
+                "start": 47,
+                "end": 70
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_d82080a3f2484906778b409852a0d5dbd581faf17f6120d97a63d49273f691c3",
+          "id": "ba_8f32b9cd25d7387ba6a0853ceb99f78d2a5916b357448df95efbf7c15706f091"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Duplicate credential identifier rejection"
+          },
+          "preconditions": [],
+          "source_branch": "Duplicate credential identifier rejection",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Reject duplicate id values within credentials and preserve the actual duplicate identifier message; do not deduplicate them to make the query appear valid."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+              "span": {
+                "start": 36,
+                "end": 68
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_73a992cc2c317bbcd8cac8d063b0d4775d6d939360190e9adaeb8abe1a0d1f1e",
+          "id": "ba_c95f17c418320f93bf8b8f0b9477f1f94bb016088f849957296e00247972c284"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Actual transaction data encoding"
+          },
+          "preconditions": [],
+          "source_branch": "Actual transaction data encoding",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Public ID 43/44/45/54/61 actually encodes and decodes unpadded Base64URL JSON; type and credential_ids must be valid, and the transaction must refer to credentials of the same format. For SD-JWT, transaction_data_hashes_alg defaults to sha-256, and the constructor forcibly overrides the type and credential fields supplied by the builder."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+              "span": {
+                "start": 115,
+                "end": 285
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt",
+              "span": {
+                "start": 18,
+                "end": 21
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Json.kt",
+              "span": {
+                "start": 20,
+                "end": 54
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_3d13efe76f64fb67322518f78299c7ca1798fe9b86773dcd8d9f2b66be30dcc2",
+          "id": "ba_c461dee5dc4f603f0d7711193363a485d167dc43beff8ead62883959bb0cad46"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Unknown transaction credential rejection"
+          },
+          "preconditions": [],
+          "source_branch": "Unknown transaction credential rejection",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "When transaction credential_ids contains an identifier absent from the query, actual decoding fails and displays Invalid Transaction Data with details of the unknown identifier."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+              "span": {
+                "start": 139,
+                "end": 168
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_4144cd69cc2a2d03a89135bc9f598aeeeba04b07ca20850ea59bddd3ce951fb2",
+          "id": "ba_811afa5feddd2e27cc534acbefa6567ed5838ff1c8cb282790e6a4a72d72e449"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Mixed transaction format rejection"
+          },
+          "preconditions": [],
+          "source_branch": "Mixed transaction format rejection",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Reject a transaction that references two credential formats and display Transaction Data must refer to Credentials that use the same Format."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+              "span": {
+                "start": 154,
+                "end": 173
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_e7928c62cd09dc0d317f47237255e24b9c5766adcb62c9420697a02e9b185561",
+          "id": "ba_d94085118338d1785d732c5ea0584ead736407b90d4412095087e9dab9405998"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Encryption and request configuration"
+          },
+          "preconditions": [],
+          "source_branch": "Encryption and request configuration",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Actual configuration returns a bound object; response encryption algorithms and methods must be nonempty and must reject RSA1_5 and RSA-OAEP. Signature algorithms must be nonempty; clockSkew defaults to fifteen seconds and cannot exceed sixty seconds; random nonces must contain at least thirty-two bytes; and the list of supported client prefixes must be nonempty. Preserve the library implementation for the selected optional constructor parameters that use defaults."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 217,
+                "end": 264
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 273,
+                "end": 298
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 406,
+                "end": 449
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 538,
+                "end": 570
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_ae2396cfadcae15fa2d07a074455f777775532aa2bad370624b269bb6448631a",
+          "id": "ba_c560da7be2a02dfb3c8fff79455be08ab79cb4a40960fa534e8fde182c6ca185"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Invalid encryption algorithm configuration"
+          },
+          "preconditions": [],
+          "source_branch": "Invalid encryption algorithm configuration",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Public ID 303 rejects an empty supportedAlgorithms input and displays At least an encryption algorithm must be provided."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 222,
+                "end": 245
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_536ee8204fbabb151bba265fd0af1344e0509d43f5f4422644a79b9ffcc40c21",
+          "id": "ba_76295230b5a3fd6e1b213e652da95e767bc0236dcca1aab181df1de0fec79c73"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Invalid clock skew configuration"
+          },
+          "preconditions": [],
+          "source_branch": "Invalid clock skew configuration",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Public ID 353 rejects a clockSkew input of sixty-one seconds and displays clockSkew must not exceed 60 seconds."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 406,
+                "end": 444
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_edd8e3cc0cf7816f57437d3fb1683923b0a4c0da119036fd795054773415f92c",
+          "id": "ba_c95105d24f3a9a49ebeb7c87b9994f2a6fbc36aba234c960955135c6e1c34749"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Retrieve a signed request using HTTP GET"
+          },
+          "preconditions": [],
+          "source_branch": "Retrieve a signed request using HTTP GET",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Public ID 244 parses client_id, request, request_uri, and request_uri_method from the input uri; a request_uri GET is sent to the full input HTTPS URL with Accept application/oauth-authz-req+jwt. Signature validation checks alg, client_id, wallet_nonce, aud, client trust, and the signature in sequence, then obtains the actual parsed result according to response_type/nonce/response_mode/DCQL."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 102,
+                "end": 238
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+              "span": {
+                "start": 36,
+                "end": 181
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+              "span": {
+                "start": 107,
+                "end": 139
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+              "span": {
+                "start": 74,
+                "end": 157
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_3590e13fe234f29d7f514963e64baa124a7cfbf4076edb1c478c266a8862aa18",
+          "id": "ba_2914d6183da1e2e76d15fbab103043a404c7748a54b95bfd958e1c71478b06d7"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Submit an HTTP POST to retrieve a signed request"
+          },
+          "preconditions": [],
+          "source_branch": "Submit an HTTP POST to retrieve a signed request",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "When request_uri_method is post and POST is supported, send the form fields wallet_nonce and wallet_metadata to the full input request_uri HTTPS URL; generate the nonce randomly according to the configuration and include metadata and an ephemeral encryption public key as configured. After decrypting the response, validate nonce/client_id/aud and return the actual parsed result."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+              "span": {
+                "start": 64,
+                "end": 130
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+              "span": {
+                "start": 193,
+                "end": 269
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 346,
+                "end": 385
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_c0678d5d5d84b493ffb0da6496890ef3c75940ed275f82c0d689494c8ffb6a26",
+          "id": "ba_8ed36473c514542b5d789efe3b70ddbdfa92461290a449f9913306e355cbd0f6"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Signed request validation failure"
+          },
+          "preconditions": [],
+          "source_branch": "Signed request validation failure",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "When ID 244 receives a request signed with an incorrect key, actual validation fails and returns a protocol error object containing Invalid signature, without displaying a successful parse; OnlyAuthenticatedClients does not provide dispatch details when identity validation fails."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+              "span": {
+                "start": 410,
+                "end": 490
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 196,
+                "end": 224
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_820eff14f1e10fdcb11e2b5c45030432ea5eb01e360f93a43a88aca203e60ac9",
+          "id": "ba_b7c91890b9f8360f096c73df2fed5ee4717e52226750da7b569f11f736bcc19f"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Mutually exclusive request parameter rejection"
+          },
+          "preconditions": [],
+          "source_branch": "Mutually exclusive request parameter rejection",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "When request and request_uri are both provided, reject them during request parsing and return the actual mutually exclusive usage error, without issuing a download request."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 119,
+                "end": 158
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_5a4f90d116274cede713e567995b1b852b99d9c6e65cf633ece4e1504a88490a",
+          "id": "ba_6790992d517f40a98a3027a8c82ffb34d59c46d153e81cb8ace07955a73db77e"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Successful parsing of a Digital Credentials API request"
+          },
+          "preconditions": [],
+          "source_branch": "Successful parsing of a Digital Credentials API request",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Public ID 421 constructs an actual digital credential handler, and 245 parses openid4vp-v1-unsigned, origin, and requestData; first check the protocol and request structure, then validate response_type vp_token, nonce, dcql_query, and dc_api. Return the original origin and actual query, with state set to null."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+              "span": {
+                "start": 31,
+                "end": 104
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+              "span": {
+                "start": 31,
+                "end": 73
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_46fc73e8a24cde46c91f04a40526d2a68fc1a44495b4f6beb410ecb0173f0d68",
+          "id": "ba_0087bac48849b009a60f83ad88e5a2e9c633cc501c579d60adb3da4fe217cff3"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Unknown digital credential protocol"
+          },
+          "preconditions": [],
+          "source_branch": "Unknown digital credential protocol",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "When ID 245 receives an unknown protocol, return UnsupportedDcApiExchangeProtocol with dispatchDetails set to null; do not rewrite it as a supported protocol and continue processing."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+              "span": {
+                "start": 31,
+                "end": 74
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_ca723344177d2f45f0ed5e3a3d3715d6e59a4c88068a9c6f82d68ebd0f08c873",
+          "id": "ba_0055f21316f173f721a93b41a7be1a226270ac634eebac66ff771d0b2f85f160"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Unsupported digital credential format"
+          },
+          "preconditions": [],
+          "source_branch": "Unsupported digital credential format",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "When ID 245 requests dc+sd-jwt but the wallet supports only mso_mdoc, return UnsupportedQueryFormats; do not remove the original query or fabricate success."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+              "span": {
+                "start": 108,
+                "end": 157
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+              "span": {
+                "start": 409,
+                "end": 430
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_465eab4f51571eb1e30eb34f96204f5a49bfb8be37bfe59857deadbc0edf6061",
+          "id": "ba_94097fc00de5f53c0a1f4f81f2eb91c5d0d5720782e2cfe5b099cfbf65ad8728"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Direct submission of a plaintext response"
+          },
+          "preconditions": [],
+          "source_branch": "Direct submission of a plaintext response",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Under direct_post, public ID 439/440 sends an actual form POST to the full responseURI URL in the parsed result; the success payload consists of vp_token JSON and optional state. On receiving 2xx, return an acceptance object and parse the optional redirect_uri."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+              "span": {
+                "start": 86,
+                "end": 128
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+              "span": {
+                "start": 50,
+                "end": 145
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+              "span": {
+                "start": 245,
+                "end": 280
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_6966b6b9ccedd0e18e3fd1f3b7a32877742466cd63c559f4729e2bcf548e5c4f",
+          "id": "ba_67273bf883b012aa09e7aa14f655f43b9d72f494d6beeb19bed6882eb127eb76"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Direct submission rejection response"
+          },
+          "preconditions": [],
+          "source_branch": "Direct submission rejection response",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "When ID 439/440 receives a status other than 2xx, return a rejection object and optional redirect_uri; rejection is an actual return result, and the host displays “调用完成” (“Call completed”) and the rejection object."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+              "span": {
+                "start": 94,
+                "end": 116
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 126,
+                "end": 134
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_bc3f4c4044ebab35ad24aebaab5a614bd404ce45db75b7aa9498fce2971d6ef7",
+          "id": "ba_265ebb2c09bf87db06571b669491ad222a9b892687a632cda256b49af488861e"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Encrypted direct submission response"
+          },
+          "preconditions": [],
+          "source_branch": "Encrypted direct submission response",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "direct_post.jwt sends only the response field and actually encrypts vp_token and optional state using the selected alg/enc/kid; ECDH requires apu and encodes nonce as apv. Plaintext must not be treated as an encrypted response."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+              "span": {
+                "start": 213,
+                "end": 276
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+              "span": {
+                "start": 37,
+                "end": 159
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+              "span": {
+                "start": 281,
+                "end": 313
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_4d5fd00161316e20b118404eee1f1eb216f78293c136990fb51ee8ec42214b51",
+          "id": "ba_4e6ca18acb4954e98dfb3a0827b8b29449ec5440bd5bd7f6006b4829792a8d0e"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Query string and fragment encoding"
+          },
+          "preconditions": [],
+          "source_branch": "Query string and fragment encoding",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Public ID 441 or 411 returns an encoded URI according to query/query.jwt/fragment/fragment.jwt; plaintext contains vp_token or error/error_description and optional state, while encrypted output contains only response. Preserve the original destination address and send no HTTP request."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+              "span": {
+                "start": 148,
+                "end": 239
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+              "span": {
+                "start": 86,
+                "end": 110
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_d91114aaea37691d4667c84e3bbfcad997e54e28502ea61c805d3640555eb7dd",
+          "id": "ba_faeb6d0c2b662ca6490d43e3dae2c77f6d988a7e643ce1e4d3a51b6453bdbe21"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Protocol errors and denied consent"
+          },
+          "preconditions": [],
+          "source_branch": "Protocol errors and denied consent",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Public ID 409/410/411 constructs an error payload using the actual error and dispatch details; MissingClientId maps to invalid_request, error_description uses the original error name, and optional state is preserved. When the user declines, error is access_denied."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+              "span": {
+                "start": 57,
+                "end": 79
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+              "span": {
+                "start": 89,
+                "end": 121
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+              "span": {
+                "start": 29,
+                "end": 44
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_fc4b4a70ad508b1521db95b08e42c1f348bc13b1650d73b215426f506fc00acd",
+          "id": "ba_8e5f831987c8cf0fb4a3cccdf6c84362c75efbfc629ff6895b24d6a71660063a"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Digital credential response assembly"
+          },
+          "preconditions": [],
+          "source_branch": "Digital credential response assembly",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Public ID 442 returns a vp_token object for dc_api and an actually encrypted object containing only response for dc_api.jwt; 443 returns only the mapped error, with MissingClientId mapped to invalid_request and an unknown scope mapped to invalid_scope. Send no network requests and fabricate no tokens."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+              "span": {
+                "start": 133,
+                "end": 172
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+              "span": {
+                "start": 37,
+                "end": 121
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+              "span": {
+                "start": 240,
+                "end": 263
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_4a252e560405d0fb815489ceee1ff8fe13f7582f56e3a7a94860a542a9ce8b2c",
+          "id": "ba_d7d83d930f704a2ee132a1217038dd8bad95ef93580b32e874609a373f8c491f"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Client metadata validation"
+          },
+          "preconditions": [],
+          "source_branch": "Client metadata validation",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "The selected encrypted response requires client_metadata and jwks, and keys must have unique kid and alg values; encrypted_response_enc_values_supported defaults to A128GCM. Select a common method and an available key in wallet order; if there is no intersection, return an actual protocol error."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt",
+              "span": {
+                "start": 40,
+                "end": 195
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+              "span": {
+                "start": 355,
+                "end": 397
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_836dd34aa9e054c9d76b3a352b3b78dbf94585272aa145a9151e5caac3a524f6",
+          "id": "ba_fc837b5a33f5c6f29656d80138cd4b030394d659d9ccfcb6ea8bd7a7aadac011"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "execute",
+            "target": "Registration certificate policy preservation"
+          },
+          "preconditions": [],
+          "source_branch": "Registration certificate policy preservation",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "When registrationCertificatePolicy is configured, apply it through the actual public factory; preserve warnings in approval results, and return actual protocol errors and return details for rejection or missing certificates; do not invoke the policy again for existing parsing errors."
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 458,
+                "end": 513
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+              "span": {
+                "start": 597,
+                "end": 703
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_026fcbd5f9e3b23031c6174309a0c7b8ecb670bfd8a4c55a99d56b210eed467c",
+          "id": "ba_c400c541883dac298b78eef5e8d5291f0cd91b85249ca239f60a0a6ae695567b"
+        }
+      ],
+      "source_unit_reviews": [
+        {
+          "source_unit_id": "su_6dec757fa321ec566ca4f8e58cc4b02386d7c3d5d14ae6b77c3f3027b55c81ce",
+          "status": "reviewed",
+          "reviewed_digest": "45e8006fc34e95a3d792cb1ea269597c5bdcd6c29f4d59195335350c3ce4c832",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tooling support or build configuration has no independent details-page interaction; specific visible results are covered by the listed runtime assertions."
+        },
+        {
+          "source_unit_id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+          "status": "reviewed",
+          "reviewed_digest": "fab9c47d105bb97574c76c4e698dd1ed028d70e49ded2dd240b5f16d239fd20b",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_c461dee5dc4f603f0d7711193363a485d167dc43beff8ead62883959bb0cad46",
+            "ba_811afa5feddd2e27cc534acbefa6567ed5838ff1c8cb282790e6a4a72d72e449",
+            "ba_d94085118338d1785d732c5ea0584ead736407b90d4412095087e9dab9405998",
+            "ba_c400c541883dac298b78eef5e8d5291f0cd91b85249ca239f60a0a6ae695567b"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+          "status": "reviewed",
+          "reviewed_digest": "9ed9ac76daaf739c854b94a1c7547240c558e3399caf92431411d7cfec3c491d",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_c560da7be2a02dfb3c8fff79455be08ab79cb4a40960fa534e8fde182c6ca185",
+            "ba_76295230b5a3fd6e1b213e652da95e767bc0236dcca1aab181df1de0fec79c73",
+            "ba_c95105d24f3a9a49ebeb7c87b9994f2a6fbc36aba234c960955135c6e1c34749",
+            "ba_8ed36473c514542b5d789efe3b70ddbdfa92461290a449f9913306e355cbd0f6",
+            "ba_c400c541883dac298b78eef5e8d5291f0cd91b85249ca239f60a0a6ae695567b"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+          "status": "reviewed",
+          "reviewed_digest": "e71c98c2b2f11af7b5bc589edd2942064ee5c6d8d7fb353037b3252ae0e6c50b",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_d751dbab8973bdcec44962f5487a6863c5dce5012b292b6cb19f3f446f7becc3"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+          "status": "reviewed",
+          "reviewed_digest": "60c16a0dad8f81abe0f487e0461e0f4b54ea478152b5fd8ed1fc74908f37239a",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_67273bf883b012aa09e7aa14f655f43b9d72f494d6beeb19bed6882eb127eb76",
+            "ba_faeb6d0c2b662ca6490d43e3dae2c77f6d988a7e643ce1e4d3a51b6453bdbe21",
+            "ba_8e5f831987c8cf0fb4a3cccdf6c84362c75efbfc629ff6895b24d6a71660063a",
+            "ba_d7d83d930f704a2ee132a1217038dd8bad95ef93580b32e874609a373f8c491f"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+          "status": "reviewed",
+          "reviewed_digest": "d007a410f61a4e8a90ed54cd5abf7575c8a3be838b83de4b8868bf2009a39ce0",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_8f32b9cd25d7387ba6a0853ceb99f78d2a5916b357448df95efbf7c15706f091"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+          "status": "reviewed",
+          "reviewed_digest": "48364a1a3548d64228d64dcfe7a9a1d98057ebf4423f85e0a6c8ccf2035f866d",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_94097fc00de5f53c0a1f4f81f2eb91c5d0d5720782e2cfe5b099cfbf65ad8728",
+            "ba_67273bf883b012aa09e7aa14f655f43b9d72f494d6beeb19bed6882eb127eb76",
+            "ba_4e6ca18acb4954e98dfb3a0827b8b29449ec5440bd5bd7f6006b4829792a8d0e"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+          "status": "reviewed",
+          "reviewed_digest": "cc463db278982a35fad41c15fb3fd459cf7531f627f6d54ec03ba2aff2a1c1f9",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_d751dbab8973bdcec44962f5487a6863c5dce5012b292b6cb19f3f446f7becc3"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+          "status": "reviewed",
+          "reviewed_digest": "1f87a840e18e62690d1967d8849c086d7cdda2d41f3c4ed74fb30ff34bfcb018",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_949054e18b9d581c79ffcdf9706080f9b105c9aee83770d2a95ba55c92f14456",
+            "ba_c0a265452454024522d95f35e57617a1a21b92879400f070e3e5f12fed1df2d7",
+            "ba_f418940140befcb1a9f2d02baf5f4985e61d400d98a4ef81452aa2867f266a1e"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+          "status": "reviewed",
+          "reviewed_digest": "a8605d2d1655cf9f3948efeed6e07454d47b948b63a93ca5132eb2022c895fc5",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_949054e18b9d581c79ffcdf9706080f9b105c9aee83770d2a95ba55c92f14456",
+            "ba_91c1d8645d38f71c365bb36c7fd0dc576e1d5587a5bb01f6d842395753db3ba6",
+            "ba_8f32b9cd25d7387ba6a0853ceb99f78d2a5916b357448df95efbf7c15706f091",
+            "ba_c95f17c418320f93bf8b8f0b9477f1f94bb016088f849957296e00247972c284"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+          "status": "reviewed",
+          "reviewed_digest": "8cb0f5aaeaf4c86dc5c76b645ddc8b8920a6d422c02c0f3d7c2fb97bf14a62b5",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_c461dee5dc4f603f0d7711193363a485d167dc43beff8ead62883959bb0cad46"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_c4e841e8ad14137493b635d2ea1a65531f67c1ee78058ab9f58a119fe0fba530",
+          "status": "reviewed",
+          "reviewed_digest": "992fd5ca3575d01a6f8162612816aef9854f1e993531aef9f5f31c1197483484",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tooling support or build configuration has no independent details-page interaction; specific visible results are covered by the listed runtime assertions."
+        },
+        {
+          "source_unit_id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+          "status": "reviewed",
+          "reviewed_digest": "e09b60f964e0615a14d63b3f8f251633915ccc96207cddd9b110e13ab2dee22a",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_949054e18b9d581c79ffcdf9706080f9b105c9aee83770d2a95ba55c92f14456"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+          "status": "reviewed",
+          "reviewed_digest": "cf6f04a39d3b28489377c53686fb495b11ddb5c9653ddc2e1ebdc14c19bd526f",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_c461dee5dc4f603f0d7711193363a485d167dc43beff8ead62883959bb0cad46"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+          "status": "reviewed",
+          "reviewed_digest": "6e560cdf7574d079c99af664598997a03de52b1a733b8fa2f28a1320d0d36c2b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tooling support or build configuration has no independent details-page interaction; specific visible results are covered by the listed runtime assertions."
+        },
+        {
+          "source_unit_id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+          "status": "reviewed",
+          "reviewed_digest": "8d9827b1c98ad99ff214d54e6035c989cd5842f2476a01ef0f241a61fcaaf853",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_d751dbab8973bdcec44962f5487a6863c5dce5012b292b6cb19f3f446f7becc3"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_1b6efc88e7f507cbf87c38d9ef55f74f47fb229e27dbeb964233c25c99ba60e0",
+          "status": "reviewed",
+          "reviewed_digest": "077b6f25322eea6b779eace3a12c124662d718e58f0016b6b277a8ee18505835",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tooling support or build configuration has no independent details-page interaction; specific visible results are covered by the listed runtime assertions."
+        },
+        {
+          "source_unit_id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+          "status": "reviewed",
+          "reviewed_digest": "ce0c5fda9d6840cba905401c36d35212d0f11db0a7f8db6b0e61a5bc245e4ea7",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tooling support or build configuration has no independent details-page interaction; specific visible results are covered by the listed runtime assertions."
+        },
+        {
+          "source_unit_id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+          "status": "reviewed",
+          "reviewed_digest": "27423fe331cdeec2756f0bfc1e1233e69f7fd4495fa7e54693e532e0dcf363c8",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_fc837b5a33f5c6f29656d80138cd4b030394d659d9ccfcb6ea8bd7a7aadac011"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+          "status": "reviewed",
+          "reviewed_digest": "0613b5198d9827c7ab434a6b62246accd8d42ffe3ea557ee027e05e942f894c8",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_0087bac48849b009a60f83ad88e5a2e9c633cc501c579d60adb3da4fe217cff3",
+            "ba_0055f21316f173f721a93b41a7be1a226270ac634eebac66ff771d0b2f85f160"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+          "status": "reviewed",
+          "reviewed_digest": "083ea2a3da6b3b9cc45c4bb324b23c359f7fbadb07a7e511db66d12eab911ea1",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_2914d6183da1e2e76d15fbab103043a404c7748a54b95bfd958e1c71478b06d7",
+            "ba_b7c91890b9f8360f096c73df2fed5ee4717e52226750da7b569f11f736bcc19f",
+            "ba_6790992d517f40a98a3027a8c82ffb34d59c46d153e81cb8ace07955a73db77e"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+          "status": "reviewed",
+          "reviewed_digest": "54b30321b1777295c2d00dbe0dab7dcaea0c06c13b51fae7e18cc4238fafb994",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_2914d6183da1e2e76d15fbab103043a404c7748a54b95bfd958e1c71478b06d7",
+            "ba_b7c91890b9f8360f096c73df2fed5ee4717e52226750da7b569f11f736bcc19f"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+          "status": "reviewed",
+          "reviewed_digest": "ec80e8e2bc5ea39e51edc82fdb67c106774f769ba0140e00eef3e229b3ea5f60",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_2914d6183da1e2e76d15fbab103043a404c7748a54b95bfd958e1c71478b06d7",
+            "ba_8ed36473c514542b5d789efe3b70ddbdfa92461290a449f9913306e355cbd0f6"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+          "status": "reviewed",
+          "reviewed_digest": "feae1146f1b45ff15fb1f71a81d2cb907616f76c7a61f1d835e2cbcc0fcf8e26",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_2914d6183da1e2e76d15fbab103043a404c7748a54b95bfd958e1c71478b06d7",
+            "ba_0087bac48849b009a60f83ad88e5a2e9c633cc501c579d60adb3da4fe217cff3",
+            "ba_94097fc00de5f53c0a1f4f81f2eb91c5d0d5720782e2cfe5b099cfbf65ad8728",
+            "ba_fc837b5a33f5c6f29656d80138cd4b030394d659d9ccfcb6ea8bd7a7aadac011"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+          "status": "reviewed",
+          "reviewed_digest": "ac286c6a470303c4e33536ac041e239b7e248046b94244688461c3238df37f55",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tooling support or build configuration has no independent details-page interaction; specific visible results are covered by the listed runtime assertions."
+        },
+        {
+          "source_unit_id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+          "status": "reviewed",
+          "reviewed_digest": "fff5e2a800be992368efee2b50aec2f3ba9208f1238f6ab1b1b2e4443285f7a9",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_67273bf883b012aa09e7aa14f655f43b9d72f494d6beeb19bed6882eb127eb76",
+            "ba_265ebb2c09bf87db06571b669491ad222a9b892687a632cda256b49af488861e",
+            "ba_4e6ca18acb4954e98dfb3a0827b8b29449ec5440bd5bd7f6006b4829792a8d0e",
+            "ba_faeb6d0c2b662ca6490d43e3dae2c77f6d988a7e643ce1e4d3a51b6453bdbe21",
+            "ba_8e5f831987c8cf0fb4a3cccdf6c84362c75efbfc629ff6895b24d6a71660063a",
+            "ba_d7d83d930f704a2ee132a1217038dd8bad95ef93580b32e874609a373f8c491f"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+          "status": "reviewed",
+          "reviewed_digest": "a58c66e0b6861305dbbd1c058c7dcbb43d5edb86d64e70bbcae2f958a3a98ae1",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_4e6ca18acb4954e98dfb3a0827b8b29449ec5440bd5bd7f6006b4829792a8d0e",
+            "ba_8e5f831987c8cf0fb4a3cccdf6c84362c75efbfc629ff6895b24d6a71660063a",
+            "ba_d7d83d930f704a2ee132a1217038dd8bad95ef93580b32e874609a373f8c491f"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+          "status": "reviewed",
+          "reviewed_digest": "3de61e1098ff698271c65b46f76f284a3578d05283c128124aca3db72446b046",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tests and examples serve as semantic supporting evidence, not production runtime entry points."
+        },
+        {
+          "source_unit_id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+          "status": "reviewed",
+          "reviewed_digest": "4560e16a207ffe593ac95e38b08d7f78299cd5e88ee3a2abe9f601678469b8c1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tests and examples serve as semantic supporting evidence, not production runtime entry points."
+        },
+        {
+          "source_unit_id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+          "status": "reviewed",
+          "reviewed_digest": "3d8add144ad425813d71c0bc22e7d1b9d4d0eeb584eaf98e1e52664aace46290",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tests and examples serve as semantic supporting evidence, not production runtime entry points."
+        },
+        {
+          "source_unit_id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+          "status": "reviewed",
+          "reviewed_digest": "bd9c828167fca9ffcd8c5f0da154e6dafadc5ff69aaecc8b10db55af78623e31",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tests and examples serve as semantic supporting evidence, not production runtime entry points."
+        },
+        {
+          "source_unit_id": "su_e98bc3faa9a40ca7cb8a2e0d5789f0de0bfa70cfe08d4210fc93b7c0673d00b3",
+          "status": "reviewed",
+          "reviewed_digest": "380f88ffa0aa0c93977ca16bdf338f95b78a021f3f0ec71316a99a6b1e1562f8",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tests and examples serve as semantic supporting evidence, not production runtime entry points."
+        },
+        {
+          "source_unit_id": "su_2b6772e7abab1cec2c3f48e2cebff398b0efac443f556bc44080771d17d5b936",
+          "status": "reviewed",
+          "reviewed_digest": "adcfab22790820769adaa8e3d0ef1597532f10933ab4bc67601d0f28ff638c32",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tooling support or build configuration has no independent details-page interaction; specific visible results are covered by the listed runtime assertions."
+        },
+        {
+          "source_unit_id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+          "status": "reviewed",
+          "reviewed_digest": "c41b3671c2ffc34052b88a39c60d36ccdb54bd0b98627807ce096c7153cb68a8",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8",
+            "ba_d4295abedc7bcda49b2cce0fcdaf88883ff7e2ee95e70b038c245a4f309f6d32",
+            "ba_d4abbe4922dc23016f9a2552f8e4c0cf50f42087b6bf17ad7f094924a90e71d1",
+            "ba_3c1146455b40b3c618052a17e4cf3e6d7abccc2c1a7a5623740e39aec7f9919d",
+            "ba_e7787a0159668cbee1155235332b7d0659a7465db12e4bf7a2fae7e82c636a06",
+            "ba_d751dbab8973bdcec44962f5487a6863c5dce5012b292b6cb19f3f446f7becc3",
+            "ba_5db80a0847a7198459cc7eeae2b16025293321ba3605c511794752861dae3aa2",
+            "ba_1f4513ac17ea2de363bdfa952a65d1649c18e4952bacce8a940baaacce141237",
+            "ba_017bc6024b128084c7451f77c52c1442caa57bae67ab26e29b44adddf57967b0",
+            "ba_f74c514527eedad0aae9659c1cb9ebc121ca99e1ccbcb82673ff30b06bb773b4",
+            "ba_949054e18b9d581c79ffcdf9706080f9b105c9aee83770d2a95ba55c92f14456",
+            "ba_91c1d8645d38f71c365bb36c7fd0dc576e1d5587a5bb01f6d842395753db3ba6",
+            "ba_265ebb2c09bf87db06571b669491ad222a9b892687a632cda256b49af488861e"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+          "status": "reviewed",
+          "reviewed_digest": "e8c3ab78648355fa630b16c054f572e4075a5192db005c8205e0d71a4b15bea5",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8",
+            "ba_3c1146455b40b3c618052a17e4cf3e6d7abccc2c1a7a5623740e39aec7f9919d"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+          "status": "reviewed",
+          "reviewed_digest": "01239d6c3df20abd5a712db320f8feb3d90e05fe51b6d3fe3634047b4922c2f9",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_3c1146455b40b3c618052a17e4cf3e6d7abccc2c1a7a5623740e39aec7f9919d",
+            "ba_67f3c5e6ecefe84c08b6b3e91524cc5558ce53888c3a3498272dfa057071b031",
+            "ba_c0a265452454024522d95f35e57617a1a21b92879400f070e3e5f12fed1df2d7"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+          "status": "reviewed",
+          "reviewed_digest": "8a5358760f7ec0679ac5c99baf0947483a5aab58d4e612a7c599f58c15390b2f",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8",
+            "ba_3c1146455b40b3c618052a17e4cf3e6d7abccc2c1a7a5623740e39aec7f9919d"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+          "status": "reviewed",
+          "reviewed_digest": "ae90ccec09e10ca6e6db5e518a6def4e5563d70c64825ebf2e42c79bb566f330",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_3c1146455b40b3c618052a17e4cf3e6d7abccc2c1a7a5623740e39aec7f9919d",
+            "ba_c02b447891e7a560bcdeb3c1ceb9bd1eb49541d206010eb0c4cdb5fdf3566181",
+            "ba_017bc6024b128084c7451f77c52c1442caa57bae67ab26e29b44adddf57967b0",
+            "ba_b21c2163766fc20b0d4bbec0ff17d6d8994ecbdef21c561ca28a437ffd792e7f",
+            "ba_54bba95e49eeecefb81d0db93a09dd23208baa04ba6630f1e4d45d62d0cacf8f",
+            "ba_c0f8e58874ee8b897135f8d7620051e4782823495308f0beae94a93047f4ad72",
+            "ba_0bd2664c82debb09f8111e7568efcfdafdc52c46acd348744f1bb32024b89f23",
+            "ba_67f3c5e6ecefe84c08b6b3e91524cc5558ce53888c3a3498272dfa057071b031",
+            "ba_08981f383aa4b0b03fb2acb0e82a32514b504727a6d23c489feba4d003acfb8a"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+          "status": "reviewed",
+          "reviewed_digest": "4fbe7a5c979d5e5e085326516697f05592edb0b7b3179e919c186f195adbaa11",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_c0f8e58874ee8b897135f8d7620051e4782823495308f0beae94a93047f4ad72"
+          ],
+          "note": "Verify the corresponding branches linking actual bindings, data, and public implementations."
+        },
+        {
+          "source_unit_id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+          "status": "reviewed",
+          "reviewed_digest": "aa130681ac3341f01678d88e336cee7d5673ed5db93b81570718bcd65ef48614",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tests and examples serve as semantic supporting evidence, not production runtime entry points."
+        },
+        {
+          "source_unit_id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+          "status": "reviewed",
+          "reviewed_digest": "d5ab12a4bff09a223e0d68b6278b322a4e4f6d3b332548035608dcfc94cfbf0b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tests and examples serve as semantic supporting evidence, not production runtime entry points."
+        },
+        {
+          "source_unit_id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+          "status": "reviewed",
+          "reviewed_digest": "af7436ff2187724b90882aa46d6ba2f707e263bc361a8317f21bbd219befca43",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tests and examples serve as semantic supporting evidence, not production runtime entry points."
+        },
+        {
+          "source_unit_id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+          "status": "reviewed",
+          "reviewed_digest": "acda8aeaf5f68ff0df8eb5dccf523c5a2fb572416331fe9ee19edb39de21b2f1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": [],
+          "note": "Tests and examples serve as semantic supporting evidence, not production runtime entry points."
+        }
+      ],
+      "planned": [
+        {
+          "assertion_id": "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8",
+          "status": "specified",
+          "scenario": 1,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_d4295abedc7bcda49b2cce0fcdaf88883ff7e2ee95e70b038c245a4f309f6d32",
+          "status": "specified",
+          "scenario": 2,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_d4abbe4922dc23016f9a2552f8e4c0cf50f42087b6bf17ad7f094924a90e71d1",
+          "status": "specified",
+          "scenario": 3,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_3c1146455b40b3c618052a17e4cf3e6d7abccc2c1a7a5623740e39aec7f9919d",
+          "status": "specified",
+          "scenario": 4,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_e7787a0159668cbee1155235332b7d0659a7465db12e4bf7a2fae7e82c636a06",
+          "status": "specified",
+          "scenario": 5,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_d751dbab8973bdcec44962f5487a6863c5dce5012b292b6cb19f3f446f7becc3",
+          "status": "specified",
+          "scenario": 6,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_5db80a0847a7198459cc7eeae2b16025293321ba3605c511794752861dae3aa2",
+          "status": "specified",
+          "scenario": 7,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_1f4513ac17ea2de363bdfa952a65d1649c18e4952bacce8a940baaacce141237",
+          "status": "specified",
+          "scenario": 8,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c02b447891e7a560bcdeb3c1ceb9bd1eb49541d206010eb0c4cdb5fdf3566181",
+          "status": "specified",
+          "scenario": 9,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_017bc6024b128084c7451f77c52c1442caa57bae67ab26e29b44adddf57967b0",
+          "status": "specified",
+          "scenario": 10,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_b21c2163766fc20b0d4bbec0ff17d6d8994ecbdef21c561ca28a437ffd792e7f",
+          "status": "specified",
+          "scenario": 11,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_54bba95e49eeecefb81d0db93a09dd23208baa04ba6630f1e4d45d62d0cacf8f",
+          "status": "specified",
+          "scenario": 12,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c0f8e58874ee8b897135f8d7620051e4782823495308f0beae94a93047f4ad72",
+          "status": "specified",
+          "scenario": 13,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_0bd2664c82debb09f8111e7568efcfdafdc52c46acd348744f1bb32024b89f23",
+          "status": "specified",
+          "scenario": 14,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_67f3c5e6ecefe84c08b6b3e91524cc5558ce53888c3a3498272dfa057071b031",
+          "status": "specified",
+          "scenario": 15,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_08981f383aa4b0b03fb2acb0e82a32514b504727a6d23c489feba4d003acfb8a",
+          "status": "specified",
+          "scenario": 16,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_f74c514527eedad0aae9659c1cb9ebc121ca99e1ccbcb82673ff30b06bb773b4",
+          "status": "specified",
+          "scenario": 17,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_949054e18b9d581c79ffcdf9706080f9b105c9aee83770d2a95ba55c92f14456",
+          "status": "specified",
+          "scenario": 18,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_91c1d8645d38f71c365bb36c7fd0dc576e1d5587a5bb01f6d842395753db3ba6",
+          "status": "specified",
+          "scenario": 19,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c0a265452454024522d95f35e57617a1a21b92879400f070e3e5f12fed1df2d7",
+          "status": "specified",
+          "scenario": 20,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_f418940140befcb1a9f2d02baf5f4985e61d400d98a4ef81452aa2867f266a1e",
+          "status": "specified",
+          "scenario": 21,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_8f32b9cd25d7387ba6a0853ceb99f78d2a5916b357448df95efbf7c15706f091",
+          "status": "specified",
+          "scenario": 22,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c95f17c418320f93bf8b8f0b9477f1f94bb016088f849957296e00247972c284",
+          "status": "specified",
+          "scenario": 23,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c461dee5dc4f603f0d7711193363a485d167dc43beff8ead62883959bb0cad46",
+          "status": "specified",
+          "scenario": 24,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_811afa5feddd2e27cc534acbefa6567ed5838ff1c8cb282790e6a4a72d72e449",
+          "status": "specified",
+          "scenario": 25,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_d94085118338d1785d732c5ea0584ead736407b90d4412095087e9dab9405998",
+          "status": "specified",
+          "scenario": 26,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c560da7be2a02dfb3c8fff79455be08ab79cb4a40960fa534e8fde182c6ca185",
+          "status": "specified",
+          "scenario": 27,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_76295230b5a3fd6e1b213e652da95e767bc0236dcca1aab181df1de0fec79c73",
+          "status": "specified",
+          "scenario": 28,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c95105d24f3a9a49ebeb7c87b9994f2a6fbc36aba234c960955135c6e1c34749",
+          "status": "specified",
+          "scenario": 29,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_2914d6183da1e2e76d15fbab103043a404c7748a54b95bfd958e1c71478b06d7",
+          "status": "specified",
+          "scenario": 30,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_8ed36473c514542b5d789efe3b70ddbdfa92461290a449f9913306e355cbd0f6",
+          "status": "specified",
+          "scenario": 31,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_b7c91890b9f8360f096c73df2fed5ee4717e52226750da7b569f11f736bcc19f",
+          "status": "specified",
+          "scenario": 32,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_6790992d517f40a98a3027a8c82ffb34d59c46d153e81cb8ace07955a73db77e",
+          "status": "specified",
+          "scenario": 33,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_0087bac48849b009a60f83ad88e5a2e9c633cc501c579d60adb3da4fe217cff3",
+          "status": "specified",
+          "scenario": 34,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_0055f21316f173f721a93b41a7be1a226270ac634eebac66ff771d0b2f85f160",
+          "status": "specified",
+          "scenario": 35,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_94097fc00de5f53c0a1f4f81f2eb91c5d0d5720782e2cfe5b099cfbf65ad8728",
+          "status": "specified",
+          "scenario": 36,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_67273bf883b012aa09e7aa14f655f43b9d72f494d6beeb19bed6882eb127eb76",
+          "status": "specified",
+          "scenario": 37,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_265ebb2c09bf87db06571b669491ad222a9b892687a632cda256b49af488861e",
+          "status": "specified",
+          "scenario": 38,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_4e6ca18acb4954e98dfb3a0827b8b29449ec5440bd5bd7f6006b4829792a8d0e",
+          "status": "specified",
+          "scenario": 39,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_faeb6d0c2b662ca6490d43e3dae2c77f6d988a7e643ce1e4d3a51b6453bdbe21",
+          "status": "specified",
+          "scenario": 40,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_8e5f831987c8cf0fb4a3cccdf6c84362c75efbfc629ff6895b24d6a71660063a",
+          "status": "specified",
+          "scenario": 41,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_d7d83d930f704a2ee132a1217038dd8bad95ef93580b32e874609a373f8c491f",
+          "status": "specified",
+          "scenario": 42,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_fc837b5a33f5c6f29656d80138cd4b030394d659d9ccfcb6ea8bd7a7aadac011",
+          "status": "specified",
+          "scenario": 43,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c400c541883dac298b78eef5e8d5291f0cd91b85249ca239f60a0a6ae695567b",
+          "status": "specified",
+          "scenario": 44,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        }
+      ],
+      "evidence_reviews": [
+        {
+          "assertion_id": "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_d4295abedc7bcda49b2cce0fcdaf88883ff7e2ee95e70b038c245a4f309f6d32",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_d4abbe4922dc23016f9a2552f8e4c0cf50f42087b6bf17ad7f094924a90e71d1",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_3c1146455b40b3c618052a17e4cf3e6d7abccc2c1a7a5623740e39aec7f9919d",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_e7787a0159668cbee1155235332b7d0659a7465db12e4bf7a2fae7e82c636a06",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_d751dbab8973bdcec44962f5487a6863c5dce5012b292b6cb19f3f446f7becc3",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_5db80a0847a7198459cc7eeae2b16025293321ba3605c511794752861dae3aa2",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_1f4513ac17ea2de363bdfa952a65d1649c18e4952bacce8a940baaacce141237",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_c02b447891e7a560bcdeb3c1ceb9bd1eb49541d206010eb0c4cdb5fdf3566181",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_017bc6024b128084c7451f77c52c1442caa57bae67ab26e29b44adddf57967b0",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_b21c2163766fc20b0d4bbec0ff17d6d8994ecbdef21c561ca28a437ffd792e7f",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_54bba95e49eeecefb81d0db93a09dd23208baa04ba6630f1e4d45d62d0cacf8f",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_c0f8e58874ee8b897135f8d7620051e4782823495308f0beae94a93047f4ad72",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_0bd2664c82debb09f8111e7568efcfdafdc52c46acd348744f1bb32024b89f23",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_67f3c5e6ecefe84c08b6b3e91524cc5558ce53888c3a3498272dfa057071b031",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_08981f383aa4b0b03fb2acb0e82a32514b504727a6d23c489feba4d003acfb8a",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_f74c514527eedad0aae9659c1cb9ebc121ca99e1ccbcb82673ff30b06bb773b4",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_949054e18b9d581c79ffcdf9706080f9b105c9aee83770d2a95ba55c92f14456",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_91c1d8645d38f71c365bb36c7fd0dc576e1d5587a5bb01f6d842395753db3ba6",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_c0a265452454024522d95f35e57617a1a21b92879400f070e3e5f12fed1df2d7",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_f418940140befcb1a9f2d02baf5f4985e61d400d98a4ef81452aa2867f266a1e",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_8f32b9cd25d7387ba6a0853ceb99f78d2a5916b357448df95efbf7c15706f091",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_c95f17c418320f93bf8b8f0b9477f1f94bb016088f849957296e00247972c284",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_c461dee5dc4f603f0d7711193363a485d167dc43beff8ead62883959bb0cad46",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_811afa5feddd2e27cc534acbefa6567ed5838ff1c8cb282790e6a4a72d72e449",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_d94085118338d1785d732c5ea0584ead736407b90d4412095087e9dab9405998",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_c560da7be2a02dfb3c8fff79455be08ab79cb4a40960fa534e8fde182c6ca185",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_76295230b5a3fd6e1b213e652da95e767bc0236dcca1aab181df1de0fec79c73",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_c95105d24f3a9a49ebeb7c87b9994f2a6fbc36aba234c960955135c6e1c34749",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_2914d6183da1e2e76d15fbab103043a404c7748a54b95bfd958e1c71478b06d7",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_8ed36473c514542b5d789efe3b70ddbdfa92461290a449f9913306e355cbd0f6",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_b7c91890b9f8360f096c73df2fed5ee4717e52226750da7b569f11f736bcc19f",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_6790992d517f40a98a3027a8c82ffb34d59c46d153e81cb8ace07955a73db77e",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_0087bac48849b009a60f83ad88e5a2e9c633cc501c579d60adb3da4fe217cff3",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_0055f21316f173f721a93b41a7be1a226270ac634eebac66ff771d0b2f85f160",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_94097fc00de5f53c0a1f4f81f2eb91c5d0d5720782e2cfe5b099cfbf65ad8728",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_67273bf883b012aa09e7aa14f655f43b9d72f494d6beeb19bed6882eb127eb76",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_265ebb2c09bf87db06571b669491ad222a9b892687a632cda256b49af488861e",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_4e6ca18acb4954e98dfb3a0827b8b29449ec5440bd5bd7f6006b4829792a8d0e",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_faeb6d0c2b662ca6490d43e3dae2c77f6d988a7e643ce1e4d3a51b6453bdbe21",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_8e5f831987c8cf0fb4a3cccdf6c84362c75efbfc629ff6895b24d6a71660063a",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_d7d83d930f704a2ee132a1217038dd8bad95ef93580b32e874609a373f8c491f",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_fc837b5a33f5c6f29656d80138cd4b030394d659d9ccfcb6ea8bd7a7aadac011",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_c400c541883dac298b78eef5e8d5291f0cd91b85249ca239f60a0a6ae695567b",
+          "status": "supported"
+        }
+      ],
+      "candidate_reviews": [
+        {
+          "candidate_id": "cand_4eb9aa270b37a1ffeb6d701d4fcb6afd35a3b4a70566c809994f31438929fc82",
+          "status": "supported"
+        },
+        {
+          "candidate_id": "cand_4e89e49db447b3c51b24d0c995ae11a7c6dc2ccdb47d6271b341b810ebeb4dc5",
+          "status": "refuted"
+        },
+        {
+          "candidate_id": "cand_b135bfff20b1178a92551f7fe650384b81249bb8a710b5b96ba06a02c40bd711",
+          "status": "supported"
+        }
+      ],
+      "candidate_dispositions": [
+        {
+          "candidate_id": "cand_b135bfff20b1178a92551f7fe650384b81249bb8a710b5b96ba06a02c40bd711",
+          "assertion_id": "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8",
+          "status": "promoted",
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_4eb9aa270b37a1ffeb6d701d4fcb6afd35a3b4a70566c809994f31438929fc82",
+          "status": "waived",
+          "reason": "out-of-scope",
+          "scope_rule": "external-surface",
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 29,
+                "end": 74
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_4e89e49db447b3c51b24d0c995ae11a7c6dc2ccdb47d6271b341b810ebeb4dc5",
+          "status": "waived",
+          "reason": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/androidTest/kotlin/bench/tests/ButtonInstrumentedTest.kt",
+              "span": {
+                "start": 19,
+                "end": 19
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        }
+      ],
+      "promotions": [
+        {
+          "candidate_id": "cand_b135bfff20b1178a92551f7fe650384b81249bb8a710b5b96ba06a02c40bd711",
+          "assertion_id": "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8"
+        }
+      ],
+      "resolutions": [
+        {
+          "unknown_id": "unk_4f61c4e7b3dbd13bda41a6cb27d4603c2983bdccec63f4e2431003aef02ecad8",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 262,
+                "end": 262
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8"
+          ],
+          "review_status": "reviewed",
+          "note": "Nested declarations have been located within the listed current source units; the main catalog displays only binding metadata, while actual protocol execution belongs to the Run entry point on the detail page."
+        },
+        {
+          "unknown_id": "unk_0219f330a007d5037b82cc87e374b1ac03fef0e2c63879a7db716663d995bab4",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 135,
+                "end": 143
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8"
+          ],
+          "review_status": "reviewed",
+          "note": "Nested declarations have been located within the listed current source units; the main catalog displays only binding metadata, while actual protocol execution belongs to the Run entry point on the detail page."
+        },
+        {
+          "unknown_id": "unk_99ec7744a07effd21e37b80a105bbc124106c58bc5fe01846b99282702793bdf",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 92,
+                "end": 96
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8"
+          ],
+          "review_status": "reviewed",
+          "note": "Nested declarations have been located within the listed current source units; the main catalog displays only binding metadata, while actual protocol execution belongs to the Run entry point on the detail page."
+        },
+        {
+          "unknown_id": "unk_be45cece0c6d1667ad8b2e53ae4d6cb4f629610290a610cbd6557604d25a8c80",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+              "span": {
+                "start": 61,
+                "end": 61
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8"
+          ],
+          "review_status": "reviewed",
+          "note": "The sample program explicitly imports Kotlin standard library encoding utilities; this is not a missing application page or interaction."
+        },
+        {
+          "unknown_id": "unk_085d3c077afa0c280d685225d1a4d32df7ee692ff88c06df01fe3377dd86d350",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+              "span": {
+                "start": 61,
+                "end": 61
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8"
+          ],
+          "review_status": "reviewed",
+          "note": "The sample program explicitly imports Kotlin standard library encoding utilities; this is not a missing application page or interaction."
+        },
+        {
+          "unknown_id": "unk_0939ce5d63bbb68d1eb2b83f1b1fb4e0a7f0a35ac26ea2fa841eb8bf380af7f0",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 73,
+                "end": 78
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8"
+          ],
+          "review_status": "reviewed",
+          "note": "Nested declarations have been located within the listed current source units; the main catalog displays only binding metadata, while actual protocol execution belongs to the Run entry point on the detail page."
+        },
+        {
+          "unknown_id": "unk_fdfce18e8b4d2d641b8b232c254804accc89f62fd1e4a8866c9a70626dfa625e",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 87,
+                "end": 90
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8"
+          ],
+          "review_status": "reviewed",
+          "note": "Nested declarations have been located within the listed current source units; the main catalog displays only binding metadata, while actual protocol execution belongs to the Run entry point on the detail page."
+        },
+        {
+          "unknown_id": "unk_4c113904df1637969f902fb7c1217a8e3155ef9258550dd4c7791cfc63196c81",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 152,
+                "end": 154
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8"
+          ],
+          "review_status": "reviewed",
+          "note": "Nested declarations have been located within the listed current source units; the main catalog displays only binding metadata, while actual protocol execution belongs to the Run entry point on the detail page."
+        },
+        {
+          "unknown_id": "unk_053772ce9bc7191e2b5983d49c52cec05ffc6c413f4e19bef39699e31cc9ae9f",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+              "span": {
+                "start": 552,
+                "end": 555
+              },
+              "snapshot_digest": "a853b04b2c82ad070151c78d6c3893c085c63a9e2ee11f3fa718c13053cbf539",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_0b74a599aa1e4ee580315b45b0fb8d376cf616482b2cfd361a74754f72ccdfe8"
+          ],
+          "review_status": "reviewed",
+          "note": "Nested declarations have been located within the listed current source units; the main catalog displays only binding metadata, while actual protocol execution belongs to the Run entry point on the detail page."
+        }
+      ]
+    }
+  ]
+}

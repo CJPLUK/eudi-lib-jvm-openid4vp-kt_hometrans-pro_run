@@ -1,0 +1,68 @@
+﻿Scenario,Description,Initial check 1,Initial check 2,Initial check 3,Retry check 1,Retry check 2,Retry check 3,Outstanding issue or verification
+1,Selecting an API entry shows the public call it invokes.,Failed,Failed,Failed,Failed,Failed,Failed,"The catalog maps 1,210 IDs. Implementation and verification of public behavior, constants and special factories are incomplete."
+2,Submitting a call shows that it is running and prevents duplicate submissions.,Code checked,Code checked,Code checked,Code checked,Code checked,Code checked,Pending device verification.
+3,A non-null success result is stored with an object reference.,Code checked,Code checked,Code checked,Code checked,Code checked,Code checked,Pending device verification.
+4,A null success result gets no new reference.,Code checked,Code checked,Code checked,Code checked,Code checked,Code checked,Pending device verification.
+5,The app recursively expands a compound result.,Code checked,Code checked,Code checked,Code checked,Code checked,Code checked,Pending device verification.
+6,A failed call shows the underlying error.,Code checked,Code checked,Code checked,Code checked,Code checked,Code checked,Pending device verification.
+7,A call that runs for more than 30 seconds times out.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+8,Destroying the call page cancels the underlying task.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+9,The serializer encodes and decodes the sample in a round trip.,Failed,Failed,Failed,Failed,Failed,Failed,"Some public types still lack coverage for custom serialization, inline types or default values."
+10,An existing reference resolves to an object of a compatible type.,Failed,Failed,Failed,Failed,Failed,Failed,"Compatibility checks and object reconstruction do not yet cover all public objects, interfaces and cryptographic types."
+11,An unknown reference stops argument conversion.,Code checked,Code checked,Code checked,Code checked,Code checked,Code checked,Pending device verification.
+12,Constructing a concrete type preserves defaults for omitted optional arguments.,Failed,Failed,Failed,Failed,Failed,Failed,"96 data types are registered. Public constructor overloads, factories and inheritance relationships have only partial support."
+13,An interface callback returns the specified result.,Failed,Failed,Failed,Failed,Failed,Failed,The source defaults for callbackOr and some interfaces are implemented. Support for callbacks and for certificate and key return types is incomplete.
+14,Basic arguments are converted to their declared types.,Failed,Failed,Failed,Failed,Failed,Failed,"Support for time, secure randomness, JWKs and containers was added. X509, PublicKey and full 64-bit Long semantics are missing."
+15,The client makes a network request when no mock responses are configured.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+16,An explicit mock response matches the full URL exactly.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+17,An unsigned request supplied as a link resolves to the expected fields.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+18,An inline signed request passes signature verification.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+19,The client retrieves a remote request over HTTP.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+20,A remote form request uses fresh randomness and wallet metadata.,Failed,Failed,Failed,Failed,Failed,Failed,"POST forms, metadata and secure randomness are available. Ephemeral keys and JWE decryption are missing."
+21,An unsigned Digital Credentials API (DC API) request resolves successfully.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+22,A signed DC API request passes signature verification.,Failed,Failed,Failed,Failed,Failed,Failed,Signature verification is implemented only for preregistered clients. Authentication for other valid client ID prefixes is missing.
+23,The configured policy selects a signature for a multisigned DC API request.,Failed,Failed,Failed,Failed,Failed,Failed,Multisignature policy selection is implemented. Client trust checks and rules for header extensions are incomplete.
+24,An invalid signature produces a Resolution.Invalid object.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+25,The DC API rejects a request with a mismatched origin.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+26,Client authentication follows the client ID prefix.,Failed,Failed,Failed,Failed,Failed,Failed,"X.509 chain, SAN and leaf certificate hash checks, DID resolution and VerifierAttestation trust checks are missing."
+27,Query construction preserves fields and defaults.,Failed,Failed,Code checked,Code checked,Code checked,Code checked,Pending device verification.
+28,Claim paths support concatenation and containment checks.,Code checked,Code checked,Code checked,Code checked,Code checked,Code checked,Pending device verification.
+29,The serializer processes a sample claim path.,Code checked,Code checked,Code checked,Code checked,Code checked,Code checked,Pending device verification.
+30,The receiving service accepts the submitted response form.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+31,The receiving service rejects the submitted response form.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+32,Withholding consent sends an access_denied response.,Failed,Failed,Failed,Failed,Failed,Failed,The unencrypted consent denial payload passed the check. Encrypted consent responses are incomplete.
+33,The redirect response encodes the destination URI.,Failed,Failed,Failed,Failed,Failed,Failed,Ordinary query and fragment modes are implemented. JWT modes still lack JWE support.
+34,The DC API assembles a response with the presentation.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+35,Response encryption uses cryptographic key operations.,Failed,Failed,Failed,Failed,Failed,Failed,JWE response encryption using ECDH or RSA is missing.
+36,Authorization errors retain their protocol error codes.,Failed,Failed,Failed,Failed,Failed,Failed,"Encrypted error handling is incomplete. The source maps InvalidClientIdPrefix to invalid_request, while the specification requires invalid_client for prefix errors."
+37,Client metadata negotiation selects mutually supported options.,Failed,Failed,Failed,Failed,Failed,Failed,"Filtering by format, encryption method, algorithm and structured public key is implemented. Public key usability checks and JWE support are incomplete."
+38,Transaction and attestation data are parsed according to their defined structures.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+39,Configuration and public value types retain their supported behavior.,Failed,Failed,Failed,Failed,Failed,Failed,"Configuration, defaults and some constraints are implemented. Public value behavior, exact hash values and overloads are only partly covered."
+40,The call page closes immediately when the API ID is missing.,Code checked,Code checked,Code checked,Code checked,Code checked,Code checked,Pending device verification.
+41,Calling a serializer factory with an empty input object saves a reference to the serializer.,Failed,Failed,Failed,Failed,Failed,Failed,Implemented factories can save serializer references. Some public serializer factories remain incomplete.
+42,A call fails when its input is not an object.,Code checked,Code checked,Code checked,Code checked,Code checked,Code checked,Pending device verification.
+43,A reference of an incompatible type causes the call to fail.,Code checked,Code checked,Code checked,Code checked,Code checked,Code checked,Pending device verification.
+44,Conversion fails for an unknown concrete public type.,Code checked,Code checked,Code checked,Code checked,Code checked,Code checked,Pending device verification.
+45,Conversion fails at the nesting limit.,Code checked,Code checked,Code checked,Code checked,Code checked,Failed,Typed construct and convert both increment the nesting depth. Conversion may stop before the source limit of 16 levels. Equivalence remains unverified.
+46,Conversion fails when an interface argument has no usable content.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+47,Mock lookup fails when the full URL has no matching entry.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+48,The DC API rejects an unknown protocol.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+49,The DC API rejects a payload whose structure does not match the protocol.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+50,The default policy rejects a multisigned request.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+51,A signed DC API request lacks the expected origins.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+52,Construction fails for duplicate credential IDs.,Code checked,Code checked,Code checked,Code checked,Code checked,Code checked,Pending device verification.
+53,Construction fails for an unknown query reference.,Code checked,Code checked,Code checked,Code checked,Code checked,Code checked,Pending device verification.
+54,Construction fails for an empty list of credential queries.,Code checked,Code checked,Code checked,Code checked,Code checked,Code checked,Pending device verification.
+55,An invalid query ID or claim ID is rejected.,Code checked,Code checked,Code checked,Code checked,Code checked,Code checked,Pending device verification.
+56,Claim path construction fails for a negative index.,Code checked,Code checked,Code checked,Code checked,Code checked,Code checked,Pending device verification.
+57,Construction fails for an invalid claim match value.,Code checked,Code checked,Code checked,Code checked,Code checked,Code checked,Pending device verification.
+58,A request without a nonce produces a Resolution.Invalid object.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+59,A request with two query sources is rejected.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+60,A request without a query source is rejected.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+61,The configuration does not support the requested format.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+62,The service returns invalid redirect data.,Failed,Failed,Failed,Failed,Failed,Code checked,Pending device verification.
+63,A key agreement response lacks required parameters.,Failed,Failed,Failed,Code checked,Code checked,Code checked,Pending device verification.
+64,The registration certificate policy grants authorization.,Failed,Failed,Failed,Failed,Failed,Failed,Registration certificate policy enforcement and certificate hash client authentication are missing.
+65,The registration certificate policy denies authorization.,Failed,Failed,Failed,Failed,Failed,Failed,Handling of registration certificate authorization denials and the associated dispatch details is missing.
+66,A missing registration certificate produces a Resolution.Invalid object.,Failed,Failed,Failed,Failed,Failed,Failed,Registration certificate presence and uniqueness checks and certificate-based identity verification are missing.
+67,A failed result cannot be stored as a successful object.,Code checked,Code checked,Failed,Failed,Failed,Failed,A failure container throws before storage. Some public APIs that return Result are still not connected to this handling.

@@ -1,0 +1,151 @@
+{
+  "spec_id": "activity:MainActivity",
+  "page_id": "activity:MainActivity",
+  "title": "Public API call catalog and live search",
+  "summary": "The application home page displays the complete test catalog assembled from actual public API call bindings. Users can view the name and number of each call, filter entries using search text, and see the total catalog count and current displayed count in real time. Selecting an entry opens the parameter and execution page corresponding to its number. The home page itself handles only catalog browsing, search filtering, and navigation, and does not initiate protocol network requests.",
+  "discovery_digest": "9947dfb27fc7b759315e2bcb085e1beb021fb72e62c73946ff1e828e772c967d",
+  "scenarios": [
+    {
+      "title": "Display the actual public API call catalog on first entry",
+      "steps": [
+        "The user opens the public API catalog page after launching the application.",
+        "The page displays the title “EUDI OpenID4VP API 测试” (“EUDI API Testing”) and the description “每个按钮调用对应的真实公开 API。输入支持 JSON；前次调用产生的 @编号可通过 {\"$ref\":\"@1\"} 传入。网络请求只在点击相关 API 后执行。” (“Each button invokes the corresponding actual public API. Input supports JSON; an @number produced by a previous call can be passed using the reference syntax shown. Network requests are executed only after the relevant API is clicked.”).",
+        "Display all entries in the order of the built-in public API call catalog, with each button showing the entry name and API number.",
+        "Display the total number of catalog entries after “公开可调用项：” (“Publicly callable items:”) and the current number of entries after “当前显示：” (“Currently displayed:”); the search field placeholder is “搜索类型、方法或 API 编号” (“Search by type, method, or API number”)."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data used in the current Scenario",
+            "fields": [
+              {
+                "name": "$ref",
+                "type": "Object reference text"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Display entries whose names or numbers match the entered search text",
+      "steps": [
+        "The user enters search text in the search field on the catalog page.",
+        "Perform case-insensitive substring matching against entry names and API numbers without trimming leading or trailing whitespace from the user's input.",
+        "Remove the previously displayed entries, then display matching buttons in the original catalog order, retaining the public total count and updating the currently displayed count."
+      ]
+    },
+    {
+      "title": "Display an empty list and a zero count when the search text has no matches",
+      "steps": [
+        "The user enters search text on the catalog page that matches neither a name nor an API number.",
+        "Display no entry buttons when neither the name nor the number contains the text.",
+        "Retain the total public API call count and display 0 after “当前显示：” (“Currently displayed:”)."
+      ]
+    },
+    {
+      "title": "Restore the complete call catalog after clearing the search text",
+      "steps": [
+        "The user clears the search field on a catalog page that already contains filter text.",
+        "Empty text matches the name or number of every entry, so redisplay all entry buttons in the original catalog order.",
+        "The currently displayed count returns to the total public API call count."
+      ]
+    },
+    {
+      "title": "Open the corresponding parameter page after clicking a call entry in the catalog",
+      "steps": [
+        "The user clicks a public API entry button on the catalog page.",
+        "Pass the entry's API number to the call details page as api_id.",
+        "Open the call details page corresponding to the selected number; clicking the catalog entry does not itself execute that public API call."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data used in the current Scenario",
+            "fields": [
+              {
+                "name": "api_id",
+                "type": "Text"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "coverage": {
+    "edges": [
+      {
+        "item": "activity:ApiActivity",
+        "by_scenario": 5
+      }
+    ],
+    "widgets": [],
+    "interactions": [
+      {
+        "item": "addTextChangedListener@vpapp/src/main/kotlin/Activities.kt:55",
+        "by_scenario": 2
+      }
+    ],
+    "excluded": [],
+    "behaviors": [
+      {
+        "assertion_id": "ba_017155d320d836efbcd1dab3e2ac56e897e20c937717f260cd3de2e79a6db687",
+        "status": "specified",
+        "scenario": 1,
+        "steps": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "assertion_id": "ba_48a8e4bf65de784af04fb32fc6ba809b4cf6c6a96ae92fdb8abafb52be997e61",
+        "status": "specified",
+        "scenario": 2,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_5fdbf5b96f427abbe69ad322e938d9bf1dc7a70a24f59532fd31df9f52c8bb3c",
+        "status": "specified",
+        "scenario": 3,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_6edef287e3e44c5671cd0223086bbac123e4874ec2566ee37275c8fbd252d07e",
+        "status": "specified",
+        "scenario": 4,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+        "status": "specified",
+        "scenario": 5,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "anchors": [
+    "vpapp/src/main/kotlin/Activities.kt:32",
+    "vpapp/src/main/kotlin/Catalog.kt:2",
+    "vpapp/src/main/kotlin/Activities.kt:40",
+    "vpapp/src/main/kotlin/Activities.kt:45"
+  ]
+}

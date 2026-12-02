@@ -1,0 +1,2392 @@
+{
+  "schema_version": "behavior-ledger-v3",
+  "attempt": 1,
+  "pages": [
+    {
+      "page_id": "activity:ApiActivity",
+      "attempt": 1,
+      "assertions": [
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Open a valid call item"
+          },
+          "preconditions": [],
+          "source_branch": "Valid ID",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Display the selected item's title, signature, source location, parameter types, automatically generated JSON sample, and Run (“运行”) button"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 65,
+                "end": 94
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [
+            "cand_20200d8be0c14115b693457ee4e835a3dd4eaa8f96af71bb3ccdfe1c67288c3e"
+          ],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_f6418d25914b443b83fc93ceba36f6bb011bb8dbb7ec80fabc55ab05184a4229",
+          "id": "ba_eb697a2338ddd732a067d2cace7f21beaad46746636abf7db5771d01fd98172f"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Open a page without an ID"
+          },
+          "preconditions": [],
+          "source_branch": "Missing api_id",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Close the call page"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 65,
+                "end": 65
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_6a82a9480d0b55592ba4509e13768d8f77d22dfdcdf7d139ea60075a0438a9cd",
+          "id": "ba_1df56c9c72eebb0fcfac2884f5e8cf397fa477c0307f77cd64d408c007192d2f"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Submit valid parameters"
+          },
+          "preconditions": [],
+          "source_branch": "Execution in progress",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Disable the Run (“运行”) button and display Running… (“运行中…”)"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 95,
+                "end": 101
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_9569af77cf7710d4ddbf4d6fa36af467d893d9511c305b6d3f9c2a4e66fdf829",
+          "id": "ba_0731e3d05f7fede12cadf5d2dd3455d09f42c2f9cc1ee52e0c2ce2bd35d8fade"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Call succeeds"
+          },
+          "preconditions": [],
+          "source_branch": "Ordinary non-null result",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Display Call completed (“调用完成”), an incrementing object reference, the actual type, and text"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 102,
+                "end": 110
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 28,
+                "end": 43
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_662f68963c4e0e4aca45d374ed60b5b77328535a40f67dae89c159b1331e9d78",
+          "id": "ba_3c6b7c7fd0e616b478a5e7d975d56c8240d7fd6608c790bfbeb7a7a032555484"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Call succeeds"
+          },
+          "preconditions": [],
+          "source_branch": "Null result",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Display Call completed (“调用完成”) and null without allocating an object reference"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 108,
+                "end": 110
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 31,
+                "end": 32
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_4bcb78d75e3d006085c4f78d224c3ccef43e70987bbfdd45bebd79767a22418c",
+          "id": "ba_3547e69e4bfb47cb82dab82cfd58da17663bc1c066a2316aa6dc7f0df239290d"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Call succeeds"
+          },
+          "preconditions": [],
+          "source_branch": "List result",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Display the list result and the index, reference, type, and text of up to the first 20 child items"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 108,
+                "end": 110
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 35,
+                "end": 42
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_610dfc9ecf467e8b2dc19962f103daae523ceaea8ad33aa183e5f8e346cd1716",
+          "id": "ba_9ae722a7b0ef93a02d7359725e924d58bdb54283a6018b87ae873073580c46e2"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Call succeeds"
+          },
+          "preconditions": [],
+          "source_branch": "Pair result",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Display the first and second child results in order and recursively save their references"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 108,
+                "end": 110
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 35,
+                "end": 42
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_fe0610fff3ec0083c7d79ef8b530a331b85d73df8787c72b0de90a2970349a9b",
+          "id": "ba_82fee18ae4cf9eb14275ce0a44ed9bd30cc243bda04c3763f2a96e6bc6202f77"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Submit a serialization sample"
+          },
+          "preconditions": [],
+          "source_branch": "Serializer factory with json present",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Display the encoding and round-trip results in the two JSON fields encoded and roundTrip"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 85,
+                "end": 87
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 102,
+                "end": 105
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 119,
+                "end": 130
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_ac886761053b7d9f0139379c9477f5e0afe0e4e2e17bc5089619c50c4700b95c",
+          "id": "ba_85567246fde444c7f6426965d7ec114bfba2c981549ad886422fb2199e26f09a"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Submit a serialization request without a sample"
+          },
+          "preconditions": [],
+          "source_branch": "Serializer factory with json missing",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Display Call completed (“调用完成”) and a reusable serializer object reference"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 102,
+                "end": 110
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 31,
+                "end": 43
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_25e3f05decb940f77fee321c1afd9f43e8cee8ce29478741e5271fb76b93ece6",
+          "id": "ba_e7ab04554560a848f350363005f1484f243f47a71fa79ed834c3df73849ae879"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Submit invalid JSON"
+          },
+          "preconditions": [],
+          "source_branch": "Parsing fails",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Display Call failed (“调用失败”), the actual error type, the preferred cause message, and the first 8 stack trace entries, then re-enable the Run (“运行”) button"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 114
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_ec80983266a78b1c978ac488c4a3617fd67cfc54333d194a34eb9a3776bb1ec6",
+          "id": "ba_1968fe68d3daabb0ee738f3b77e3e93907b67d51794afd26065c36a9cba687be"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Execute a call"
+          },
+          "preconditions": [],
+          "source_branch": "Business call or serialization fails",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Display dynamic error details and re-enable the Run (“运行”) button"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 100,
+                "end": 114
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_6b1824bc8eccd05c93b1deb627f842e59ca133c29af6ce7160516096b3d19617",
+          "id": "ba_24723b42eb3714ce500411f4d21f4080a3b959ed878e82ccf192c535bf14858e"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Execute a time-consuming call"
+          },
+          "preconditions": [],
+          "source_branch": "Exceeds 30 seconds",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Display dynamic failure details for the timeout and re-enable the Run (“运行”) button"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 100,
+                "end": 114
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_758a7c882e146eeda705456abd34b8130ce10fdbde81bac8daefdafbc480c4fe",
+          "id": "ba_0acd498625577c6bf65a2b49f4d21dfa06c700648a945fb6cf309588b9827568"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Submit an object reference"
+          },
+          "preconditions": [],
+          "source_branch": "The reference exists and its type is compatible",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Execute the call using the session object corresponding to $ref"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 56,
+                "end": 65
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 100,
+                "end": 110
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_2394e4290fb6b9cb53259c0225b16b139c0d5b7c31b4acfde73e659f70525473",
+          "id": "ba_fb2e53ae5a5ee1c9d38ed139c6cb382d255102ee25f3b918bfbdf19ba9a4ab09"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Submit an invalid object reference"
+          },
+          "preconditions": [],
+          "source_branch": "The reference does not exist or its type is incompatible",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Display dynamic failure details and re-enable the Run (“运行”) button"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 56,
+                "end": 65
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 110,
+                "end": 114
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_93001a6232638140f36225f71fca5dbf81050c40a21653c86370f8b8133658c9",
+          "id": "ba_b4cd27c2c2fe68835d26a51d28bfa62403bfa59b99f062413bc288f52687c5b6"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Submit complex parameters"
+          },
+          "preconditions": [],
+          "source_branch": "Constructor arguments are omitted",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Use the library defaults for omitted optional constructor arguments, then execute the selected call"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 110,
+                "end": 143
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 102,
+                "end": 110
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_630656180d2dc2e867ebdd9d38fc49a93355b167d27fbefd31b0565ad7b2f575",
+          "id": "ba_83cb4e94e41c4682bbd6e5480b4716318b59ad7705f362721607df0492c133cf"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Destroy the call page"
+          },
+          "preconditions": [],
+          "source_branch": "The task has not finished",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Cancel the ongoing call and suppress cancellation failure details"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 62,
+                "end": 63
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 110,
+                "end": 114
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_0845a55ca9af2e42bcc91e45c0c27b386076bce6b193e27a83a53c1e8d9720b0",
+          "id": "ba_87b422063fd7301c1ff8b7811212ec1a045d0ec46cc93f19183a80b3a063b288"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Submit HTTP client parameters"
+          },
+          "preconditions": [],
+          "source_branch": "A responses mock configuration is present",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Read the mock body and status using the full request URL; default the body to {} and the status to 200; use application/json"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 88,
+                "end": 98
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_72d8e623f632cc5c6f4ea0c7bd4a6cf4c15c57e621c98b6fa7c56b5524faecdd",
+          "id": "ba_218bf1fbae4447acd59e8cb3bb07d4988d34ba0b73db194cd2bd3ba56ab5787c"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Submit HTTP client parameters"
+          },
+          "preconditions": [],
+          "source_branch": "No responses mock configuration is present",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Use the real network when the actual call requires a request, and ignore unknown JSON fields"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 88,
+                "end": 98
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 102,
+                "end": 110
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_b17ec401bfb2df1b28b188ff906e9048e6e9fb01f1282a1e3063ec88b843c811",
+          "id": "ba_2b9596e93cd3ee65a5429e330da9ee5a1665d856859b78fa9e8b87e446a560e9"
+        }
+      ],
+      "planned": [
+        {
+          "assertion_id": "ba_eb697a2338ddd732a067d2cace7f21beaad46746636abf7db5771d01fd98172f",
+          "status": "specified",
+          "scenario": 1,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_1df56c9c72eebb0fcfac2884f5e8cf397fa477c0307f77cd64d408c007192d2f",
+          "status": "specified",
+          "scenario": 2,
+          "steps": [
+            1
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_0731e3d05f7fede12cadf5d2dd3455d09f42c2f9cc1ee52e0c2ce2bd35d8fade",
+          "status": "specified",
+          "scenario": 3,
+          "steps": [
+            1,
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_3c6b7c7fd0e616b478a5e7d975d56c8240d7fd6608c790bfbeb7a7a032555484",
+          "status": "specified",
+          "scenario": 4,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_3547e69e4bfb47cb82dab82cfd58da17663bc1c066a2316aa6dc7f0df239290d",
+          "status": "specified",
+          "scenario": 5,
+          "steps": [
+            1,
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_9ae722a7b0ef93a02d7359725e924d58bdb54283a6018b87ae873073580c46e2",
+          "status": "specified",
+          "scenario": 6,
+          "steps": [
+            1,
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_82fee18ae4cf9eb14275ce0a44ed9bd30cc243bda04c3763f2a96e6bc6202f77",
+          "status": "specified",
+          "scenario": 7,
+          "steps": [
+            1,
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_85567246fde444c7f6426965d7ec114bfba2c981549ad886422fb2199e26f09a",
+          "status": "specified",
+          "scenario": 8,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_e7ab04554560a848f350363005f1484f243f47a71fa79ed834c3df73849ae879",
+          "status": "specified",
+          "scenario": 9,
+          "steps": [
+            1,
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_1968fe68d3daabb0ee738f3b77e3e93907b67d51794afd26065c36a9cba687be",
+          "status": "specified",
+          "scenario": 10,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_24723b42eb3714ce500411f4d21f4080a3b959ed878e82ccf192c535bf14858e",
+          "status": "specified",
+          "scenario": 11,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_0acd498625577c6bf65a2b49f4d21dfa06c700648a945fb6cf309588b9827568",
+          "status": "specified",
+          "scenario": 12,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_fb2e53ae5a5ee1c9d38ed139c6cb382d255102ee25f3b918bfbdf19ba9a4ab09",
+          "status": "specified",
+          "scenario": 13,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_b4cd27c2c2fe68835d26a51d28bfa62403bfa59b99f062413bc288f52687c5b6",
+          "status": "specified",
+          "scenario": 14,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_83cb4e94e41c4682bbd6e5480b4716318b59ad7705f362721607df0492c133cf",
+          "status": "specified",
+          "scenario": 15,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_87b422063fd7301c1ff8b7811212ec1a045d0ec46cc93f19183a80b3a063b288",
+          "status": "specified",
+          "scenario": 16,
+          "steps": [
+            1,
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_218bf1fbae4447acd59e8cb3bb07d4988d34ba0b73db194cd2bd3ba56ab5787c",
+          "status": "specified",
+          "scenario": 17,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_2b9596e93cd3ee65a5429e330da9ee5a1665d856859b78fa9e8b87e446a560e9",
+          "status": "specified",
+          "scenario": 18,
+          "steps": [
+            1,
+            2
+          ],
+          "review_status": "reviewed"
+        }
+      ],
+      "evidence_reviews": [
+        {
+          "assertion_id": "ba_eb697a2338ddd732a067d2cace7f21beaad46746636abf7db5771d01fd98172f",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_1df56c9c72eebb0fcfac2884f5e8cf397fa477c0307f77cd64d408c007192d2f",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_0731e3d05f7fede12cadf5d2dd3455d09f42c2f9cc1ee52e0c2ce2bd35d8fade",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_3c6b7c7fd0e616b478a5e7d975d56c8240d7fd6608c790bfbeb7a7a032555484",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_3547e69e4bfb47cb82dab82cfd58da17663bc1c066a2316aa6dc7f0df239290d",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_9ae722a7b0ef93a02d7359725e924d58bdb54283a6018b87ae873073580c46e2",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_82fee18ae4cf9eb14275ce0a44ed9bd30cc243bda04c3763f2a96e6bc6202f77",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_85567246fde444c7f6426965d7ec114bfba2c981549ad886422fb2199e26f09a",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_e7ab04554560a848f350363005f1484f243f47a71fa79ed834c3df73849ae879",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_1968fe68d3daabb0ee738f3b77e3e93907b67d51794afd26065c36a9cba687be",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_24723b42eb3714ce500411f4d21f4080a3b959ed878e82ccf192c535bf14858e",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_0acd498625577c6bf65a2b49f4d21dfa06c700648a945fb6cf309588b9827568",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_fb2e53ae5a5ee1c9d38ed139c6cb382d255102ee25f3b918bfbdf19ba9a4ab09",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_b4cd27c2c2fe68835d26a51d28bfa62403bfa59b99f062413bc288f52687c5b6",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_83cb4e94e41c4682bbd6e5480b4716318b59ad7705f362721607df0492c133cf",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_87b422063fd7301c1ff8b7811212ec1a045d0ec46cc93f19183a80b3a063b288",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_218bf1fbae4447acd59e8cb3bb07d4988d34ba0b73db194cd2bd3ba56ab5787c",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_2b9596e93cd3ee65a5429e330da9ee5a1665d856859b78fa9e8b87e446a560e9",
+          "status": "supported"
+        }
+      ],
+      "source_unit_reviews": [
+        {
+          "source_unit_id": "su_6dec757fa321ec566ca4f8e58cc4b02386d7c3d5d14ae6b77c3f3027b55c81ce",
+          "status": "reviewed",
+          "reviewed_digest": "45e8006fc34e95a3d792cb1ea269597c5bdcd6c29f4d59195335350c3ce4c832",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+          "status": "reviewed",
+          "reviewed_digest": "fab9c47d105bb97574c76c4e698dd1ed028d70e49ded2dd240b5f16d239fd20b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+          "status": "reviewed",
+          "reviewed_digest": "9ed9ac76daaf739c854b94a1c7547240c558e3399caf92431411d7cfec3c491d",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+          "status": "reviewed",
+          "reviewed_digest": "e71c98c2b2f11af7b5bc589edd2942064ee5c6d8d7fb353037b3252ae0e6c50b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+          "status": "reviewed",
+          "reviewed_digest": "60c16a0dad8f81abe0f487e0461e0f4b54ea478152b5fd8ed1fc74908f37239a",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+          "status": "reviewed",
+          "reviewed_digest": "d007a410f61a4e8a90ed54cd5abf7575c8a3be838b83de4b8868bf2009a39ce0",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+          "status": "reviewed",
+          "reviewed_digest": "48364a1a3548d64228d64dcfe7a9a1d98057ebf4423f85e0a6c8ccf2035f866d",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+          "status": "reviewed",
+          "reviewed_digest": "cc463db278982a35fad41c15fb3fd459cf7531f627f6d54ec03ba2aff2a1c1f9",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+          "status": "reviewed",
+          "reviewed_digest": "1f87a840e18e62690d1967d8849c086d7cdda2d41f3c4ed74fb30ff34bfcb018",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+          "status": "reviewed",
+          "reviewed_digest": "a8605d2d1655cf9f3948efeed6e07454d47b948b63a93ca5132eb2022c895fc5",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+          "status": "reviewed",
+          "reviewed_digest": "8cb0f5aaeaf4c86dc5c76b645ddc8b8920a6d422c02c0f3d7c2fb97bf14a62b5",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+          "status": "reviewed",
+          "reviewed_digest": "e09b60f964e0615a14d63b3f8f251633915ccc96207cddd9b110e13ab2dee22a",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+          "status": "reviewed",
+          "reviewed_digest": "cf6f04a39d3b28489377c53686fb495b11ddb5c9653ddc2e1ebdc14c19bd526f",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+          "status": "reviewed",
+          "reviewed_digest": "6e560cdf7574d079c99af664598997a03de52b1a733b8fa2f28a1320d0d36c2b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+          "status": "reviewed",
+          "reviewed_digest": "8d9827b1c98ad99ff214d54e6035c989cd5842f2476a01ef0f241a61fcaaf853",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+          "status": "reviewed",
+          "reviewed_digest": "ce0c5fda9d6840cba905401c36d35212d0f11db0a7f8db6b0e61a5bc245e4ea7",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+          "status": "reviewed",
+          "reviewed_digest": "27423fe331cdeec2756f0bfc1e1233e69f7fd4495fa7e54693e532e0dcf363c8",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+          "status": "reviewed",
+          "reviewed_digest": "0613b5198d9827c7ab434a6b62246accd8d42ffe3ea557ee027e05e942f894c8",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+          "status": "reviewed",
+          "reviewed_digest": "083ea2a3da6b3b9cc45c4bb324b23c359f7fbadb07a7e511db66d12eab911ea1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+          "status": "reviewed",
+          "reviewed_digest": "54b30321b1777295c2d00dbe0dab7dcaea0c06c13b51fae7e18cc4238fafb994",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+          "status": "reviewed",
+          "reviewed_digest": "ec80e8e2bc5ea39e51edc82fdb67c106774f769ba0140e00eef3e229b3ea5f60",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+          "status": "reviewed",
+          "reviewed_digest": "feae1146f1b45ff15fb1f71a81d2cb907616f76c7a61f1d835e2cbcc0fcf8e26",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+          "status": "reviewed",
+          "reviewed_digest": "ac286c6a470303c4e33536ac041e239b7e248046b94244688461c3238df37f55",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+          "status": "reviewed",
+          "reviewed_digest": "fff5e2a800be992368efee2b50aec2f3ba9208f1238f6ab1b1b2e4443285f7a9",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+          "status": "reviewed",
+          "reviewed_digest": "a58c66e0b6861305dbbd1c058c7dcbb43d5edb86d64e70bbcae2f958a3a98ae1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+          "status": "reviewed",
+          "reviewed_digest": "3de61e1098ff698271c65b46f76f284a3578d05283c128124aca3db72446b046",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+          "status": "reviewed",
+          "reviewed_digest": "4560e16a207ffe593ac95e38b08d7f78299cd5e88ee3a2abe9f601678469b8c1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+          "status": "reviewed",
+          "reviewed_digest": "3d8add144ad425813d71c0bc22e7d1b9d4d0eeb584eaf98e1e52664aace46290",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+          "status": "reviewed",
+          "reviewed_digest": "bd9c828167fca9ffcd8c5f0da154e6dafadc5ff69aaecc8b10db55af78623e31",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_e98bc3faa9a40ca7cb8a2e0d5789f0de0bfa70cfe08d4210fc93b7c0673d00b3",
+          "status": "reviewed",
+          "reviewed_digest": "1b37510c402b12c9779a0f05e29b655becee529db1d2121822de25dd0cefd9c7",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_2b6772e7abab1cec2c3f48e2cebff398b0efac443f556bc44080771d17d5b936",
+          "status": "reviewed",
+          "reviewed_digest": "adcfab22790820769adaa8e3d0ef1597532f10933ab4bc67601d0f28ff638c32",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+          "status": "reviewed",
+          "reviewed_digest": "67b1e50a44c1e456a29653e2434118cbcc0880ed8e956f563edda7ef519f1743",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_eb697a2338ddd732a067d2cace7f21beaad46746636abf7db5771d01fd98172f",
+            "ba_1df56c9c72eebb0fcfac2884f5e8cf397fa477c0307f77cd64d408c007192d2f",
+            "ba_0731e3d05f7fede12cadf5d2dd3455d09f42c2f9cc1ee52e0c2ce2bd35d8fade",
+            "ba_3c6b7c7fd0e616b478a5e7d975d56c8240d7fd6608c790bfbeb7a7a032555484",
+            "ba_3547e69e4bfb47cb82dab82cfd58da17663bc1c066a2316aa6dc7f0df239290d",
+            "ba_9ae722a7b0ef93a02d7359725e924d58bdb54283a6018b87ae873073580c46e2",
+            "ba_82fee18ae4cf9eb14275ce0a44ed9bd30cc243bda04c3763f2a96e6bc6202f77",
+            "ba_85567246fde444c7f6426965d7ec114bfba2c981549ad886422fb2199e26f09a",
+            "ba_e7ab04554560a848f350363005f1484f243f47a71fa79ed834c3df73849ae879",
+            "ba_1968fe68d3daabb0ee738f3b77e3e93907b67d51794afd26065c36a9cba687be",
+            "ba_24723b42eb3714ce500411f4d21f4080a3b959ed878e82ccf192c535bf14858e",
+            "ba_0acd498625577c6bf65a2b49f4d21dfa06c700648a945fb6cf309588b9827568",
+            "ba_fb2e53ae5a5ee1c9d38ed139c6cb382d255102ee25f3b918bfbdf19ba9a4ab09",
+            "ba_b4cd27c2c2fe68835d26a51d28bfa62403bfa59b99f062413bc288f52687c5b6",
+            "ba_83cb4e94e41c4682bbd6e5480b4716318b59ad7705f362721607df0492c133cf",
+            "ba_87b422063fd7301c1ff8b7811212ec1a045d0ec46cc93f19183a80b3a063b288",
+            "ba_2b9596e93cd3ee65a5429e330da9ee5a1665d856859b78fa9e8b87e446a560e9"
+          ]
+        },
+        {
+          "source_unit_id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+          "status": "reviewed",
+          "reviewed_digest": "e8c3ab78648355fa630b16c054f572e4075a5192db005c8205e0d71a4b15bea5",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+          "status": "reviewed",
+          "reviewed_digest": "01239d6c3df20abd5a712db320f8feb3d90e05fe51b6d3fe3634047b4922c2f9",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+          "status": "reviewed",
+          "reviewed_digest": "8a5358760f7ec0679ac5c99baf0947483a5aab58d4e612a7c599f58c15390b2f",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+          "status": "reviewed",
+          "reviewed_digest": "ae90ccec09e10ca6e6db5e518a6def4e5563d70c64825ebf2e42c79bb566f330",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_3c6b7c7fd0e616b478a5e7d975d56c8240d7fd6608c790bfbeb7a7a032555484",
+            "ba_3547e69e4bfb47cb82dab82cfd58da17663bc1c066a2316aa6dc7f0df239290d",
+            "ba_9ae722a7b0ef93a02d7359725e924d58bdb54283a6018b87ae873073580c46e2",
+            "ba_82fee18ae4cf9eb14275ce0a44ed9bd30cc243bda04c3763f2a96e6bc6202f77",
+            "ba_e7ab04554560a848f350363005f1484f243f47a71fa79ed834c3df73849ae879",
+            "ba_fb2e53ae5a5ee1c9d38ed139c6cb382d255102ee25f3b918bfbdf19ba9a4ab09",
+            "ba_b4cd27c2c2fe68835d26a51d28bfa62403bfa59b99f062413bc288f52687c5b6",
+            "ba_83cb4e94e41c4682bbd6e5480b4716318b59ad7705f362721607df0492c133cf",
+            "ba_218bf1fbae4447acd59e8cb3bb07d4988d34ba0b73db194cd2bd3ba56ab5787c",
+            "ba_2b9596e93cd3ee65a5429e330da9ee5a1665d856859b78fa9e8b87e446a560e9"
+          ]
+        },
+        {
+          "source_unit_id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+          "status": "reviewed",
+          "reviewed_digest": "4fbe7a5c979d5e5e085326516697f05592edb0b7b3179e919c186f195adbaa11",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+          "status": "reviewed",
+          "reviewed_digest": "aa130681ac3341f01678d88e336cee7d5673ed5db93b81570718bcd65ef48614",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+          "status": "reviewed",
+          "reviewed_digest": "d5ab12a4bff09a223e0d68b6278b322a4e4f6d3b332548035608dcfc94cfbf0b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+          "status": "reviewed",
+          "reviewed_digest": "af7436ff2187724b90882aa46d6ba2f707e263bc361a8317f21bbd219befca43",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+          "status": "reviewed",
+          "reviewed_digest": "acda8aeaf5f68ff0df8eb5dccf523c5a2fb572416331fe9ee19edb39de21b2f1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        }
+      ],
+      "candidate_reviews": [
+        {
+          "candidate_id": "cand_6fcf18eab082c3552b3656c9a75493f5f187c1e20f3b6cedb69a3ce9b95f52b6",
+          "status": "supported"
+        },
+        {
+          "candidate_id": "cand_4e89e49db447b3c51b24d0c995ae11a7c6dc2ccdb47d6271b341b810ebeb4dc5",
+          "status": "refuted"
+        },
+        {
+          "candidate_id": "cand_20200d8be0c14115b693457ee4e835a3dd4eaa8f96af71bb3ccdfe1c67288c3e",
+          "status": "supported"
+        }
+      ],
+      "candidate_dispositions": [
+        {
+          "candidate_id": "cand_6fcf18eab082c3552b3656c9a75493f5f187c1e20f3b6cedb69a3ce9b95f52b6",
+          "status": "waived",
+          "reason": "out-of-scope",
+          "scope_rule": "external-surface",
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 29,
+                "end": 56
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_4e89e49db447b3c51b24d0c995ae11a7c6dc2ccdb47d6271b341b810ebeb4dc5",
+          "status": "waived",
+          "reason": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/androidTest/kotlin/bench/tests/ButtonInstrumentedTest.kt",
+              "span": {
+                "start": 19,
+                "end": 21
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_20200d8be0c14115b693457ee4e835a3dd4eaa8f96af71bb3ccdfe1c67288c3e",
+          "status": "promoted",
+          "assertion_id": "ba_eb697a2338ddd732a067d2cace7f21beaad46746636abf7db5771d01fd98172f",
+          "review_status": "reviewed"
+        }
+      ],
+      "promotions": [
+        {
+          "candidate_id": "cand_20200d8be0c14115b693457ee4e835a3dd4eaa8f96af71bb3ccdfe1c67288c3e",
+          "assertion_id": "ba_eb697a2338ddd732a067d2cace7f21beaad46746636abf7db5771d01fd98172f"
+        }
+      ],
+      "resolutions": [
+        {
+          "unknown_id": "unk_0219f330a007d5037b82cc87e374b1ac03fef0e2c63879a7db716663d995bab4",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 90,
+                "end": 90
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed",
+          "note": "Reference declarations and their usages have been checked; all are nested declarations internal to the library or encoding dependencies, with no standalone pages or page lifecycle behavior."
+        },
+        {
+          "unknown_id": "unk_99ec7744a07effd21e37b80a105bbc124106c58bc5fe01846b99282702793bdf",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 83,
+                "end": 83
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed",
+          "note": "Reference declarations and their usages have been checked; all are nested declarations internal to the library or encoding dependencies, with no standalone pages or page lifecycle behavior."
+        },
+        {
+          "unknown_id": "unk_be45cece0c6d1667ad8b2e53ae4d6cb4f629610290a610cbd6557604d25a8c80",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt",
+              "span": {
+                "start": 20,
+                "end": 20
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed",
+          "note": "Reference declarations and their usages have been checked; all are nested declarations internal to the library or encoding dependencies, with no standalone pages or page lifecycle behavior."
+        },
+        {
+          "unknown_id": "unk_085d3c077afa0c280d685225d1a4d32df7ee692ff88c06df01fe3377dd86d350",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt",
+              "span": {
+                "start": 20,
+                "end": 20
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed",
+          "note": "Reference declarations and their usages have been checked; all are nested declarations internal to the library or encoding dependencies, with no standalone pages or page lifecycle behavior."
+        },
+        {
+          "unknown_id": "unk_fdfce18e8b4d2d641b8b232c254804accc89f62fd1e4a8866c9a70626dfa625e",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 83,
+                "end": 83
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed",
+          "note": "Reference declarations and their usages have been checked; all are nested declarations internal to the library or encoding dependencies, with no standalone pages or page lifecycle behavior."
+        },
+        {
+          "unknown_id": "unk_4c113904df1637969f902fb7c1217a8e3155ef9258550dd4c7791cfc63196c81",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 90,
+                "end": 90
+              },
+              "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed",
+          "note": "Reference declarations and their usages have been checked; all are nested declarations internal to the library or encoding dependencies, with no standalone pages or page lifecycle behavior."
+        }
+      ],
+      "review_notes": "All source code and registrations were checked unit by unit; library implementations, build scripts, and tests register no standalone page behavior. The page lifecycle consists only of creation and destruction; there is no readback on return, tab refresh, notification after writes, or persistence. Test line 19 is an import declaration, not a navigation entry point."
+    },
+    {
+      "page_id": "activity:MainActivity",
+      "attempt": 1,
+      "assertions": [
+        {
+          "subject": {
+            "page_id": "activity:MainActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "startactivity-explicit",
+            "target": "activity:ApiActivity"
+          },
+          "preconditions": [],
+          "source_branch": "unconditional",
+          "outcomes": [
+            {
+              "kind": "navigation",
+              "description": "Navigate to activity:ApiActivity",
+              "target": "activity:ApiActivity"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 50,
+                "end": 50
+              },
+              "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "provenance": {
+            "method": "structural",
+            "profile": "static-source-v2"
+          },
+          "candidate_ids": [],
+          "behavior_key": "bk_83523d3626b2fe9634dd6c86f4dc8d4aa0409044f3e694249e0fb7867ef444d2",
+          "id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a"
+        },
+        {
+          "subject": {
+            "page_id": "activity:MainActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Open the home page"
+          },
+          "preconditions": [],
+          "source_branch": "Initially empty search",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Display the test title, description, search input, full catalog, total count, and current count"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 29,
+                "end": 56
+              },
+              "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/AndroidManifest.xml",
+              "span": {
+                "start": 1,
+                "end": 1
+              },
+              "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Catalog.kt",
+              "span": {
+                "start": 2,
+                "end": 3
+              },
+              "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [
+            "cand_8153054eca500fe998f599291f92c3869db1e5cd6b4f36015884056c6847731f",
+            "cand_965e36059d0152c39c1859ad8f56746663cf30eb79ff669303cd92adb853775e",
+            "cand_712dd75b5b158ed4729d27b3cddb2be167cd75a5c96772cdc828f8703f2dc689",
+            "cand_b9bd4d8a2ebd0ce878e354665858de0561b4564d31583225448fd4c6c8e4a83f"
+          ],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_70e2c41282f3e2b4ed32a4effe39de3d0ec5fa82952c241c80387da7c4071cb0",
+          "id": "ba_480f7caa154e3e793bbf9000989eecb25e4d7bea57b0aff88a266066b74592f4"
+        },
+        {
+          "subject": {
+            "page_id": "activity:MainActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Enter a search query"
+          },
+          "preconditions": [],
+          "source_branch": "Matching items exist",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Filter by case-insensitive substring matching against titles or IDs and update the displayed count"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 40,
+                "end": 55
+              },
+              "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [
+            "cand_bda1b650610b26bead895bb4d2e8294f56625c95224b9947c573c0af427ecc5f"
+          ],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_79bc77554d8bb8a71621fe4e4305566cebba04aceadc56c512e929f56441ebec",
+          "id": "ba_a5e54753ce35e66703d54477f55e3af7828714b987bd4891e3324dd4ff801c09"
+        },
+        {
+          "subject": {
+            "page_id": "activity:MainActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Enter a search query"
+          },
+          "preconditions": [],
+          "source_branch": "No matching items",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Remove all item buttons and display a current count of 0"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 40,
+                "end": 55
+              },
+              "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_2d899334b21ec6e3dad77d0d0c828b4cff6637a204279bbdb8e398e10fb172dd",
+          "id": "ba_fb9c3300b9f6978e31ff5342cb036d73c1dacccad82d2f26d2414f886c1540a6"
+        },
+        {
+          "subject": {
+            "page_id": "activity:MainActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Clear the search"
+          },
+          "preconditions": [],
+          "source_branch": "Restore the full catalog",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Display all item buttons and restore the current count to the total count"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 40,
+                "end": 55
+              },
+              "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_5c55a050825265b69de285ccd67d1173c682dc5eb0e4033ecd0ea3717fb43417",
+          "id": "ba_08bbd2dd596e4c5042bfe6a387da5fc2b63918707251071417faf60fc6d76ed5"
+        },
+        {
+          "subject": {
+            "page_id": "activity:MainActivity"
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "Return to the home page"
+          },
+          "preconditions": [],
+          "source_branch": "Return from the call page without recreating the home page",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "Retain the existing search input and filtered list"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 29,
+                "end": 57
+              },
+              "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_48dc4be6b810600a984299913a7f4d2a3338795b215f3a0a694b45d916fdcf5b",
+          "id": "ba_bc931026531c998243bf8d93c12c3f331a8cd30b941556edecb40e48759fdb4f"
+        }
+      ],
+      "planned": [
+        {
+          "assertion_id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+          "status": "specified",
+          "scenario": 5,
+          "steps": [
+            1,
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_480f7caa154e3e793bbf9000989eecb25e4d7bea57b0aff88a266066b74592f4",
+          "status": "specified",
+          "scenario": 1,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_a5e54753ce35e66703d54477f55e3af7828714b987bd4891e3324dd4ff801c09",
+          "status": "specified",
+          "scenario": 2,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_fb9c3300b9f6978e31ff5342cb036d73c1dacccad82d2f26d2414f886c1540a6",
+          "status": "specified",
+          "scenario": 3,
+          "steps": [
+            1,
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_08bbd2dd596e4c5042bfe6a387da5fc2b63918707251071417faf60fc6d76ed5",
+          "status": "specified",
+          "scenario": 4,
+          "steps": [
+            1,
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_bc931026531c998243bf8d93c12c3f331a8cd30b941556edecb40e48759fdb4f",
+          "status": "specified",
+          "scenario": 6,
+          "steps": [
+            1,
+            2
+          ],
+          "review_status": "reviewed"
+        }
+      ],
+      "evidence_reviews": [
+        {
+          "assertion_id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_480f7caa154e3e793bbf9000989eecb25e4d7bea57b0aff88a266066b74592f4",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_a5e54753ce35e66703d54477f55e3af7828714b987bd4891e3324dd4ff801c09",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_fb9c3300b9f6978e31ff5342cb036d73c1dacccad82d2f26d2414f886c1540a6",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_08bbd2dd596e4c5042bfe6a387da5fc2b63918707251071417faf60fc6d76ed5",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_bc931026531c998243bf8d93c12c3f331a8cd30b941556edecb40e48759fdb4f",
+          "status": "supported"
+        }
+      ],
+      "source_unit_reviews": [
+        {
+          "source_unit_id": "su_6dec757fa321ec566ca4f8e58cc4b02386d7c3d5d14ae6b77c3f3027b55c81ce",
+          "status": "reviewed",
+          "reviewed_digest": "45e8006fc34e95a3d792cb1ea269597c5bdcd6c29f4d59195335350c3ce4c832",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+          "status": "reviewed",
+          "reviewed_digest": "fab9c47d105bb97574c76c4e698dd1ed028d70e49ded2dd240b5f16d239fd20b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+          "status": "reviewed",
+          "reviewed_digest": "9ed9ac76daaf739c854b94a1c7547240c558e3399caf92431411d7cfec3c491d",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+          "status": "reviewed",
+          "reviewed_digest": "e71c98c2b2f11af7b5bc589edd2942064ee5c6d8d7fb353037b3252ae0e6c50b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+          "status": "reviewed",
+          "reviewed_digest": "60c16a0dad8f81abe0f487e0461e0f4b54ea478152b5fd8ed1fc74908f37239a",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+          "status": "reviewed",
+          "reviewed_digest": "d007a410f61a4e8a90ed54cd5abf7575c8a3be838b83de4b8868bf2009a39ce0",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+          "status": "reviewed",
+          "reviewed_digest": "48364a1a3548d64228d64dcfe7a9a1d98057ebf4423f85e0a6c8ccf2035f866d",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+          "status": "reviewed",
+          "reviewed_digest": "cc463db278982a35fad41c15fb3fd459cf7531f627f6d54ec03ba2aff2a1c1f9",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+          "status": "reviewed",
+          "reviewed_digest": "1f87a840e18e62690d1967d8849c086d7cdda2d41f3c4ed74fb30ff34bfcb018",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+          "status": "reviewed",
+          "reviewed_digest": "a8605d2d1655cf9f3948efeed6e07454d47b948b63a93ca5132eb2022c895fc5",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+          "status": "reviewed",
+          "reviewed_digest": "8cb0f5aaeaf4c86dc5c76b645ddc8b8920a6d422c02c0f3d7c2fb97bf14a62b5",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+          "status": "reviewed",
+          "reviewed_digest": "e09b60f964e0615a14d63b3f8f251633915ccc96207cddd9b110e13ab2dee22a",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+          "status": "reviewed",
+          "reviewed_digest": "cf6f04a39d3b28489377c53686fb495b11ddb5c9653ddc2e1ebdc14c19bd526f",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+          "status": "reviewed",
+          "reviewed_digest": "6e560cdf7574d079c99af664598997a03de52b1a733b8fa2f28a1320d0d36c2b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+          "status": "reviewed",
+          "reviewed_digest": "8d9827b1c98ad99ff214d54e6035c989cd5842f2476a01ef0f241a61fcaaf853",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+          "status": "reviewed",
+          "reviewed_digest": "ce0c5fda9d6840cba905401c36d35212d0f11db0a7f8db6b0e61a5bc245e4ea7",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+          "status": "reviewed",
+          "reviewed_digest": "27423fe331cdeec2756f0bfc1e1233e69f7fd4495fa7e54693e532e0dcf363c8",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+          "status": "reviewed",
+          "reviewed_digest": "0613b5198d9827c7ab434a6b62246accd8d42ffe3ea557ee027e05e942f894c8",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+          "status": "reviewed",
+          "reviewed_digest": "083ea2a3da6b3b9cc45c4bb324b23c359f7fbadb07a7e511db66d12eab911ea1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+          "status": "reviewed",
+          "reviewed_digest": "54b30321b1777295c2d00dbe0dab7dcaea0c06c13b51fae7e18cc4238fafb994",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+          "status": "reviewed",
+          "reviewed_digest": "ec80e8e2bc5ea39e51edc82fdb67c106774f769ba0140e00eef3e229b3ea5f60",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+          "status": "reviewed",
+          "reviewed_digest": "feae1146f1b45ff15fb1f71a81d2cb907616f76c7a61f1d835e2cbcc0fcf8e26",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+          "status": "reviewed",
+          "reviewed_digest": "ac286c6a470303c4e33536ac041e239b7e248046b94244688461c3238df37f55",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+          "status": "reviewed",
+          "reviewed_digest": "fff5e2a800be992368efee2b50aec2f3ba9208f1238f6ab1b1b2e4443285f7a9",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+          "status": "reviewed",
+          "reviewed_digest": "a58c66e0b6861305dbbd1c058c7dcbb43d5edb86d64e70bbcae2f958a3a98ae1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+          "status": "reviewed",
+          "reviewed_digest": "3de61e1098ff698271c65b46f76f284a3578d05283c128124aca3db72446b046",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+          "status": "reviewed",
+          "reviewed_digest": "4560e16a207ffe593ac95e38b08d7f78299cd5e88ee3a2abe9f601678469b8c1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+          "status": "reviewed",
+          "reviewed_digest": "3d8add144ad425813d71c0bc22e7d1b9d4d0eeb584eaf98e1e52664aace46290",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+          "status": "reviewed",
+          "reviewed_digest": "bd9c828167fca9ffcd8c5f0da154e6dafadc5ff69aaecc8b10db55af78623e31",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_2b6772e7abab1cec2c3f48e2cebff398b0efac443f556bc44080771d17d5b936",
+          "status": "reviewed",
+          "reviewed_digest": "adcfab22790820769adaa8e3d0ef1597532f10933ab4bc67601d0f28ff638c32",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_480f7caa154e3e793bbf9000989eecb25e4d7bea57b0aff88a266066b74592f4"
+          ]
+        },
+        {
+          "source_unit_id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+          "status": "reviewed",
+          "reviewed_digest": "67b1e50a44c1e456a29653e2434118cbcc0880ed8e956f563edda7ef519f1743",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+            "ba_480f7caa154e3e793bbf9000989eecb25e4d7bea57b0aff88a266066b74592f4",
+            "ba_a5e54753ce35e66703d54477f55e3af7828714b987bd4891e3324dd4ff801c09",
+            "ba_fb9c3300b9f6978e31ff5342cb036d73c1dacccad82d2f26d2414f886c1540a6",
+            "ba_08bbd2dd596e4c5042bfe6a387da5fc2b63918707251071417faf60fc6d76ed5",
+            "ba_bc931026531c998243bf8d93c12c3f331a8cd30b941556edecb40e48759fdb4f"
+          ]
+        },
+        {
+          "source_unit_id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+          "status": "reviewed",
+          "reviewed_digest": "e8c3ab78648355fa630b16c054f572e4075a5192db005c8205e0d71a4b15bea5",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+          "status": "reviewed",
+          "reviewed_digest": "01239d6c3df20abd5a712db320f8feb3d90e05fe51b6d3fe3634047b4922c2f9",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+          "status": "reviewed",
+          "reviewed_digest": "8a5358760f7ec0679ac5c99baf0947483a5aab58d4e612a7c599f58c15390b2f",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_480f7caa154e3e793bbf9000989eecb25e4d7bea57b0aff88a266066b74592f4"
+          ]
+        },
+        {
+          "source_unit_id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+          "status": "reviewed",
+          "reviewed_digest": "ae90ccec09e10ca6e6db5e518a6def4e5563d70c64825ebf2e42c79bb566f330",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+          "status": "reviewed",
+          "reviewed_digest": "4fbe7a5c979d5e5e085326516697f05592edb0b7b3179e919c186f195adbaa11",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+          "status": "reviewed",
+          "reviewed_digest": "aa130681ac3341f01678d88e336cee7d5673ed5db93b81570718bcd65ef48614",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+          "status": "reviewed",
+          "reviewed_digest": "d5ab12a4bff09a223e0d68b6278b322a4e4f6d3b332548035608dcfc94cfbf0b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+          "status": "reviewed",
+          "reviewed_digest": "af7436ff2187724b90882aa46d6ba2f707e263bc361a8317f21bbd219befca43",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+          "status": "reviewed",
+          "reviewed_digest": "acda8aeaf5f68ff0df8eb5dccf523c5a2fb572416331fe9ee19edb39de21b2f1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        }
+      ],
+      "candidate_reviews": [
+        {
+          "candidate_id": "cand_8153054eca500fe998f599291f92c3869db1e5cd6b4f36015884056c6847731f",
+          "status": "supported"
+        },
+        {
+          "candidate_id": "cand_965e36059d0152c39c1859ad8f56746663cf30eb79ff669303cd92adb853775e",
+          "status": "supported"
+        },
+        {
+          "candidate_id": "cand_712dd75b5b158ed4729d27b3cddb2be167cd75a5c96772cdc828f8703f2dc689",
+          "status": "supported"
+        },
+        {
+          "candidate_id": "cand_bda1b650610b26bead895bb4d2e8294f56625c95224b9947c573c0af427ecc5f",
+          "status": "supported"
+        },
+        {
+          "candidate_id": "cand_b9bd4d8a2ebd0ce878e354665858de0561b4564d31583225448fd4c6c8e4a83f",
+          "status": "supported"
+        }
+      ],
+      "candidate_dispositions": [
+        {
+          "candidate_id": "cand_8153054eca500fe998f599291f92c3869db1e5cd6b4f36015884056c6847731f",
+          "status": "promoted",
+          "assertion_id": "ba_480f7caa154e3e793bbf9000989eecb25e4d7bea57b0aff88a266066b74592f4",
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_965e36059d0152c39c1859ad8f56746663cf30eb79ff669303cd92adb853775e",
+          "status": "promoted",
+          "assertion_id": "ba_480f7caa154e3e793bbf9000989eecb25e4d7bea57b0aff88a266066b74592f4",
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_712dd75b5b158ed4729d27b3cddb2be167cd75a5c96772cdc828f8703f2dc689",
+          "status": "promoted",
+          "assertion_id": "ba_480f7caa154e3e793bbf9000989eecb25e4d7bea57b0aff88a266066b74592f4",
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_bda1b650610b26bead895bb4d2e8294f56625c95224b9947c573c0af427ecc5f",
+          "status": "promoted",
+          "assertion_id": "ba_a5e54753ce35e66703d54477f55e3af7828714b987bd4891e3324dd4ff801c09",
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_b9bd4d8a2ebd0ce878e354665858de0561b4564d31583225448fd4c6c8e4a83f",
+          "status": "promoted",
+          "assertion_id": "ba_480f7caa154e3e793bbf9000989eecb25e4d7bea57b0aff88a266066b74592f4",
+          "review_status": "reviewed"
+        }
+      ],
+      "promotions": [
+        {
+          "candidate_id": "cand_8153054eca500fe998f599291f92c3869db1e5cd6b4f36015884056c6847731f",
+          "assertion_id": "ba_480f7caa154e3e793bbf9000989eecb25e4d7bea57b0aff88a266066b74592f4"
+        },
+        {
+          "candidate_id": "cand_965e36059d0152c39c1859ad8f56746663cf30eb79ff669303cd92adb853775e",
+          "assertion_id": "ba_480f7caa154e3e793bbf9000989eecb25e4d7bea57b0aff88a266066b74592f4"
+        },
+        {
+          "candidate_id": "cand_712dd75b5b158ed4729d27b3cddb2be167cd75a5c96772cdc828f8703f2dc689",
+          "assertion_id": "ba_480f7caa154e3e793bbf9000989eecb25e4d7bea57b0aff88a266066b74592f4"
+        },
+        {
+          "candidate_id": "cand_bda1b650610b26bead895bb4d2e8294f56625c95224b9947c573c0af427ecc5f",
+          "assertion_id": "ba_a5e54753ce35e66703d54477f55e3af7828714b987bd4891e3324dd4ff801c09"
+        },
+        {
+          "candidate_id": "cand_b9bd4d8a2ebd0ce878e354665858de0561b4564d31583225448fd4c6c8e4a83f",
+          "assertion_id": "ba_480f7caa154e3e793bbf9000989eecb25e4d7bea57b0aff88a266066b74592f4"
+        }
+      ],
+      "resolutions": [
+        {
+          "unknown_id": "unk_0219f330a007d5037b82cc87e374b1ac03fef0e2c63879a7db716663d995bab4",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 90,
+                "end": 90
+              },
+              "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_3a635a59ecd88fc9f721893f3e1ac84e24ac21664e763b9743e78f00e5b049e8",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 83,
+                "end": 83
+              },
+              "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_99ec7744a07effd21e37b80a105bbc124106c58bc5fe01846b99282702793bdf",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 83,
+                "end": 83
+              },
+              "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_be45cece0c6d1667ad8b2e53ae4d6cb4f629610290a610cbd6557604d25a8c80",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt",
+              "span": {
+                "start": 20,
+                "end": 20
+              },
+              "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_be9ae1afc2af6d8e02e4553cb62346cc11891ad1d5d968c022b29eed584105f9",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 83,
+                "end": 83
+              },
+              "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_085d3c077afa0c280d685225d1a4d32df7ee692ff88c06df01fe3377dd86d350",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt",
+              "span": {
+                "start": 20,
+                "end": 20
+              },
+              "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_fdfce18e8b4d2d641b8b232c254804accc89f62fd1e4a8866c9a70626dfa625e",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 83,
+                "end": 83
+              },
+              "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_4c113904df1637969f902fb7c1217a8e3155ef9258550dd4c7791cfc63196c81",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 90,
+                "end": 90
+              },
+              "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_cfa1743951a1d624bdf5b720b3c9e6ce4029639ed98f1e525cec73b40bc06199",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 83,
+                "end": 83
+              },
+              "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_7408388f482dd36d6a0d69ecf9bc08f9bcb8fefa69c0a50f9f87e7270f4047b2",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 83,
+                "end": 83
+              },
+              "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        }
+      ],
+      "review_notes": "Checked each SourceUnit; the home page rebuilds the list only on creation and when the search changes, and does not execute the listed calls. Library code, binding tables, type tables, and tests have no independent home page refresh or notification behavior."
+    }
+  ]
+}

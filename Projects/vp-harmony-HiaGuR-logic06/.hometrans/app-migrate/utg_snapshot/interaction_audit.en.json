@@ -1,0 +1,43 @@
+{
+  "status": "reviewed",
+  "count": 2,
+  "unresolved": 0,
+  "ownerless": 0,
+  "by_category": {
+    "navigation": 1,
+    "action": 1
+  },
+  "prescreened": 0,
+  "limitations": [
+    "Inventory covers XML onClick and setOnClickListener, not every event API.",
+    "Bounded source windows are evidence candidates, not a call-graph proof.",
+    "Resolve includes, binding expressions, inherited handlers and shared factories manually when ambiguous."
+  ],
+  "items": [
+    {
+      "key": "2df9975bc282ed2ae9c7",
+      "trigger_at": "vpapp/src/main/kotlin/Activities.kt:58",
+      "category": "navigation",
+      "reason": "The catalog button listener launches ApiActivity using the current api.id; its sole page effect is already represented by the MainActivity-to-ApiActivity edge in covered_by, so no duplicate edge is added.",
+      "evidence": [
+        "vpapp/src/main/kotlin/Activities.kt:59"
+      ]
+    },
+    {
+      "key": "fd6865f862ac0ffddd0e",
+      "trigger_at": "vpapp/src/main/kotlin/Activities.kt:108",
+      "category": "action",
+      "reason": "The run button parses JSON and invokes the real api.run in an IO coroutine with a timeout of 30 seconds; on success, it saves object references or completes a serialization round trip; on failure, it displays the exception; finally re-enables the same button. Temporarily disabling the button and updating output text do not create a separate interaction area or stable interaction mode, so they are recorded as ordinary actions without enumerating result pages.",
+      "evidence": [
+        "vpapp/src/main/kotlin/Activities.kt:109",
+        "vpapp/src/main/kotlin/Activities.kt:112",
+        "vpapp/src/main/kotlin/Activities.kt:115",
+        "vpapp/src/main/kotlin/Activities.kt:118",
+        "vpapp/src/main/kotlin/Activities.kt:120",
+        "vpapp/src/main/kotlin/Activities.kt:124",
+        "vpapp/src/main/kotlin/Activities.kt:127",
+        "vpapp/src/main/kotlin/Activities.kt:128"
+      ]
+    }
+  ]
+}

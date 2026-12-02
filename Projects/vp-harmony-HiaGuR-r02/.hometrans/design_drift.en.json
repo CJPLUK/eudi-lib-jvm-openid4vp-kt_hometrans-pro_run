@@ -1,0 +1,16 @@
+{
+  "schema": "design-drift/1",
+  "baseline": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/arch_baseline/project_design.md",
+  "drift": [
+    {
+      "module": "features/presentationprotocol",
+      "kind": "empty_design_module",
+      "design": "Accepts a redirect URI or digital credential request, reads configuration and fetches the request object, validates the client, signature, metadata, nonce, query format, transaction data, and registration certificate policy, and produces a parsed request or a specific protocol error. Assembles a response from the user’s consent or refusal and the parsed request, applies the required signing and encryption, and outputs the response through a redirect, HTTP submission, or digital credential channel; supports error dispatch. Represents DCQL credential queries, credential sets, claim paths, and trusted authority constraints, validates identifiers and structure, and provides parsing and serialization."
+    },
+    {
+      "module": "common/runtimeservices",
+      "kind": "empty_design_module",
+      "design": "Provides HTTP communication triggered by explicit API calls and reproducible responses matched by request URL, preserving status codes, response bodies, and network failures. Provides secure randomness, Base64URL, JWK, signature verification, certificate parsing, and response encryption for the protocol. Uses the catalog namespace in HarmonyOS Preferences to store the search_query string, defaulting to empty on first use and restoring the search criteria after an app restart."
+    }
+  ]
+}

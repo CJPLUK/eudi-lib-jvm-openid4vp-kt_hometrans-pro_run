@@ -1,0 +1,44 @@
+{
+  "status": "reviewed",
+  "count": 2,
+  "unresolved": 0,
+  "ownerless": 0,
+  "by_category": {
+    "navigation": 1,
+    "action": 1
+  },
+  "prescreened": 0,
+  "limitations": [
+    "Inventory covers XML onClick and setOnClickListener, not every event API.",
+    "Bounded source windows are evidence candidates, not a call-graph proof.",
+    "Resolve includes, binding expressions, inherited handlers and shared factories manually when ambiguous."
+  ],
+  "items": [
+    {
+      "key": "2df9975bc282ed2ae9c7",
+      "trigger_at": "vpapp/src/main/kotlin/Activities.kt:58",
+      "category": "navigation",
+      "reason": "The button creation and listener code was reread in this pass: each list item displays the current API title and ID, and clicking it launches ApiActivity using the api_id extra. covered_by already specifies this explicit Activity transition, so the existing edge was confirmed, with no additional transitions.",
+      "evidence": [
+        "vpapp/src/main/kotlin/Activities.kt:56",
+        "vpapp/src/main/kotlin/Activities.kt:59"
+      ]
+    },
+    {
+      "key": "fd6865f862ac0ffddd0e",
+      "trigger_at": "vpapp/src/main/kotlin/Activities.kt:108",
+      "category": "action",
+      "reason": "The run listener was traced again line by line in this pass: JSON parameters enter Inputs, and the catalog API is called on IO with a 30-second timeout; the result is serialization round-trip JSON or a Values object reference, errors are written to the same output label, and the Run button is finally restored. The process only makes a call and displays values; it does not mount a new interactive region. Briefly disabling the button does not constitute a stable page or mode requiring separate modeling.",
+      "evidence": [
+        "vpapp/src/main/kotlin/Activities.kt:112",
+        "vpapp/src/main/kotlin/Activities.kt:114",
+        "vpapp/src/main/kotlin/Activities.kt:115",
+        "vpapp/src/main/kotlin/Activities.kt:118",
+        "vpapp/src/main/kotlin/Activities.kt:120",
+        "vpapp/src/main/kotlin/Activities.kt:124",
+        "vpapp/src/main/kotlin/Activities.kt:127",
+        "vpapp/src/main/kotlin/Activities.kt:128"
+      ]
+    }
+  ]
+}

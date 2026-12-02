@@ -1,0 +1,2380 @@
+{
+  "spec_id": "activity:ApiActivity",
+  "page_id": "activity:ApiActivity",
+  "title": "Public API call execution and the actual credential protocol",
+  "summary": "The call page receives the public API call selected in the catalog and displays its actual title, signature, source location, parameter types, and editable sample input. After execution, the user can observe the in-progress state, actual returned objects, sequential references, actual failure reasons, and serialization round-trip content, and can continue chaining objects through construction, request parsing, signature verification, credential queries, actual networking, response dispatch, and encryption. Cancel the page's own tasks when it is destroyed; public capabilities must preserve their actual implementation semantics.",
+  "discovery_digest": "6a071297b6f9493339b9b7c42e3cb8605a40173d35e8a819870ee8f7c00c4237",
+  "scenarios": [
+    {
+      "title": "Enter the call page to display the selected catalog entry’s metadata",
+      "steps": [
+        "The user clicks a public API call button on the catalog page and enters the call page with that entry's api_id text.",
+        "The call page uniquely selects that identifier from the complete catalog of 1210 actual entries and displays the actual title, full signature, source location, and parameters with their types; the run button uses “运行” (“Run”) followed by the actual title.",
+        "Generate pretty-printed JSON in the input area in parameter order; for _receiver and _extension, first generate objects with $ref set to @1; generate null for nullable parameters, empty strings for text, false for Booleans, 1 for integers, empty arrays for lists, sets, and collection parameters, and empty objects for all other parameters.",
+        "The page displays concrete types for complex parameters, existing object references, optional constructor parameter defaults, and instructions for actual networking and responses mock responses; the result area is initially empty for ordinary calls."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "api_id",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "_receiver",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "_extension",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "$ref",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "responses",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Prevent duplicate submissions during execution",
+      "steps": [
+        "The user edits the JSON on the call page and clicks the run button.",
+        "The run button is immediately disabled, and the result area is replaced with “运行中…” (“Running…”); first parse the current input as a JSON object, then execute the actual public API call bound to that identifier; repeated submission is disabled during execution."
+      ]
+    },
+    {
+      "title": "Save successful results as sequential object references",
+      "steps": [
+        "The user clicks the run button, and the selected actual public API call completes normally and produces a non-null ordinary object.",
+        "Save the actual object and assign an @number in consecutive process-local order; the result area first displays “调用完成” (“Call completed”), then the reference, actual object type, and object text; if text conversion fails, display the actual type name.",
+        "When a subsequent call's input uses $ref to point to that number, retrieve the same actual object; object references are retained within the current process and are not cleared when the user leaves the call page.",
+        "Restore the run button after this operation finishes; subsequent reference numbers continue increasing without reusing previous numbers."
+      ]
+    },
+    {
+      "title": "Display a null result without allocating a reference",
+      "steps": [
+        "The user clicks the run button, and the selected actual public API call completes normally with a null result.",
+        "The result area displays “调用完成” (“Call completed”), followed by null on a new line; no object reference is assigned for this null result, and the reference number is not incremented.",
+        "Restore the run button after processing finishes so the user can continue editing and execute the next call."
+      ]
+    },
+    {
+      "title": "Expand composite results into child-object references",
+      "steps": [
+        "The user clicks the run button, and the selected actual public API call completes normally with a pair or list as its actual result.",
+        "For a pair, display first and second in order after the main reference, recursively processing each child value according to the actual object storage rules; for a list, display only the first 20 items, numbered starting at 0, assigning an independent reference to each non-null child object; subsequent elements remain in the actual list object.",
+        "The result area displays “调用完成” (“Call completed”), the main object's type and text, and the child object results; restore the run button after processing finishes."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "first",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "second",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Display the actual cause of failure and re-enable execution",
+      "steps": [
+        "After the user clicks the run button, input parsing, parameter conversion, or the actual public API call encounters an ordinary failure.",
+        "The result area displays “调用失败：” (“Call failed:”) followed by the actual error type, then the preferred cause message; if no cause message exists, use the current error's own message, and display the first 8 entries of the actual stack trace, one per line.",
+        "Restore the run button after failure handling finishes, retaining the input text for the user to modify and execute again."
+      ]
+    },
+    {
+      "title": "End the call after a thirty-second timeout",
+      "steps": [
+        "After the user clicks the run button, actual execution does not complete within the 30-second limit.",
+        "Terminate this timed-out execution; the result area displays “调用失败：” (“Call failed:”), the type, preferred cause message, and first 8 stack trace entries according to the actual timeout error; restore the run button."
+      ]
+    },
+    {
+      "title": "Cancel unfinished tasks when the page is destroyed",
+      "steps": [
+        "The user exits and destroys the call page before the actual call has finished.",
+        "Cancel this page's unfinished tasks; ordinary cancellation continues to terminate the task without being written as a call failure message; after leaving the page, do not wait for it to display success.",
+        "When reentering the same call from the catalog, regenerate the sample parameters and an empty result area."
+      ]
+    },
+    {
+      "title": "Perform a real serialization sample encoding round trip",
+      "steps": [
+        "The user selects an entry whose title ends with the serializer factory suffix, enters a valid sample in the json field, and clicks run.",
+        "Using the serializer obtained from this actual factory invocation, decode, encode, decode again, and encode again the json value; the page displays “调用完成” (“Call completed”) and pretty-printed JSON, where encoded contains the first encoding and roundTrip contains the second encoding.",
+        "Encoding uses the public type's actual field names, required-field constraints, and default-field omission semantics; echoing the input unchanged must not replace an actual round trip."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "json",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "encoded",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "roundTrip",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Obtain an object reference for a serializer with no sample input",
+      "steps": [
+        "The user enters the serializer factory call page, leaves the input as an empty object without a json field, and clicks run.",
+        "Execute the actual factory and save the actual serializer; the page displays “调用完成” (“Call completed”) along with the actual reference, type, and text, allowing subsequent use through $ref."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "json",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "$ref",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Restore the real object from a valid reference",
+      "steps": [
+        "The user enters $ref for the selected parameter, pointing to a reference generated by a previous call in the current process and compatible with the parameter type, then clicks run.",
+        "First look up and restore the same actual object as the actual parameter for the selected public API call, without converting the reference description into a string or substitute object; the result area displays the actual result after that actual call completes."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "$ref",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Fail with the actual error for an invalid reference",
+      "steps": [
+        "The user enters a $ref object reference that does not exist in the current process and clicks run.",
+        "Stop this conversion at reference lookup; the result area displays the reason identifying the unknown object reference and the number used, based on the actual error; restore the run button."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "$ref",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Stop argument conversion on a reference type mismatch",
+      "steps": [
+        "The user enters a $ref reference that exists but is incompatible with the required parameter type, then clicks run.",
+        "Stop this conversion at type validation; the result area preserves the actual error reason identifying the actual object type and expected parameter type; restore the run button."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "$ref",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Preserve library defaults when constructing concrete types",
+      "steps": [
+        "The user provides registered, compatible $type text and actual constructor fields for a complex parameter, then clicks run.",
+        "First look up the type in the public concrete type registry and check compatibility, then select the public construction entry point with the fewest required fields; pass only required fields and optional fields actually present in the input, use the actual library defaults for omitted optional fields, and use the constructed actual object in the public API call."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "$type",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Fail conversion for an unregistered concrete type",
+      "steps": [
+        "The user provides unregistered $type text for a complex parameter and clicks run.",
+        "Stop conversion when looking up the concrete public type; the result area displays the actual reason identifying the unknown public type, without generating a substitute object; restore the run button."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "$type",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Fail when input nesting reaches the limit",
+      "steps": [
+        "The user clicks the run button, and recursive conversion of complex parameters reaches a depth of 16.",
+        "Stop conversion at the recursion-depth check; the page displays the actual nesting location and the actual error reason directing the user to use a previous object reference; restore the run button."
+      ]
+    },
+    {
+      "title": "Convert basic arguments by type and apply fallbacks",
+      "steps": [
+        "The user clicks the run button with input containing primitive values or container parameters without $ref.",
+        "Nullable types retain null when the field is missing or JSON null; text defaults to an empty string, characters to a, Booleans to false, integers and floating-point numbers to 1, ordinary JSON to null, and objects and arrays to an empty object and empty array respectively.",
+        "Addresses default to https://issuer.example, instants to the current time, durations to PT5M, and clocks to the current UTC clock, while specified time text produces a fixed UTC clock; random capabilities use actual secure random numbers; byte arrays default to empty and, when text is provided, are decoded using unpadded URL-safe Base64.",
+        "The signature algorithm defaults to ES256, the encryption algorithm to ECDH-ES, and the encryption method to A256GCM; keys and key sets are parsed from the actual JSON content; lists are converted recursively item by item, sets are deduplicated, map keys and values are converted recursively, and pairs are converted from the first and second array items; enums match the input name and default to the first declared entry if no match is found."
+      ]
+    },
+    {
+      "title": "Produce real interface callback results according to configuration",
+      "steps": [
+        "The user supplies $return in the API parameters or references a previously saved real callback, then clicks Run.",
+        "Each time the API callback is actually triggered, convert $return to the result type required by that invocation; when $ref is used, restore the actual callable object, and when no callback reference is provided, retain the real default callback supplied by the binding.",
+        "Parameters that require callable objects use references to real callable objects; callbacks interact with the real public logic in the order in which events actually occur, and the page displays the actual result of this invocation."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "$return",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "$ref",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "$type",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Use a real network client at runtime",
+      "steps": [
+        "The user supplies client parameters for a network-related public API call without providing a responses object, then clicks Run.",
+        "Create a real network client, configure JSON parsing to ignore unknown fields, and do not automatically treat ordinary status responses as successful based on the status code; the selected real public API call determines the request URL, method, payload, and actual result, and the page displays the real invocation result."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "responses",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Match explicitly mocked responses against the full address",
+      "steps": [
+        "The user supplies a responses object in the client parameters for a network-related call, with the full URL of the actual request already configured, then clicks Run.",
+        "Look up the configuration using an exact match on the full actual request URL, and read body as a string and status as an integer, defaulting to {} and 200 respectively when omitted; the simulated response uses the application/json content type, after which the selected public logic still performs its real parsing and validation and displays the actual result."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "responses",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "body",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "status",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Missing mock URL configuration causes an actual failure",
+      "steps": [
+        "The user supplies a responses object for a network-related call without configuring the full URL of this actual request, then clicks Run.",
+        "Terminate this request at the simulated-response lookup step; the result area displays the real error explaining that no simulated response exists for that full URL, and the Run button is re-enabled."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "responses",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "An unsigned request embedded in a link is parsed successfully",
+      "steps": [
+        "The user invokes request-link parsing with a valid ordinary request link and a compatible configuration.",
+        "Read the first value of each query parameter with the same name, and parse response_type, dcql_query, scope, nonce, response_mode, client_metadata, client_id, response_uri, redirect_uri, state, transaction_data, and verifier_info; perform real client authentication followed by request-field validation, and display a successful parsing result containing the real request object.",
+        "Parse JSON objects and arrays in the query according to their actual structures; the transaction data array must be nonempty and contain text members, and the verifier information array must be nonempty and contain object members; this information does not initiate network operations before the user clicks Run."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "response_type",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "dcql_query",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "scope",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "nonce",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "response_mode",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "client_metadata",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "client_id",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "response_uri",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "redirect_uri",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "state",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "transaction_data",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "verifier_info",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "A signed request embedded in a link passes actual verification",
+      "steps": [
+        "The user invokes request-link parsing with a valid compact signed token in request and a real compatible configuration.",
+        "Parse the signed object and check the algorithms supported by the configuration and the outer client_id; when audience checking is enabled, aud must contain exactly one expected value, and the expected audience for an inline request is https://self-issued.me/v2; after checking the signature and time using the real authentication public key, display the real successful request object.",
+        "A signed request and request_uri cannot appear together, and an inline request cannot include request_uri_method; request fields continue through the real validation sequence."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "request",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "client_id",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "aud",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "request_uri",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "request_uri_method",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "A remote request object is retrieved using GET",
+      "steps": [
+        "The user supplies a valid HTTPS request_uri link with request_uri_method set to get or omitted, and clicks Run with GET supported by the configuration.",
+        "Send a real GET request to the full request_uri with Accept set to application/oauth-authz-req+jwt; read the actual response text as a signed request, check the algorithm, client_id, and aud, and display a successful object after completing real authentication and request validation.",
+        "Use GET when no request method is specified; when post is specified but the configuration lacks POST capability, fall back to GET, then check GET capability."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "request_uri",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "request_uri_method",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "client_id",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "aud",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "A remote request object is retrieved using a form",
+      "steps": [
+        "The user supplies a valid HTTPS request_uri link with request_uri_method set to post and POST supported by the configuration, then clicks Run.",
+        "Send a real POST form to the full request_uri with Accept set to application/oauth-authz-req+jwt; when nonce generation is enabled, wallet_nonce is the unpadded unpadded URL-safe Base64 of actual securely generated random bytes, with at least 32 bytes by default, and this field is omitted when disabled; when metadata is enabled, wallet_metadata is the actual configuration JSON text, and is omitted when disabled.",
+        "wallet_metadata contains issuer, vp_formats_supported, vp_token for client_id_prefixes_supported and response_types_supported, and direct_post and direct_post.jwt for response_modes_supported; only clients that permit signed requests exclusively include request_object_signing_alg_values_supported.",
+        "Include jwks, request_object_encryption_alg_values_supported, and request_object_encryption_enc_values_supported only when request encryption is required and an ephemeral key actually exists; include authorization_encryption_alg_values_supported and authorization_encryption_enc_values_supported only when response encryption is supported, using field contents from the real configuration.",
+        "When request encryption is required, actually generate an ephemeral key on the configured curve, check the received encrypted object's JWT content type, algorithm, and method, and perform real decryption; verify wallet_nonce, use the issuer from the sent metadata or the default https://self-issued.me/v2 as aud, and display a successful object after completing real signature and request validation."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "request_uri",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "request_uri_method",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "wallet_nonce",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "wallet_metadata",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "issuer",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "vp_formats_supported",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "client_id_prefixes_supported",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "response_types_supported",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "response_modes_supported",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "request_object_signing_alg_values_supported",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "jwks",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "request_object_encryption_alg_values_supported",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "request_object_encryption_enc_values_supported",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "authorization_encryption_alg_values_supported",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "authorization_encryption_enc_values_supported",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "aud",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "An invalid signature produces an invalid request object",
+      "steps": [
+        "The user runs signed-request parsing with a real signature that cannot be verified using the authenticated client's public key.",
+        "The real signature check rejects the request; the call itself completes normally and displays an invalid parsing object containing the actual signature failure reason; whether HTTP includes dispatch details depends on the real policy and a verifiable target URL, while dispatch details for the digital credential channel are empty."
+      ]
+    },
+    {
+      "title": "Unsigned Digital Credentials API requests are parsed successfully",
+      "steps": [
+        "The user runs digital credential request parsing with protocol set to openid4vp-v1-unsigned and a valid ordinary request carried by origin and requestData.",
+        "Use origin as the client identity without requiring an external signature; validate response_type, nonce, the query, response_mode, client metadata, transaction information, and verifier information in the real sequence, and display a successful parsing object; this object's state is empty, and no HTTP request is sent."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "protocol",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "origin",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "requestData",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "response_type",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "nonce",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "response_mode",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "state",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Signed Digital Credentials API requests are parsed successfully",
+      "steps": [
+        "The user runs digital credential request parsing with protocol set to openid4vp-v1-signed and a valid compact signature carried by the request text in requestData.",
+        "Authenticate the real client and verify the signature and time, then validate the request and check that expected_origins contains the current origin, and display the real successful object; state from the request is not included in the digital credential parsing result."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "protocol",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "requestData",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "request",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "expected_origins",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "origin",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "state",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "An unknown digital credential protocol is rejected",
+      "steps": [
+        "The user runs digital credential request parsing with protocol text that is not openid4vp-v1-unsigned, openid4vp-v1-signed, or openid4vp-v1-multisigned.",
+        "The call completes normally, and the result area displays an invalid parsing object indicating an unsupported exchange protocol, with empty dispatch details."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "protocol",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "The digital credential protocol and payload do not match",
+      "steps": [
+        "The user runs digital credential request parsing with a supported protocol that does not match the actual signature form of requestData.",
+        "An ordinary request, a compact signature in request text, and a general multiple-signature structure in a request object must each match their corresponding protocol; when the form does not match in this invocation, display an invalid parsing object containing the actual mismatch reason, with empty dispatch details."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "protocol",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "requestData",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "request",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Digital credential multi-signature selection succeeds",
+      "steps": [
+        "The user runs digital credential request parsing with protocol set to openid4vp-v1-multisigned, a configuration that permits the expected prefix, and a valid matching signature.",
+        "Read payload and signatures from the request object, read client_id from each protected header, and select the first signature with an expected and supported prefix according to the configuration; verify the signature and time using that client's real public key, then validate the request and expected_origins, and display the actual successful object.",
+        "verifier_info in the multiple-signature structure overrides the request's verifier information according to the actual protected-header extension rules, preserving the real structural validation result."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "protocol",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "request",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "payload",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "signatures",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "client_id",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "expected_origins",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "verifier_info",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "The digital credential origin does not match expectations",
+      "steps": [
+        "The user runs a digital credential request with a valid signature form, where expected_origins exists but does not contain the current origin.",
+        "Reject the request at the origin inclusion check; the result area displays an invalid parsing object indicating that the origin does not match expectations, with empty dispatch details."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "expected_origins",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "origin",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Public query objects and fields are constructed successfully",
+      "steps": [
+        "The user runs a credential query construction or field-reading call with real fields that satisfy the constraints of the selected public type.",
+        "Generate and save the actual query object, keeping credentials nonempty and id values unique; each credential retains id, format, meta, multiple, trusted_authorities, require_cryptographic_holder_binding, claims, and claim_sets, with a business default of false when multiple is unspecified and true when require_cryptographic_holder_binding is unspecified.",
+        "The options in credential_sets preserve the order of query identifiers within each option group, and required has a business default of true when unspecified; claims retain id, path, values, and intent_to_retain; dc+sd-jwt metadata uses vct_values, and mso_mdoc metadata uses doctype_value; subsequent reads use the actual object fields."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "credentials",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "id",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "format",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "meta",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "multiple",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "trusted_authorities",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "require_cryptographic_holder_binding",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "claims",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "claim_sets",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "credential_sets",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "options",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "required",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "path",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "values",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "intent_to_retain",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "vct_values",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "doctype_value",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "An invalid query identifier is rejected by actual validation",
+      "steps": [
+        "The user runs query or claim identifier construction with an empty identifier or an identifier containing characters other than letters, digits, underscores, or hyphens.",
+        "The real identifier constraints reject this construction; the page displays the actual validation reason for the corresponding input and re-enables the Run button."
+      ]
+    },
+    {
+      "title": "Duplicate credential query IDs are rejected",
+      "steps": [
+        "The user runs credential query list construction with two credential queries that have the same id.",
+        "The real construction check rejects the duplicate query identifier; the page displays the actual reason concerning the duplicate identifier and re-enables the Run button."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "id",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "An unknown query reference is rejected by actual validation",
+      "steps": [
+        "The user runs query construction with credential_sets, where an identifier referenced by options is absent from credentials.",
+        "The real check examines each set and option; the page displays the actual reason, including the set position, option position, and unknown query identifier, and the Run button is re-enabled."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "credential_sets",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "options",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "credentials",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Claim path operations preserve actual containment relationships",
+      "steps": [
+        "The user runs a public claim-path operation with a nonempty path and nonnegative array indices.",
+        "Concatenate paths, read the first element, or read the remaining path according to the selected real operation; a wildcard array element includes specific array indices, and names and specific indices are compared using their actual equality rules; path containment also requires the pattern path to be no longer than the compared path and to match at each position.",
+        "Reading the parent path or tail path of a single-element path produces an empty result, and the page displays call completion and null; results of other operations are saved according to the real object rules, and claim names and indices in the path retain their original order."
+      ]
+    },
+    {
+      "title": "Actual serialization of claim path samples",
+      "steps": [
+        "The user runs the claim-path serializer factory with a valid path array in json.",
+        "The real serialization round trip preserves strings as claim names, nonnegative integers as array indices, and null as the marker for all array elements; the result area displays “调用完成” (“Call completed”) and the actual JSON arrays for encoded and roundTrip."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "json",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "encoded",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "roundTrip",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "The actual response form is sent successfully",
+      "steps": [
+        "The user runs a response dispatch call with request using direct_post and consensus supplying actual affirmative consent and presentation content.",
+        "Send a POST request to the parsed request's actual response_uri with the content type set to application/x-www-form-urlencoded; vp_token is JSON text mapping query identifiers to presentation arrays, with each presentation retaining its actual string or JSON object form, and state is added to the form only when nonempty.",
+        "When the actual service response has a success status, first parse the nullable redirect_uri from nonempty response JSON, then display the acceptance object and that real URL; the URL is empty if the response is empty or lacks that field, and the Run button is re-enabled after processing."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "request",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "consensus",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "response_uri",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "vp_token",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "state",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "redirect_uri",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "The rejection result from the actual response form is preserved",
+      "steps": [
+        "The user runs real response-form dispatch, and the service response has a non-success status and valid content.",
+        "First parse the nullable redirect_uri, then display the real rejection object and that URL; the URL is empty if the response is empty or lacks the field, and the rejection status must not be replaced with a fixed success result."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "redirect_uri",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Denying consent sends an access denial",
+      "steps": [
+        "The user runs the response dispatch or assembly operation with consent denied and a request whose response mode matches the operation.",
+        "An ordinary response generates a payload with error set to access_denied, includes state only when nonempty, and must not include vp_token or error_description; an encrypted mode performs real encryption on the same real payload, and the result area displays the actual dispatch or assembly result."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "error",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "state",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "vp_token",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "error_description",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Redirect encoding preserves the real response mode",
+      "steps": [
+        "The user runs redirect response encoding with affirmative consent and a real request and parameters compatible with the selected query or fragment response mode.",
+        "Preserve the target URL's actual components; query and query.jwt append encoded parameters to the query component, while fragment and fragment.jwt replace the fragment; ordinary modes carry vp_token and nonempty state, while encrypted modes encrypt the same real payload and carry only response, and the page displays the full redirect URL produced by the actual encoding."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Ordinary query response fields",
+            "fields": [
+              {
+                "name": "vp_token",
+                "type": "Text or presentation JSON organized by query identifier",
+                "nullable": true
+              },
+              {
+                "name": "state",
+                "type": "Text or presentation JSON organized by query identifier",
+                "nullable": true
+              },
+              {
+                "name": "response",
+                "type": "Real encrypted token text",
+                "nullable": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "The digital credential response generates the actual structure",
+      "steps": [
+        "The user runs digital credential response assembly with request using dc_api and consensus containing real affirmative consent.",
+        "Return vp_token in the actual JSON object, keeping each query identifier mapped to an actual presentation array and preserving the original JSON types of string and object presentations; do not add state when it is empty in the parsed digital credential request, and display the real assembly result on the page."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "request",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "consensus",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "vp_token",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "state",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Key-agreement encryption produces real tokens",
+      "steps": [
+        "The user runs encrypted response dispatch or assembly with a real compatible recipient public key, the selected algorithm, and the required encryption parameters.",
+        "Generate a compact encrypted token using real cryptographic operations; the ECDH family uses a real EC public key, the recipient's kid is written into the encryption header, apu comes from the call parameters, and apv is the unpadded URL-safe Base64 of the request nonce.",
+        "The encrypted payload contains only the actual vp_token or the corresponding failure payload, plus nonempty state; form, redirect, or dc_api.jwt assembly results carry only the response token, and the page displays the real result."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "kid",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "apu",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "apv",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "nonce",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "vp_token",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "state",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "response",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Authorization error responses follow the selected channel",
+      "steps": [
+        "The user runs error response dispatch or error assembly with an actual authorization request error and the dispatch details required by that call.",
+        "Digital credential error assembly generates only error; an ordinary HTTP error response contains the mapped error, the actual error text as error_description, and nonempty state; when an encryption specification is configured, perform real encryption on the same payload, and display the actual dispatch or assembly result on the page.",
+        "An unknown scope maps to invalid_scope, an invalid client identifier or unsupported prefix maps to invalid_client, invalid request-method text maps to invalid_request_uri_method, remote request retrieval failure maps to invalid_request_uri, an invalid signed request maps to invalid_request_object, decentralized key resolution failure maps to processing_error, invalid transaction data maps to invalid_transaction_data, failure to negotiate a format maps to vp_formats_not_supported, and all other actually defined request and authorization policy errors map to invalid_request."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "error",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "error_description",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "state",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Real client identities are authenticated according to their prefixes",
+      "steps": [
+        "The user runs request parsing with a supported real client identity whose proof is valid and a compatible configuration.",
+        "Preregistered clients use real registration records, and signed requests additionally require the registered signing algorithm and public key set; redirect clients require an unsigned HTTPS URL; certificate clients verify the actual trust relationship and either the DNS name or the unpadded URL-safe Base64 SHA-256 digest of the encoded leaf certificate, then complete the real request signature check.",
+        "Decentralized clients use a real key subresource belonging to the same identifier and the resolved public key; verifier attestation checks the real signature, time, and subject, and jwk in cnf must be a public asymmetric key, after which real request validation continues and the actual result is displayed."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Actual proof key field",
+            "fields": [
+              {
+                "name": "cnf",
+                "type": "Object",
+                "nullable": false
+              },
+              {
+                "name": "jwk",
+                "type": "Public asymmetric key",
+                "nullable": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Request queries and response modes are validated in order",
+      "steps": [
+        "The user runs request parsing with a real request whose fields are valid and whose query format is supported.",
+        "HTTP processes response_type, scope, state, nonce, response_mode, the query, transaction_data, verifier_info, and client_metadata in that actual order, and the final successful request object retains the actual field contents. The digital credential channel processes response_type, nonce, the query, response_mode, client_metadata, transaction_data, verifier_info, and the signed request's origin in that order.",
+        "After trimming, response_type must be vp_token, and nonce must be present; exactly one source must be selected between scope after removing openid and a nonempty dcql_query; scope uses the first known query in order, and the query request format must be supported by the configuration.",
+        "Ordinary HTTP response modes support direct_post, direct_post.jwt, query, query.jwt, fragment, and fragment.jwt, with fragment as the default; form modes must not include redirect_uri, query and fragment modes must not include response_uri, and the target must use HTTPS and comply with the URLs permitted for the authenticated identity; digital credential modes accept only dc_api or dc_api.jwt."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "response_type",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "scope",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "state",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "nonce",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "response_mode",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "transaction_data",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "verifier_info",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "client_metadata",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "dcql_query",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "redirect_uri",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "response_uri",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Client metadata negotiation uses the actual intersection",
+      "steps": [
+        "The user runs request parsing that includes client_metadata, supplying real key and format information compatible with the wallet configuration.",
+        "Validate that jwks is nonempty and every kid is unique; candidate encryption keys must have both a nonempty kid and an algorithm. When encryption is required, select a shared method in the wallet's preference order and the first algorithm with a usable real key; use A128GCM when encrypted_response_enc_values_supported is omitted.",
+        "Do not allow encrypted_response_enc_values_supported to be declared when encryption is unnecessary; vp_formats_supported in the metadata must cover the query formats. For sd-jwt_alg_values, kb-jwt_alg_values, issuerauth_alg_values, and deviceauth_alg_values, take a nonempty intersection when both parties impose restrictions; when one party imposes no restriction, retain the other party's restriction. Save the actual negotiated values in the result."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "client_metadata",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "jwks",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "kid",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "encrypted_response_enc_values_supported",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "vp_formats_supported",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "sd-jwt_alg_values",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "kb-jwt_alg_values",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "issuerauth_alg_values",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "deviceauth_alg_values",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Transaction data and attestation information are actually parsed",
+      "steps": [
+        "The user runs request parsing with transaction_data or verifier_info, providing valid real data and compatible configuration.",
+        "Decode each transaction_data item from unpadded unpadded URL-safe Base64 into JSON. type and credential_ids are required; identifiers must belong to the actual query and refer to the same format. For dc+sd-jwt, transaction_data_hashes_alg defaults to sha-256; an explicit array must be nonempty and must intersect with the hashes supported by the configuration. Validate mso_mdoc according to its actual configuration type.",
+        "Retain format, data, and nullable credential_ids for each verifier_info item. format must be nonempty, data must be text or an object, and identifiers must belong to the actual query; display the actual transaction and attestation content in the successfully parsed object."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data for this Scenario",
+            "fields": [
+              {
+                "name": "transaction_data",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "verifier_info",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "type",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "credential_ids",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "transaction_data_hashes_alg",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "format",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              },
+              {
+                "name": "data",
+                "type": "As defined by the selected public parameters or protocol",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Public configuration construction enforces actual constraints",
+      "steps": [
+        "The user runs public configuration construction, providing configuration fields that meet the actual constraints or omitting optional constructor fields.",
+        "Construct the actual configuration and retain all input capabilities. Use the actual library defaults for omitted fields: signing algorithms are ES256, ES384, and ES512; clock skew is 15 seconds with an upper limit of 60 seconds; audience checking is enabled; multiple signatures are unsupported by default; request methods support both GET and POST by default; POST sends wallet metadata by default and uses a nonce of at least 32 bytes.",
+        "Response encryption is unsupported by default; known scope queries and transaction types default to empty; the clock uses the actual current time; error dispatch is restricted to authenticated clients by default; the registration certificate policy defaults to empty. Encryption configuration rejects the obsolete algorithms RSA1_5 and RSA-OAEP; method and algorithm support tables reflect the actual public capabilities.",
+        "Request encryption allows ECDH-ES, ECDH-ES+A128KW, ECDH-ES+A192KW, and ECDH-ES+A256KW; allowed ephemeral curves are P-256, P-384, and P-521. Retain method support for A128CBC-HS256, A192CBC-HS384, A256CBC-HS512, A128GCM, A192GCM, A256GCM, A128CBC+HS256, A256CBC+HS512, and XC20P."
+      ]
+    },
+    {
+      "title": "Public constants and basic values preserve call results",
+      "steps": [
+        "The user runs public constant reads, enum operations, property reads, copying, or basic value object operations, providing valid actual parameters.",
+        "Always execute the actual public behavior bound to the identifier, returning the actual constant, enum entry, property, copied object, equality result, hash value, text, or decomposition result; retain the actual one-to-one mapping for all 1210 identifiers, and do not replace unimplemented items with fixed success results.",
+        "Separate scopes with a single space, trim leading and trailing whitespace on creation, preserve the actual delimiter order when merging, and compare complete scope items for containment; when an identifier has no known prefix, preserve the original preregistered text, and retain the actual protocol spelling of supported explicit prefixes."
+      ]
+    },
+    {
+      "title": "Close the empty call page when the call identifier is missing",
+      "steps": [
+        "The user creates a call page through an entry event that carries no call identifier.",
+        "Close the page immediately without displaying a call form or starting an actual public API call."
+      ]
+    },
+    {
+      "title": "Invalid input object fails to parse",
+      "steps": [
+        "The user enters syntactically invalid text or a valid JSON array, string, or number on the call page and clicks Run (“运行”).",
+        "Input parsing or the object requirement actually fails; the result area displays the actual parsing error type, cause, and first 8 stack frames. The Run (“运行”) button is re-enabled, and the input remains unchanged."
+      ]
+    },
+    {
+      "title": "Conversion fails because the concrete type is incompatible",
+      "steps": [
+        "The user provides a registered concrete type that is incompatible with the required parameter, then clicks Run (“运行”).",
+        "Stop conversion at the compatibility check; the result area displays the actual reason for incompatibility, and the Run (“运行”) button is re-enabled."
+      ]
+    },
+    {
+      "title": "Construction fails for an empty credential query list",
+      "steps": [
+        "The user runs credential query list construction, providing an empty list.",
+        "The actual public constructor rejects the empty list; the page displays the actual reason concerning the empty credential list and re-enables the Run (“运行”) button."
+      ]
+    },
+    {
+      "title": "Construction fails for an invalid claim value array",
+      "steps": [
+        "The user runs claim query construction, placing nulls, objects, or arrays in the matching value array.",
+        "The actual public constructor rejects members other than non-null primitive values; the page displays the actual reason corresponding to the invalid member's position and re-enables the Run (“运行”) button."
+      ]
+    },
+    {
+      "title": "Construction fails for a negative claim path index",
+      "steps": [
+        "The user runs array-index path element construction, providing an index less than zero.",
+        "The actual nonnegative index check rejects the input; the page displays the actual reason and re-enables the Run (“运行”) button."
+      ]
+    },
+    {
+      "title": "The default multiple-signature policy rejects the request",
+      "steps": [
+        "The user runs parsing of a digital credential with multiple signatures while the configuration still uses the default policy that does not support multiple signatures.",
+        "The call completes and displays an invalid parsing object indicating that multiple signatures are unsupported; dispatch details are empty."
+      ]
+    },
+    {
+      "title": "A signed digital credential is missing the expected origin",
+      "steps": [
+        "The user runs parsing of a digitally signed credential request that has no expected origin field.",
+        "Reject the request at the actual expected origin presence check and display an invalid parsing object indicating the missing expected origin; dispatch details are empty."
+      ]
+    },
+    {
+      "title": "A request missing a nonce produces an invalid result",
+      "steps": [
+        "The user runs request parsing, providing a request with no nonce field.",
+        "Stop validation at the actual request nonce presence check and display an invalid parsing object indicating the missing nonce; a successful request cannot be generated."
+      ]
+    },
+    {
+      "title": "A request uses two query sources simultaneously",
+      "steps": [
+        "The user runs request parsing, providing both a nonempty credential query and query scopes remaining after identity scopes are removed.",
+        "Reject the request at the query source count check and display an invalid parsing object indicating too many query sources."
+      ]
+    },
+    {
+      "title": "A request has no usable query source",
+      "steps": [
+        "The user runs request parsing, providing neither a nonempty credential query nor a scope that can be used to look up a query.",
+        "Reject the request at the query source check and display an invalid parsing object indicating a missing query source."
+      ]
+    },
+    {
+      "title": "The request format is unsupported by the configuration",
+      "steps": [
+        "The user runs request parsing, and the format requested by the credential query is unsupported by the current wallet configuration.",
+        "Reject the request at the actual query format support check and display an invalid parsing object indicating that the requested query format is unsupported."
+      ]
+    },
+    {
+      "title": "The response redirect address has an invalid structure",
+      "steps": [
+        "The user runs actual response form dispatch, and the redirect address in the service's nonempty response is not text or is not a valid address.",
+        "End the call at actual service response parsing and display the actual reason concerning the response address type or syntax; no acceptance or rejection object may be displayed, and the Run (“运行”) button is re-enabled."
+      ]
+    },
+    {
+      "title": "An encrypted response is missing required parameters",
+      "steps": [
+        "The user runs encrypted response dispatch or assembly using the elliptic-curve key agreement family without providing key agreement parameters.",
+        "End the call at the actual encryption header construction check; the page displays the actual reason concerning the missing required encryption parameters and re-enables the Run (“运行”) button."
+      ]
+    },
+    {
+      "title": "Unwrap a failure result carried by a returned object",
+      "steps": [
+        "The user runs an actual public API call, and the result container produced by the call contains a failure.",
+        "First unwrap the actual result container, then end the call at its actual failure cause; the page displays the actual failure content and does not allocate a successful object reference to the failure container."
+      ]
+    },
+    {
+      "title": "Retain warnings when the registration certificate policy grants authorization",
+      "steps": [
+        "The user runs request parsing with a registration certificate policy configured to grant authorization for this request; the client uses a leaf-certificate hash identity, and request validation passes.",
+        "Select the unique registration certificate from the attestation information, prohibit credential identifiers from accompanying that certificate, and require the certificate data to be text; pass the actual client certificate, registration certificate text, and real credential query to the configured policy.",
+        "After the configured policy actually grants authorization for this request, the successful parsing object retains the actual warnings and real request object; the page displays the actual successful parsing result."
+      ]
+    },
+    {
+      "title": "Interface conversion fails because callback content is missing",
+      "steps": [
+        "The user runs a call requiring an interface parameter, and the input contains no saved reference, concrete type, or callback result content.",
+        "The actual interface conversion fails at the callback content requirement; the page displays the actual reason and re-enables the Run (“运行”) button."
+      ]
+    },
+    {
+      "title": "Reading the parent or tail of a single-element path returns null",
+      "steps": [
+        "The user reads the parent path or tail path of a single-element claim path.",
+        "The actual path is empty after its sole element is removed; the page displays call completion and null, without allocating a new reference to the null result."
+      ]
+    },
+    {
+      "title": "A fragment redirect response replaces the actual fragment",
+      "steps": [
+        "The user runs redirect response encoding, providing affirmative consent and a real request using the plain fragment response mode.",
+        "Preserve the actual components of the target address and replace its fragment with the actual presentation parameters and a nonempty state parameter; the page displays the actual encoded address."
+      ]
+    },
+    {
+      "title": "An encrypted query redirect appends the actual token",
+      "steps": [
+        "The user runs redirect response encoding, providing affirmative consent, the encrypted query response mode, and an actual compatible encryption configuration.",
+        "Actually encrypt the consent payload and append the encrypted token to the target query component as the sole additional response parameter; the page displays the actual encrypted redirect address."
+      ]
+    },
+    {
+      "title": "An encrypted fragment redirect replaces the fragment with the actual token",
+      "steps": [
+        "The user runs redirect response encoding, providing affirmative consent, the encrypted fragment response mode, and an actual compatible encryption configuration.",
+        "Actually encrypt the consent payload and replace the target address fragment with a single response parameter containing the actual encrypted token; the page displays the actual encrypted redirect address."
+      ]
+    },
+    {
+      "title": "Asymmetric key encryption produces a real token",
+      "steps": [
+        "The user runs encrypted response dispatch or assembly using an asymmetric key family, providing an actual compatible recipient public key, encryption algorithm, and encryption method.",
+        "Encrypt the token using the actual asymmetric public key and write the recipient key identifier; the payload retains the actual presentation or failure content and nonempty state, and the page displays the actual token payload or dispatch result."
+      ]
+    },
+    {
+      "title": "A form error response carries the actual error description",
+      "steps": [
+        "The user runs error form dispatch, providing an actual authorization error and plain form dispatch details.",
+        "Send an encoded form to the actual response target, including the mapped error code, actual error text, and nonempty state; the actual service response determines the acceptance or rejection result and nullable redirect address, and the page displays that actual result."
+      ]
+    },
+    {
+      "title": "Redirect identity authentication validates the actual secure address",
+      "steps": [
+        "The user runs plain unsigned request parsing; the client prefix is a redirect address prefix supported by the current configuration.",
+        "Parse the actual client identifier as an HTTPS address and use that address as the default response target; an explicit response target must match that address exactly. Display the successful request object after completing actual request validation."
+      ]
+    },
+    {
+      "title": "Certificate domain identity authentication validates the actual name",
+      "steps": [
+        "The user runs signed request parsing using a certificate domain identity supported by the configuration and an actual trusted certificate chain.",
+        "Actually parse the certificate chain and invoke the configured trust capability, check that the client name is included in the leaf certificate's DNS alternative names, then verify the signature and time using the leaf certificate's actual public key; continue by validating that the response target host matches the client name, and display the actual result."
+      ]
+    },
+    {
+      "title": "Certificate hash identity authentication validates the actual digest",
+      "steps": [
+        "The user runs signed request parsing using a certificate hash identity supported by the configuration and a real, trusted certificate chain.",
+        "Validate the actual certificate trust relationship, calculate SHA-256 from the leaf certificate's raw encoding and convert it to unpadded URL-safe Base64, check that this digest matches the client identifier, then perform actual signature and request validation and display the actual parsing result."
+      ]
+    },
+    {
+      "title": "Resolve the actual public key for a decentralized identity",
+      "steps": [
+        "The user runs signed request parsing using a decentralized identity supported by the configuration and provides actual key resolution capabilities.",
+        "Verify that the key identifier in the signature header is an absolute subresource URL belonging to the same client identity, then resolve the actual public key through the configured capability; perform actual signature and request validation and display the actual parsing result."
+      ]
+    },
+    {
+      "title": "Authenticate the actual subject through verifier attestation",
+      "steps": [
+        "The user runs signed request parsing using a verifier attestation identity supported by the configuration and a real, trusted attestation.",
+        "Check the attestation header type, actual signature trust, validity period, and whether the attestation subject matches the client identifier; confirm that the bound key is a public asymmetric key, use that actual key to verify the request signature, validate the response destination against the addresses permitted by the attestation, and display the actual result."
+      ]
+    },
+    {
+      "title": "Registration certificate authorization policy rejects the request",
+      "steps": [
+        "The user runs request parsing with a registration certificate policy configured; validation of the certificate hash client's request succeeds, but the actual configured policy denies authorization.",
+        "Pass the actual client certificate, the single registration certificate text, and the actual credential query to the policy; after the policy rejects the request, generate an invalid parsing object containing the actual policy reason and the current request dispatch details, and display the actual rejection result on the page."
+      ]
+    },
+    {
+      "title": "Missing registration certificate causes authorization denial",
+      "steps": [
+        "The user runs request parsing with a registration certificate policy configured; the client uses a certificate hash identity, but the attestation information contains no registration certificate.",
+        "Reject the request at the actual registration certificate presence check, and display an invalid parsing object indicating that the required registration certificate is missing."
+      ]
+    },
+    {
+      "title": "Request has a nonce but lacks a response type",
+      "steps": [
+        "The user runs request parsing; the request has no response type, or the response type is blank after trimming.",
+        "Stop request validation at the actual response type check, and display an invalid parsing object indicating that the response type is missing."
+      ]
+    },
+    {
+      "title": "Request uses an unsupported response type",
+      "steps": [
+        "The user runs request parsing; the request's trimmed response type is not the credential token type.",
+        "Reject the request at the actual response type support check, and display an invalid parsing object identifying the actual unsupported type."
+      ]
+    },
+    {
+      "title": "Request has a nonce but an invalid query",
+      "steps": [
+        "The user runs request parsing; the request contains a nonce, but the query content violates the actual query deserialization constraints.",
+        "Actual deserialization rejects the query content, and the page displays an invalid parsing object containing the actual reason related to the query structure."
+      ]
+    },
+    {
+      "title": "Assemble a digital credential response with actual encryption",
+      "steps": [
+        "The user runs digital credential response assembly; the request uses the encrypted digital credential response method and provides actual affirmative consent and compatible encryption parameters.",
+        "Perform actual token encryption on the actual presentation payload and nonempty state, form a JSON object with a single response token field, and display the actual assembled content."
+      ]
+    }
+  ],
+  "coverage": {
+    "edges": [],
+    "widgets": [],
+    "interactions": [],
+    "excluded": [
+      {
+        "item": "vpapp/src/main/kotlin/Activities.kt:64",
+        "reason": "out-of-scope",
+        "scope_rule": "external-surface",
+        "evidence_refs": [
+          {
+            "uri": "vpapp/src/main/kotlin/Activities.kt",
+            "span": {
+              "start": 30,
+              "end": 73
+            },
+            "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+            "profile_id": "static-source-v2"
+          }
+        ]
+      }
+    ],
+    "behaviors": [
+      {
+        "assertion_id": "ba_c8233f5373a2b899b15ed2b56192f3bef641c3838ae1f8bbf524bd951c68fecb",
+        "status": "specified",
+        "scenario": 1,
+        "steps": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "assertion_id": "ba_5a8ad17453b7763bc6787627aa116ae7be6a6391a22f770f042ac4aac173da46",
+        "status": "specified",
+        "scenario": 2,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_e2bd993acd7d6aa1dbc1e7b6059bc85b58000686498aed714bda94d1d759f5b5",
+        "status": "specified",
+        "scenario": 3,
+        "steps": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "assertion_id": "ba_430a208c78cfa7e69f321da137b5e772c385fd02e8548a655a02bd9babf3a7a6",
+        "status": "specified",
+        "scenario": 4,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_5c183ee91ec5ae3b3d439b0645d85f93f6fa86ea680ee00b0f301edeefd39be2",
+        "status": "specified",
+        "scenario": 5,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_02016867e10fc8edbc1c7227199cfb09636e4ea65bf6c80ddd74706e4e01a344",
+        "status": "specified",
+        "scenario": 6,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_3ad101f80544c4b5a216274d38b0339eb92dcdfb3d81afbf27bffb4ac3b3d6c8",
+        "status": "specified",
+        "scenario": 7,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_2b93235e24b5e319694cbab4fb68da3d25ca9649dc33b462742798b93c4d5979",
+        "status": "specified",
+        "scenario": 8,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_26ba8e3d01fe01c181dc9cab56b4a39c2889f5efdde7f814f7415f7800c20a6a",
+        "status": "specified",
+        "scenario": 9,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_113a25fef3078dd5bbc80720c7b0aec30b34418256937088f8f02ef61e3a837a",
+        "status": "specified",
+        "scenario": 10,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_346b1cf78eb701446ab52ce97cec9708a579457cbc6345ef96b9a22db4194a4a",
+        "status": "specified",
+        "scenario": 11,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_5fbfb97e2f9efff16e307a0108b55616ad56435bca7aede501590d01b8c78b50",
+        "status": "specified",
+        "scenario": 12,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_780ac5243ce9c54e387862799a56853eaa2e4852d8b8de4f76fd75371b4356f6",
+        "status": "specified",
+        "scenario": 13,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_502923a8bf9b28c11f896fa06290b2bf12bb5cabf6c34aa1a20af954e4845b36",
+        "status": "specified",
+        "scenario": 14,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_af5f6c0cca21b1b7f069e8e4a8044f83442652f4f742a9a45c06bfc93d52ec44",
+        "status": "specified",
+        "scenario": 15,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_3a501428f65b3a1daec9e3a22b84d3f0d73ac7708bf4b0d9a6a8fda91af6956d",
+        "status": "specified",
+        "scenario": 16,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_f98ae3b4f22b012ccb055a6c00f55f6014f13b4783ab32b4bbf71bc1f7aa8a46",
+        "status": "specified",
+        "scenario": 17,
+        "steps": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "assertion_id": "ba_4b28a0f9acd4e604bf7bc9a0211f2511cc32616dfd77fd3396324238b7f02420",
+        "status": "specified",
+        "scenario": 18,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_3d2be850c86e382a76a109fc14bd07e8ad14f3d44a929f9552f2c6182d6befd6",
+        "status": "specified",
+        "scenario": 19,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_c9cd92498cbf592c7be89faf87e046be07237a2adb80aedf54372f7132cd8202",
+        "status": "specified",
+        "scenario": 20,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_120a0295e429618b2ed0e7a15b240ddb1e039afb6e41525035377707378f6589",
+        "status": "specified",
+        "scenario": 21,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_1af6a19ee543e2a0235202faa76ccb445d43d98aabd205e9e43acbb573ed12c6",
+        "status": "specified",
+        "scenario": 22,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_dff8797933de8fc83bab654b379e1113220d4aed68dcea435861ad2458f152b3",
+        "status": "specified",
+        "scenario": 23,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_21e0e2ffad6bf6b37fc1c13d323a26bf5676034ce3e58a43728468078ca76e4a",
+        "status": "specified",
+        "scenario": 24,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_14fea7fe0457a01c2e42ab0997a1d6b68244f24d856a109ef3a88082b7d8a981",
+        "status": "specified",
+        "scenario": 25,
+        "steps": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "assertion_id": "ba_662d2bd74fc6b0b412efad3d31a5c806ef75b39e0ef9bddcd64f0649f34049a7",
+        "status": "specified",
+        "scenario": 26,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_68f8c4531ff988819908d24f7e75cf28f2633799144be7e47e5a8520234811a8",
+        "status": "specified",
+        "scenario": 27,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_40e6db605733dc5ad77bf8e82daf7af10670691f216276b323c93062f53aea42",
+        "status": "specified",
+        "scenario": 28,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_b5e63a508166a134b1447af2332b8a72c510f59f1e85eb83d85113b34d51d2d1",
+        "status": "specified",
+        "scenario": 29,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_51415b26f99eb9ad15586f70969d36397d25398f141a984049fcd0f12416a90f",
+        "status": "specified",
+        "scenario": 30,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_26b252d585b9a51394e3e039acc0c1f49684b8807deba18ef4a4ba709d35f4cf",
+        "status": "specified",
+        "scenario": 31,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_470887f68c3360d6b6dbdb891c0caba6e7c38da7a121c93487d911768a9fe218",
+        "status": "specified",
+        "scenario": 32,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_1bfc4e161d326ea3d264162ad0e987f4417172e1b74a54a280ce1bdcc8d76f7f",
+        "status": "specified",
+        "scenario": 33,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_df8fb63db70cf583481f6523512658d67858f2cec28d1afb4b1e2d9c47b585c3",
+        "status": "specified",
+        "scenario": 34,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_46abb0d60b6ad26b8bd6f577c02465bf31f4885d112a1fd2564a680de294874e",
+        "status": "specified",
+        "scenario": 35,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_cba96ad17e932f350d9a38e63bc29b27297970e78c5822c0d955c2d818d1e33e",
+        "status": "specified",
+        "scenario": 36,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_be0802e61e3bbe5eb5c5c4dbf97db521cfe5c344a9bd53527d7886eb09ec37ac",
+        "status": "specified",
+        "scenario": 37,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_4bf9e214a4fbe82d2567e08953daffa5e7d83004548014ce3b0f8f8e1eedc0a8",
+        "status": "specified",
+        "scenario": 38,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_6ab8158ef022383aaa93d7a9b4a781b7bd395d539c356550b62bf29c92950215",
+        "status": "specified",
+        "scenario": 39,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_e384e33c87eb0f18586395daa99fea0e089266190fe542ae677d1cabb8dba38e",
+        "status": "specified",
+        "scenario": 40,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_f574226a34c75786e873cdf9f34e5366bca52cd41ce615a744b343eaa13928f2",
+        "status": "specified",
+        "scenario": 41,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_24e63e231ce88cf011cee78dd01c35557d708eb31dcf4360031bc96cc67adfcf",
+        "status": "specified",
+        "scenario": 42,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_eb24147a9c4d0f2a75544aea0e8425677c4f02d8ad8391d43e25b83b83f1ee1b",
+        "status": "specified",
+        "scenario": 43,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_ba949f5ebcf8d82529535a2789cea6894fb6e7eaa1abc6f1ebc992360d72126a",
+        "status": "specified",
+        "scenario": 44,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_b1e1f626043527e99513cd93334911786fec0ba76bc3077bf9544554449fb7df",
+        "status": "specified",
+        "scenario": 45,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_15f5a18688fade8f0aa2e5f47d72508cf83734e31c7090bae85d2495a676ce0a",
+        "status": "specified",
+        "scenario": 46,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_9e911bb130912bdbbd81bb23149298e6cfebefa86009bdbb30ebd194589f30f8",
+        "status": "specified",
+        "scenario": 47,
+        "steps": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "assertion_id": "ba_741e527e75b7854c4a1407c9a7f4116527e5356481778f37f5015f85e09e9712",
+        "status": "specified",
+        "scenario": 48,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_6e9f6c308f32118eb05b5dedbac59b0089868313e69a5c75d3bf6747f4892cbf",
+        "status": "specified",
+        "scenario": 49,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_6f035337f58b59a05f82441de6727c3f15213e6bd1d8b080ab477499f3edb54e",
+        "status": "specified",
+        "scenario": 50,
+        "steps": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "assertion_id": "ba_0aa48a95fc3641cd87d6fbb096a6a38e35ba4fe0adcc65c8bf0b35ec43a17ebd",
+        "status": "specified",
+        "scenario": 51,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "anchors": [
+    "vpapp/src/main/kotlin/Activities.kt:81",
+    "vpapp/src/main/kotlin/Activities.kt:108",
+    "vpapp/src/main/kotlin/Activities.kt:138",
+    "vpapp/src/main/kotlin/Runtime.kt:25",
+    "vpapp/src/main/kotlin/Runtime.kt:53",
+    "vpapp/src/main/kotlin/Catalog.kt:2",
+    "vpapp/src/main/kotlin/BenchBindings0.kt:265",
+    "vpapp/src/main/kotlin/BenchBindings1.kt:13",
+    "vpapp/src/main/kotlin/BenchBindings2.kt:5",
+    "vpapp/src/main/kotlin/BenchBindings3.kt:5",
+    "vpapp/src/main/kotlin/BenchBindings4.kt:6",
+    "vpapp/src/main/kotlin/BenchBindings5.kt:5",
+    "vpapp/src/main/kotlin/BenchBindings6.kt:5",
+    "vpapp/src/main/kotlin/BenchBindings7.kt:13",
+    "vpapp/src/main/kotlin/BenchBindings8.kt:14",
+    "vpapp/src/main/kotlin/BenchBindings9.kt:13",
+    "vpapp/src/main/kotlin/BenchBindings10.kt:6",
+    "vpapp/src/main/kotlin/BenchBindings11.kt:12",
+    "vpapp/src/main/kotlin/TypeCatalog.kt:3",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/OpenId4Vp.kt:50",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt:538",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt:146",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:199",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:27",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt:120",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt:51",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt:78",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt:250",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt:83",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt:35",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/WalletMetaData.kt:39",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RegistrationCertificatePolicyEvaluator.kt:43",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt:92",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt:84",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDCApiResponseBuilder.kt:31",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt:43",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationRequestErrorCode.kt:104",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ErrorResponse.kt:24"
+  ]
+}

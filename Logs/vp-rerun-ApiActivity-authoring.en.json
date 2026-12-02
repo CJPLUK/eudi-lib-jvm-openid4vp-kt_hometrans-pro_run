@@ -1,0 +1,4339 @@
+{
+  "page_id": "activity:ApiActivity",
+  "spec_id": "activity:ApiActivity",
+  "title": "Public Capability Input Execution and Credential Presentation Protocol",
+  "summary": "The parameter page displays the selected public capability's name, signature, source, and parameter types, and provides editable structured input. When the user clicks Run, it executes the selected capability's real behavior and displays a successful object reference or the actual failure reason. Input supports complex construction, interface responses, and object reuse. Protocol behavior includes request retrieval, identity and signature verification, digital credential queries, transaction information validation, response negotiation, and actual cryptographic processing.",
+  "discovery_digest": "7817b59cf9fc8cfcd27a3020f62bca874d1c1e4065c10a58273e1aec945535fb",
+  "scenarios": [
+    {
+      "title": "Open the parameter page to display the signature and an editable example",
+      "steps": [
+        "Click any public capability button in the catalog to open its parameter page.",
+        "Display the capability name, signature, source, and the name and type of each parameter in parameters according to the selected catalog entry.",
+        "Display an editable, formatted JSON example and explain object references, concrete types, optional constructor parameters, and HTTP configuration."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "signature"
+              },
+              {
+                "name": "source"
+              },
+              {
+                "name": "parameters"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Close parameter details when the capability ID is missing",
+      "steps": [
+        "Open the parameter details entry point without api_id.",
+        "After detecting that no capability ID is selected, close the parameter page without executing any public capability."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "api_id"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Generate an initial input example for ordinary parameters",
+      "steps": [
+        "Open the details page for a capability with input parameters from the catalog.",
+        "For _receiver and _extension, prioritize filling in the reference @1; for other parameters, inspect the type description text: fill in null only if the trimmed text ends with a question mark; otherwise, fill in an empty string if it starts with a string type name, false if it starts with a Boolean type name, 1 if it starts with an integer or long integer type name, an empty array if it starts with a list or set type name, and an empty object otherwise.",
+        "If the full type description includes an additional optional marker and no longer ends with a question mark, continue checking the subsequent type name; the input field displays editable, formatted JSON."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "_receiver"
+              },
+              {
+                "name": "_extension"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Submit valid input to execute the actual public capability",
+      "steps": [
+        "From the public API catalog, open the parameter page for a public capability whose input is a valid object.",
+        "After Run is clicked, disable the Run button and display “运行中…” (Running…), read the edited JSON object, and execute the actual public capability bound to that ID.",
+        "On completion, display “调用完成” (Call completed) and the stored result, and re-enable the Run button."
+      ]
+    },
+    {
+      "title": "Parsing fails when the input text is not valid JSON",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability whose input cannot be parsed as JSON.",
+        "After Run is clicked, stop this execution if invalid JSON syntax is encountered while parsing the edited text.",
+        "The result displays “调用失败：” (Call failed:) followed by the actual error type, the immediate cause's message or the error's own message, and the first 8 stack frames; the Run button is re-enabled."
+      ]
+    },
+    {
+      "title": "Parsing fails when the input is non-object JSON",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability whose input is valid JSON but is not an object.",
+        "After Run is clicked, stop this execution if the parsed JSON root value is not an object.",
+        "The result displays “调用失败：” (Call failed:) followed by the actual error type, the immediate cause's message or the error's own message, and the first 8 stack frames; the Run button is re-enabled."
+      ]
+    },
+    {
+      "title": "Display a timeout failure when a call exceeds thirty seconds",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability whose execution lasts longer than 30 seconds.",
+        "After Run is clicked, limit public capability execution and result storage to 30000 milliseconds, and terminate this task when the limit expires.",
+        "The result displays “调用失败：” (Call failed:) followed by the actual timeout error details, and the Run button is re-enabled."
+      ]
+    },
+    {
+      "title": "Closing the parameter page cancels an unfinished call",
+      "steps": [
+        "Click Run on the parameter page and wait while the actual call is still executing.",
+        "When the parameter page closes, cancel its task; ordinary cancellation is not converted into a call failure.",
+        "The details page closes, and the canceled task does not continue updating results on that details page."
+      ]
+    },
+    {
+      "title": "A null result displays null without allocating a reference",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability whose execution result is null.",
+        "After Run is clicked, result storage recognizes the null value and directly generates the text null.",
+        "The result area displays “调用完成” (Call completed) and null, without adding an object ID for that null value."
+      ]
+    },
+    {
+      "title": "Allocate a reusable object ID for an ordinary result",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability whose execution result is a non-null object.",
+        "After Run is clicked, allocate an incrementing @ID to the result, save the original object in the current process's object pool, and generate its runtime type and text representation.",
+        "The result area displays the object ID, actual type, and object text; subsequent capabilities can use $ref to reference that object."
+      ]
+    },
+    {
+      "title": "Expand the first twenty child objects in a list result",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability whose execution result is a list.",
+        "After Run is clicked, save the entire list and perform object storage separately for each of the first 20 elements in order.",
+        "The result area displays the list object reference and the index and result of each expanded element; elements beyond 20 are not expanded."
+      ]
+    },
+    {
+      "title": "Expand a pair result into references to both members",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability whose execution result is a pair.",
+        "After Run is clicked, save the whole result first, then store its two members in first, second order.",
+        "The result area displays the overall result and the independently stored results of both members."
+      ]
+    },
+    {
+      "title": "A failure result container propagates the actual failure information",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability whose execution produces a failure result container.",
+        "After Run is clicked, if result storage encounters an actual failure while extracting the container's contents, preserve that failure for unified error display.",
+        "The result area displays “调用失败：” (Call failed:) followed by its actual error details, without saving the failure container as a successful object."
+      ]
+    },
+    {
+      "title": "An existing object reference matches the target type",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability whose parameters contain a saved $ref.",
+        "After Run is clicked, first look up the reference ID in the process's object pool and check whether the target type accepts the original object.",
+        "The capability executes using the referenced original object, and the result is displayed according to the actual execution outcome."
+      ]
+    },
+    {
+      "title": "An unknown object ID aborts parameter parsing",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability whose parameters contain a nonexistent $ref.",
+        "After Run is clicked, immediately abort this capability's execution if the entered object ID cannot be found.",
+        "Display “调用失败：” (Call failed:) followed by the actual cause message containing the unknown object ID."
+      ]
+    },
+    {
+      "title": "A reference object type mismatch aborts execution",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability whose parameter reference exists but has a mismatched type.",
+        "After Run is clicked, stop parameter parsing if the reference object is found not to be of the required type.",
+        "Display “调用失败：” (Call failed:) followed by the reason the actual object type does not match the target type."
+      ]
+    },
+    {
+      "title": "Excessively nested input requires an object reference",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability that requires recursive parsing of complex input.",
+        "After Run is clicked, terminate parsing when the recursion depth reaches 16, without further expanding complex parameters.",
+        "Display “调用失败：” (Call failed:) followed by the excessive nesting reason and guidance to use an object reference from a previous call."
+      ]
+    },
+    {
+      "title": "Missing basic input uses the actual conversion defaults",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability containing basic parameters.",
+        "After Run is clicked, nullable types use null when omitted or null; strings use their content or an empty string; characters use the first character or a; Booleans are read in strict format, otherwise false; integers, bytes, and short integers use a valid number, otherwise 1; floating-point values use a valid number, otherwise 1.0.",
+        "The capability receives parameters converted to their declared types; omitted JSON objects, arrays, and primitive values use an empty object, an empty array, and an empty string value, respectively."
+      ]
+    },
+    {
+      "title": "Parse time, URL, and binary input according to the conventions",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability with time, URL, or binary parameters.",
+        "After Run is clicked, URLs default to https://issuer.example, instants default to the current time, durations default to PT5M, clocks default to the UTC system clock or are fixed to the input time, and byte input is decoded using URL-safe Base64.",
+        "The capability receives the parsed values; invalid formats display the actual parsing failure message."
+      ]
+    },
+    {
+      "title": "Parse cryptographic parameters by name and key content",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability with cryptographic algorithm or key parameters.",
+        "After Run is clicked, the signature algorithm defaults to ES256, the key management algorithm defaults to ECDH-ES, the content encryption method defaults to A256GCM, and keys are parsed from input text or JSON content.",
+        "The capability executes using the actual cryptographic parameters; if the key content cannot be parsed, display the actual failure details."
+      ]
+    },
+    {
+      "title": "Recursively decode collection, map, and pair input",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability with collection, map, or pair parameters.",
+        "After Run is clicked, decode list and set elements individually according to the element type, deduplicating sets; decode maps according to the declared key and value types; pair parameters require an array containing two elements, decoded by position.",
+        "The capability receives a list preserving element order, a deduplicated set, a key-value map, or a pair; if the structure is incorrect, display the actual failure reason."
+      ]
+    },
+    {
+      "title": "A registered concrete type is assignable to the target type",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability whose parameters include $type.",
+        "After Run is clicked, first identify public singletons and enums, then look up the registered concrete type name, confirm that it is assignable to the required type, remove $type, and continue decoding.",
+        "The capability receives an object of the selected concrete type; singletons directly reuse existing instances, and enums match by name or use the first enum member."
+      ]
+    },
+    {
+      "title": "An unknown concrete type name displays a catalog error",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability whose parameters include an unknown $type.",
+        "After Run is clicked, stop construction if lookup in the public type registry fails.",
+        "Display “调用失败：” (Call failed:) followed by the actual reason identifying the unknown public type name."
+      ]
+    },
+    {
+      "title": "A concrete type is not assignable to the declared type",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability whose parameters include an incompatible $type.",
+        "After Run is clicked, reject parsing if the concrete type is found but is incompatible with the declared target type.",
+        "Display “调用失败：” (Call failed:) followed by the actual reason the selected type is incompatible with the target type."
+      ]
+    },
+    {
+      "title": "Interface callbacks use a preset response payload",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability whose interface parameter includes $return.",
+        "After Run is clicked, create an interface response object and decode $return according to the target response type when an interface action is called; the text representation displays the callback's target type, and equality and hashing preserve object identity.",
+        "The public capability receives the preset response result and continues execution, with the final result displayed in the result area."
+      ]
+    },
+    {
+      "title": "An interface fails when reference, type, or response configuration is missing",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability whose interface parameter has no $ref, $type, or $return.",
+        "After Run is clicked, stop interface construction if a preset response payload is missing, and stop if a function object lacks a valid reference.",
+        "Display “调用失败：” (Call failed:) followed by the actual explanation requiring an object reference, concrete type, or callback response."
+      ]
+    },
+    {
+      "title": "Complex objects use the fewest required constructor parameters",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability that requires constructing complex parameters.",
+        "After Run is clicked, select the public constructor with the fewest required parameters, and bind only the required parameters and optional parameters explicitly provided by the user.",
+        "Omitted optional parameters use the library defaults, and the actual constructed object is passed to the public capability."
+      ]
+    },
+    {
+      "title": "Prompt for an object reference when no public constructor is available",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability whose parameter type has no public constructor.",
+        "After Run is clicked, stop parsing if no usable public constructor can be found.",
+        "Display “调用失败：” (“Call failed:”) and the actual explanation requiring a reference to a factory result or a concrete type."
+      ]
+    },
+    {
+      "title": "Use the real network when no mock responses are configured",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability whose HTTP client parameter does not specify responses.",
+        "After Run is clicked, create a real network client, ignore unknown fields during JSON decoding, and do not automatically treat unsuccessful HTTP status codes as exceptions.",
+        "Perform actual network interactions only after the relevant capability is clicked, and display the actual execution result."
+      ]
+    },
+    {
+      "title": "Match mock responses by the complete request URL",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability whose HTTP client parameter includes responses.",
+        "After Run is clicked, look up the mock configuration by the complete request URL and read the body text; the default body is the text of an empty object, the default status is 200, and the response content type is application/json.",
+        "Execute the relevant network capabilities using explicitly configured mock responses, and display the actual parsing results."
+      ]
+    },
+    {
+      "title": "Display a failure when the mock configuration lacks the request URL",
+      "steps": [
+        "From the public API catalog, open the parameter page for a capability whose mock client cannot find the complete request URL.",
+        "After Run is clicked, stop the mock request if the request URL is not registered in responses.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason that a mock response is missing for that complete request URL."
+      ]
+    },
+    {
+      "title": "Successfully construct a nonblank credential format",
+      "steps": [
+        "From the public API catalog, open the parameter page for the credential format creation capability.",
+        "After Run is clicked, preserve the nonblank format text provided by the user as value; the preset format texts are mso_mdoc, dc+sd-jwt, and jwt_vc_json.",
+        "The result area displays the created format object and the original text."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "value"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Fail to construct a blank credential format",
+      "steps": [
+        "From the public API catalog, open the parameter page for the credential format creation capability with a blank value.",
+        "After Run is clicked, reject creation after checking that the format text contains no nonblank content.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason that the format must not be blank."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "value"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Split and concatenate scope text and check containment",
+      "steps": [
+        "From the public API catalog, open the parameter page for the scope text processing capability.",
+        "After Run is clicked, trim leading and trailing whitespace during creation and separate entries with a single space; insert a space between the two values during concatenation; check containment by verifying that all flattened entries are included.",
+        "The result displays the actual scope object, entry list, or containment result; empty text produces an empty entry list, and combining an empty list produces an empty value."
+      ]
+    },
+    {
+      "title": "Parse known verifier prefixes and reconstruct identifiers",
+      "steps": [
+        "From the public API catalog, open the parameter page for the verifier identifier parsing capability.",
+        "After Run is clicked, split at the first colon; for the known prefixes redirect_uri, openid_federation, decentralized_identifier, verifier_attestation, x509_san_dns, and x509_hash, preserve the original identifier; treat identifiers with no prefix or an unknown prefix as preregistered identifiers.",
+        "The result displays the prefix and original identifier; reconstruct preregistered identifiers without a prefix, and reconstruct the others by joining them with a colon."
+      ]
+    },
+    {
+      "title": "Do not allow the origin prefix as verifier identifier input",
+      "steps": [
+        "From the public API catalog, open the parameter page for the verifier identifier parsing capability with the origin prefix.",
+        "After Run is clicked, recognize the origin prefix and reject parsing it as a direct client identifier.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason that the origin prefix is not allowed."
+      ]
+    },
+    {
+      "title": "Read the verifier's legal name from the corresponding source",
+      "steps": [
+        "From the public API catalog, open the parameter page for the verifier legal name capability.",
+        "After Run is clicked, use the registered name for a preregistered verifier and the first nonblank common name in the certificate subject for a certificate verifier; redirect, decentralized, attestation, and origin verifiers have no name.",
+        "The result displays the name used or null, without generating a missing name."
+      ]
+    },
+    {
+      "title": "A credential presentation combination requires a nonempty map and nonempty lists",
+      "steps": [
+        "From the public API catalog, open the parameter page for the credential presentation combination creation capability.",
+        "After Run is clicked, validate that the map from query IDs to presentation lists is nonempty, and require each presentation list to be nonempty.",
+        "Valid input generates a presentation combination object that can be referenced."
+      ]
+    },
+    {
+      "title": "Fail to construct a credential presentation combination when its map is empty",
+      "steps": [
+        "From the public API catalog, open the parameter page with an empty presentation combination map.",
+        "After Run is clicked, reject creation after checking that the overall map contains no query IDs.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual validation reason."
+      ]
+    },
+    {
+      "title": "Fail to construct a credential presentation combination containing an empty list",
+      "steps": [
+        "From the public API catalog, open the parameter page where the list for a query in the presentation combination is empty.",
+        "After Run is clicked, reject creation after detecting that the presentation list for the corresponding query is empty.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual validation reason."
+      ]
+    },
+    {
+      "title": "Check the key algorithm and ID in the response encryption description",
+      "steps": [
+        "From the public API catalog, open the parameter page for the response encryption description creation capability.",
+        "After Run is clicked, require the encryptionAlgorithm name to match the algorithm name of recipientKey, and require the key to have a keyID.",
+        "Valid input generates an object containing the encryption algorithm, encryption method, and recipient key."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "keyID"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Fail when the response encryption key algorithm does not match",
+      "steps": [
+        "From the public API catalog, open the parameter page where the key algorithm name in the encryption description does not match.",
+        "After Run is clicked, reject creation after checking that encryptionAlgorithm does not match the key algorithm name.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual validation information."
+      ]
+    },
+    {
+      "title": "Fail when the response encryption key lacks an ID",
+      "steps": [
+        "From the public API catalog, open the parameter page where the key in the encryption description has no ID.",
+        "After Run is clicked, once the algorithms match, reject creation if the recipient key lacks an ID.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual validation information."
+      ]
+    },
+    {
+      "title": "Preserve algorithm lists and default values in the supported format configuration",
+      "steps": [
+        "From the public API catalog, open the parameter page for the supported format configuration creation capability.",
+        "After Run is clicked, configure at least one of dc+sd-jwt or mso_mdoc; each algorithm list may be null but must be nonempty if provided; the preset high-assurance configuration for selective disclosure sets both the signature and binding algorithms to ES256.",
+        "The result displays the configured formats and actual algorithm lists; mobile document algorithms retain their input integer encodings."
+      ]
+    },
+    {
+      "title": "Fail when no format is provided or an empty algorithm list is provided",
+      "steps": [
+        "From the public API catalog, open the parameter page for the supported format configuration creation capability with all formats missing or an empty algorithm list.",
+        "After Run is clicked, reject configurations with no formats and explicitly provided empty algorithm lists according to the construction rules.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual configuration validation reason."
+      ]
+    },
+    {
+      "title": "A preregistered verifier’s signature verification key set may contain only public keys",
+      "steps": [
+        "From the public API catalog, open the parameter page for the preregistered verifier creation capability.",
+        "After Run is clicked, preserve clientId, legalName, and nullable jarConfig; when a signing configuration is provided, require the key set to be nonempty and contain only public keys.",
+        "A valid preregistered object can be saved and used for subsequent verification requests through an object reference."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "clientId"
+              },
+              {
+                "name": "legalName"
+              },
+              {
+                "name": "jarConfig"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Reject an empty signature verification key set for a preregistered verifier",
+      "steps": [
+        "From the public API catalog, open the parameter page where the signing key set in the preregistered configuration is empty.",
+        "After Run is clicked, reject creation after detecting that the signing key set is empty.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason that the set is empty or a key is not public."
+      ]
+    },
+    {
+      "title": "Reject private key material in a preregistered verifier’s signature verification key set",
+      "steps": [
+        "From the public API catalog, open the parameter page where the signing keys in the preregistered configuration include a private key.",
+        "After Run is clicked, reject creation after detecting that any signing key is a private key.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason that the set is empty or a key is not public."
+      ]
+    },
+    {
+      "title": "Preserve the configured verifier attestation clock skew",
+      "steps": [
+        "From the catalog, open the details of a capability that requires the corresponding complex configuration parameter, and omit that configuration's optional constructor fields from the input object.",
+        "After Run is clicked, use 15 seconds when clockSkew is not provided; when it is provided, check only that it does not exceed 60 seconds.",
+        "The result displays the actual configuration; do not add a nonnegative constraint that is absent from the source code."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "clockSkew"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Fail when the verifier attestation clock skew exceeds the upper limit",
+      "steps": [
+        "From the public API catalog, open the parameter page for the verifier attestation trust configuration with clockSkew exceeding 60 seconds.",
+        "After Run is clicked, reject creation after detecting that the skew exceeds 60 seconds.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason that the allowed skew was exceeded."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "clockSkew"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "The response encryption configuration accepts nonempty lists of modern algorithms",
+      "steps": [
+        "From the public API catalog, open the parameter page for the response encryption support configuration creation capability.",
+        "After Run is clicked, require both the algorithm list and encryption method list to be nonempty, reject the two deprecated algorithms RSA1_5 and RSA-OAEP, and preserve the priority order of the supplied lists.",
+        "The result displays a response encryption configuration object that can be referenced."
+      ]
+    },
+    {
+      "title": "Fail when the response encryption algorithm list is empty",
+      "steps": [
+        "From the public API catalog, open the parameter page where the algorithm list in the response encryption configuration is empty.",
+        "After Run is clicked, first detect that the algorithm list is empty and reject creation.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason the configuration is invalid."
+      ]
+    },
+    {
+      "title": "Fail when the response encryption method list is empty",
+      "steps": [
+        "From the public API catalog, open the parameter page where the encryption method list in the response encryption configuration is empty.",
+        "After Run is clicked, once the algorithm list is valid, detect that the encryption method list is empty and reject creation.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason the configuration is invalid."
+      ]
+    },
+    {
+      "title": "Fail when response encryption uses a deprecated algorithm",
+      "steps": [
+        "From the public API catalog, open the parameter page where the response encryption configuration uses RSA1_5 or RSA-OAEP.",
+        "After Run is clicked, reject creation after detecting that the algorithm belongs to the deprecated set.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason the configuration is invalid."
+      ]
+    },
+    {
+      "title": "The wallet nonce configuration requires at least thirty-two bytes",
+      "steps": [
+        "From the catalog, open the details of a capability that requires the corresponding complex configuration parameter, and omit that configuration's optional constructor fields from the input object.",
+        "After Run is clicked, use 32 bytes when no length is provided; when a length is provided, require at least 32 bytes.",
+        "The result displays the nonce usage configuration and the actual byte length."
+      ]
+    },
+    {
+      "title": "Fail when the wallet nonce byte length is insufficient",
+      "steps": [
+        "From the public API catalog, open the parameter page for the wallet nonce configuration with a length of less than 32 bytes.",
+        "After Run is clicked, reject creation upon detecting an insufficient byte length during construction.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual explanation of the minimum byte length."
+      ]
+    },
+    {
+      "title": "Read the complete support sets provided by the pinned cryptographic dependency",
+      "steps": [
+        "Open the parameter page for the capability that reads the request encryption support sets from the public API catalog.",
+        "After Run is clicked, read the complete sets provided by the pinned dependency. The algorithms, in order, are ECDH-ES, ECDH-ES+A128KW, ECDH-ES+A192KW, and ECDH-ES+A256KW; the content encryption methods, in order, are A128CBC-HS256, A192CBC-HS384, A256CBC-HS512, A128GCM, A192GCM, A256GCM, A128CBC+HS256, A256CBC+HS512, and XC20P; the curves, in order, are P-256, P-384, and P-521.",
+        "The result displays all members of the selected set in their original order, and the list produces a referenceable object according to the result storage rules."
+      ]
+    },
+    {
+      "title": "Request encryption configuration accepts only members of the support sets",
+      "steps": [
+        "Open the parameter page for the capability that creates request encryption requirements from the public API catalog.",
+        "After Run is clicked, require both supportedEncryptionAlgorithms and supportedEncryptionMethods to be nonempty, with every item belonging to the complete support sets, and require ephemeralEncryptionKeyCurve to be one of P-256, P-384, or P-521.",
+        "A valid configuration object preserves the input preference order and the ephemeral key curve."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "supportedEncryptionAlgorithms"
+              },
+              {
+                "name": "supportedEncryptionMethods"
+              },
+              {
+                "name": "ephemeralEncryptionKeyCurve"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Request encryption configuration fails if it contains unsupported members",
+      "steps": [
+        "From the public API catalog, open the parameter page for creating request encryption requirements with an empty list or a list containing unsupported members.",
+        "After Run is clicked, reject creation if the algorithm list is empty, the encryption method list is empty, or any algorithm, method, or curve is outside its support set.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason for the support set validation failure."
+      ]
+    },
+    {
+      "title": "Request retrieval supports both GET and POST by default",
+      "steps": [
+        "Open the capability that reads the preset request retrieval method configuration from the public API catalog.",
+        "After Run is clicked, read the preset configuration, which supports both get and post; post includes wallet metadata and a wallet nonce, does not require request encryption, and uses https://self-issued.me/v2 as the issuer.",
+        "When reading support status, display whether get is actually supported and whether a post configuration exists."
+      ]
+    },
+    {
+      "title": "Configuration fails when encryption is required but metadata is not sent",
+      "steps": [
+        "From the public API catalog, open the parameter page for a request post configuration that requires request encryption but disables metadata.",
+        "After Run is clicked, reject creation upon detecting the conflict between requiring request encryption and not sending metadata.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual explanation that request encryption requires wallet metadata."
+      ]
+    },
+    {
+      "title": "Configuration fails when wallet metadata is sent without an issuer",
+      "steps": [
+        "From the public API catalog, open the parameter page for a request post configuration that sends metadata but has an empty issuer.",
+        "After Run is clicked, reject creation upon detecting that wallet metadata is to be sent without an issuer.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason concerning the missing issuer."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "issuer"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Default algorithms and time-check options for signature configuration",
+      "steps": [
+        "Open the capability that reads the preset request signature configuration from the public API catalog.",
+        "After Run is clicked, read the preset configuration, which supports ES256, ES384, and ES512, supports both get and post, does not support multiple signatures, sets clockSkew to 15 seconds, and enables request audience checking.",
+        "The result displays the complete actual configuration and preserves optional settings explicitly provided by the user."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "clockSkew"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Signature configuration fails when the algorithm list is empty",
+      "steps": [
+        "From the public API catalog, open the parameter page for a signature configuration with an empty algorithm list.",
+        "After Run is clicked, first check whether the signature algorithm list is empty and reject creation if it is.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason for the triggered validation failure."
+      ]
+    },
+    {
+      "title": "Signature configuration fails when clock skew exceeds the upper limit",
+      "steps": [
+        "From the public API catalog, open the parameter page for a signature configuration with clock skew exceeding 60 seconds.",
+        "After Run is clicked, check whether the skew exceeds 60 seconds and reject creation if it does.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason for the triggered validation failure."
+      ]
+    },
+    {
+      "title": "Overall wallet configuration preserves defaults and compatible inputs",
+      "steps": [
+        "From the catalog, open the details of a capability that requires the corresponding complex configuration parameter, and omit that configuration's optional constructor fields from the input object.",
+        "After Run is clicked, preserve the signature configuration, response encryption configuration, known scope query, supported credential formats, transaction data types, clock, trusted prefixes, error dispatch policy, and registration certificate policy; by default, response encryption is unsupported, and errors are dispatched only to authenticated clients.",
+        "The result displays the actual overall configuration; compatible inputs are transferred into the overall configuration using the existing scope query, format, and transaction data settings."
+      ]
+    },
+    {
+      "title": "Reject wallet creation when trusted prefixes are missing",
+      "steps": [
+        "From the public API catalog, open the parameter page for an overall wallet configuration with an empty supportedClientIdPrefixes.",
+        "After Run is clicked, stop creation upon detecting that there are no trusted client prefixes.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason that at least one client prefix is required."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "supportedClientIdPrefixes"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "The expected prefix for multiple signatures must be in the trust list",
+      "steps": [
+        "From the public API catalog, open the parameter page for an overall wallet configuration whose expected prefix for multiple signatures is unsupported.",
+        "After Run is clicked, reject creation upon detecting that the prefix declared by the multiple-signature policy is absent from the supported prefix set.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason for the incompatible multiple-signature prefix configuration."
+      ]
+    },
+    {
+      "title": "Reject the corresponding transaction type when the selective disclosure format is unsupported",
+      "steps": [
+        "From the public API catalog, open the parameter page for an overall wallet configuration that configures the corresponding transaction data without supporting selective disclosure.",
+        "After Run is clicked, reject creation upon detecting that dc+sd-jwt format support is absent but a transaction type for that format is present.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason for the transaction format configuration conflict."
+      ]
+    },
+    {
+      "title": "Transaction data support configuration must include the baseline hash algorithm",
+      "steps": [
+        "Open the parameter page for the capability that creates a selective disclosure transaction support configuration from the public API catalog.",
+        "After Run is clicked, require hashAlgorithms to be nonempty and include sha-256, and preserve type and all supported algorithms.",
+        "Valid input produces a referenceable transaction data support configuration."
+      ]
+    },
+    {
+      "title": "Transaction support configuration fails if the algorithms are empty or the baseline hash is missing",
+      "steps": [
+        "From the public API catalog, open the parameter page for a selective disclosure transaction support configuration with an empty algorithm list or without sha-256.",
+        "After Run is clicked, check in constructor order that the algorithms are nonempty and include sha-256, and reject creation if validation fails.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason concerning the algorithm restrictions."
+      ]
+    },
+    {
+      "title": "The credential query set remains nonempty and its identifiers unique",
+      "steps": [
+        "Open the parameter page for the capability that creates a credential query set from the public API catalog.",
+        "After Run is clicked, check that the credentials list is nonempty and ensure that each query id is unique within the set.",
+        "The result displays the query set and id list saved in input order."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "id"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Construction fails when the credential query set is empty",
+      "steps": [
+        "From the public API catalog, open the parameter page for an empty credential query set.",
+        "After Run is clicked, first check whether the query set is empty and reject creation if it is.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason concerning an empty set or duplicate identifiers."
+      ]
+    },
+    {
+      "title": "The credential query set fails if it contains duplicate identifiers",
+      "steps": [
+        "From the public API catalog, open the parameter page for a credential query set with duplicate id values.",
+        "After Run is clicked, reject creation upon detecting duplicate query identifiers in the nonempty set.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason concerning an empty set or duplicate identifiers."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "id"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Query identifiers allow only letters, digits, underscores, and hyphens",
+      "steps": [
+        "Open the parameter page for the capability that creates a query identifier or claim identifier from the public API catalog.",
+        "After Run is clicked, require the text to be nonempty and consist entirely of English letters, digits, underscores, or hyphens, without trimming the original input.",
+        "The result displays an identifier object that preserves the original text."
+      ]
+    },
+    {
+      "title": "Construction fails when the query identifier is empty text",
+      "steps": [
+        "From the public API catalog, open the parameter page for a query identifier or claim identifier containing empty text.",
+        "After Run is clicked, first check whether the identifier text is empty and reject creation if it is.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason for the identifier validation failure."
+      ]
+    },
+    {
+      "title": "A query identifier fails if it contains characters outside the allowed set",
+      "steps": [
+        "From the public API catalog, open the parameter page for a query identifier or claim identifier containing spaces or characters outside the allowed set.",
+        "After Run is clicked, reject creation upon detecting that the identifier does not fully satisfy the character rules.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason for the identifier validation failure."
+      ]
+    },
+    {
+      "title": "Credential set options reference existing query identifiers",
+      "steps": [
+        "Open the parameter page for the credential set query creation and validation capability from the public API catalog.",
+        "After Run is clicked, require credential_sets to be nonempty if provided, and verify for each set and option that all query identifiers exist in credentials.",
+        "The result preserves set and option order, and valid credential sets can continue to be used in queries."
+      ]
+    },
+    {
+      "title": "Credential set options fail if they contain unknown identifiers",
+      "steps": [
+        "From the public API catalog, open the parameter page for credential set validation with options containing unknown query identifiers.",
+        "After Run is clicked, collect unknown identifiers and their positions for each set and option, and stop if any unknown identifiers are found.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason, including the set and option indices and unknown identifiers."
+      ]
+    },
+    {
+      "title": "Credential set options are nonempty and preserve the required flag's default value",
+      "steps": [
+        "Open the parameter page for the capability that creates credential set options from the public API catalog.",
+        "After Run is clicked, require options to be nonempty and the query identifiers within each option to be nonempty and unique; interpret required as true when omitted.",
+        "A valid result displays each option and whether it is actually required, without adding credential retrieval behavior."
+      ]
+    },
+    {
+      "title": "Empty options or duplicate query identifiers are rejected",
+      "steps": [
+        "From the public API catalog, open the parameter page for credential set options that are empty or contain duplicate identifiers.",
+        "After Run is clicked, check the option list, the query identifier lists within the options, and duplicate identifiers, and reject creation if invalid input is found.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason for the option validation failure."
+      ]
+    },
+    {
+      "title": "Credential queries preserve format metadata and default flags",
+      "steps": [
+        "Open the parameter page for the capability that creates an individual credential query from the public API catalog.",
+        "After Run is clicked, preserve id, format, meta, multiple, trusted_authorities, require_cryptographic_holder_binding, claims, and claim_sets; multiple defaults to false, and cryptographic holder binding defaults to true.",
+        "The result displays the created query; the selective disclosure and mobile document shortcuts use the dc+sd-jwt and mso_mdoc formats, respectively."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "format"
+              },
+              {
+                "name": "multiple"
+              },
+              {
+                "name": "claims"
+              },
+              {
+                "name": "id"
+              },
+              {
+                "name": "meta"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Reject claim sets when no claim queries are present",
+      "steps": [
+        "From the public API catalog, open the parameter page for a credential query where claims is null but claim_sets is provided.",
+        "After Run is clicked, reject creation upon detecting that claim_sets is provided without claims.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason that claim sets cannot be provided on their own."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "claims"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Claim sets reference unique, known claim identifiers",
+      "steps": [
+        "From the public API catalog, open the parameter page for a credential query with claim sets.",
+        "After Run is clicked, require claims to be nonempty and nonempty claim identifiers to be unique; when claim_sets is present, all claims must have identifiers, the sets must be nonempty, and they must reference only known identifiers.",
+        "A valid result preserves the order of claims and claim sets."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "claims"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Validation fails for empty claims, duplicate identifiers, or unknown references in claim sets",
+      "steps": [
+        "Open the parameter page for a credential query with invalid claims or claim sets from the public API catalog.",
+        "After Run is clicked, reject the corresponding construction if claims is empty, claim IDs are duplicated, a set references an unknown ID, a set is empty, or IDs within a set are duplicated.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason for claim set validation failure."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "claims"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Claim query values accept only non-null primitive values",
+      "steps": [
+        "Open the parameter page for the claim query creation capability from the public API catalog.",
+        "After Run is clicked, preserve nullable id, required path, and nullable values and intent_to_retain; when values is provided, accept only non-null string, Boolean, or numeric primitive values; an empty array remains valid.",
+        "Valid input produces a claim query object."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "id"
+              },
+              {
+                "name": "path"
+              },
+              {
+                "name": "values"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Claim queries containing null values or nested structures fail",
+      "steps": [
+        "Open the parameter page for a claim query whose values contains null, objects, or arrays from the public API catalog.",
+        "After Run is clicked, collect non-primitive and null values by element position and reject creation.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual explanation identifying the invalid element positions."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "values"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Mobile document claim paths must contain exactly two name segments",
+      "steps": [
+        "Open the parameter page for the mobile document claim creation capability from the public API catalog.",
+        "After Run is clicked, require path to contain exactly two name segments, representing the namespace and claim name respectively; preserve nullable intent_to_retain.",
+        "Valid input produces a mobile document claim query."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "path"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Mobile document paths with an invalid structure fail",
+      "steps": [
+        "Open the parameter page for a mobile document claim whose path does not contain two segments or contains an array segment from the public API catalog.",
+        "After Run is clicked, reject creation if the path length or any segment type fails to meet the mobile document rules.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason for path validation failure."
+      ]
+    },
+    {
+      "title": "Non-mobile-document claims must not include a retention intent field",
+      "steps": [
+        "Open the parameter page for a non-mobile-document claim with non-null intent_to_retain from the public API catalog.",
+        "After Run is clicked, reject the corresponding query upon detecting the retention intent field, which is available only for mobile documents.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason concerning the formats to which retention intent applies."
+      ]
+    },
+    {
+      "title": "Trusted authority types and values retain explicit protocol text",
+      "steps": [
+        "Open the parameter page for the trusted authority creation capability from the public API catalog.",
+        "After Run is clicked, require the type to be non-blank and the value list to be non-empty with every entry non-blank; the predefined types are aki, etsi_tl, and openid_federation, and URL lists are stored as external text.",
+        "The result displays the original type and all authority values."
+      ]
+    },
+    {
+      "title": "Construction fails when the trusted authority type is blank",
+      "steps": [
+        "Open the parameter page for a blank trusted authority type from the public API catalog.",
+        "After Run is clicked, reject creation upon detecting a blank type.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason for trusted authority validation failure."
+      ]
+    },
+    {
+      "title": "Construction fails when the trusted authority value list is empty",
+      "steps": [
+        "Open the parameter page for an empty trusted authority value list from the public API catalog.",
+        "After Run is clicked, reject creation upon detecting an empty value list.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason for trusted authority validation failure."
+      ]
+    },
+    {
+      "title": "Trusted authority lists containing blank values fail",
+      "steps": [
+        "Open the parameter page for a trusted authority value list containing blank entries from the public API catalog.",
+        "After Run is clicked, reject creation if any entry contains no non-blank content.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason for trusted authority validation failure."
+      ]
+    },
+    {
+      "title": "Format metadata must provide non-empty format constraints",
+      "steps": [
+        "Open the parameter page for the credential format metadata creation capability from the public API catalog.",
+        "After Run is clicked, require the selective disclosure vct_values list to be non-empty with every entry non-blank, and require the mobile document doctype_value to be non-blank.",
+        "The result displays the complete metadata object for the selected format."
+      ]
+    },
+    {
+      "title": "An empty selective disclosure type list fails",
+      "steps": [
+        "Open the parameter page for format metadata with empty vct_values from the public API catalog.",
+        "After Run is clicked, reject creation upon detecting that the vct_values list contains no elements.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason for format metadata validation failure."
+      ]
+    },
+    {
+      "title": "Selective disclosure types containing blank content fail",
+      "steps": [
+        "Open the parameter page for format metadata whose vct_values contains blank text from the public API catalog.",
+        "After Run is clicked, reject creation upon detecting blank text in the vct_values list.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason for format metadata validation failure."
+      ]
+    },
+    {
+      "title": "A blank mobile document type fails",
+      "steps": [
+        "Open the parameter page for format metadata with a blank doctype_value from the public API catalog.",
+        "After Run is clicked, reject creation upon detecting that doctype_value is blank text.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason for format metadata validation failure."
+      ]
+    },
+    {
+      "title": "Claim path concatenation and parent and tail queries preserve order",
+      "steps": [
+        "Open the parameter page for the claim path processing capability from the public API catalog.",
+        "After Run is clicked, require a non-empty path and store name, array index, or all-array-elements segments in input order; appending produces a new path, parent and tail are null for a single-segment path, and head returns the first segment.",
+        "The result area displays the corresponding path, path segment, or null."
+      ]
+    },
+    {
+      "title": "Claim array path indices must not be negative",
+      "steps": [
+        "Open the parameter page for array index path creation with a negative index from the public API catalog.",
+        "After Run is clicked, check that the index is non-negative when constructing an array index segment, and reject creation for a negative value.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason for the array index restriction."
+      ]
+    },
+    {
+      "title": "Claim path containment is determined by prefixes and wildcard segments",
+      "steps": [
+        "Open the parameter page for the claim path containment checking capability from the public API catalog.",
+        "After Run is clicked, containment holds only if the target path is at least as long and every prefix segment matches; an all-array-elements segment matches any array index or all-array-elements segment, while name segments and specific array index segments must be equal.",
+        "The result area displays the actual containment determination."
+      ]
+    },
+    {
+      "title": "Claim path serialization preserves the meanings of names, numbers, and null values",
+      "steps": [
+        "Open the parameter page for the claim path serialization and deserialization capability from the public API catalog.",
+        "After Run is clicked, represent the path as a JSON array, with strings representing names, non-negative integers representing array indices, and null representing all array elements.",
+        "The result preserves path semantics and order; the path array as a whole must still be non-empty."
+      ]
+    },
+    {
+      "title": "Claim paths containing unsupported elements fail",
+      "steps": [
+        "Open the parameter page for claim path deserialization with Boolean, decimal, object, or array elements from the public API catalog.",
+        "After Run is clicked, check each element and accept only strings, integers, or null; an invalid element terminates parsing.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason for path element parsing failure."
+      ]
+    },
+    {
+      "title": "Transaction data is parsed by query ID and format",
+      "steps": [
+        "Open the parameter page for the transaction data parsing capability from the public API catalog.",
+        "After Run is clicked, decode the URL-safe, unpadded Base64 and read type and credential_ids from the JSON, requiring all IDs to belong to the current query and reference the same format.",
+        "A successful result preserves the original encoding and decoded content according to dc+sd-jwt or mso_mdoc."
+      ]
+    },
+    {
+      "title": "Transaction data referencing unknown IDs or mixed formats fails",
+      "steps": [
+        "Open the parameter page for transaction data parsing with nonexistent IDs or mixed formats from the public API catalog.",
+        "After Run is clicked, stop parsing if credential_ids contains IDs outside the query ID set or the referenced credentials do not all use the same format.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason for transaction data validation failure."
+      ]
+    },
+    {
+      "title": "Transaction data construction preserves extensions and writes standard fields",
+      "steps": [
+        "Open the parameter page for the transaction data creation capability from the public API catalog.",
+        "After Run is clicked, write the user-provided extension content first, then overwrite the standard fields with type and credential_ids; for selective disclosure transactions, add transaction_data_hashes_alg when the input is non-empty; serialize as UTF-8 JSON, then apply URL-safe, unpadded Base64 encoding.",
+        "The result displays the encoded transaction data object; when no hash algorithms are provided, reading them returns the default list sha-256."
+      ]
+    },
+    {
+      "title": "Empty transaction data IDs or an explicitly empty hash list fail",
+      "steps": [
+        "Open the parameter page for transaction data with empty credential_ids or an empty hash list in the encoded content from the public API catalog.",
+        "After Run is clicked, require credential_ids in the decoded object to be non-empty, and require transaction_data_hashes_alg to be non-empty if provided in a selective disclosure object.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual transaction data content restriction."
+      ]
+    },
+    {
+      "title": "Verifier attestation information preserves format data and associated IDs",
+      "steps": [
+        "Open the parameter page for the verifier attestation information creation and parsing capability from the public API catalog.",
+        "After Run is clicked, require a non-empty attestations list, with each entry containing format, data, and nullable credential_ids; format must be a non-empty string, data must be a string primitive or an object, and the predefined formats are jwt and registration_cert.",
+        "The result displays an object preserving all attestation information."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "format"
+              },
+              {
+                "name": "data"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Empty verifier attestations or invalid attestation data are rejected",
+      "steps": [
+        "Open the parameter page for verifier attestation information with an empty list or an invalid data type from the public API catalog.",
+        "After Run is clicked, reject creation upon detecting an empty attestation list, an empty format string, or data that is neither a string primitive nor an object.",
+        "The result area displays “调用失败：” (“Call failed:”) and the actual reason for attestation data validation failure."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "data"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Plaintext requests construct content to be validated from query parameters",
+      "steps": [
+        "Open the parameter page for the capability to parse authorization requests from URLs from the public API catalog.",
+        "After Run is clicked, parse the complete URI, take the first value for parameters with the same name, and read response_type, dcql_query, scope, nonce, response_mode, client_metadata, client_id, response_uri, redirect_uri, state, transaction_data, and verifier_info.",
+        "The request proceeds through authentication and content validation, and the result area displays the actual parsing outcome."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "nonce"
+              },
+              {
+                "name": "state"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Requests containing both inline and referenced content are rejected",
+      "steps": [
+        "Open the parameter page for an authorization request with non-empty request and a provided request_uri from the public API catalog.",
+        "After Run is clicked, first check that request_uri is not also present, and stop request retrieval if a conflict is detected.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "Inline requests must not include a reference retrieval method",
+      "steps": [
+        "Open the parameter page for an authorization request with non-empty request and a provided request_uri_method from the public API catalog.",
+        "After Run is clicked, reject processing upon detecting a retrieval method accompanying an inline signed request.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "The request reference retrieval method recognizes only two lowercase values",
+      "steps": [
+        "Open the parameter page for an authorization request whose request_uri_method is neither get nor post from the public API catalog.",
+        "After Run is clicked, check the retrieval method before selecting the request source, and stop processing if any other text is found.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "Request references accept only secure transport URLs",
+      "steps": [
+        "Open the parameter page for an authorization request whose request_uri is nonempty but is not HTTPS from the public API catalog.",
+        "After clicking Run, check that the reference URL uses HTTPS, and stop if the address format is invalid or another transport scheme is used.",
+        "The results area shows the actual URL parsing failure details, and no request is made for the referenced content."
+      ]
+    },
+    {
+      "title": "Inline signed requests do not initiate network interactions to fetch content",
+      "steps": [
+        "Open the parameter page for the capability that provides signed content directly in request from the public API catalog.",
+        "After clicking Run, read the request text directly, use https://self-issued.me/v2 as the expected audience, and continue signature and client validation.",
+        "The results show the actual parsing outcome for the inline content, without an additional request to request_uri."
+      ]
+    },
+    {
+      "title": "Use the GET method to fetch referenced requests by default",
+      "steps": [
+        "Open the parameter page for the capability whose request_uri_method is omitted or is get from the public API catalog.",
+        "After clicking Run, confirm that the wallet supports get, then send a GET request to the complete HTTPS address specified by request_uri, with the Accept request header set to application/oauth-authz-req+jwt, and read the response body directly as the signed request. Accept uses the fixed accepted type application/oauth-authz-req+jwt.",
+        "Continue validating the fetched request content and display the actual parsing result."
+      ],
+      "contracts": {
+        "endpoints": [
+          {
+            "name": "Fetch a referenced authorization request using GET",
+            "method": "GET",
+            "url": "The complete HTTPS address specified by request_uri",
+            "params": [
+              {
+                "in": "header",
+                "name": "Accept",
+                "type": "Text",
+                "required": true,
+                "default": "application/oauth-authz-req+jwt",
+                "source": "Fixed accepted type"
+              }
+            ],
+            "note": "The response body is the signed request text."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Reject reference fetching when GET is unsupported",
+      "steps": [
+        "Open the parameter page for a referenced request that selects get when the wallet does not support that method from the public API catalog.",
+        "After clicking Run, detect that get is unsupported before making a network request, and stop fetching.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "Fall back to GET when an explicitly selected POST method lacks support",
+      "steps": [
+        "Open the parameter page for a referenced request that selects post when there is no post configuration and get is supported from the public API catalog.",
+        "After clicking Run, fall back to GET according to the original fetching rules, send a GET request to the complete HTTPS address specified by request_uri, and declare acceptance of application/oauth-authz-req+jwt. Accept uses the fixed accepted type application/oauth-authz-req+jwt.",
+        "Display the actual parsing result for the content obtained through the GET fallback."
+      ],
+      "contracts": {
+        "endpoints": [
+          {
+            "name": "Fetch a referenced authorization request using GET",
+            "method": "GET",
+            "url": "The complete HTTPS address specified by request_uri",
+            "params": [
+              {
+                "in": "header",
+                "name": "Accept",
+                "type": "Text",
+                "required": true,
+                "default": "application/oauth-authz-req+jwt",
+                "source": "Fixed accepted type"
+              }
+            ],
+            "note": "The response body is the signed request text."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Send wallet metadata and a nonce using POST",
+      "steps": [
+        "Open the parameter page for a referenced request that selects post and has support configured from the public API catalog.",
+        "After clicking Run, generate wallet_nonce according to the configuration and send a POST form to the complete HTTPS address specified by request_uri, with the Accept request header set to application/oauth-authz-req+jwt. The form includes only wallet_nonce text and wallet_metadata JSON text, according to which fields are enabled. Accept uses the fixed accepted type application/oauth-authz-req+jwt.",
+        "After reading the response body, validate the audience against the issuer in the metadata sent or the default https://self-issued.me/v2."
+      ],
+      "contracts": {
+        "endpoints": [
+          {
+            "name": "Fetch a referenced authorization request using POST",
+            "method": "POST",
+            "url": "The complete HTTPS address specified by request_uri",
+            "params": [
+              {
+                "in": "header",
+                "name": "Accept",
+                "type": "Text",
+                "required": true,
+                "default": "application/oauth-authz-req+jwt",
+                "source": "Fixed accepted type"
+              },
+              {
+                "in": "body",
+                "name": "wallet_nonce",
+                "type": "Text",
+                "required": false
+              },
+              {
+                "in": "body",
+                "name": "wallet_metadata",
+                "type": "JSON text",
+                "required": false
+              }
+            ],
+            "note": "Form fields are sent according to which fields are enabled; the response body is the signed request text."
+          }
+        ],
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "issuer"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Publish an ephemeral public key and decrypt content in request encryption mode",
+      "steps": [
+        "Open the parameter page for a referenced request that selects post and requires request encryption from the public API catalog.",
+        "After clicking Run, generate an ephemeral elliptic curve key for encryption using the configured curve. Send only the public key in wallet_metadata's jwks, require the received content to have cty set to JWT and both alg and enc in their configured sets, and perform actual decryption using the ephemeral private key.",
+        "Continue validating the signed request obtained through decryption, and display the actual parsing outcome in the results area."
+      ]
+    },
+    {
+      "title": "Fail upon receiving a request that does not meet the encryption requirements",
+      "steps": [
+        "Open the parameter page for the encrypted request fetching capability whose response content type or algorithm does not match from the public API catalog.",
+        "After clicking Run, stop decryption and parsing if cty is not JWT or the algorithm or encryption method is not configured.",
+        "The results area shows “调用失败：” (“Call failed:”) and the actual reason validation failed before decryption."
+      ]
+    },
+    {
+      "title": "Fail upon receiving content that cannot be decrypted using the current ephemeral private key",
+      "steps": [
+        "Open the parameter page for the encrypted request fetching capability whose response uses the wrong key from the public API catalog.",
+        "After clicking Run, perform actual decryption using the current ephemeral private key, and abort subsequent validation if cryptographic verification fails.",
+        "The results area shows “调用失败：” (“Call failed:”) and the actual cryptographic processing failure details."
+      ]
+    },
+    {
+      "title": "Check the client ID, wallet nonce and audience of the signed request separately",
+      "steps": [
+        "Open the parameter page for the capability that has successfully fetched a signed request from the public API catalog.",
+        "After clicking Run, first parse the signed text and check that alg is in the wallet's supported list, then require client_id to match the outer value; if wallet_nonce was sent, require it to match; if audience checking is enabled, require aud to contain exactly one element equal to the expected issuer.",
+        "If the checks pass, represent the received request as signed and continue authenticating the verifier."
+      ]
+    },
+    {
+      "title": "Fail when the request signature algorithm is not in the allowed list",
+      "steps": [
+        "Open the parameter page for a fetched signed request that uses an unsupported alg from the public API catalog.",
+        "After clicking Run, detect that the signature algorithm is unsupported before checking the client identifier, and terminate processing.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "Fail when the client identifier inside the request differs from the outer value",
+      "steps": [
+        "Open the parameter page for a fetched signed request whose client_id differs from the outer value from the public API catalog.",
+        "After clicking Run, reject content whose internal client identifier does not match before validating the nonce and audience.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "Fail when the wallet nonce in the request differs from the value sent this time",
+      "steps": [
+        "Open the parameter page for a request for which wallet_nonce was sent but the signed content contains a different value from the public API catalog.",
+        "After clicking Run, compare wallet_nonce in the signed content with the value sent this time, and reject processing if they differ.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "Reject processing when the request audience is missing",
+      "steps": [
+        "Open the parameter page with audience checking enabled and aud missing from the public API catalog.",
+        "After clicking Run, reject the signed request after detecting that the audience is absent.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "Reject processing when the request audience contains multiple elements",
+      "steps": [
+        "Open the parameter page with audience checking enabled and aud containing multiple elements from the public API catalog.",
+        "After clicking Run, reject the signed request after detecting that the audience contains more than one element.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "Fail when the request audience differs from the expected issuer",
+      "steps": [
+        "Open the parameter page with audience checking enabled and aud differing from the expected issuer from the public API catalog.",
+        "After clicking Run, require the sole audience to equal the issuer in the wallet metadata or the default issuer, and reject it if they differ.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "issuer"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Retain other signature checks when audience checking is disabled",
+      "steps": [
+        "Open the parameter page for the signed request capability with audience checking disabled from the public API catalog.",
+        "After clicking Run, still check the signature structure, algorithm, client identifier, and any wallet nonce sent, while skipping the audience field check.",
+        "The results show the actual request parsing outcome after the remaining checks."
+      ]
+    },
+    {
+      "title": "Authenticate preregistered clients using their registration information",
+      "steps": [
+        "Open the parameter page for the request parsing capability that uses a preregistered identifier from the public API catalog.",
+        "After clicking Run, look for an exactly matching client registration in the trust configuration. A signed request also requires a signature configuration in that registration; then validate the request using the registered algorithm and public key set.",
+        "After validation passes, retain the registered client ID and legal name, and continue content validation."
+      ]
+    },
+    {
+      "title": "Reject unregistered clients or clients lacking signature configuration",
+      "steps": [
+        "Open the parameter page for a preregistered client request whose client is unregistered or lacks the required signature configuration from the public API catalog.",
+        "After clicking Run, stop authentication if no client registration is found or if the signed request lacks a registered signature configuration.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "Allow only unsigned requests for clients identified by a redirect URI",
+      "steps": [
+        "Open the parameter page for the request parsing capability for clients identified by a redirect URI from the public API catalog.",
+        "After clicking Run, require the request to be unsigned and parse the original client identifier as an HTTPS URL.",
+        "After authentication succeeds, use that URL as the client identifier and continue validating the response address."
+      ]
+    },
+    {
+      "title": "Reject signed requests from clients identified by a redirect URI",
+      "steps": [
+        "Open the parameter page for a client identified by a redirect URI that provides a signed request from the public API catalog.",
+        "After clicking Run, detect that this trust method does not allow signed requests before parsing the client address, and stop authentication.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "Check the trust chain and domain name for a client identified by a certificate DNS name",
+      "steps": [
+        "From the public API catalog, open the parameter page for resolving requests from clients identified by a certificate DNS name.",
+        "After the user taps Run, require a signed request and a nonempty x5c. Parse the certificate chain and invoke the configured trust callback. Check that the original client domain name appears in the leaf certificate’s DNS subject alternative names.",
+        "After the checks pass, validate the request signature using the leaf certificate's public key, and retain the client domain name and leaf certificate."
+      ]
+    },
+    {
+      "title": "Reject when the certificate chain is missing, invalid, or untrusted",
+      "steps": [
+        "Open the parameter page for a certificate client request whose certificate chain is unacceptable from the public API catalog.",
+        "After clicking Run, parse x5c and apply the actual trust rules. Stop authentication if the chain is missing or empty, a certificate cannot be parsed, or the trust result is negative.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "Reject when the certificate domain names do not include the client identifier",
+      "steps": [
+        "Open the parameter page for a certificate domain name client that is absent from the leaf certificate's subject alternative names from the public API catalog.",
+        "After clicking Run, stop authentication after detecting that the leaf certificate's DNS subject alternative names are absent or do not include the client domain name.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "Check the leaf certificate digest for certificate hash clients",
+      "steps": [
+        "Open the parameter page for the request parsing capability for certificate hash clients from the public API catalog.",
+        "After clicking Run, require a signed request and a trusted certificate chain, hash the leaf certificate's DER bytes using SHA-256, encode the result using URL-safe unpadded Base64, and compare it character for character with the original client identifier.",
+        "After the checks pass, retain the leaf certificate and validate the request signature using its public key."
+      ]
+    },
+    {
+      "title": "Reject when the certificate hash identifier does not match the leaf certificate digest",
+      "steps": [
+        "Open the parameter page for a certificate hash client whose identifier does not match the leaf certificate digest from the public API catalog.",
+        "After clicking Run, calculate the leaf certificate digest and stop authentication if the encoded result differs from the client's original identifier.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "For a client identified by a DID, check the key subresource and retrieve its public key",
+      "steps": [
+        "From the public API catalog, open the parameter page for resolving requests from clients identified by a DID.",
+        "After the user taps Run, require a signed request and a valid decentralized identifier (DID). The kid must be an absolute URL for a subresource of that DID. Obtain the public key through the configured key lookup callback.",
+        "After finding the public key, use it to validate the signature and retain the client identifier."
+      ]
+    },
+    {
+      "title": "Fail when the decentralized key ID is missing or does not belong to the client",
+      "steps": [
+        "Open the parameter page for a DID-identified client whose kid is missing or does not belong to that client from the public API catalog.",
+        "After clicking Run, check that kid exists, has a valid format, and has the same root identifier. Stop authentication if any condition is not met.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "Fail when decentralized key lookup does not obtain a public key",
+      "steps": [
+        "Open the parameter page for a decentralized key lookup whose response is empty or fails from the public API catalog.",
+        "After clicking Run, attempt the configured key lookup and stop authentication if no public key can be obtained.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "Check the signature, time, subject, and public key of the verifier attestation",
+      "steps": [
+        "Open the parameter page for verifier attestation client request parsing from the public API catalog.",
+        "After clicking Run, require a signed request, read the jwt text from the header, require the attestation typ to be verifier-attestation+jwt, perform the configured actual signature verification and time validation, require iss, sub, exp, and cnf.jwk to be present, require cnf.jwk to be an asymmetric public key, and require sub to match the original client identifier.",
+        "Authentication retains the public key, redirect_uris, and response_uris from the attestation; the public key is subsequently used to verify the request signature."
+      ]
+    },
+    {
+      "title": "Reject missing or invalid verifier attestations",
+      "steps": [
+        "Open the parameter page for a missing verifier attestation or attestation content that fails authentication from the public API catalog.",
+        "After clicking Run, jwt must be parseable signed text with the correct type, a trusted signature, and a matching subject; stop if the requirements of this attestation authentication path are not met.",
+        "The result area displays the actual conclusion that the attestation is invalid and the retained reason."
+      ]
+    },
+    {
+      "title": "Request signature checks cover type, signature, and validity period",
+      "steps": [
+        "Open the parameter page for request parsing for any supported signed client from the public API catalog.",
+        "After clicking Run, require the request type to be oauth-authz-req+jwt, perform actual signature verification using the public key obtained through client authentication, and validate any provided exp and nbf against the wallet clock and clock skew in whole seconds.",
+        "On success, obtain the authenticated request content without requiring time fields that the source code does not mandate."
+      ]
+    },
+    {
+      "title": "Fail when the request expiration time or not-before time does not meet the requirements",
+      "steps": [
+        "Open the parameter page for a signed request whose timing does not satisfy the wallet clock and clock skew requirements from the public API catalog.",
+        "After clicking Run, check that any provided exp has not expired and any provided nbf permits use already; stop signature authentication if a time restriction is violated.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "The digital credential channel matches content structure to the specified protocol",
+      "steps": [
+        "Open the parameter page for digital credential channel request parsing from the public API catalog.",
+        "After clicking Run, support only openid4vp-v1-unsigned, openid4vp-v1-signed, and openid4vp-v1-multisigned; interpret a request object as a general multi-signature representation, a primitive request value as a compact signature representation, and all other content as unsigned.",
+        "The protocol name must match the content structure; on success, continue with client authentication and content validation."
+      ]
+    },
+    {
+      "title": "The digital credential channel rejects unknown protocol names",
+      "steps": [
+        "Open the parameter page for a digital credential channel using an unsupported protocol from the public API catalog.",
+        "After clicking Run, identify the request content, then terminate parsing if the protocol name is not one of the three supported values.",
+        "The result displays “调用完成” (“Call completed”) and a conclusion that the request is invalid because the channel protocol is unsupported."
+      ]
+    },
+    {
+      "title": "Fail when the digital credential channel protocol does not match the request structure",
+      "steps": [
+        "Open the parameter page for a digital credential channel protocol that does not match the request content structure from the public API catalog.",
+        "After clicking Run, require unsigned to correspond to unsigned content, signed to a compact signature, and multisigned to general multi-signature content; stop on a mismatch.",
+        "The result displays “调用完成” (“Call completed”) and the reason for the protocol/content mismatch, with empty dispatch details."
+      ]
+    },
+    {
+      "title": "Unsigned digital credential requests use the origin identity",
+      "steps": [
+        "Open the parameter page for unsigned request parsing on the digital credential channel from the public API catalog.",
+        "After clicking Run, use the origin passed by the channel directly as the authenticated origin identity, without obtaining the client identity from the request payload.",
+        "After content validation succeeds, the client identity in the result is that origin, and state remains null."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "state"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Multi-signature requests select the first signature matching an expected prefix",
+      "steps": [
+        "Open the parameter page for a digital credential request with the multi-signature policy enabled from the public API catalog.",
+        "After clicking Run, read client_id from the protected headers in the original signature order, select the first supported signature matching a prefix expected by the policy, authenticate the corresponding client, and perform actual signature verification.",
+        "Continue content validation using the selected signature's payload, and process the verifier attestation information in that signature's header according to the implementation."
+      ]
+    },
+    {
+      "title": "Reject requests when the multi-signature policy is not enabled",
+      "steps": [
+        "Open the parameter page for a multi-signature request whose policy does not support multiple signatures from the public API catalog.",
+        "After clicking Run, reject authentication when the wallet's multi-signature policy is found not to support this request type.",
+        "The result displays “调用完成” (“Call completed”) and the actual conclusion that the request is invalid because multi-signature requests are unsupported or no prefix matches."
+      ]
+    },
+    {
+      "title": "Reject multi-signature requests when no expected prefix matches",
+      "steps": [
+        "Open the parameter page for a multi-signature request in which no signature matches an expected prefix from the public API catalog.",
+        "After clicking Run, check the signatures in order and reject authentication if none matches an expected prefix.",
+        "The result displays “调用完成” (“Call completed”) and the actual conclusion that the request is invalid because multi-signature requests are unsupported or no prefix matches."
+      ]
+    },
+    {
+      "title": "Validate authorization content in the channel's fixed order",
+      "steps": [
+        "Open the parameter page for authorization parsing after successful client authentication from the public API catalog.",
+        "After clicking Run, the HTTP order is response type, scope parsing, state, nonce, response mode, query, transaction data, verifier attestation, and client metadata; the digital credential order is response type, nonce, scope parsing, query, response mode, client metadata, transaction data, verifier attestation, and expected origins for signed content.",
+        "The result object retains the actual values of client, responseMode, state, nonce, responseEncryptionSpecification, vpFormatsSupported, query, transactionData, and verifierInfo."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "responseMode"
+              },
+              {
+                "name": "nonce"
+              },
+              {
+                "name": "state"
+              },
+              {
+                "name": "client"
+              },
+              {
+                "name": "responseEncryptionSpecification"
+              },
+              {
+                "name": "vpFormatsSupported"
+              },
+              {
+                "name": "query"
+              },
+              {
+                "name": "transactionData"
+              },
+              {
+                "name": "verifierInfo"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "The response type accepts only the verifiable presentation token type",
+      "steps": [
+        "Open the parameter page for authorization request response_type validation from the public API catalog.",
+        "After clicking Run, trim leading and trailing whitespace from response_type and require it to be nonempty and equal only to vp_token; reject other combinations.",
+        "On success, continue with the next content validation step for this channel."
+      ]
+    },
+    {
+      "title": "Reject missing or unsupported response types",
+      "steps": [
+        "Open the parameter page for an authorization request whose response_type is missing, blank, or not vp_token from the public API catalog.",
+        "After clicking Run, short-circuit parsing at response type validation without continuing to subsequent nonce and query checks.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "nonce"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Reject authorization requests with a missing nonce",
+      "steps": [
+        "Open the parameter page for an authorization request without nonce from the public API catalog.",
+        "After clicking Run, reject the content when nonce is found to be null at its step in the channel's fixed validation order.",
+        "The result displays “调用完成” (“Call completed”) and a conclusion that the request is invalid because the nonce is missing; empty text is not additionally treated as missing."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "nonce"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Select only one source between a direct query and scope mappings",
+      "steps": [
+        "Open the parameter page for authorization query parsing from the public API catalog.",
+        "After clicking Run, remove openid from scope and accept only one source: a nonempty dcql_query or the remaining scopes; search the scopes in their original order for the first known mapping, and require all resulting credential formats to be supported by the wallet.",
+        "The result displays the complete parsed query; the query only describes the required credentials and does not additionally search the wallet's credentials."
+      ]
+    },
+    {
+      "title": "Reject requests containing both a direct query and scopes",
+      "steps": [
+        "Open the parameter page for an authorization request containing both dcql_query and non-identity scopes from the public API catalog.",
+        "After clicking Run, stop query parsing when more than one query source is detected.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "Reject authorization requests with no query source",
+      "steps": [
+        "Open the parameter page for an authorization request with neither a valid dcql_query nor any other scopes from the public API catalog.",
+        "After clicking Run, reject parsing when no query source is detected.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "Reject requests when none of the scopes has a preconfigured query mapping",
+      "steps": [
+        "Open the parameter page for an authorization request that uses only scopes with no known mappings from the public API catalog.",
+        "After clicking Run, search for a known query in the original scope order and stop if none matches.",
+        "The result displays “调用完成” (“Call completed”) and a conclusion that the request is invalid because of unknown scopes."
+      ]
+    },
+    {
+      "title": "Reject query formats unsupported by the wallet",
+      "steps": [
+        "Open the parameter page for an authorization request whose query uses a format unsupported by the wallet from the public API catalog.",
+        "After clicking Run, check all query formats after successful query parsing and stop if an unsupported format is found.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "Use the correct address field for each response mode",
+      "steps": [
+        "Open the parameter page for HTTP authorization request response mode validation from the public API catalog.",
+        "After clicking Run, direct_post and direct_post.jwt use only response_uri and must not include redirect_uri; query, query.jwt, fragment, and fragment.jwt use only redirect_uri and must not include response_uri; the default mode is fragment, and the address must use HTTPS.",
+        "Redirect identifier clients may omit the address and use the client identifier; all other clients must provide the corresponding address."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "query"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Reject conflicting or missing response address fields",
+      "steps": [
+        "Open the parameter page for an HTTP authorization request whose address fields do not satisfy the selected mode from the public API catalog.",
+        "After clicking Run, stop content validation if the response mode check finds the other, prohibited address field, a missing required address, or an address that does not use HTTPS.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "The response address must also satisfy the authenticated client's constraints",
+      "steps": [
+        "Open the parameter page for request parsing with client address restrictions from the public API catalog.",
+        "After clicking Run, require the response address of a redirect identifier client to match the client identifier exactly; for a certificate domain-name client, require the address host to match the domain name; when a verifier attestation contains a nonempty allowed-address list, require the address to appear in the corresponding redirect_uris or response_uris.",
+        "Retain the selected response mode and address after all client constraints are satisfied."
+      ]
+    },
+    {
+      "title": "Fail when the response address is outside the client's allowed set",
+      "steps": [
+        "Open the parameter page for an authenticated client whose response address does not satisfy its identity constraints from the public API catalog.",
+        "After clicking Run, check the address against the client identifier, certificate domain name, or nonempty allowed-address list in the attestation, according to the client trust method in use, and stop on a mismatch.",
+        "The result area displays “调用完成” (“Call completed”) and an invalid request result, preserving the corresponding validation errors and details when dispatch is permitted."
+      ]
+    },
+    {
+      "title": "Digital credential response modes are limited to the channel's two modes",
+      "steps": [
+        "Open the parameter page for digital credential channel response modes from the public API catalog.",
+        "After clicking Run, recognize only dc_api and dc_api.jwt, without using an external redirect address.",
+        "A successful result retains the corresponding channel response mode."
+      ]
+    },
+    {
+      "title": "Signed digital credential requests validate expected origins",
+      "steps": [
+        "Open the parameter page for signed request parsing on the digital credential channel from the public API catalog.",
+        "After clicking Run, require expected_origins to be present and to contain the origin passed by the channel; do not apply this additional check to unsigned content.",
+        "On success, the request result retains the authenticated client and query, with state set to null."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "state"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Fail when a signed channel request lacks expected origins",
+      "steps": [
+        "Open the parameter page for a signed digital credential request without expected_origins from the public API catalog.",
+        "After clicking Run, reject the content during validation when the expected origins field is found to be missing.",
+        "The result displays “调用完成” (“Call completed”) and the actual conclusion that the request is invalid because origins are missing or do not match."
+      ]
+    },
+    {
+      "title": "Fail when a signed channel request's origin is not in the allowed list",
+      "steps": [
+        "Open the parameter page for a signed digital credential request whose origin is not in expected_origins from the public API catalog.",
+        "After clicking Run, reject the content during validation when the origin passed by the channel is found not to belong to the allowed list.",
+        "The result displays “调用完成” (“Call completed”) and the actual conclusion that the request is invalid because origins are missing or do not match."
+      ]
+    },
+    {
+      "title": "Check authorization transaction data types and the intersection of available hash algorithms",
+      "steps": [
+        "Open the parameter page for authorization request parsing with transaction data from the public API catalog.",
+        "After clicking Run, parse transaction_data entry by entry; mobile document transaction types must be among the configured types, and selective disclosure transaction types must be supported, with at least one hash algorithm in common between those used and the supported list.",
+        "The request result retains all validated transaction data in its original order."
+      ]
+    },
+    {
+      "title": "Fail when an authorization transaction type or hash algorithm is unsupported",
+      "steps": [
+        "Open the parameter page for an authorization request whose transaction data has no supported type or no hash algorithm intersection from the public API catalog.",
+        "After clicking Run, process entries individually and stop transaction data processing if an unsupported transaction type is found or the hash algorithm sets have no intersection.",
+        "The result displays “调用完成” (“Call completed”) and a conclusion that the transaction data is invalid, retaining the actual reason."
+      ]
+    },
+    {
+      "title": "Verifier attestation reference IDs must come from the current query",
+      "steps": [
+        "Open the parameter page for the authorization request parsing capability with verifier_info from the public API catalog.",
+        "After clicking Run, parse each attestation item and check credential_ids; all supplied IDs must exist in the current query.",
+        "The request result retains the validated attestation information."
+      ]
+    },
+    {
+      "title": "Fail when a verifier attestation references an unknown credential ID",
+      "steps": [
+        "Open the parameter page for an authorization request whose attestation item references an unknown query ID from the public API catalog.",
+        "After clicking Run, reject the content if credential_ids in any attestation item references an ID outside the current query.",
+        "The result displays “调用完成” (Call completed) and the actual reason why the verifier attestation is invalid."
+      ]
+    },
+    {
+      "title": "Check client metadata encryption requirements according to the response mode",
+      "steps": [
+        "Open the parameter page for the request parsing capability with client_metadata from the public API catalog.",
+        "After clicking Run, first parse jwks and encrypted_response_enc_values_supported. When encryption is not required, declaring this list of encryption methods is prohibited; when encryption is required, usable keys must be available, and the default encryption method is A128GCM.",
+        "The result retains an encryption description consistent with the current response mode; the encryption description is null for unencrypted requests."
+      ]
+    },
+    {
+      "title": "The client key set must be nonempty and its IDs unique",
+      "steps": [
+        "Open the parameter page for the client metadata key set validation capability from the public API catalog.",
+        "After clicking Run, if jwks is supplied, parse its object and require the key set to be nonempty and each kid to be unique within the set; if encrypted_response_enc_values_supported is supplied, require the list to be nonempty.",
+        "Once validated, it participates in negotiating encryption parameters for the current response."
+      ]
+    },
+    {
+      "title": "Fail when the client key set or encryption method list is invalid",
+      "steps": [
+        "Open the parameter page for client metadata with an empty set or duplicate kid values from the public API catalog.",
+        "After clicking Run, stop if the jwks set is empty, kid values are duplicated, the encryption method list is explicitly empty, or the key set cannot be parsed.",
+        "The result displays “调用完成” (Call completed) and the actual conclusion that the client metadata is invalid or the keys cannot be parsed."
+      ]
+    },
+    {
+      "title": "Select common response encryption parameters in wallet preference order",
+      "steps": [
+        "Open the parameter page for the client metadata parsing capability that requires an encrypted response from the public API catalog.",
+        "After clicking Run, first select the first common encryption method in the wallet's supportedMethods order, then select the first algorithm with a matching key in the wallet's supportedAlgorithms order; keys must have nonempty kid and alg values, ECDH algorithms must use elliptic curve keys, and RSA algorithms must use the corresponding public keys.",
+        "The result retains the selected algorithm, encryption method, and recipient key."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "supportedMethods"
+              },
+              {
+                "name": "supportedAlgorithms"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Reject when common response encryption parameters are missing",
+      "steps": [
+        "Open the parameter page for a request that requires an encrypted response but has no common parameters between the wallet and client from the public API catalog.",
+        "After clicking Run, stop negotiation if the wallet does not support response encryption, there is no common encryption method, or no key is usable with a supported algorithm.",
+        "The result displays “调用完成” (Call completed) and the actual reason why the client metadata is unsupported."
+      ]
+    },
+    {
+      "title": "Negotiate credential format algorithms using the intersection of both parties' lists",
+      "steps": [
+        "Open the parameter page for the capability whose client metadata includes supported credential formats from the public API catalog.",
+        "After clicking Run, the verifier must support all formats in the query; when both parties supply format algorithm lists, retain their intersection; when only one party supplies a list, use that party's list; retain at least one credential format that both parties can use.",
+        "The result displays the negotiated selective disclosure and mobile document algorithm configurations."
+      ]
+    },
+    {
+      "title": "Reject when credential format algorithms have no common support",
+      "steps": [
+        "Open the parameter page for client and wallet declarations whose format algorithms have no intersection from the public API catalog.",
+        "After clicking Run, stop if both parties declare algorithm lists but their intersection is empty, or if there is no commonly supported credential format.",
+        "The result displays “调用完成” (Call completed) and the actual invalidity conclusion that the wallet does not support the client's credential formats."
+      ]
+    },
+    {
+      "title": "Retain dispatch information for parsing errors according to the authentication stage",
+      "steps": [
+        "Open the parameter page for the capability that encounters a controlled error while parsing an HTTP request from the public API catalog.",
+        "After clicking Run, retrieval-stage errors include no dispatch information; during authentication, attempt to generate details only when all clients are allowed; for content errors after authentication, attempt to generate details based on the authenticated identity.",
+        "The result displays the invalid request and the dispatch information actually available, without automatically sending an error to the verifier."
+      ]
+    },
+    {
+      "title": "Error dispatch addresses must satisfy identity and mode restrictions",
+      "steps": [
+        "Open the parameter page for the error dispatch detail derivation capability from the public API catalog.",
+        "After clicking Run, the response mode must be recognizable, the address fields must not conflict and must parse as HTTPS, and authenticated clients must also satisfy the identity constraints for the mode-specific address; do not generate details when the mode-specific address cannot be safely determined.",
+        "The error dispatch details in the result are null or contain the actual responseMode, nonce, state, clientId, and a parseable encryption description."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "clientId"
+              },
+              {
+                "name": "responseMode"
+              },
+              {
+                "name": "nonce"
+              },
+              {
+                "name": "state"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Choose sending or address encoding according to the request's response mode",
+      "steps": [
+        "Open the parameter page for the response dispatch capability from the public API catalog.",
+        "After clicking Run, direct_post and direct_post.jwt send network form submissions; query, query.jwt, fragment, and fragment.jwt only encode redirect addresses; digital credential modes are not dispatched over HTTP.",
+        "The result displays the actual sending outcome or encoded address, without automatically opening the encoded address in a browser."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "query"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Retain the verifier's acceptance outcome after submitting a form response",
+      "steps": [
+        "Open the parameter page for the dispatch capability with the direct_post response mode from the public API catalog.",
+        "After clicking Run, send a POST to the full response_uri address in the request, with content type application/x-www-form-urlencoded and the form encoded as US-ASCII bytes; on consent, include vp_token JSON text and nullable state; on denial, include error text access_denied and nullable state.",
+        "Display an accepted result when the verifier's response status is in the success range; otherwise, display a rejected result, including a parseable redirect_uri."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "error"
+              },
+              {
+                "name": "state"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Do not generate a redirect address from an empty verifier response body",
+      "steps": [
+        "Open the parameter page for the response sending capability with a blank verifier response body from the public API catalog.",
+        "After clicking Run, read the complete response body; do not parse a blank body as JSON.",
+        "The result displays acceptance or rejection based on the actual HTTP status, with a null redirect address."
+      ]
+    },
+    {
+      "title": "Parse the optional redirect address when a verifier response body is present",
+      "steps": [
+        "Open the parameter page for the response sending capability whose verifier response body is a valid object from the public API catalog.",
+        "After clicking Run, read the optional redirect_uri; if supplied, require it to be text that parses as a valid URI; no additional HTTPS restriction is required for this subsequent URI.",
+        "The result displays acceptance or rejection and the address actually parsed, or null."
+      ]
+    },
+    {
+      "title": "Fail when the verifier response body format or redirect address is invalid",
+      "steps": [
+        "Open the parameter page for the response sending capability whose verifier response body or redirect_uri is invalid from the public API catalog.",
+        "After clicking Run, stop processing if a nonempty body cannot be parsed as an object, redirect_uri is not text, or it cannot be parsed as a URI.",
+        "The result area displays “调用失败：” (Call failed:) and the actual reason for the verifier response parsing failure."
+      ]
+    },
+    {
+      "title": "Append query response parameters while preserving the original address content",
+      "steps": [
+        "Open the parameter page for the address encoding capability with the query response mode from the public API catalog.",
+        "After clicking Run, append the current parameters after the existing query parameters in the request's redirect_uri; on consent, vp_token is JSON text mapping query IDs to presentation lists, and state is appended if actually supplied.",
+        "The result displays the encoded redirect address without making a network request."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "state"
+              },
+              {
+                "name": "query"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Replace the address fragment with the current payload for a fragment response",
+      "steps": [
+        "Open the parameter page for the address encoding capability with the fragment response mode from the public API catalog.",
+        "After clicking Run, join the current response parameters by name and value and set them as the address fragment, replacing any existing fragment; the payload consists of vp_token or denial information, plus nullable state.",
+        "The result displays the encoded address fragment without making a network request."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "state"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Generate ciphertext for encrypted responses using actual key agreement",
+      "steps": [
+        "Open the parameter page for the response dispatch or assembly capability that requires encryption from the public API catalog.",
+        "After clicking Run, generate the encryption header using the selected alg, enc, and kid; ECDH algorithms must provide Diffie-Hellman data, using apu as the sender data and the encoded nonce as apv; the payload contains a vp_token object or error and error_description, with state included when present.",
+        "Perform actual public key encryption and output compact encrypted text; fixed text must not substitute for the encryption result."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "error"
+              },
+              {
+                "name": "nonce"
+              },
+              {
+                "name": "state"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Fail when a key agreement response lacks sender data",
+      "steps": [
+        "Open the parameter page for ECDH response encryption without the necessary agreement data from the public API catalog.",
+        "After clicking Run, stop encryption if the encryption parameters lack the required sender agreement data.",
+        "The result area displays “调用失败：” (Call failed:) and the actual reason for the missing agreement data."
+      ]
+    },
+    {
+      "title": "Send only the encrypted response field in an encrypted form response",
+      "steps": [
+        "Open the parameter page for the direct_post.jwt response dispatch capability from the public API catalog.",
+        "After clicking Run, actually encrypt the response payload using the negotiated key, then send a POST form to response_uri with content type application/x-www-form-urlencoded, transmitting the encrypted text only through the response field.",
+        "The result displays acceptance or rejection as determined by the actual status and optional redirect_uri."
+      ]
+    },
+    {
+      "title": "Place ciphertext in the response field for an encrypted redirect response",
+      "steps": [
+        "Open the parameter page for the query.jwt or fragment.jwt address encoding capability from the public API catalog.",
+        "After clicking Run, actually encrypt the payload using the negotiated parameters, and use only response to represent the encrypted text in the corresponding query or fragment.",
+        "The result displays the complete address containing the encrypted response field without initiating a redirect."
+      ]
+    },
+    {
+      "title": "Assemble a plaintext digital credential response as a structured object",
+      "steps": [
+        "Open the parameter page for the dc_api channel response assembly capability from the public API catalog.",
+        "After clicking Run, generate an object according to the consent status; on consent, vp_token is an object mapping query IDs to presentation arrays; on denial, error is access_denied; include state only when it has a value.",
+        "The result area displays the actual assembled object without initiating an HTTP request."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "error"
+              },
+              {
+                "name": "state"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Assemble an encrypted digital credential response as a ciphertext field",
+      "steps": [
+        "Open the parameter page for the dc_api.jwt channel response assembly capability from the public API catalog.",
+        "After clicking Run, actually encrypt the consent or denial payload according to the encryption description in the request, using the response field to carry the compact ciphertext.",
+        "The result area displays a structured response containing only the corresponding ciphertext field, without initiating an HTTP request."
+      ]
+    },
+    {
+      "title": "Continue subsequent processing for a successful parsing result",
+      "steps": [
+        "Open the parameter page for the parsing result post-processing capability with a currently successful result from the public API catalog.",
+        "After clicking Run, pass the parsed request object and the list of registration policy warnings to the user-provided post-processing callback.",
+        "The result area displays the actual parsing outcome produced by that post-processing."
+      ]
+    },
+    {
+      "title": "Do not perform further post-processing for an invalid parsing result",
+      "steps": [
+        "Open the parameter page for the parsing result post-processing capability with a currently invalid result from the public API catalog.",
+        "After clicking Run, retain the current error and dispatch details without triggering post-processing intended only for successful results.",
+        "The result area displays the original invalid parsing result."
+      ]
+    },
+    {
+      "title": "Registration certificate policy responses retain the authorization result and warnings",
+      "steps": [
+        "Open the parameter page for the registration certificate authorization response capability from the public API catalog.",
+        "After clicking Run, retain the warnings list when allowed and the error violation description when denied; the violation text must not be empty.",
+        "The result area displays the actual policy response object or the actual failure triggered by empty violation text."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Data fields actually used in this Scenario",
+            "fields": [
+              {
+                "name": "warnings"
+              },
+              {
+                "name": "error"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Explicitly pass all declared parameters in direct capability calls",
+      "steps": [
+        "Open the parameter page for the direct capability button marked as having parameters that are optional within the library from the public API catalog.",
+        "After Run is clicked, decode the input for every parameter in the binding table individually and explicitly pass each value to the selected capability. Omitted inputs follow the decoder rules; the optional parameter defaults declared by the capability are not automatically used.",
+        "The result follows the values actually passed; the “optional in the library” marker does not change parameter binding for direct buttons."
+      ]
+    },
+    {
+      "title": "Omitting the length in a direct call to the wallet nonce configuration constructor triggers the minimum length check",
+      "steps": [
+        "In the public API catalog, tap the wallet nonce configuration constructor. Leave the length unspecified on the parameter page.",
+        "After Run is clicked, direct binding still decodes and passes this integer parameter. When omitted, it yields 1 rather than using the library default of 32.",
+        "The result displays “调用失败：” (Call failed:) and the actual validation reason requiring at least 32 bytes."
+      ]
+    }
+  ],
+  "coverage": {
+    "edges": [],
+    "widgets": [],
+    "interactions": [],
+    "excluded": [
+      {
+        "item": "vpapp/src/main/kotlin/Activities.kt:54",
+        "reason": "out-of-scope"
+      }
+    ],
+    "behaviors": [
+      {
+        "assertion_id": "ba_ebe7415b3fe087c7dcf197fb87252665a10b0423513c7d6876e692c846fea9c2",
+        "status": "specified",
+        "scenario": 1,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_0b5d76158532852ff6222c62c553d7f6a97e7316cc784d3213c3e8d18f7cd1cf",
+        "status": "specified",
+        "scenario": 2,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_c808ac24764c423727851d5e1a48e10332803ba3d8d8a2baf42d72748998b29d",
+        "status": "specified",
+        "scenario": 3,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_a6a716ff33fdba3373ab744d279f7f7c9c6d6f99f3a20c1b6de5d80243401eb4",
+        "status": "specified",
+        "scenario": 4,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_c62f1a1d00b77a15125bfef9a9d1aa501eb3a748c609355467ed43c0aeccd11e",
+        "status": "specified",
+        "scenario": 5,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_426fa78eb89dfef9c14b1f150a8d385c2782f8417dc0cf7b2d70c21bd18055ac",
+        "status": "specified",
+        "scenario": 6,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_91584abcfcd619c292ae1f8dca729795335bf4b3e9f3ad18357fafd340499dfc",
+        "status": "specified",
+        "scenario": 7,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_baf79236a23c1a1c9044544b979aa6773646e6133e4b39eada05da8c7418eb12",
+        "status": "specified",
+        "scenario": 8,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_a415a8c05d88035ad04c476bdeff9c55c1e129e88584cdf83296b636807653dd",
+        "status": "specified",
+        "scenario": 9,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_06a3da81042679a1f60adee96c3a93afe6812b693132ac41ae594169ba54c85b",
+        "status": "specified",
+        "scenario": 10,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_a307fbdb86b157f2669c643cbf3bf11c7bf1511152f27c9617af4cc05116750b",
+        "status": "specified",
+        "scenario": 11,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_79a0c900db35fe41d20298918f7f884e547ecbae34b89abde52ea7f644c74d07",
+        "status": "specified",
+        "scenario": 12,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_6e371ab6788693fe00201a55ec8b7a77d599c5370a5293c6159b317edc399ca3",
+        "status": "specified",
+        "scenario": 13,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_992278ba62948760c1c7aab0a7d938dff0e0171de8205fc70ca155ab76826d20",
+        "status": "specified",
+        "scenario": 14,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_48f81b31a0bca5d4660097312d896750e0f168f657f2a16d94abef88af0b934d",
+        "status": "specified",
+        "scenario": 15,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_ef0e66f2a0d77952b29e2e162c5c92f2d57134851f972c47f9f5ff614ba0bb2c",
+        "status": "specified",
+        "scenario": 16,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_daddf97309bafe988fb4d015c8b9dc8764642a4463ef06088598f72ae654da25",
+        "status": "specified",
+        "scenario": 17,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_f3b32407e3b69d016ee22d802cfdf27c7e4534626051f3addee22413add96ad8",
+        "status": "specified",
+        "scenario": 18,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_1388787db91c08b577daad0a99e49bb0f4767525818fc42eb9e6671bd2f9d9e2",
+        "status": "specified",
+        "scenario": 19,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_d9d0c84b0962e717f8bd38ffbe5cd8cff8b8a943acb1d57cccb40acd3703b699",
+        "status": "specified",
+        "scenario": 20,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_ec51557bfe7d66723eb3bcb1ffaecf13d530671d206744d9664c0d3a3f8e51da",
+        "status": "specified",
+        "scenario": 21,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_8bca70c4bf6c18a67a26c0c5124448b19aba9b3f41272088841bdae5b42e5f53",
+        "status": "specified",
+        "scenario": 22,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_02ccb7ff01d18e6647201c48ab6f6e239ef87d23ec073ca22a5a704002b9a45b",
+        "status": "specified",
+        "scenario": 23,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_c1be31c591952d1dea6de743b8f2b0909c82a88ca76d98613b82deb193219c3b",
+        "status": "specified",
+        "scenario": 24,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_af6db3d847721896cff79fed63fb47ef6bb9744a8e6932a1ff08d2e4f0b884ca",
+        "status": "specified",
+        "scenario": 25,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_1e96cf1a2a43c6d34457dd40c33fd6af86c375dee469850fa69db01982d9a503",
+        "status": "specified",
+        "scenario": 26,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_b5e61ef6821fce80806fecdb8b4cc6f760ed5101fd38442e1a3dd4045ae20faa",
+        "status": "specified",
+        "scenario": 27,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_5be01f62cedd1f2b9b5658e6e0fd2a299fefa16e2509d1b94b305bd016908764",
+        "status": "specified",
+        "scenario": 28,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_155726134ba1b41f5096ec97973918f947e41b6338e7a434f022cb2c0c0748e5",
+        "status": "specified",
+        "scenario": 29,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_4bc56526f621290993828225338dc9acce0fd9e094e16d4e044290b60921b30d",
+        "status": "specified",
+        "scenario": 30,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_d7c4631e0390558923e5b75a08b8a114d8069326092a2179bee0e615b80e5c24",
+        "status": "specified",
+        "scenario": 31,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_4ed4b6614a6d6444a0688b8fe54a67807292af2277a49708334064d3b5441e3d",
+        "status": "specified",
+        "scenario": 32,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_478083413a4229e1106a3f0d25aa0c8544ef226a2b34490d4c2410beaaf4f8d7",
+        "status": "specified",
+        "scenario": 33,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_182ff7783e90df665956852c70a89dfadfb549d8e4568cc3c30e6ff9303936c5",
+        "status": "specified",
+        "scenario": 34,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_03ad14063b7f0ac17fabf5566771e90c90404c5441bca987d2a5af0153cf2b30",
+        "status": "specified",
+        "scenario": 35,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_195da7e83743e3752650fe3d84805babef814ff364d5a093f1a307f256a2925f",
+        "status": "specified",
+        "scenario": 36,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_70fae1acd9740e859bcc83ea2307e30d7275fcf1668583ead6f13443d3e203e9",
+        "status": "specified",
+        "scenario": 37,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_ca97061be1d08e6a1f6acf20ea2580520b916a6b3a2ee561167dfb06ae7d02ea",
+        "status": "specified",
+        "scenario": 38,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_84ca8108ccf1179bcaa7dcb6e7cd37a59e341d1c6679794cad724090a68663b0",
+        "status": "specified",
+        "scenario": 39,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_2ad268b1c8cbd450469d2dbd7aab272528255402a8b181881f16b2dd567379ab",
+        "status": "specified",
+        "scenario": 40,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_5ab57aa9be26b0302fa343695c17d9359c774de0c118a118f36a9ffbed157d5a",
+        "status": "specified",
+        "scenario": 41,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_a6b74945b7b0399bb3754e5a4a53958e6e36adc6123031f278ccc6b44ceb7178",
+        "status": "specified",
+        "scenario": 42,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_b8a00f5d37308a5bbfdb52fa96118a06d42932b30fd4dbf709f06f42970e2338",
+        "status": "specified",
+        "scenario": 43,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_1362b380607cda8e6cf9980a16dc841fb54f6898de75fab587607f91474703e0",
+        "status": "specified",
+        "scenario": 44,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_9d9055eab261b7b6516943e7264275286a083212cbc5b50bb027f4614dbe6f98",
+        "status": "specified",
+        "scenario": 45,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_0580822f4f90c5adda6fc0c9c677cbc03ace1caa140abe774a397974d6e0a9ea",
+        "status": "specified",
+        "scenario": 46,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_40bedfd83a85f8d41a2292d6758126c0b3820a79123d6ef1b651f4e770d1ce05",
+        "status": "specified",
+        "scenario": 47,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_3f365cade1e82e77d6fc438215354ab7ad9f8f84aebe4e5ece0a06debf7581b4",
+        "status": "specified",
+        "scenario": 48,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_fe2726236b2ff15d4c60cff071232637be1801e4ce0d8b1d8d3578ecba412163",
+        "status": "specified",
+        "scenario": 49,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_00242f95d7efb5a8e3be0cab75d61b8a0abde5ede2e134479d70c0d30d062096",
+        "status": "specified",
+        "scenario": 50,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_8a83c3c4f27820be5116026a0fbf88f60eba87bdcb679527bf0063a8669c445a",
+        "status": "specified",
+        "scenario": 51,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_85239296df4fb0e8b149b07f5f31f23ecaf5f2c73e51ee5d9ee0972396e8c563",
+        "status": "specified",
+        "scenario": 52,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_a4432979851f427e041d8a226f1ff6ac4165cf9c822347fc37c56a8a9f4218e6",
+        "status": "specified",
+        "scenario": 53,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_19a7c7b76cf49ff1d0cbf1e699f5849904a16c1ad19fe3e378f1f38b58a7ba87",
+        "status": "specified",
+        "scenario": 54,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_f654940fdc2c3c92a57a52c57242781373ef27bf1aeab189c22626d96ac0226b",
+        "status": "specified",
+        "scenario": 55,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_dc3eb2f97f8696f0e0e55461e3063c5beb47cab5c18cc6cc1c8bd005e6f8b9e0",
+        "status": "specified",
+        "scenario": 56,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_624d9d438d50f8f3d2d9bc50ecf540795a1506a61fefedcb3b3bfbd6a1d772ef",
+        "status": "specified",
+        "scenario": 57,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_9c518352f3fa17dc01d4a49b3b359a6a9208b74d1963727fcaf3f890ef6caa36",
+        "status": "specified",
+        "scenario": 58,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_88f864aa8c335cac8c0a391a6acafac7d1e62ef2c2b14240ce47bc0078da2e17",
+        "status": "specified",
+        "scenario": 59,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_81df9d2db5e6c9d8ac8eb6dfd56d47bf75382654e8048c73feb7d7fab244f2b5",
+        "status": "specified",
+        "scenario": 60,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_dbacde62bd2c1094bb385fc3033496be905bd918b4a3f048cf87eaf2743cc983",
+        "status": "specified",
+        "scenario": 61,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_666a3f721798c8d72905efc703f57e0eff5cbd7b56d8dc3bb4f011e80de8d2ce",
+        "status": "specified",
+        "scenario": 62,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_c961b44105bbbffc88c9f859928c1acfefdd9e2912590c1ad39855a5a484921c",
+        "status": "specified",
+        "scenario": 63,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_63e3d8f48097b6e92708f09f5c2f62001dcab2e8e2eeed5330e44e09e3d4ca5f",
+        "status": "specified",
+        "scenario": 64,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_cdc29d68de0480a516e8c6e2f808dd12dee4207ec9b91e4264a6c37d8c91c613",
+        "status": "specified",
+        "scenario": 65,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_c74a2d77fd40bbc2717cee260277f17dc57adca385c7e0107169b5ca6207cdd1",
+        "status": "specified",
+        "scenario": 66,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_39a14a2aa57534324e18f166202935d74d24cc7b7b9d49382f876896b2797092",
+        "status": "specified",
+        "scenario": 67,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_d3cb522841e0212f957cd037cce348bb73fdd9f7b2c5b45e4067f339c0503650",
+        "status": "specified",
+        "scenario": 68,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_32afae9c8a7ec8a01c4e79db2fb8cec8dd038b62430e16371622ccb3f585e889",
+        "status": "specified",
+        "scenario": 69,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_86f92ad987635d691fb2a5df3817ff3ddf50e2d8ae2865f53ca4e47c5bf88343",
+        "status": "specified",
+        "scenario": 70,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_d04447362e2a281df5cc88657718d88d0511cf9c701780a5da8cd45357c33ab5",
+        "status": "specified",
+        "scenario": 71,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_a4a9da6b0b9a439a649be51d7d405559a4a13c261ceb2ef9cb6c640fb32d49ad",
+        "status": "specified",
+        "scenario": 72,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_857ac7034646ec63f1ac3cdc02cd0e74ffb1da9a83e32c24971b2ec68aceea42",
+        "status": "specified",
+        "scenario": 73,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_b7ba681ceee3b28f311d6b7c4178a26568366aee75b5a4894d9e89eceb2e617e",
+        "status": "specified",
+        "scenario": 74,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_9fd1f6d9c3b3ee9bfa74577a6cf0869269fd22d763dedb9d79873a249c6ca121",
+        "status": "specified",
+        "scenario": 75,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_f150173ddbe47e612c70ade0013ea6f2ea982d00b1e1672a76456fdbe15f5474",
+        "status": "specified",
+        "scenario": 76,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_ffe9fb649a358abb2782227b6b6e82f41e12915a79fd14185ef5a62b0db8f047",
+        "status": "specified",
+        "scenario": 77,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_08195e660e3b7d7c4ea42e4a0950ad40206124ca0f55cce0ecb5e39597d54f91",
+        "status": "specified",
+        "scenario": 78,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_763ea60e9c1d64f3329f56df349ad5480cea2c3b33c5e5fde8a5e4b488808fde",
+        "status": "specified",
+        "scenario": 79,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_16eb475b55b9c8bd6147451a9c1b2c567f6cd2b3f076a053b54688740884911e",
+        "status": "specified",
+        "scenario": 80,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_6180bd79461f859953f87c0d15a021404fb944510625810e8196f8fcfa08c542",
+        "status": "specified",
+        "scenario": 81,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_e49b4b4e7b72548872847adb11115db113303d540785e85969afeb629b11a979",
+        "status": "specified",
+        "scenario": 82,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_c7a54d41f8b6488df9b7f828763d1f85fa019982bbe9d077195b3b70d3a2fbd4",
+        "status": "specified",
+        "scenario": 83,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_03e1a6ae24058023be4f13d5c56e5a06e81fc0d9ca511b4ec68c55fff5289c04",
+        "status": "specified",
+        "scenario": 84,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_e2380d26523986ab36f3e48a883a87f0c9eb8077d04a02a9ed95a4e93fb13fab",
+        "status": "specified",
+        "scenario": 85,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_a522379d40cab026b8335726a5d350ac4e62d8caa12141a1d4022d5482fa7141",
+        "status": "specified",
+        "scenario": 86,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_650519a8bfba75ef810ad93371910edca7f03e7c55f49c229588dea8e1b87d18",
+        "status": "specified",
+        "scenario": 87,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_142afebe323d573beb2cfbe5d4afd254f1e7ee0be4e127fab0491d1889c7e371",
+        "status": "specified",
+        "scenario": 88,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_df8e13ba1f8dad1f3bdff99714efc4ec6dd09b57e713c580fd1f79e86e626858",
+        "status": "specified",
+        "scenario": 89,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_615aa88c0506c57f3b14edf929858d6f6a379f68b7073c50c00aedeeb3ab24ab",
+        "status": "specified",
+        "scenario": 90,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_0d9bf0139c8b9975d69cbf428a2e9ee4a2ede05cb8fb528bfbac4e9e0a838f6c",
+        "status": "specified",
+        "scenario": 91,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_0d21e6771060884100e937ae24a91654f231a95baa190462caf4bf0088088371",
+        "status": "specified",
+        "scenario": 92,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_4f6a138aa05f7b96bf76cda3dae813203c2e222e8b6c3a4d3c7317d77bdcfcb9",
+        "status": "specified",
+        "scenario": 93,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_e95c39a681f6e390b2d233e2c469bbd47138eadcabe785da99826bdfd93a45e6",
+        "status": "specified",
+        "scenario": 94,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_c2e90dd434722d3ecbfaa8b7f2403669bbc6d9895a68c8ed3e48ea1b529a7e9a",
+        "status": "specified",
+        "scenario": 95,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_197cd69faa0dd6f4a9bccf5417116a14e51559002889394a9f55f09befb44344",
+        "status": "specified",
+        "scenario": 96,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_7c2c7b18ac048c6b9a9d8b7889be32ea0889cd31362c097ba2db2edc2b20ac6c",
+        "status": "specified",
+        "scenario": 97,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_610ba3de821eeee9c3ad4c56e6f23f9eba7c0db402926c3f33df13d01e9870a5",
+        "status": "specified",
+        "scenario": 98,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_6c64e241ff3bbe1c2870f2e53f9d232b95110a084e35f717abeef582159378e4",
+        "status": "specified",
+        "scenario": 99,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_b92b84e4893a7882859f0a9107872023d7e9d714be7a990b43625dc00447c2b1",
+        "status": "specified",
+        "scenario": 100,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_aeb614c97ef624bfa11aa211c09dde3d8e1f13f5fb09d73a6682361ba28dabe0",
+        "status": "specified",
+        "scenario": 101,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_9de3ad2ad0822ca62e265274e79b2d8fa5c2e6a28978606b92dce350b4484a81",
+        "status": "specified",
+        "scenario": 102,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_d67f47b6bcda431f42303bd1c8fc8eb0b8ab3b5165371cd3cda4d691c944216a",
+        "status": "specified",
+        "scenario": 103,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_7a544e97ca19389eeb40df14cc158b598586347c4f82e97f6ffc1844a9c9142b",
+        "status": "specified",
+        "scenario": 104,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_1221524752188eed890ea851a83b529ebd3fee0591e20ee96feb1700c7a0248a",
+        "status": "specified",
+        "scenario": 105,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_59a27b3c0c32d30f44e966abb566884992c097e4cbf225a7b257cf68b284196a",
+        "status": "specified",
+        "scenario": 106,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_db1b176a70b161a7f25e1457c4183270abc0c4fe860824d402157d4f999d3a57",
+        "status": "specified",
+        "scenario": 107,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_6c9be679f56a9c048c38ed46c0a7b03c9c46c99fe63ba2c5d250cafa8515da38",
+        "status": "specified",
+        "scenario": 108,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_391ffcc5942287a46814748358636ef76f9aeb751a1909a1b69949dc7d212ebf",
+        "status": "specified",
+        "scenario": 109,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_102733893f68485265906cb2b7b246822cc8c3f071c60fb1435984a4c8deb624",
+        "status": "specified",
+        "scenario": 110,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_505840d4134543dd5bc484cd962058ec7b66d75f275847307603cf3262c49cd8",
+        "status": "specified",
+        "scenario": 111,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_6a2ec0ac8d1d5f755102d726566263f330a5df37a7be3d0b2632e52bf092dce5",
+        "status": "specified",
+        "scenario": 112,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_ac50678384345bd9915e4a4580b8a7087f578e9e79e2b4285c470d46fe0f407c",
+        "status": "specified",
+        "scenario": 113,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_b470af60e266ad910ac8b444cd4356e1a473f45fb7ad78cb11c1b7ff421512dc",
+        "status": "specified",
+        "scenario": 114,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_8e044afc9e8c66da59c018c00605501d27f30d0d7b6311bf625bf82c8079eb3d",
+        "status": "specified",
+        "scenario": 115,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_7b3ba5ed8bf14ff7395af7f911fafbb7f3e78201be89f4205ebd981d39dae6a0",
+        "status": "specified",
+        "scenario": 116,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_84803ced456852961968e6b96f41ff50ef0ffc6be18cdcf22920a903fad12a75",
+        "status": "specified",
+        "scenario": 117,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_c21ed76a852170587bfc2afea5471d2a0b36a81ed4b6944b5da2a2b1604ad8c7",
+        "status": "specified",
+        "scenario": 118,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_fd61b2c128a9447bd23c72dfbe062a8602f351347d6531258c93eb8be21318b4",
+        "status": "specified",
+        "scenario": 119,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_42a5d3ce3b29d92b6dd63f4acd228bbb8323614264eef41cfdc3f4a4ff8dd9c6",
+        "status": "specified",
+        "scenario": 120,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_78bb27186d083003f36e5b4622ae1b647df58aca393044281ddf499ca61e3875",
+        "status": "specified",
+        "scenario": 121,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_331ae6821da7e302e4f5b02c923987e06afddcb2935381267f51745935eff0be",
+        "status": "specified",
+        "scenario": 122,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_5b71ad50912a6c7bff1e998a170da3d339e8d970ceea580d46b92363520e3447",
+        "status": "specified",
+        "scenario": 123,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_48ae685e1ac55ac7ec18b44e96cebe77541e87d0999a6a5548f2e58d869d5b9d",
+        "status": "specified",
+        "scenario": 124,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_1a9e1714e85a5c1b1dd8f329f3f71e184e32d5f08f2b9164c633bc0e0c3903dd",
+        "status": "specified",
+        "scenario": 125,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_930de650987d1057abe4da11e49d3b3ac12d7c271a7bebf0d7ea0ef343963a39",
+        "status": "specified",
+        "scenario": 126,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_eecdb8d726ede158a3cd624009aad4c9758f8ff1383b0b950b413bfa07682384",
+        "status": "specified",
+        "scenario": 127,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_6cadca3a5d23d443cf55b1dede4e452768aa5b9c836d809e1bd04809dfc1b071",
+        "status": "specified",
+        "scenario": 128,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_d822c7d1af75b4968af0cc730dbe1da514da17bc9dbb03abe7cf42e9d7c48eee",
+        "status": "specified",
+        "scenario": 129,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_4881e593ddb29967e9daafbfa0f456926329e0200398f6b4cd8587d9b8c02f34",
+        "status": "specified",
+        "scenario": 130,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_23d01693d7653b1b1eb44a29988e621879c7ffac497d7c89bc487427ee420b94",
+        "status": "specified",
+        "scenario": 131,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_f5da26209d644ec7354ebe7da21896926589a2707eb2591d3753024ce8c245a9",
+        "status": "specified",
+        "scenario": 132,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_d706fb6ce94d2fe2e154a8fa93b01c1a9195cb899ef75465ae2ec087b6c23028",
+        "status": "specified",
+        "scenario": 133,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_a0ab391cfea893c5d297abfcf13dca7fec62f5dc83e56ae4cbe86c16ec4e38f8",
+        "status": "specified",
+        "scenario": 134,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_6e93c532fd68f21655610b33e29ecf2b9223927fb0a5585e4e353d3d6af4c6e7",
+        "status": "specified",
+        "scenario": 135,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_d921b8c16bc2a29a107a33275291cf8bbdf181662aca107d024873aeed249990",
+        "status": "specified",
+        "scenario": 136,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_1a647215a3405a91005f44a431c056459c2cbfde5abc4f6e69916b07b6182bc5",
+        "status": "specified",
+        "scenario": 137,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_13e3aed065e9817e42f6f69e1ff22964885f64bfbaa35c040a82d6d891e7fd9f",
+        "status": "specified",
+        "scenario": 138,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_b7eb1cfd78a786a030986068ed590835e0d387e0ae444d6d120dde14abe3c6ae",
+        "status": "specified",
+        "scenario": 139,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_291d2a2792bf069fe548529ae3a034e836083051ecfc1ecba531f93f5fbd3a4f",
+        "status": "specified",
+        "scenario": 140,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_809aed47b00d708876deaac79b84979c84e15f229dbfb1f07767cf22f9baca33",
+        "status": "specified",
+        "scenario": 141,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_ac500fb8fc54f1c1abfe5515d7c88b42791b7ae41134109f7d99067723524aa8",
+        "status": "specified",
+        "scenario": 142,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_4f1892e6402ca74fabd427378c9439e384818bbd600ad2f3677556d78b75f065",
+        "status": "specified",
+        "scenario": 143,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_4c9a183ede7b5d3be30930d2258c335da3c1adb908c3d10a81f2e45140ea6d08",
+        "status": "specified",
+        "scenario": 144,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_bca3b2340aeb2297ce07087d42c8c30599187fecc1ac4bcdce205b667cc1d1d6",
+        "status": "specified",
+        "scenario": 145,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_f5148422754f67e4d59a65a64187639b3d3c3c91aa29b015648db16db0565bc3",
+        "status": "specified",
+        "scenario": 146,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_3966d027e83e9544261493e2e15a953a9cb255ff2516dfd3beaa8543491512ca",
+        "status": "specified",
+        "scenario": 147,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_9f55e552444f32a1497828292c15ed11bc007e90fa7ba22a8dbbb8649a0badf2",
+        "status": "specified",
+        "scenario": 148,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_1067cbddd088a92ca1facb34846bc941863b04a24cb8a7383a3d5245cde4dc4e",
+        "status": "specified",
+        "scenario": 149,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_531bb5aa650c9e14b017df4780c087564c1a060044995c0ca1ca7e61060293e0",
+        "status": "specified",
+        "scenario": 150,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_3c053eca2a8fbf30483cd30fd62108ee22bc09e4c8f2b667957352e081e8fd3a",
+        "status": "specified",
+        "scenario": 151,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_f655a130a8503a1603ed50b946d21a1700896e056b698e4a49a314b8a043a916",
+        "status": "specified",
+        "scenario": 152,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_6919506b9cb9d7e64b79e821dc8165b42c877138b73a92b1db4e71167bb289fb",
+        "status": "specified",
+        "scenario": 153,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_ceb51da54b0f6f394a6c83f48c52185c005ac3bb0076a8c5ded6f4e541082e13",
+        "status": "specified",
+        "scenario": 154,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_aa248d7fe96917e3a4472713dfe89e287ef14c67751479c42851dd4eab2ea740",
+        "status": "specified",
+        "scenario": 155,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_158bc2f44a33da0b640e716a44a989b4e0f5faf1e5a2a48e7deda5961ca8e921",
+        "status": "specified",
+        "scenario": 156,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_de8e8d980149647a7ad722363cc31e864ff8aca80c2345474dc68b7c0be7149a",
+        "status": "specified",
+        "scenario": 157,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_24a17a4f936ed2902db1223bea0fad68806354c0b26aca5e2ef4162b6663b1e3",
+        "status": "specified",
+        "scenario": 158,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_243fef77522414281bcf9379f66600fda8fef99eedd81f5167c6ffb86a575eed",
+        "status": "specified",
+        "scenario": 159,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_a55314e2d6994d8b32773c5db0987ccbe999b06540044791c30c9aacb39909fe",
+        "status": "specified",
+        "scenario": 160,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_a7da9ff8258dee3dcce4af179de081ba9425b713004ab8ccc19b376f6d160674",
+        "status": "specified",
+        "scenario": 161,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_4ae7585c9cd24ff64d06b9fc9c6cc9d92a4d58f02f86f9e91cac854953b9fcc8",
+        "status": "specified",
+        "scenario": 162,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_ddf15c1a3db630a3923048bcbb05765e6a5f609428159b88286b157ce9b2151b",
+        "status": "specified",
+        "scenario": 163,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_41a6eef85bc112706499966d49567c37adb36da3c414ec602c27afa48a4bffe0",
+        "status": "specified",
+        "scenario": 164,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_cd3035d60f70808651f333e0d743291aecfc5f0a0d08ef2650988bf4908c95b7",
+        "status": "specified",
+        "scenario": 165,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_eb11d639300bec7b6429f873e581946a36ca7b7ea1b0501f2524719d7c3c4a2b",
+        "status": "specified",
+        "scenario": 166,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_b21efbdde0926bd61b3d2408502c60a318dc282b220995a258ffdfb1f88daab8",
+        "status": "specified",
+        "scenario": 167,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_6c705b1b9dcf3d6f565dbb14acba0c61e6d0a7a97d59f76296252c3062805b09",
+        "status": "specified",
+        "scenario": 168,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_59370ff1a5375f96575755f412da08b8d563e12322ca12c7bd6969402d1a6c2f",
+        "status": "specified",
+        "scenario": 169,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_69df860234c03437a3d91fce850af2804a4d81244ddf311884e11b4c8665a89b",
+        "status": "specified",
+        "scenario": 170,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_cbea72b8504faf40e137f7ff8adebe8648520bbbe811f0afc4e768341792e9fa",
+        "status": "specified",
+        "scenario": 171,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_50c8cc823e629c020f554aa158f35f419cf7eb5e0843e537ba95c321593dfd75",
+        "status": "specified",
+        "scenario": 172,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_243fd81d4e4662a6da9b1c996a249f6cfa7cf5304e5b93b64573845097cd479b",
+        "status": "specified",
+        "scenario": 173,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_e1dab56f224732d24b96b2976c956b130a5f02faab98492c3ea8b5352412c67d",
+        "status": "specified",
+        "scenario": 174,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_58fda39e3c823d56c029588b5ff1bb0908a30a2764ec6fc5f6b3235ead2289bc",
+        "status": "specified",
+        "scenario": 175,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_39f4c1383629f4765e901650222ef28b5e4f195fcb21c64c326df06bacf2bb41",
+        "status": "specified",
+        "scenario": 176,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_bbc551fca31870608c7cf925b4abcb61197bd9f1307da1c607d26a3cebd913d0",
+        "status": "specified",
+        "scenario": 177,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_e914426effe2305ccd399f67d5d9b3316a7e61b6c9fb003f0382795268c05c13",
+        "status": "specified",
+        "scenario": 178,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_772af9e340650a7fa1b75c54aa97698c998bcc05c45178e5890d7ae1578901e6",
+        "status": "specified",
+        "scenario": 179,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_1628b184aec464fbf4246b3fbde4d85d4471ee55c4c276f45b1b9d0863700bc3",
+        "status": "specified",
+        "scenario": 180,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_901db1bed672b666c9bd5395b661a1b6c6d39e5c6489c95c53e2fb9993af530d",
+        "status": "specified",
+        "scenario": 181,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_4f5050d0831d35c051d6ca8bfd04e48b0f9c35f21cb61fb0fe7fd4378eaae38e",
+        "status": "specified",
+        "scenario": 182,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_3d7f01804ebb3e91beaeb7c148874106138639d68031289279e388b512e43b4a",
+        "status": "specified",
+        "scenario": 183,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_c30f1e27e7e54a67825bf76912aae35869b60f91d1e69550aee53e30e274b957",
+        "status": "specified",
+        "scenario": 184,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_367ff173cb80163f4a57dfb0d04833257ecef433d48f2621aa8b8b90c06dda28",
+        "status": "specified",
+        "scenario": 185,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_318216c3289fd4917cdd71d73838dd42ff2a56755abf9524603ba35f137a4227",
+        "status": "specified",
+        "scenario": 186,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_b61dcae6eba5f770964ecc41359c17910680317377c64aabb7258426bb85bf9e",
+        "status": "specified",
+        "scenario": 187,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_17541dcd48bbe760658745b4b514da8c3580e652685c07cdb76f8fc7222c7e61",
+        "status": "specified",
+        "scenario": 188,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_3a7f211958daf944449d91c95aa8c67e80d96f9050ceab93a656c2970ab34cb1",
+        "status": "specified",
+        "scenario": 189,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_6fc9bed48ba6669d6c2183a721710e51f564e794799b698ca4ba53d34aecad94",
+        "status": "specified",
+        "scenario": 190,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_965c4504a454ac59a9a32b8f2acb56e5064684379a1aef71e07a04040552a4e8",
+        "status": "specified",
+        "scenario": 191,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_ce200397e210f6b0e6c10ce84cc5d3d7c4a236ed25a5baa4cbd7c14bbcbd2538",
+        "status": "specified",
+        "scenario": 192,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_e0d1e6b32c881ab762a0891c130ae32af1b0bdbdef5ddaf8fe75ee4451336386",
+        "status": "specified",
+        "scenario": 193,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_14e2362fda6b30cb773176969de69b73b99b855f5b98352957c417097a44a04e",
+        "status": "specified",
+        "scenario": 194,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_1ff61a6209a1e2d357e626bb70f0014560cee3a7ca019600a42b98a203597881",
+        "status": "specified",
+        "scenario": 195,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_9f09e969644c99c279d47cd5d4cfa310fa101e5d532099df8c719ea3ab86e50e",
+        "status": "specified",
+        "scenario": 196,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_46ba425d00defa2be1c946608d65bafbe070362ca636e42a444d74cccd659ee9",
+        "status": "specified",
+        "scenario": 197,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_9565f20fc957fafd81717ef5671df51b48e310f6a6699c99ebae5f89b9a12f93",
+        "status": "specified",
+        "scenario": 198,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_1925352da3f860a5549a2086922493891c1d04f64e495d013734d8c7c6c99d47",
+        "status": "specified",
+        "scenario": 199,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_bc3d57bf0d1e6110e62d8178f1efaafd4a1a531c287d616445f11763d3ed91e6",
+        "status": "specified",
+        "scenario": 200,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_54f6611bacc09dc3359815bdbc46cc63147c35e93688bc43f6053feeefc5edf6",
+        "status": "specified",
+        "scenario": 201,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "anchors": [
+    "vpapp/src/main/kotlin/Activities.kt:59",
+    "vpapp/src/main/kotlin/Catalog.kt:1",
+    "vpapp/src/main/kotlin/Runtime.kt:83",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Util.kt:20",
+    "vpapp/src/main/kotlin/TypeCatalog.kt:1",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt:22",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt:359",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt:623",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt:269",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:517",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:200",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt:18",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Json.kt:27",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt:78",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt:337",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/UriSupport.kt:23",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt:250",
+    "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcherTest.kt:154",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt:193",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt:101",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt:211",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt:116",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt:223",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt:40",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt:163",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt:240"
+  ]
+}

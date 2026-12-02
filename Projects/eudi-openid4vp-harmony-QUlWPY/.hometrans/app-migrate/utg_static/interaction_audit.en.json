@@ -1,0 +1,42 @@
+{
+  "status": "reviewed",
+  "count": 2,
+  "unresolved": 0,
+  "ownerless": 0,
+  "by_category": {
+    "navigation": 1,
+    "action": 1
+  },
+  "prescreened": 0,
+  "limitations": [
+    "Inventory covers XML onClick and setOnClickListener, not every event API.",
+    "Bounded source windows are evidence candidates, not a call-graph proof.",
+    "Resolve includes, binding expressions, inherited handlers and shared factories manually when ambiguous."
+  ],
+  "items": [
+    {
+      "key": "bd6b4b09c806018367c7",
+      "trigger_at": "vpapp/src/main/kotlin/Activities.kt:49",
+      "category": "navigation",
+      "reason": "Clicking an API button in the catalog passes api_id to ApiActivity through an explicit Intent and launches the page; covered_by already includes this sole page transition, so it is not added again.",
+      "evidence": [
+        "vpapp/src/main/kotlin/Activities.kt:49",
+        "vpapp/src/main/kotlin/Activities.kt:50"
+      ]
+    },
+    {
+      "key": "cec319be65c5b9f58d32",
+      "trigger_at": "vpapp/src/main/kotlin/Activities.kt:92",
+      "category": "action",
+      "reason": "The run button reads JSON parameters, asynchronously executes the API (or a serialization round trip), and writes the result or exception to the existing output text. The button is temporarily disabled during execution and restored in finally; no separate interactive area, page, or stable interaction mode is loaded.",
+      "evidence": [
+        "vpapp/src/main/kotlin/Activities.kt:93",
+        "vpapp/src/main/kotlin/Activities.kt:96",
+        "vpapp/src/main/kotlin/Activities.kt:99",
+        "vpapp/src/main/kotlin/Activities.kt:108",
+        "vpapp/src/main/kotlin/Activities.kt:111",
+        "vpapp/src/main/kotlin/Activities.kt:112"
+      ]
+    }
+  ]
+}

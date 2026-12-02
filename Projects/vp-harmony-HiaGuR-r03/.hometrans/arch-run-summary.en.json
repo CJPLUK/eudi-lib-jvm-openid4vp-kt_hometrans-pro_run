@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "mode": "generate",
+  "project_design": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/project_design.md",
+  "smoke": {
+    "verdict": "PASS",
+    "rounds": 1,
+    "evidence": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/arch-smoke.log"
+  },
+  "warnings": [
+    "The qualifiedName for PresentationProtocol 331 lacks an exact graph anchor and is supplemented by this round's read-only source inspection; the core protocol chain has been recovered.",
+    "The architecture validator's fragment hint has been semantically verified: it refers to the protocol URL fragment mode."
+  ],
+  "cleanup_consequences": [
+    "The data/homegraph validator cannot be rerun after the analysis middleware cleanup; the incremental fingerprint baseline is retained.",
+    "The architecture check covers only the project shell's cold start in this round and does not constitute acceptance testing of UI or protocol behavior."
+  ]
+}

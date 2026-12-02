@@ -1,0 +1,43 @@
+{
+  "status": "reviewed",
+  "count": 2,
+  "unresolved": 0,
+  "ownerless": 0,
+  "by_category": {
+    "navigation": 1,
+    "action": 1
+  },
+  "prescreened": 0,
+  "limitations": [
+    "Inventory covers XML onClick and setOnClickListener, not every event API.",
+    "Bounded source windows are evidence candidates, not a call-graph proof.",
+    "Resolve includes, binding expressions, inherited handlers and shared factories manually when ambiguous."
+  ],
+  "items": [
+    {
+      "key": "bd6b4b09c806018367c7",
+      "trigger_at": "vpapp/src/main/kotlin/Activities.kt:49",
+      "category": "navigation",
+      "reason": "The catalog entry's click callback explicitly calls startActivity to open ApiActivity and passes the selected api_id; this page transition is already represented by the existing edge in covered_by and is not added again.",
+      "evidence": [
+        "vpapp/src/main/kotlin/Activities.kt:50"
+      ]
+    },
+    {
+      "key": "cec319be65c5b9f58d32",
+      "trigger_at": "vpapp/src/main/kotlin/Activities.kt:92",
+      "category": "action",
+      "reason": "The Run button parses the input JSON and asynchronously invokes the current API, performing a serialization round trip or saving a session object reference as needed, then displays success or failure in the existing result label. Disabling the button during execution and restoring it in finally is a temporary state that prevents duplicate calls; the callback does not navigate, mount a new interaction area, or establish a separate stable interaction mode.",
+      "evidence": [
+        "vpapp/src/main/kotlin/Activities.kt:93",
+        "vpapp/src/main/kotlin/Activities.kt:96",
+        "vpapp/src/main/kotlin/Activities.kt:99",
+        "vpapp/src/main/kotlin/Activities.kt:102",
+        "vpapp/src/main/kotlin/Activities.kt:104",
+        "vpapp/src/main/kotlin/Activities.kt:108",
+        "vpapp/src/main/kotlin/Activities.kt:111",
+        "vpapp/src/main/kotlin/Activities.kt:112"
+      ]
+    }
+  ]
+}

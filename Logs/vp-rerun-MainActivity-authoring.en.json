@@ -1,0 +1,131 @@
+{
+  "page_id": "activity:MainActivity",
+  "spec_id": "activity:MainActivity",
+  "title": "Browse and search the public API catalog and open call details",
+  "summary": "The test application provides a separate button for every publicly callable capability of the credential presentation protocol library. Users can instantly filter all capabilities by name or ID, view the total and matching counts, and then open the selected capability’s parameter details. Catalog loading and searching do not perform protocol network requests. Returning preserves the original catalog filter state.",
+  "discovery_digest": "aed3f7399cae3175e441b2495bed86c378251e12a843bb175af3141264bb7bdb",
+  "scenarios": [
+    {
+      "title": "Launching the app displays a button for every public API",
+      "steps": [
+        "After the application starts, it displays the title “EUDI OpenID4VP API 测试” (EUDI API Test) and input instructions for public capabilities.",
+        "Display one button for each of all 1210 publicly callable capabilities in the original order of the packaged catalog, showing the name and ID on each button.",
+        "Display “公开可调用项：1210；当前显示：1210” (Publicly callable items; Currently displayed). Load only the catalog without performing protocol network requests."
+      ]
+    },
+    {
+      "title": "The catalog filters APIs as the user types",
+      "steps": [
+        "Enter search text on the catalog page to perform a case-insensitive substring match against names or API IDs, without trimming leading or trailing whitespace from the input.",
+        "Regenerate the matching item buttons whenever the text changes, preserving the original catalog order.",
+        "The total remains 1210, while the currently displayed count changes with the current matching results."
+      ]
+    },
+    {
+      "title": "A search with no matches displays zero results",
+      "steps": [
+        "Enter search text on the catalog page that is not contained in any name or ID.",
+        "Remove the previously displayed capability buttons and display “公开可调用项：1210；当前显示：0” (Publicly callable items; Currently displayed)."
+      ]
+    },
+    {
+      "title": "Clearing the search restores the full API catalog",
+      "steps": [
+        "Clear the search text on the filtered catalog page.",
+        "Empty text matches all capability names, redisplaying 1210 capability buttons and the full count."
+      ]
+    },
+    {
+      "title": "Tapping an API button opens the parameter page for that call",
+      "steps": [
+        "Click any capability button on the catalog page and pass that entry’s api_id to the parameter details.",
+        "Open the corresponding parameter page and display the selected capability’s name, signature, source location, and input parameter instructions."
+      ]
+    },
+    {
+      "title": "Returning from the parameter page preserves the original catalog filter",
+      "steps": [
+        "Open a capability’s parameter page from the catalog page with search text already entered.",
+        "Use the back action to close the parameter page and see the original catalog page again, with its existing search text and matching buttons."
+      ]
+    }
+  ],
+  "coverage": {
+    "edges": [
+      {
+        "item": "activity:ApiActivity",
+        "by_scenario": 5
+      }
+    ],
+    "widgets": [],
+    "interactions": [
+      {
+        "item": "vpapp/src/main/kotlin/Activities.kt:54",
+        "by_scenario": 2
+      }
+    ],
+    "excluded": [],
+    "behaviors": [
+      {
+        "assertion_id": "ba_b61cbdd0463fc83d056256ef99eb918b2944b2b88a0263dfe591447605ef1df7",
+        "status": "specified",
+        "scenario": 1,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_b91ab4b500143f751b38a410f187b75750540b6449e45b566415a0fc70f4bf68",
+        "status": "specified",
+        "scenario": 2,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_a3721c6d76973ba02ec64390189aa06cab3512bb90df553a95b7e9d518d1de09",
+        "status": "specified",
+        "scenario": 3,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_dd23dda0e3717652da29bf31594ac4c65bd5be7b9589523b046b3f84a6749561",
+        "status": "specified",
+        "scenario": 4,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+        "status": "specified",
+        "scenario": 5,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_05d2ea35db8eedc2ab769e40d0e46f343380b58fde9ab345dc5f8be8faa8c405",
+        "status": "specified",
+        "scenario": 6,
+        "steps": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "anchors": [
+    "vpapp/src/main/kotlin/Activities.kt:58",
+    "vpapp/src/main/kotlin/Catalog.kt:1"
+  ]
+}

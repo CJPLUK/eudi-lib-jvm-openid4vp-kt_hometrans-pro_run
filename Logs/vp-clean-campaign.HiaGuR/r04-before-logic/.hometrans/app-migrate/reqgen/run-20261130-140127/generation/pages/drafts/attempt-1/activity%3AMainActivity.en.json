@@ -1,0 +1,238 @@
+{
+  "spec_id": "activity:MainActivity",
+  "page_id": "activity:MainActivity",
+  "title": "Actual public API call catalog and persistent search",
+  "summary": "The catalog page is the application's launch entry point and displays the actual public API call catalog and operating instructions for the current credential presentation test application. Users can see the total number of calls, the filtered count, and each item's actual title and unique identifier. Entering search text immediately filters items according to the actual rules and saves the original text; after the page is recreated, the search text is read back. Clicking a catalog button opens the call page with the same identifier. A normal return preserves the existing catalog state, and displaying the catalog does not execute public API calls in advance.",
+  "discovery_digest": "32b2878e92e6eae4d48d65d3c0d1b000f13d30f4653739d92cc5fa1220485aad",
+  "scenarios": [
+    {
+      "title": "Display the complete call catalog on first launch",
+      "steps": [
+        "The user launches the application for the first time and enters the catalog page; the local catalog has no search_query record.",
+        "Immediately initialize search_query to an empty string; the catalog page displays “EUDI OpenID4VP API 测试” (“EUDI API Test”) and instructions about actual public API calls, JSON input, object references, and network requests occurring only after the relevant call is clicked.",
+        "The search box displays “搜索类型、方法或 API 编号” (“Search types, methods, or API IDs”), and the initial search text is empty; display all 1210 public API calls in the actual aggregation order of the 12 binding groups, with each button showing the actual title first and the unique identifier on the next line.",
+        "The count text displays “公开可调用项：1210；当前显示：1210” (“Publicly callable items: [total]; Currently displayed: [count]”), and the user can scroll through the actual complete catalog."
+      ],
+      "contracts": {
+        "stores": [
+          {
+            "name": "Catalog search preference",
+            "key": "search_query",
+            "type": "Text",
+            "default": "Empty string",
+            "values": [],
+            "note": "Stored in catalog; the text has no closed enumeration of values and is saved unchanged."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Read back the saved search when reentering",
+      "steps": [
+        "The user recreates the catalog page, and the local catalog already contains saved search_query text.",
+        "Read the search_query text, defaulting to an empty string; populate the search box with the saved text, move the cursor to the end, and recalculate the actual catalog matches using that original text.",
+        "Use case-insensitive substring matching on titles or identifiers and display matching buttons in the original catalog order; the count text shows the total of all 1210 items and the actual number of matches for this search, and reading the text does not automatically execute public API calls."
+      ],
+      "contracts": {
+        "stores": [
+          {
+            "name": "Catalog search preference",
+            "key": "search_query",
+            "type": "Text",
+            "default": "Empty string",
+            "values": [],
+            "note": "Stored in catalog; the text has no closed enumeration of values and is saved unchanged."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Save search input immediately and filter the catalog",
+      "steps": [
+        "The user enters search text on the catalog page, and the original text matches an actual title or identifier.",
+        "Write the search_query text to catalog unchanged, with an empty string as the default; leading and trailing whitespace must not be trimmed. Immediately remove the old catalog buttons and filter the current items using case-insensitive substring matching on titles or identifiers.",
+        "Preserve the actual catalog's original order, display the complete actual title and identifier on each matching button, and update both the total number of publicly callable items, 1210, and the current match count."
+      ],
+      "contracts": {
+        "stores": [
+          {
+            "name": "Catalog search preference",
+            "key": "search_query",
+            "type": "Text",
+            "default": "Empty string",
+            "values": [],
+            "note": "Stored in catalog; the text has no closed enumeration of values and is saved unchanged."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Display zero catalog items when the search has no matches",
+      "steps": [
+        "The user enters search text on the catalog page, and that original text does not match any actual title or identifier.",
+        "Write the search_query text to catalog unchanged, with an empty string as the default; after applying case-insensitive substring matching, remove all catalog buttons, and display the count text “公开可调用项：1210；当前显示：0” (“Publicly callable items: [total]; Currently displayed: [count]”).",
+        "The page retains the original text in the search box and displays no additional empty-results message; the user can continue editing the search."
+      ],
+      "contracts": {
+        "stores": [
+          {
+            "name": "Catalog search preference",
+            "key": "search_query",
+            "type": "Text",
+            "default": "Empty string",
+            "values": [],
+            "note": "Stored in catalog; the text has no closed enumeration of values and is saved unchanged."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Clearing the search restores the complete call catalog",
+      "steps": [
+        "The user clears previously nonempty search text on the catalog page.",
+        "Save the search_query text in catalog as an empty string, which is also the default; actual substring matching with empty text matches every item, immediately restoring the complete catalog of 1210 items.",
+        "Each button continues to display the actual title and identifier, and the count text returns to “公开可调用项：1210；当前显示：1210” (“Publicly callable items: [total]; Currently displayed: [count]”)."
+      ],
+      "contracts": {
+        "stores": [
+          {
+            "name": "Catalog search preference",
+            "key": "search_query",
+            "type": "Text",
+            "default": "Empty string",
+            "values": [],
+            "note": "Stored in catalog; the text has no closed enumeration of values and is saved unchanged."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Click a catalog button to open the corresponding call",
+      "steps": [
+        "The user clicks a public API call button displaying an actual title and unique identifier on the catalog page, opening the call page.",
+        "Pass the item's api_id text during navigation; the call page selects the unique item with that same identifier and displays its actual title, complete signature, source location, and parameter information. It must not open a call with another identifier."
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "Call selection",
+            "fields": [
+              {
+                "name": "api_id",
+                "type": "Text",
+                "nullable": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Preserve the catalog when returning from the call page",
+      "steps": [
+        "The user returns from the call page to a catalog page that still exists and has not been destroyed.",
+        "The catalog retains the existing search text, filtered buttons, and corresponding counts, without adding preference reads or reexecuting public API calls upon return."
+      ]
+    }
+  ],
+  "coverage": {
+    "edges": [
+      {
+        "source": "activity:MainActivity",
+        "item": "activity:ApiActivity",
+        "trigger": "onClick@vpapp/src/main/kotlin/Activities.kt:59",
+        "by_scenario": 6
+      }
+    ],
+    "widgets": [],
+    "interactions": [
+      {
+        "item": "vpapp/src/main/kotlin/Activities.kt:64",
+        "by_scenario": 3
+      }
+    ],
+    "excluded": [],
+    "behaviors": [
+      {
+        "assertion_id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+        "status": "specified",
+        "scenario": 6,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_6b353de7fb438a819d736e08b256cdac6fc0206b8cb19f17584530d7519f4e9b",
+        "status": "specified",
+        "scenario": 1,
+        "steps": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "assertion_id": "ba_a33fe4121e820c9e5300deaee17b112e0dfddb43a070b8127c4d3bf5fbb5b913",
+        "status": "specified",
+        "scenario": 2,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_e603799eb7ad377822bd029d8c30dc0c8c89ddabbc1b169a7dda259dfd3f2cfc",
+        "status": "specified",
+        "scenario": 3,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_d1e72f8a4f00d3ab3087ca9bddf8119e451c0ec268b0a9e98fa067a08905cf5c",
+        "status": "specified",
+        "scenario": 4,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_5d39fae9e1aeceb6e1c94513b6fea49addad5baa22b0fbc1df3d5a0a4e29e4d9",
+        "status": "specified",
+        "scenario": 5,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_820b37f4478d2ee33d78fbe48b98c6d4b3a76cd5127f7e59dca47988d1197afd",
+        "status": "specified",
+        "scenario": 7,
+        "steps": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "anchors": [
+    "vpapp/src/main/AndroidManifest.xml:1",
+    "vpapp/src/main/kotlin/Activities.kt:30",
+    "vpapp/src/main/kotlin/Activities.kt:37",
+    "vpapp/src/main/kotlin/Activities.kt:50",
+    "vpapp/src/main/kotlin/Activities.kt:59",
+    "vpapp/src/main/kotlin/Activities.kt:64",
+    "vpapp/src/main/kotlin/Catalog.kt:2",
+    "vpapp/src/main/kotlin/BenchBindings0.kt:13",
+    "vpapp/src/main/kotlin/BenchBindings8.kt:14"
+  ]
+}

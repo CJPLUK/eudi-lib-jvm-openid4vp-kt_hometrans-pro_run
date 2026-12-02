@@ -1,5 +1,7 @@
 # OpenID4VP · HomeTransPro 迁移记录
 
+[English](README.en.md) · [英文文档索引](DOCUMENTS.en.md) · [英文版校验清单](SHA256SUMS.en)
+
 最近一轮于 2026 年 12 月 2 日结束，状态为 **completed_with_failures**。鸿蒙主工程编译与模拟器冷启动通过。协议任务最后一轮有 22/67 个场景未通过，业务组合入 0/1。最终应用按钮验收 0 项通过、4 项失败、5 项阻塞。
 
 ## 验收与问题定位

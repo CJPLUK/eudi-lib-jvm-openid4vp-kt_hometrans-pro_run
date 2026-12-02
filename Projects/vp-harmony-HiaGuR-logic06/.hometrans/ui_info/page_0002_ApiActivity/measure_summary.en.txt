@@ -1,0 +1,26 @@
+measure_pack —— page_0002_ApiActivity
+  view tree : /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0002_ApiActivity/view.xml
+  screenshot: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0002_ApiActivity/screenshot.png
+  image     : 1080x2400
+  density   : 2.625  (source=device, confident=true — trustworthy)
+  window    : [184,0][1080,2400] = 341.33x914.29 vp  (dialog window, includes the transparent background inset, not the panel)
+  dialog panel: node 2 [21,0][1080,2400] = 403.43x914.29 vp, 98.1% of screen width; window 83.0% of screen width, panel inset -62.1vp on each side
+      recipe: dialog options width: '98%', backgroundBlurStyle: BlurStyle.NONE, backgroundColor: <panel colour>, cornerRadius: <panel radius>; builder root width('100%'), no padding / background (the -62.1vp window inset is transparent, not a layer) — never a constant width
+  edge color: top=(250,250,250)  bottom=(250,250,250)  left=(250,250,250)  right=(250,250,250)  center=(250,250,250)
+  registration: unverified (0 anchors) — no solid block to anchor on; registration not verified (not a pass)
+  regions   : 8 / all nodes 13
+  Text color sampling  : (foreground = mode of the pixels farthest from the background, background = most frequent pixel; M3 on* roles differ by only a few dozen gray levels, do not judge by eye)
+      node   5  #737373 on #FAFAFA  TextView  "RequestValidationError.Unsuppo"
+      node   6  #737373 on #FAFAFA  TextView  "data object UnsupportedClientI"
+      node   7  #737373 on #FAFAFA  TextView  "源码：openid4vp/src/main/kotlin/e" ("Source code")
+      node   8  #737373 on #FAFAFA  TextView  "参数与类型：&#10;" ("Parameters and types")
+      node   9  #646464 on #FAFAFA  EditText  "{}"
+      node  11  #1C1C1C on #FAFAFA  Button  "运行 RequestValidationError.Unsu" ("Run")
+  Text left edge  : (TextView box to the panel left edge; same group = same indent, compared group by group in Phase 5 “Horizontal Inset Evidence”)
+         9.14vp: "RequestValidationError.U", "data object UnsupportedC", "源码：openid4vp/src/main/ko" ("Source code"), "参数与类型：&#10;" ("Parameters and types"), "{}", "运行 RequestValidationErro" ("Run RequestValidationErro")
+  Text right edge  : (TextView box to the panel right edge; only boxes at least half as wide are listed)
+         1.14vp: "RequestValidationError.U", "data object UnsupportedC", "源码：openid4vp/src/main/ko" ("Source code"), "参数与类型：&#10;" ("Parameters and types"), "{}", "运行 RequestValidationErro" ("Run RequestValidationErro")
+  written   : /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0002_ApiActivity/measure_pack.json
+
+Note: this pack gives **measured values** only. Whether the page is immersive, whether an anchor has a fixed offset or is derived from the parent dimensions,
+and the icon L1/L2/L3 tier must all be decided by re-reading the Android source (Phase 4.2 / 4.3); they are outside this pack.

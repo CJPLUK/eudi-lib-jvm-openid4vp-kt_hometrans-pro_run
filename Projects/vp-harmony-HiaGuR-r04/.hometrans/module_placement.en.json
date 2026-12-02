@@ -1,0 +1,20 @@
+{
+  "schema": "module-placement/1",
+  "groups": {
+    "activity:MainActivity": {
+      "module": "features/apiconsole",
+      "reason": "The catalog semantics directly own complete catalog filtering, item counts, and navigation; the Entry HAP only hosts the application entry point and routing container."
+    },
+    "activity:ApiActivity": {
+      "module": "features/apiconsole",
+      "reason": "The invocation/session semantics own JSON input, API parameter information, runtime status, returned object references, and exception display."
+    }
+  },
+  "unassigned": {
+    "products/apitest": "The product Entry HAP's UIAbility and routing container are maintained by the entry group and wiring; no separate source page group is created.",
+    "features/presentation": "Protocol logic HAR, with no standalone UI pages; public API implementations are generated during the business logic phase.",
+    "common/platform": "Common platform adaptation HAR, with no standalone UI pages; preference, networking, and cryptographic interfaces are provided for higher layers to call."
+  },
+  "design": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/project_design.md",
+  "ui_module": "products/apitest"
+}

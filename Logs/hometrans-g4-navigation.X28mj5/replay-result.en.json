@@ -1,0 +1,256 @@
+{
+  "vp": {
+    "sha256s": {
+      "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/reqgen/run-20261126-182504/generation/pages/plan.json": "95eaf441cc7b860c6468b9e7a7e89405375b7369a2067f6372a6c924c72666a2",
+      "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/utg_snapshot/utg.json": "8701e872634ce6f1aa643555493b80d485f8f7bf3e686c124b950a8a09bcc5d6",
+      "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/utg_snapshot/click_paths.json": "0281fcb9751982d37a2c4d4903a2392753cbf650c1f306308a7c0acb16c3058d",
+      "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/reqgen/run-20261126-182504/generation/pages/drafts/attempt-3/activity%3AApiActivity.json": "c1c911a3fbf641a350b8a597ed49b955895f5ceeae3405923d596a920cc70d8e",
+      "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/reqgen/run-20261126-182504/generation/pages/drafts/attempt-3/activity%3AMainActivity.json": "240236bfcd3c89390949a805bbf8eca574377c9c248a0d775e3a96444423adbf"
+    },
+    "navigation": [
+      {
+        "spec_id": "activity:MainActivity",
+        "source": "activity:MainActivity",
+        "target": "activity:ApiActivity",
+        "trigger": "onClick@vpapp/src/main/kotlin/Activities.kt:50",
+        "scenario": 5
+      }
+    ],
+    "publication": {
+      "ok": false,
+      "remainingFailures": [
+        {
+          "gate": "G4",
+          "code": "pre-audit-mismatch",
+          "message": "pre-audit verdict for activity:ApiActivity does not match a fresh evaluation of Evidence and discovery",
+          "spec_id": "activity:ApiActivity"
+        },
+        {
+          "gate": "G4",
+          "code": "pre-audit-failed",
+          "message": "pre-audit failed for activity:ApiActivity",
+          "spec_id": "activity:ApiActivity"
+        },
+        {
+          "gate": "G4",
+          "code": "pre-audit-mismatch",
+          "message": "pre-audit verdict for activity:MainActivity does not match a fresh evaluation of Evidence and discovery",
+          "spec_id": "activity:MainActivity"
+        },
+        {
+          "gate": "G4",
+          "code": "pre-audit-failed",
+          "message": "pre-audit failed for activity:MainActivity",
+          "spec_id": "activity:MainActivity"
+        }
+      ]
+    },
+    "submission": {
+      "ok": false,
+      "remainingFailures": [
+        {
+          "gate": "G4",
+          "code": "pre-audit-mismatch",
+          "message": "pre-audit verdict for activity:ApiActivity does not match a fresh evaluation of Evidence and discovery",
+          "spec_id": "activity:ApiActivity"
+        },
+        {
+          "gate": "G4",
+          "code": "pre-audit-failed",
+          "message": "pre-audit failed for activity:ApiActivity",
+          "spec_id": "activity:ApiActivity"
+        },
+        {
+          "gate": "G4",
+          "code": "pre-audit-mismatch",
+          "message": "pre-audit verdict for activity:MainActivity does not match a fresh evaluation of Evidence and discovery",
+          "spec_id": "activity:MainActivity"
+        },
+        {
+          "gate": "G4",
+          "code": "pre-audit-failed",
+          "message": "pre-audit failed for activity:MainActivity",
+          "spec_id": "activity:MainActivity"
+        }
+      ]
+    },
+    "negatives": {
+      "incorrect_source": [
+        {
+          "gate": "G4",
+          "spec_id": "activity:MainActivity",
+          "code": "navigation-evidence",
+          "message": "edge missing from coverage: activity:MainActivity → activity:ApiActivity (onClick@vpapp/src/main/kotlin/Activities.kt:50)"
+        },
+        {
+          "gate": "G4",
+          "spec_id": "activity:MainActivity",
+          "code": "navigation-evidence",
+          "message": "edge activity:MainActivity → activity:ApiActivity in scenario 5: source page activity:ApiActivity does not match activity:MainActivity"
+        }
+      ],
+      "incorrect_source_in_prose": [
+        {
+          "gate": "G4",
+          "spec_id": "activity:MainActivity",
+          "code": "navigation-evidence",
+          "message": "edge activity:MainActivity → activity:ApiActivity in scenario 5: step names a different source page: 支付页面 (Payment page)"
+        }
+      ],
+      "incorrect_target": [
+        {
+          "gate": "G4",
+          "spec_id": "activity:MainActivity",
+          "code": "navigation-evidence",
+          "message": "edge missing from coverage: activity:MainActivity → activity:ApiActivity (onClick@vpapp/src/main/kotlin/Activities.kt:50)"
+        },
+        {
+          "gate": "G4",
+          "spec_id": "activity:MainActivity",
+          "code": "navigation-evidence",
+          "message": "edge activity:MainActivity → activity:MainActivity in scenario 5: no outbound edge from activity:MainActivity to activity:MainActivity matches the claim"
+        }
+      ],
+      "incorrect_arrival": [
+        {
+          "gate": "G4",
+          "spec_id": "activity:MainActivity",
+          "code": "navigation-evidence",
+          "message": "edge activity:MainActivity → activity:ApiActivity in scenario 5: step navigates to a different destination"
+        }
+      ],
+      "incorrect_trigger": [
+        {
+          "gate": "G4",
+          "spec_id": "activity:MainActivity",
+          "code": "navigation-evidence",
+          "message": "edge missing from coverage: activity:MainActivity → activity:ApiActivity (onClick@vpapp/src/main/kotlin/Activities.kt:50)"
+        },
+        {
+          "gate": "G4",
+          "spec_id": "activity:MainActivity",
+          "code": "navigation-evidence",
+          "message": "edge activity:MainActivity → activity:ApiActivity in scenario 5: no outbound edge from activity:MainActivity to activity:ApiActivity matches the claim"
+        }
+      ],
+      "incorrect_action_in_prose": [
+        {
+          "gate": "G4",
+          "spec_id": "activity:MainActivity",
+          "code": "navigation-evidence",
+          "message": "edge activity:MainActivity → activity:ApiActivity in scenario 5: scenario does not show arrival at the recorded destination after the trigger"
+        }
+      ],
+      "absent_action": [
+        {
+          "gate": "G4",
+          "spec_id": "activity:MainActivity",
+          "code": "navigation-evidence",
+          "message": "edge activity:MainActivity → activity:ApiActivity in scenario 5: scenario does not show arrival at the recorded destination after the trigger"
+        }
+      ]
+    }
+  },
+  "vci": {
+    "sha256s": {
+      "/Volumes/AndroidDev/Projects/eudi-openid4vci-bench-harmony/.hometrans/app-migrate/reqgen/run-20261126-191146/generation/pages/plan.json": "d5bd6e01d06483346aaa862b7d9ef182d61aed9446f7d279ed6f992a70eb7952",
+      "/Volumes/AndroidDev/Projects/eudi-openid4vci-bench-harmony/.hometrans/app-migrate/utg_snapshot/utg.json": "5ce9084aff59868c7e67132e02e4bdee91c8219de0904735479811bedacec815",
+      "/Volumes/AndroidDev/Projects/eudi-openid4vci-bench-harmony/.hometrans/app-migrate/utg_snapshot/click_paths.json": "ebd0dee10af1c4da139fd0160fccf7daf4e0229062321f970409663a27596aa1",
+      "/Volumes/AndroidDev/Projects/eudi-openid4vci-bench-harmony/.hometrans/app-migrate/reqgen/run-20261126-191146/generation/pages/drafts/attempt-3/activity%3AApiActivity.json": "e1b74ec5fb21e4b103d8a365bd26964b0a3314473bb68a008c5dcb5ae42fe57d",
+      "/Volumes/AndroidDev/Projects/eudi-openid4vci-bench-harmony/.hometrans/app-migrate/reqgen/run-20261126-191146/generation/pages/drafts/attempt-3/activity%3AMainActivity.json": "53f1129c4bb4dc6891db2a191cc2e54a1ab920321ac854384e55b9ca9d63fe34"
+    },
+    "navigation": [
+      {
+        "spec_id": "activity:MainActivity",
+        "source": "activity:MainActivity",
+        "target": "activity:ApiActivity",
+        "trigger": "onClick@vciapp/src/main/kotlin/Activities.kt:50",
+        "scenario": 5
+      }
+    ],
+    "publication": {
+      "ok": true,
+      "remainingFailures": []
+    },
+    "submission": {
+      "ok": true,
+      "remainingFailures": []
+    },
+    "negatives": {
+      "incorrect_source": [
+        {
+          "gate": "G4",
+          "spec_id": "activity:MainActivity",
+          "code": "navigation-evidence",
+          "message": "edge missing from coverage: activity:MainActivity → activity:ApiActivity (onClick@vciapp/src/main/kotlin/Activities.kt:50)"
+        },
+        {
+          "gate": "G4",
+          "spec_id": "activity:MainActivity",
+          "code": "navigation-evidence",
+          "message": "edge activity:MainActivity → activity:ApiActivity in scenario 5: source page activity:ApiActivity does not match activity:MainActivity"
+        }
+      ],
+      "incorrect_source_in_prose": [
+        {
+          "gate": "G4",
+          "spec_id": "activity:MainActivity",
+          "code": "navigation-evidence",
+          "message": "edge activity:MainActivity → activity:ApiActivity in scenario 5: step names a different source page: 支付页面 (Payment page)"
+        }
+      ],
+      "incorrect_target": [
+        {
+          "gate": "G4",
+          "spec_id": "activity:MainActivity",
+          "code": "navigation-evidence",
+          "message": "edge missing from coverage: activity:MainActivity → activity:ApiActivity (onClick@vciapp/src/main/kotlin/Activities.kt:50)"
+        },
+        {
+          "gate": "G4",
+          "spec_id": "activity:MainActivity",
+          "code": "navigation-evidence",
+          "message": "edge activity:MainActivity → activity:MainActivity in scenario 5: no outbound edge from activity:MainActivity to activity:MainActivity matches the claim"
+        }
+      ],
+      "incorrect_arrival": [
+        {
+          "gate": "G4",
+          "spec_id": "activity:MainActivity",
+          "code": "navigation-evidence",
+          "message": "edge activity:MainActivity → activity:ApiActivity in scenario 5: step navigates to a different destination"
+        }
+      ],
+      "incorrect_trigger": [
+        {
+          "gate": "G4",
+          "spec_id": "activity:MainActivity",
+          "code": "navigation-evidence",
+          "message": "edge missing from coverage: activity:MainActivity → activity:ApiActivity (onClick@vciapp/src/main/kotlin/Activities.kt:50)"
+        },
+        {
+          "gate": "G4",
+          "spec_id": "activity:MainActivity",
+          "code": "navigation-evidence",
+          "message": "edge activity:MainActivity → activity:ApiActivity in scenario 5: no outbound edge from activity:MainActivity to activity:ApiActivity matches the claim"
+        }
+      ],
+      "incorrect_action_in_prose": [
+        {
+          "gate": "G4",
+          "spec_id": "activity:MainActivity",
+          "code": "navigation-evidence",
+          "message": "edge activity:MainActivity → activity:ApiActivity in scenario 5: scenario does not describe the recorded tap trigger"
+        }
+      ],
+      "absent_action": [
+        {
+          "gate": "G4",
+          "spec_id": "activity:MainActivity",
+          "code": "navigation-evidence",
+          "message": "edge activity:MainActivity → activity:ApiActivity in scenario 5: scenario does not describe the recorded tap trigger"
+        }
+      ]
+    }
+  }
+}
