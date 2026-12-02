@@ -1,0 +1,9 @@
+file:///Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/utg_explorer/adapters.mjs:1487
+        throw new AdapterError('restore_app_data failed before any app data was removed: '
+              ^
+
+AdapterError: restore_app_data failed before any app data was removed: tar did not finish the unpack
+    at DeviceAdapter.act (file:///Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/utg_explorer/adapters.mjs:1487:15)
+    at file:///Volumes/AndroidDev/Logs/vp-android-snapshot-fix.J6dYH6/device-action.mjs:15:36
+
+Node.js v24.19.0

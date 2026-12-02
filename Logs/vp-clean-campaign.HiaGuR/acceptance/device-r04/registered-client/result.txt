@@ -1,0 +1,5 @@
+调用失败：Error
+deferred:logic — openid4vp_246 的真实公开 API 实现尚未接入
+    at execute apiconsole (features/apiconsole/src/main/ets/model/ApiCall.ets:23:11)
+    at run apiconsole (features/apiconsole/src/main/ets/viewmodel/ApiViewModel.ets:75:56)
+    at anonymous apiconsole (features/apiconsole/src/main/ets/pages/ApiPage.ets:70:34)

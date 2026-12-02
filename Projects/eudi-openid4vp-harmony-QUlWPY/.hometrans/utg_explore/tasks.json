@@ -1,0 +1,39 @@
+[
+  {
+    "task_id": "edge-c34f4aa2f8e4973f",
+    "phase": "p0-fresh",
+    "environment_id": "default",
+    "source_static": "activity:MainActivity",
+    "source_context": null,
+    "target_static": "activity:ApiActivity",
+    "target_expected": {
+      "kind": "activity",
+      "label": "ApiActivity",
+      "aliases": []
+    },
+    "requires": [],
+    "purpose": "navigate",
+    "source_launch": {
+      "type": "launch",
+      "component_fqn": "bench.openid4vp.ui.MainActivity",
+      "restart": true,
+      "launcher": true
+    },
+    "replay": [],
+    "prelude": [],
+    "task_preconditions": [],
+    "action": {
+      "type": "click_list_item",
+      "static_label": null,
+      "target_id": "activity:ApiActivity"
+    },
+    "status": "compiled",
+    "compile_issues": [],
+    "provenance": {
+      "static_edge_index": 0,
+      "mechanism": "startActivity-explicit",
+      "trigger": "onClick@vpapp/src/main/kotlin/Activities.kt:50",
+      "ui_hint": "Tap the first row."
+    }
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "schema": "spec_group_plan/v2",
+  "generated_at": "2026-11-30T14:31:15.862Z",
+  "config": {
+    "specs_json": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/run-20261130-140127/generation/pages/specs.json",
+    "specs_json_sha256": "25cfc099a647af1992960b3e1d684e9da0e891035b073ccd5f433498a0603c53",
+    "hmos": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04",
+    "design_dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/spec_design",
+    "grouping": "dir",
+    "design_granularity": "chunk",
+    "max_scenarios_per_chunk": 32
+  },
+  "groups": [
+    {
+      "G": 1,
+      "group_id": "g01-vpapp",
+      "specs": [
+        {
+          "so_id": 1,
+          "index": 1,
+          "spec_file": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/run-20261130-140127/generation/pages/g01-vpapp/真实公开目录与保存搜索-SPEC.md",
+          "spec_stem": "真实公开目录与保存搜索-SPEC",
+          "ui_sequence": "",
+          "scenarios": 7
+        },
+        {
+          "so_id": 2,
+          "index": 2,
+          "spec_file": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/run-20261130-140127/generation/pages/g01-vpapp/真实公开调用与凭证协议执行-SPEC.md",
+          "spec_stem": "真实公开调用与凭证协议执行-SPEC",
+          "ui_sequence": "",
+          "scenarios": 67
+        }
+      ],
+      "total_scenarios": 74,
+      "group_ui_sequence": "",
+      "merged_spec": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/spec_group_1/merged_spec.md",
+      "chunks": [
+        {
+          "spec_ids": [
+            1
+          ],
+          "scenario_count": 7,
+          "oversized": false,
+          "spec_file": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/spec_group_1/chunk_1_spec.md",
+          "design_file": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/spec_design/SPEC_DESIGN_G1_c1.md",
+          "ui_sequence": ""
+        },
+        {
+          "spec_ids": [
+            2
+          ],
+          "scenario_count": 67,
+          "oversized": true,
+          "spec_file": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/spec_group_1/chunk_2_spec.md",
+          "design_file": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/spec_design/SPEC_DESIGN_G1_c2.md",
+          "ui_sequence": ""
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,3 @@
+LINT: 1 hint(s) not written in the app's UI language (expected en); applied anyway. The explorer taps a hint's quoted text on a en screen, so a mismatch is likely to find no control.
+  Api|activity:ApiActivity
+nl_hints apply: 1 step hints, 0 action overrides, 1 full nl_path_text, 0 off-path edge hints -> /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/utg_static/click_paths.json

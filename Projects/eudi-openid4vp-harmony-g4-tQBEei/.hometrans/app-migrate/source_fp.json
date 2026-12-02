@@ -1,0 +1,17 @@
+{
+ "android": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench",
+ "pages": {
+  "activity:MainActivity": {
+   "fp": "ad87825fe17595742881034f7186cb7533281ec0329c7baa9afc41ea24ef8f4f",
+   "files": [
+    "vpapp/src/main/AndroidManifest.xml"
+   ]
+  },
+  "activity:ApiActivity": {
+   "fp": "ad87825fe17595742881034f7186cb7533281ec0329c7baa9afc41ea24ef8f4f",
+   "files": [
+    "vpapp/src/main/AndroidManifest.xml"
+   ]
+  }
+ }
+}

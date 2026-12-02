@@ -1,0 +1,27 @@
+{
+  "attempt_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab:adopt.signing:1",
+  "file_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab-adopt.signing-1",
+  "node": "adopt.signing",
+  "index": 1,
+  "generation": 0,
+  "status": "failed",
+  "started_at": "2026-12-02T12:09:41.891Z",
+  "request_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-05/vp-dag/attempts/run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab-adopt.signing-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-05/vp-dag/attempts/run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab-adopt.signing-1.result.json",
+  "attempt_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-05/vp-dag/attempts/run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab-adopt.signing-1.attempt.json",
+  "updated_at": "2026-12-02T12:10:32.982Z",
+  "stdout": "",
+  "stderr": "",
+  "result": {
+    "attempt_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab:adopt.signing:1",
+    "status": "failed",
+    "reason": "仅模拟器，不要求 devecocli auth login；签名未生成",
+    "details": {
+      "attempt_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab:adopt.signing:1",
+      "ok": false,
+      "reason": "仅模拟器，不要求 devecocli auth login；签名未生成"
+    }
+  },
+  "outbox_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-05/vp-dag/outbox/run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab-adopt.signing-1.json",
+  "reason": "仅模拟器，不要求 devecocli auth login；签名未生成"
+}

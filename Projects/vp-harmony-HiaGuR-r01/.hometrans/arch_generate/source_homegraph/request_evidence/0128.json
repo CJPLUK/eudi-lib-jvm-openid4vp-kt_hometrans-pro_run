@@ -1,0 +1,25 @@
+{
+  "component": "eu.europa.ec.eudi.openid4vp.internal::JwsJsonSerializer",
+  "queries": {
+    "explore": {
+      "exit_code": 0,
+      "stdout": "HomeGraph project root: `/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01`\nPaths below are repo-relative to that root. Pass them to Read/Grep as-is, or join as `<root>/<relative>` (use `/`). Do not invent experiment/result directory prefixes.\n\n**Exploration: eu.europa.ec.eudi.openid4vp.internal::JwsJsonSerializer**\n\n> **Coarse locate complete.** Treat Source + trail as already Read for these symbols. Answer from them; Avoid duplicate reads of unchanged ranges; ONE narrow Grep is OK only for residual literals / unindexed wiring — not a repo-wide storm.\n\nLocal-symbol focus: **1** seed(s) — compact explore (definition + edge trail, no related-file dump).\n\n**Text usage sites** (no call-edge indexed for these names — scanned in-repo)\n\n- `internal` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt:16  `package eu.europa.ec.eudi.openid4vp.internal`\n- `internal` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt:30  `internal object RFC7515Spec {`\n- `internal` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt:40  `internal value class Base64UrlNoPadding private constructor(`\n- `internal` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt:57  `internal data class Signature(`\n- `internal` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt:70  `internal sealed interface JwsJson {`\n- `internal` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt:136  `internal object JwsJsonSerializer : JsonContentPolymorphicSerializer<JwsJson>(JwsJson::class) {`\n- `internal` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt:145  `internal object Base64UrlNoPaddingSerializer : KSerializer<Base64UrlNoPadding> {`\n- `internal` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt:161  `internal inline fun <reified T> Base64UrlNoPadding.decodeAs(): T =`\n- `internal` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt:166  `internal inline fun <reified T> JwsJson.decodePayloadAs(): T = payload.decodeAs()`\n- `europa` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt:16  `package eu.europa.ec.eudi.openid4vp.internal`\n\n> These lines are the in-repo **call/filter sites** for the named member. use the evidence shown from them + Source — Avoid duplicate reads of unchanged ranges;\n\n**Source digests**\n\n> The displayed source ranges are available as evidence. Inspect omitted ranges or changed files when needed; avoid repeating unchanged ranges.\n\n**`openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt`** — JwsJsonSerializer(class)\n```kotlin\n\n134\t}\n135\t\n136\tinternal object JwsJsonSerializer : JsonContentPolymorphicSerializer<JwsJson>(JwsJson::class) {\n137\t    override fun selectDeserializer(element: JsonElement): DeserializationStrategy<JwsJson> =\n138\t        when {\n139\t            RFC7515Spec.JWS_JSON_SYNTAX_SIGNATURES in element.jsonObject -> JwsJson.General.serializer()\n140\t            RFC7515Spec.JWS_JSON_SYNTAX_SIGNATURE in element.jsonObject -> JwsJson.Flattened.serializer()\n141\t            else -> throw IllegalArgumentException(\"Unsupported JWS JSON format\")\n142\t        }\n143\t}\n144\t\n145\tinternal object Base64UrlNoPaddingSerializer : KSerializer<Base64UrlNoPadding> {\n```\n\n---\n> **Compact local explore complete — use the evidence shown.** Avoid duplicate reads of unchanged ranges;\n\n\nHomeGraph status=full — complete and up to date.\n",
+      "stderr": ""
+    },
+    "callers": {
+      "exit_code": 0,
+      "stdout": "\u001b[34mℹ\u001b[0m No callers found for \"eu.europa.ec.eudi.openid4vp.internal::JwsJsonSerializer\"\n",
+      "stderr": ""
+    },
+    "callees": {
+      "exit_code": 0,
+      "stdout": "\u001b[34mℹ\u001b[0m No callees found for \"eu.europa.ec.eudi.openid4vp.internal::JwsJsonSerializer\"\n",
+      "stderr": ""
+    },
+    "impact": {
+      "exit_code": 0,
+      "stdout": "\u001b[1m\nImpact of changing \"eu.europa.ec.eudi.openid4vp.internal::JwsJsonSerializer\" — 1 affected symbols:\n\u001b[0m\n\u001b[36mopenid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/JWSAlgorithmSerializer.kt\u001b[0m\n  \u001b[2mmethod      \u001b[0mserialize\u001b[2m:29\u001b[0m\n\n",
+      "stderr": ""
+    }
+  }
+}

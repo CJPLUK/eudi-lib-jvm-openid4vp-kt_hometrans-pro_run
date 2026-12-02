@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>UTG — utg_static</title>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: #1a1a2e; color: #eee; display: flex; height: 100vh; overflow: hidden; }
+
+/* ── sidebar ── */
+#sidebar {
+  width: 320px; min-width: 220px; max-width: 460px;
+  background: #16213e; border-right: 1px solid #0f3460;
+  display: flex; flex-direction: column; overflow: hidden;
+}
+#sidebar-header {
+  padding: 14px 16px 10px;
+  background: #0f3460;
+  flex-shrink: 0;
+}
+#sidebar-header h1 { font-size: 15px; font-weight: 700; }
+#sidebar-header .sub { font-size: 11px; color: #aaa; margin-top: 3px; }
+.badge {
+  display: inline-block; font-size: 10px; padding: 2px 6px;
+  border-radius: 10px; color: #fff; margin: 2px 2px 2px 0;
+  opacity: .88;
+}
+#stats { padding: 10px 16px; border-bottom: 1px solid #0f3460; flex-shrink: 0; }
+#stats .section-label { font-size: 10px; color: #888; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 4px; }
+#filter-box {
+  padding: 10px 16px; border-bottom: 1px solid #0f3460; flex-shrink: 0;
+}
+#filter-box input {
+  width: 100%; padding: 6px 10px; border-radius: 6px;
+  background: #0d0d1a; border: 1px solid #0f3460; color: #eee;
+  font-size: 13px;
+}
+#filter-box input:focus { outline: none; border-color: #4a90d9; }
+#kind-filters {
+  display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px;
+}
+#kind-filters button {
+  font-size: 10px; border: none; border-radius: 10px; padding: 2px 8px;
+  cursor: pointer; opacity: .6; color: #fff; transition: opacity .15s;
+}
+#kind-filters button.active { opacity: 1; }
+
+#detail-panel {
+  flex: 1; overflow-y: auto; padding: 12px 16px;
+}
+#detail-panel h2 { font-size: 13px; margin-bottom: 8px; color: #a0c4ff; }
+.detail-kv { margin-bottom: 6px; font-size: 12px; }
+.detail-kv .k { color: #888; width: 90px; display: inline-block; }
+.detail-kv .v { color: #eee; word-break: break-all; }
+.edge-list { margin-top: 4px; }
+.edge-item {
+  font-size: 11px; padding: 4px 6px; margin: 2px 0;
+  border-radius: 4px; background: #1a1a2e; cursor: pointer;
+  display: flex; align-items: center; gap: 6px;
+}
+.edge-item:hover { background: #0f3460; }
+.edge-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+
+/* ── canvas ── */
+#canvas-wrap {
+  flex: 1; position: relative; overflow: hidden;
+}
+svg {
+  width: 100%; height: 100%; display: block;
+}
+.node circle {
+  stroke-width: 2px;
+  cursor: pointer;
+  transition: r .1s;
+}
+.node circle.unreachable {
+  stroke-dasharray: 4 3;
+  opacity: .5;
+}
+.node text {
+  pointer-events: none;
+  font-size: 10px;
+  fill: #ddd;
+  text-shadow: 0 0 3px #000, 0 0 3px #000;
+}
+.link {
+  fill: none;
+  stroke-width: 1.4px;
+  marker-end: url(#arrow);
+  opacity: .55;
+  pointer-events: none;
+}
+.link.highlighted { opacity: 1; stroke-width: 2.5px; }
+.link-hit {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 14px;
+  stroke-opacity: 0.01;
+  cursor: pointer;
+  pointer-events: stroke;
+}
+.node.dimmed circle { opacity: .2; }
+.node.dimmed text  { opacity: .2; }
+.link.dimmed       { opacity: .07; }
+.edge-nav {
+  color: #4a90d9; cursor: pointer; text-decoration: underline;
+}
+
+/* tooltip */
+#tooltip {
+  position: absolute; pointer-events: none;
+  background: rgba(15,52,96,.97); border: 1px solid #4a90d9;
+  border-radius: 6px; padding: 8px 12px; font-size: 12px;
+  max-width: 260px; display: none;
+  box-shadow: 0 4px 16px rgba(0,0,0,.5);
+}
+
+/* controls */
+#controls {
+  position: absolute; bottom: 14px; right: 14px;
+  display: flex; gap: 8px;
+}
+#controls button {
+  background: #0f3460; border: 1px solid #4a90d9; color: #eee;
+  padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 12px;
+}
+#controls button:hover { background: #1a4a7a; }
+
+/* legend */
+#legend {
+  position: absolute; top: 10px; right: 10px;
+  background: rgba(15,33,62,.9); border: 1px solid #0f3460;
+  border-radius: 6px; padding: 8px 12px; font-size: 11px;
+}
+#legend .l-row { display: flex; align-items: center; gap: 6px; margin: 3px 0; }
+#legend .l-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink:0; }
+</style>
+</head>
+<body>
+
+<!-- ── Sidebar ── -->
+<div id="sidebar">
+  <div id="sidebar-header">
+    <h1>UI Transition Graph</h1>
+    <div class="sub">2 nodes · 1 edges · 0 LLM-inferred · 0 unreachable</div>
+  </div>
+
+  <div id="stats">
+    <div class="section-label">Node kinds</div>
+    <span class="badge" style="background:#e05252">activity: 2</span>
+    <div class="section-label" style="margin-top:8px">Edge mechanisms</div>
+    <span class="badge" style="background:#e05252">startActivity-explicit: 1</span>
+  </div>
+
+  <div id="filter-box">
+    <input id="search" type="text" placeholder="Search nodes (name / ID)…">
+    <div id="kind-filters"></div>
+  </div>
+
+  <div id="detail-panel">
+    <div id="detail-empty" style="color:#666;font-size:12px;margin-top:20px">Click a node or edge in the graph to see details</div>
+    <div id="detail-content" style="display:none"></div>
+  </div>
+</div>
+
+<!-- ── Canvas ── -->
+<div id="canvas-wrap">
+  <svg id="graph"></svg>
+  <div id="tooltip"></div>
+  <div id="legend">
+    <div id="legend-items"></div>
+  </div>
+  <div id="controls">
+    <button id="btn-reset">Reset view</button>
+    <button id="btn-center">Center</button>
+    <button id="btn-cluster">Cluster mode</button>
+  </div>
+</div>
+
+<script>
+// ── Data ─────────────────────────────────────────────────────────────────────
+const GRAPH = {"nodes": [{"id": "activity:MainActivity", "kind": "activity", "name": "MainActivity", "label": "MainActivity", "fqn": "bench.openid4vp.ui.MainActivity", "declared_at": "vpapp/src/main/AndroidManifest.xml", "provenance": "static:manifest", "confidence": 1.0, "exported": true, "is_launcher": true, "deep_links": [], "launch_hint": {"is_launcher": true, "exported": true, "actions": [], "deep_links": []}, "entry": true, "entry_kind": "launcher", "launch": {"type": "component", "component_fqn": "bench.openid4vp.ui.MainActivity"}, "status": "static-only", "slug": "activity_MainActivity", "_color": "#e05252", "_icon": "A", "_label": "Activity", "_dim": false}, {"id": "activity:ApiActivity", "kind": "activity", "name": "ApiActivity", "label": "ApiActivity", "fqn": "bench.openid4vp.ui.ApiActivity", "declared_at": "vpapp/src/main/AndroidManifest.xml", "provenance": "static:manifest", "confidence": 1.0, "exported": false, "is_launcher": false, "deep_links": [], "launch_hint": {"is_launcher": false, "exported": false, "actions": [], "deep_links": []}, "status": "static-only", "slug": "activity_ApiActivity", "_color": "#e05252", "_icon": "A", "_label": "Activity", "_dim": false}], "links": [{"source": "activity:MainActivity", "target": "activity:ApiActivity", "mechanism": "startActivity-explicit", "trigger": "onClick@vpapp/src/main/kotlin/Activities.kt:59", "guard": null, "args": {"source_resolved_by": "graph-node-class"}, "provenance": "static:homegraph", "confidence": 1.0, "status": "static-only", "_color": "#e05252", "_idx": 0}]};
+const KIND_META = {"activity": {"color": "#e05252", "icon": "A", "label": "Activity"}, "compose-route": {"color": "#4a90d9", "icon": "R", "label": "Route page"}, "compose-route-variant": {"color": "#7db8e8", "icon": "V", "label": "Data-state variant"}, "fragment": {"color": "#e07d52", "icon": "F", "label": "Fragment"}, "voyager-screen": {"color": "#9b59b6", "icon": "S", "label": "Voyager screen"}, "dialog": {"color": "#f39c12", "icon": "D", "label": "Dialog"}, "sheet": {"color": "#f1c40f", "icon": "Sh", "label": "Bottom sheet"}, "menu": {"color": "#2ecc71", "icon": "M", "label": "Menu"}, "panel": {"color": "#c69229", "icon": "P", "label": "Custom panel"}, "ui-state": {"color": "#9575cd", "icon": "St", "label": "UI state"}, "mode": {"color": "#8e44ad", "icon": "Mo", "label": "Interaction mode"}, "pager-page": {"color": "#16a085", "icon": "P", "label": "Pager page"}, "in-route-surface": {"color": "#d35400", "icon": "S", "label": "In-route surface"}, "view-page": {"color": "#2e86c1", "icon": "VP", "label": "Code-built page"}, "sheet-screen": {"color": "#d35400", "icon": "Ss", "label": "Persistent bottom sheet"}, "host-activity": {"color": "#c0392b", "icon": "H", "label": "Host Activity"}, "media-browse": {"color": "#1abc9c", "icon": "MB", "label": "Media browse page"}, "media-player": {"color": "#00a884", "icon": "MP", "label": "Media player page"}, "unknown": {"color": "#95a5a6", "icon": "?", "label": "Unknown"}};
+
+// ── Legend ───────────────────────────────────────────────────────────────────
+const legendEl = document.getElementById('legend-items');
+Object.entries(KIND_META).forEach(([k, m]) => {
+  if (!GRAPH.nodes.some(n => n.kind === k)) return;
+  const row = document.createElement('div');
+  row.className = 'l-row';
+  row.innerHTML = `<div class="l-dot" style="background:${m.color}"></div><span>${m.label || k}</span>`;
+  legendEl.appendChild(row);
+});
+
+// ── Kind filters ─────────────────────────────────────────────────────────────
+const kinds = [...new Set(GRAPH.nodes.map(n => n.kind))];
+let activeKinds = new Set(kinds);
+const kindFiltersEl = document.getElementById('kind-filters');
+kinds.forEach(k => {
+  const meta = KIND_META[k] || {color:'#888'};
+  const btn = document.createElement('button');
+  btn.textContent = (KIND_META[k]?.label || k);
+  btn.style.background = meta.color;
+  btn.classList.add('active');
+  btn.dataset.kind = k;
+  btn.addEventListener('click', () => {
+    if (activeKinds.has(k)) { activeKinds.delete(k); btn.classList.remove('active'); }
+    else { activeKinds.add(k); btn.classList.add('active'); }
+    applyFilters();
+  });
+  kindFiltersEl.appendChild(btn);
+});
+
+// ── SVG setup ────────────────────────────────────────────────────────────────
+const svg = d3.select('#graph');
+const width  = () => document.getElementById('canvas-wrap').clientWidth;
+const height = () => document.getElementById('canvas-wrap').clientHeight;
+
+const defs = svg.append('defs');
+defs.append('marker')
+  .attr('id','arrow').attr('viewBox','0 -5 10 10')
+  .attr('refX',22).attr('refY',0)
+  .attr('markerWidth',6).attr('markerHeight',6)
+  .attr('orient','auto')
+  .append('path').attr('d','M0,-5L10,0L0,5').attr('fill','#aaa');
+
+// Add per-mechanism arrow markers
+Object.entries({
+  'compose-navigate':'#4a90d9','startActivity-explicit':'#e05252',
+  'open-overlay':'#f39c12','compose-navigate-param':'#2980b9'
+}).forEach(([m,c]) => {
+  defs.append('marker')
+    .attr('id','arrow-'+m.replace(/[^a-z]/g,'-'))
+    .attr('viewBox','0 -5 10 10').attr('refX',22).attr('refY',0)
+    .attr('markerWidth',6).attr('markerHeight',6).attr('orient','auto')
+    .append('path').attr('d','M0,-5L10,0L0,5').attr('fill',c);
+});
+
+const zoom = d3.zoom().scaleExtent([.05,4])
+  .on('zoom', (e) => container.attr('transform', e.transform));
+svg.call(zoom);
+
+const container = svg.append('g');
+const linkGroup    = container.append('g').attr('class','links');
+const linkHitGroup = container.append('g').attr('class','link-hits');
+const nodeGroup    = container.append('g').attr('class','nodes');
+
+// ── Build node index ──────────────────────────────────────────────────────────
+const nodeById = Object.fromEntries(GRAPH.nodes.map(n => [n.id, n]));
+
+// Degree map
+const inDeg = {}, outDeg = {};
+GRAPH.nodes.forEach(n => { inDeg[n.id]=0; outDeg[n.id]=0; });
+GRAPH.links.forEach(e => { outDeg[e.source]=(outDeg[e.source]||0)+1; inDeg[e.target]=(inDeg[e.target]||0)+1; });
+
+// ── Force simulation ──────────────────────────────────────────────────────────
+const sim = d3.forceSimulation(GRAPH.nodes)
+  .force('link', d3.forceLink(GRAPH.links)
+    .id(d => d.id)
+    .distance(d => {
+      const mech = d.mechanism || '';
+      if (mech === 'data-variant') return 40;
+      if (mech === 'open-overlay') return 70;
+      return 110;
+    })
+    .strength(0.3))
+  .force('charge', d3.forceManyBody().strength(-220))
+  .force('center', d3.forceCenter(width()/2, height()/2))
+  .force('collision', d3.forceCollide(26))
+  .alphaDecay(0.02);
+
+// ── Render links ──────────────────────────────────────────────────────────────
+const linkSel = linkGroup.selectAll('line')
+  .data(GRAPH.links).join('line')
+  .attr('class','link')
+  .attr('stroke', d => d._color || '#aaa')
+  .attr('marker-end', d => `url(#arrow-${(d.mechanism||'').replace(/[^a-z]/g,'-')})`);
+
+// Wide invisible hitzone lines for easy edge clicking
+const linkHitSel = linkHitGroup.selectAll('line')
+  .data(GRAPH.links).join('line')
+  .attr('class','link-hit');
+
+// ── Render nodes ──────────────────────────────────────────────────────────────
+const nodeSel = nodeGroup.selectAll('g')
+  .data(GRAPH.nodes).join('g')
+  .attr('class','node')
+  .call(d3.drag()
+    .on('start', (e,d) => { if (!e.active) sim.alphaTarget(.3).restart(); d.fx=d.x; d.fy=d.y; })
+    .on('drag',  (e,d) => { d.fx=e.x; d.fy=e.y; })
+    .on('end',   (e,d) => { if (!e.active) sim.alphaTarget(0); d.fx=null; d.fy=null; })
+  );
+
+nodeSel.append('circle')
+  .attr('r', d => nodeRadius(d))
+  .attr('fill', d => d._color || '#888')
+  .attr('stroke', d => d3.color(d._color||'#888').brighter(.8))
+  .attr('class', d => d._dim ? 'unreachable' : '');
+
+nodeSel.append('text')
+  .attr('dy', d => nodeRadius(d) + 11)
+  .attr('text-anchor','middle')
+  .text(d => truncate(d.label || d.id, 18));
+
+function nodeRadius(d) {
+  const deg = (inDeg[d.id]||0) + (outDeg[d.id]||0);
+  return Math.max(8, Math.min(20, 8 + deg * 1.2));
+}
+
+function truncate(s, n) {
+  return s.length > n ? s.slice(0,n-1)+'…' : s;
+}
+
+// ── Simulation tick ───────────────────────────────────────────────────────────
+sim.on('tick', () => {
+  const setLine = sel => sel
+    .attr('x1', d => d.source.x).attr('y1', d => d.source.y)
+    .attr('x2', d => d.target.x).attr('y2', d => d.target.y);
+  setLine(linkSel);
+  setLine(linkHitSel);
+  nodeSel.attr('transform', d => `translate(${d.x},${d.y})`);
+});
+
+// ── Tooltip ───────────────────────────────────────────────────────────────────
+const tooltip = document.getElementById('tooltip');
+
+nodeSel
+  .on('mouseover', (e, d) => {
+    const deg = (inDeg[d.id]||0) + (outDeg[d.id]||0);
+    tooltip.style.display = 'block';
+    tooltip.innerHTML = `
+      <b>${d.label || d.id}</b><br>
+      <span style="color:#aaa">${d.kind}</span><br>
+      <span style="color:#4a90d9">in-degree ${inDeg[d.id]||0} · out-degree ${outDeg[d.id]||0}</span>
+      ${d.status === 'unreachable' ? '<br><span style="color:#e05252">⚠ unreachable</span>' : ''}
+      ${d.declared_at ? `<br><span style="color:#888;font-size:10px">${d.declared_at}</span>` : ''}
+    `;
+    tooltip.style.left = (e.pageX + 12) + 'px';
+    tooltip.style.top  = (e.pageY - 28) + 'px';
+  })
+  .on('mousemove', (e) => {
+    tooltip.style.left = (e.pageX + 12) + 'px';
+    tooltip.style.top  = (e.pageY - 28) + 'px';
+  })
+  .on('mouseout', () => { tooltip.style.display = 'none'; });
+
+// ── Edge tooltip + click ──────────────────────────────────────────────────────
+linkHitSel
+  .on('mouseover', (ev, d) => {
+    const s = typeof d.source==='object' ? d.source : nodeById[d.source];
+    const t = typeof d.target==='object' ? d.target : nodeById[d.target];
+    const col = d._color || '#aaa';
+    tooltip.style.display = 'block';
+    tooltip.innerHTML =
+      `<b style="color:${col}">${d.mechanism||'edge'}</b><br>`+
+      `<span style="color:#aaa">${s?.label||d.source}</span>`+
+      ` <span style="color:#888">→</span> `+
+      `<span style="color:#aaa">${t?.label||d.target}</span>`+
+      `${d.guard ? `<br><span style="color:#f39c12;font-size:10px">⚑ ${typeof d.guard==='object'?d.guard.text:d.guard}</span>` : ''}`+
+      `${d.confidence && d.confidence < 1 ? `<br><span style="color:#f39c12;font-size:10px">≈${(d.confidence*100).toFixed(0)}%</span>` : ''}`;
+    tooltip.style.left = (ev.pageX + 12) + 'px';
+    tooltip.style.top  = (ev.pageY - 28) + 'px';
+  })
+  .on('mousemove', (ev) => {
+    tooltip.style.left = (ev.pageX + 12) + 'px';
+    tooltip.style.top  = (ev.pageY - 28) + 'px';
+  })
+  .on('mouseout', () => { tooltip.style.display = 'none'; })
+  .on('click', (ev, d) => {
+    ev.stopPropagation();
+    selectedId = null;
+    selectedEdge = d._idx;
+    showEdgeDetail(d);
+    highlightEdge(d);
+  });
+
+// ── Click — show detail + highlight neighborhood ──────────────────────────────
+let selectedId = null;
+let selectedEdge = null;
+
+nodeSel.on('click', (e, d) => {
+  e.stopPropagation();
+  selectedId = d.id;
+  selectedEdge = null;
+  showDetail(d);
+  highlightNeighborhood(d.id);
+});
+
+svg.on('click', () => {
+  selectedId = null;
+  selectedEdge = null;
+  clearHighlight();
+  document.getElementById('detail-empty').style.display='';
+  document.getElementById('detail-content').style.display='none';
+});
+
+function highlightEdge(e) {
+  const sid = typeof e.source==='object' ? e.source.id : e.source;
+  const tid = typeof e.target==='object' ? e.target.id : e.target;
+  const activeNodes = new Set([sid, tid]);
+  nodeSel.classed('dimmed', nd => !activeNodes.has(nd.id));
+  linkSel.classed('dimmed',       l => l._idx !== e._idx);
+  linkSel.classed('highlighted',  l => l._idx === e._idx);
+}
+
+function highlightNeighborhood(id) {
+  const neighborIds = new Set([id]);
+  const connectedLinks = GRAPH.links.filter(l => {
+    const s = typeof l.source==='object' ? l.source.id : l.source;
+    const t = typeof l.target==='object' ? l.target.id : l.target;
+    if (s===id||t===id) { neighborIds.add(s); neighborIds.add(t); return true; }
+    return false;
+  });
+
+  nodeSel.classed('dimmed', nd => !neighborIds.has(nd.id));
+  linkSel.classed('dimmed', l => {
+    const s = typeof l.source==='object' ? l.source.id : l.source;
+    const t = typeof l.target==='object' ? l.target.id : l.target;
+    return s!==id && t!==id;
+  });
+  linkSel.classed('highlighted', l => {
+    const s = typeof l.source==='object' ? l.source.id : l.source;
+    const t = typeof l.target==='object' ? l.target.id : l.target;
+    return s===id || t===id;
+  });
+}
+
+function clearHighlight() {
+  nodeSel.classed('dimmed', false);
+  linkSel.classed('dimmed', false).classed('highlighted', false);
+}
+
+function showDetail(d) {
+  document.getElementById('detail-empty').style.display='none';
+  const panel = document.getElementById('detail-content');
+  panel.style.display='';
+
+  const outEdges = GRAPH.links.filter(l => {
+    const s = typeof l.source==='object' ? l.source.id : l.source;
+    return s === d.id;
+  });
+  const inEdges = GRAPH.links.filter(l => {
+    const t = typeof l.target==='object' ? l.target.id : l.target;
+    return t === d.id;
+  });
+
+  const edgeHtml = (edges, dir) => edges.length === 0 ? '<div style="color:#666;font-size:11px">None</div>' :
+    edges.map(e => {
+      const other = dir==='out'
+        ? (typeof e.target==='object' ? e.target.id : e.target)
+        : (typeof e.source==='object' ? e.source.id : e.source);
+      const otherNode = nodeById[other];
+      const col = e._color || '#aaa';
+      return `<div class="edge-item" onclick="clickEdgeTarget('${other}')">`+
+        `<span class="edge-dot" style="background:${col}"></span>`+
+        `<span style="color:${col};font-size:10px">${e.mechanism||''}</span>`+
+        `<span style="flex:1">${otherNode?.label||other}</span>`+
+        `${e.confidence && e.confidence < 1 ? `<span style="color:#f39c12;font-size:10px">≈${(e.confidence*100).toFixed(0)}%</span>` : ''}`+
+        `</div>`;
+    }).join('');
+
+  panel.innerHTML = `
+    <h2 style="color:${d._color}">${d.label || d.id}</h2>
+    <div class="detail-kv"><span class="k">ID</span><span class="v">${d.id}</span></div>
+    <div class="detail-kv"><span class="k">Kind</span><span class="v" style="color:${d._color}">${d.kind}</span></div>
+    <div class="detail-kv"><span class="k">Status</span><span class="v" style="color:${d.status==='unreachable'?'#e05252':'#2ecc71'}">${d.status||'static-only'}</span></div>
+    ${d.declared_at ? `<div class="detail-kv"><span class="k">Declared at</span><span class="v" style="font-size:10px">${d.declared_at}</span></div>` : ''}
+    ${d.launch_hint ? `<div class="detail-kv"><span class="k">Launch hint</span><span class="v">${d.launch_hint}</span></div>` : ''}
+    ${d.provenance ? `<div class="detail-kv"><span class="k">Provenance</span><span class="v">${Array.isArray(d.provenance)?d.provenance.join(', '):d.provenance}</span></div>` : ''}
+    ${d.host_activity ? `<div class="detail-kv"><span class="k">Host Activity</span><span class="v" style="font-size:10px">${d.host_activity.id||''}${d.host_activity.declared_at?` · ${d.host_activity.declared_at}`:''}<br><span style="color:#888">(container without its own UI, folded into this page's attributes)</span></span></div>` : ''}
+    <div class="detail-kv" style="margin-top:10px"><span class="k">Out-degree</span><span class="v">${outEdges.length} outgoing edges</span></div>
+    <div class="edge-list">${edgeHtml(outEdges,'out')}</div>
+    <div class="detail-kv" style="margin-top:8px"><span class="k">In-degree</span><span class="v">${inEdges.length} incoming edges</span></div>
+    <div class="edge-list">${edgeHtml(inEdges,'in')}</div>
+  `;
+}
+
+function showEdgeDetail(e) {
+  document.getElementById('detail-empty').style.display='none';
+  const panel = document.getElementById('detail-content');
+  panel.style.display='';
+  const s = typeof e.source==='object' ? e.source : nodeById[e.source];
+  const t = typeof e.target==='object' ? e.target : nodeById[e.target];
+  const sid = s?.id || e.source;
+  const tid = t?.id || e.target;
+  const col = e._color || '#aaa';
+  const guardText = e.guard
+    ? (typeof e.guard==='object' ? `[<span style="color:#f39c12">${e.guard.kind}</span>] ${e.guard.text||''}` : e.guard)
+    : null;
+  const argsRows = e.args && Object.keys(e.args).length
+    ? Object.entries(e.args).map(([k,v]) =>
+        `<div class="detail-kv"><span class="k">args.${k}</span><span class="v">${v}</span></div>`
+      ).join('')
+    : '';
+  panel.innerHTML = `
+    <h2 style="color:${col}">→ Transition edge</h2>
+    <div class="detail-kv"><span class="k">Mechanism</span><span class="v" style="color:${col}">${e.mechanism||'?'}</span></div>
+    <div class="detail-kv"><span class="k">Source</span><span class="v edge-nav" onclick="clickEdgeTarget('${sid}')">${s?.label||sid}</span></div>
+    <div class="detail-kv"><span class="k">Target</span><span class="v edge-nav" onclick="clickEdgeTarget('${tid}')">${t?.label||tid}</span></div>
+    ${e.trigger ? `<div class="detail-kv"><span class="k">Trigger</span><span class="v" style="font-size:10px">${e.trigger}</span></div>` : ''}
+    ${guardText ? `<div class="detail-kv"><span class="k">Precondition</span><span class="v">${guardText}</span></div>` : ''}
+    ${argsRows}
+    ${e.provenance ? `<div class="detail-kv"><span class="k">Provenance</span><span class="v">${e.provenance}</span></div>` : ''}
+    ${e.confidence !== undefined && e.confidence < 1 ? `<div class="detail-kv"><span class="k">Confidence</span><span class="v" style="color:#f39c12">${(e.confidence*100).toFixed(0)}%</span></div>` : ''}
+    <div class="detail-kv"><span class="k">Status</span><span class="v">${e.status||'static-only'}</span></div>
+  `;
+}
+
+window.clickEdgeTarget = function(id) {
+  const d = nodeById[id];
+  if (!d) return;
+  selectedId = id;
+  showDetail(d);
+  highlightNeighborhood(id);
+  // Pan to node
+  svg.transition().duration(500).call(
+    zoom.transform,
+    d3.zoomIdentity.translate(width()/2 - d.x, height()/2 - d.y)
+  );
+};
+
+// ── Search ────────────────────────────────────────────────────────────────────
+document.getElementById('search').addEventListener('input', function() {
+  const q = this.value.toLowerCase().trim();
+  if (!q) { clearHighlight(); return; }
+  const matched = new Set(
+    GRAPH.nodes
+      .filter(n => (n.label||'').toLowerCase().includes(q) || n.id.toLowerCase().includes(q))
+      .map(n => n.id)
+  );
+  nodeSel.classed('dimmed', d => !matched.has(d.id));
+  linkSel.classed('dimmed', true).classed('highlighted', false);
+});
+
+// ── Kind filter ───────────────────────────────────────────────────────────────
+function applyFilters() {
+  nodeSel.classed('dimmed', d => !activeKinds.has(d.kind));
+  linkSel.classed('dimmed', l => {
+    const s = typeof l.source==='object' ? l.source.id : l.source;
+    const t = typeof l.target==='object' ? l.target.id : l.target;
+    const sn = nodeById[s], tn = nodeById[t];
+    return !(sn && activeKinds.has(sn.kind)) || !(tn && activeKinds.has(tn.kind));
+  });
+}
+
+// ── Cluster mode: group by kind ───────────────────────────────────────────────
+let clusterMode = false;
+const kindPos = {};
+const kindList = [...new Set(GRAPH.nodes.map(n=>n.kind))];
+const R = Math.min(width(), height()) * 0.38;
+kindList.forEach((k,i) => {
+  const angle = (i / kindList.length) * 2 * Math.PI - Math.PI/2;
+  kindPos[k] = [width()/2 + R*Math.cos(angle), height()/2 + R*Math.sin(angle)];
+});
+
+document.getElementById('btn-cluster').addEventListener('click', () => {
+  clusterMode = !clusterMode;
+  document.getElementById('btn-cluster').textContent = clusterMode ? 'Free layout' : 'Cluster mode';
+  if (clusterMode) {
+    sim.force('cluster', alpha => {
+      GRAPH.nodes.forEach(d => {
+        const [cx,cy] = kindPos[d.kind] || [width()/2, height()/2];
+        d.vx += (cx - d.x) * alpha * 0.08;
+        d.vy += (cy - d.y) * alpha * 0.08;
+      });
+    }).alphaTarget(.3).restart();
+    setTimeout(() => sim.alphaTarget(0), 2000);
+  } else {
+    sim.force('cluster', null).alphaTarget(.3).restart();
+    setTimeout(() => sim.alphaTarget(0), 2000);
+  }
+});
+
+// ── Reset & center ────────────────────────────────────────────────────────────
+document.getElementById('btn-reset').addEventListener('click', () => {
+  sim.alpha(1).restart();
+  clearHighlight();
+});
+document.getElementById('btn-center').addEventListener('click', () => {
+  svg.transition().duration(600).call(zoom.transform, d3.zoomIdentity
+    .translate(width()/2, height()/2).scale(1)
+    .translate(-width()/2, -height()/2));
+});
+
+// ── Resize ────────────────────────────────────────────────────────────────────
+window.addEventListener('resize', () => {
+  sim.force('center', d3.forceCenter(width()/2, height()/2)).alpha(.3).restart();
+});
+</script>
+</body>
+</html>

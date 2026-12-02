@@ -1,0 +1,19 @@
+{
+  "specs": [
+    {
+      "so-id": 1,
+      "path": "./g01-vpapp/公开API目录与搜索-SPEC.md",
+      "deps": [],
+      "spec_id": "activity:MainActivity",
+      "content_sha256": "57cbc0f0ba453cea6f9bf844f46a565a74a30f613fcb27b6a5c25c2252530f69"
+    },
+    {
+      "so-id": 2,
+      "path": "./g01-vpapp/公开API真实调用与凭证协议-SPEC.md",
+      "deps": [],
+      "spec_id": "activity:ApiActivity",
+      "content_sha256": "59ee60f77a5186716ba3c48d0140770263b58e538f939d83b4df862df0f632af"
+    }
+  ],
+  "completeness": "complete"
+}

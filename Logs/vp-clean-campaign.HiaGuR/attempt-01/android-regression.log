@@ -1,0 +1,140 @@
+
+> Configure project :openid4vp
+w: [33m[1m⚠️ Deprecated Gradle Version[0m[0m
+The used Gradle version (Gradle 8.14.3) is deprecated and will not be supported in future Kotlin Gradle Plugin releases.
+The minimum supported Gradle version will become Gradle 8.14.4 in Kotlin 2.5.0.
+
+This warning can be suppressed in 'gradle.properties':
+    kotlin.suppressGradlePluginWarnings=DeprecatedGradleVersionWarning
+[32m[1mSolution:[0m[0m
+[32m[3mPlease update the Gradle version to at least Gradle 8.14.4.[0m[0m
+
+
+> Task :vpapp:preBuild UP-TO-DATE
+> Task :vpapp:preDebugBuild UP-TO-DATE
+> Task :vpapp:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :openid4vp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :openid4vp:processResources NO-SOURCE
+> Task :vpapp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :vpapp:checkDebugAarMetadata
+> Task :vpapp:generateDebugResValues
+> Task :vpapp:mapDebugSourceSetPaths
+> Task :vpapp:generateDebugResources
+> Task :vpapp:mergeDebugResources
+> Task :vpapp:packageDebugResources
+> Task :vpapp:createDebugCompatibleScreenManifests
+> Task :vpapp:extractDeepLinksDebug
+> Task :vpapp:parseDebugLocalResources
+> Task :vpapp:processDebugMainManifest
+> Task :vpapp:processDebugManifest
+> Task :vpapp:javaPreCompileDebug
+> Task :vpapp:mergeDebugShaders
+> Task :vpapp:compileDebugShaders NO-SOURCE
+> Task :vpapp:generateDebugAssets UP-TO-DATE
+> Task :vpapp:mergeDebugAssets
+> Task :vpapp:compressDebugAssets
+> Task :vpapp:desugarDebugFileDependencies
+> Task :vpapp:l8DexDesugarLibDebug
+> Task :vpapp:mergeDebugJniLibFolders
+> Task :vpapp:validateSigningDebug
+> Task :vpapp:writeDebugAppMetadata
+> Task :vpapp:writeDebugSigningConfigVersions
+> Task :vpapp:preDebugAndroidTestBuild SKIPPED
+> Task :vpapp:checkDebugDuplicateClasses
+> Task :vpapp:processDebugManifestForPackage
+> Task :vpapp:checkDebugAndroidTestAarMetadata
+> Task :vpapp:generateDebugAndroidTestResValues
+> Task :vpapp:mapDebugAndroidTestSourceSetPaths
+> Task :vpapp:generateDebugAndroidTestResources
+> Task :vpapp:processDebugResources
+> Task :vpapp:mergeDebugAndroidTestResources
+> Task :vpapp:processDebugAndroidTestManifest
+> Task :vpapp:processDebugAndroidTestResources
+> Task :vpapp:javaPreCompileDebugAndroidTest
+> Task :vpapp:mergeDebugAndroidTestShaders
+> Task :vpapp:compileDebugAndroidTestShaders NO-SOURCE
+> Task :vpapp:generateDebugAndroidTestAssets UP-TO-DATE
+> Task :vpapp:mergeDebugAndroidTestAssets
+> Task :vpapp:compressDebugAndroidTestAssets
+> Task :vpapp:desugarDebugAndroidTestFileDependencies
+> Task :vpapp:mergeDebugAndroidTestJniLibFolders
+> Task :vpapp:validateSigningDebugAndroidTest
+> Task :vpapp:checkDebugAndroidTestDuplicateClasses
+> Task :vpapp:writeDebugAndroidTestSigningConfigVersions
+> Task :vpapp:preDebugUnitTestBuild UP-TO-DATE
+> Task :vpapp:javaPreCompileDebugUnitTest
+> Task :vpapp:mergeExtDexDebugAndroidTest
+> Task :vpapp:mergeExtDexDebug
+
+> Task :openid4vp:compileKotlin
+w: file:///Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt:597:26 'data class VPConfiguration : Any' is deprecated. Merged to top level OpenId4VPConfig.
+w: file:///Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt:118:25 'when' is exhaustive so 'else' is redundant here.
+w: file:///Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt:274:17 Expression is unused.
+w: file:///Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt:284:17 Expression is unused.
+w: file:///Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt:318:17 Expression is unused.
+
+> Task :openid4vp:compileJava NO-SOURCE
+> Task :openid4vp:classes UP-TO-DATE
+> Task :openid4vp:jar
+> Task :vpapp:mergeDebugNativeLibs NO-SOURCE
+> Task :vpapp:stripDebugDebugSymbols NO-SOURCE
+> Task :vpapp:mergeDebugAndroidTestNativeLibs NO-SOURCE
+> Task :vpapp:stripDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :vpapp:mergeLibDexDebugAndroidTest
+> Task :vpapp:mergeLibDexDebug
+
+> Task :vpapp:compileDebugKotlin
+w: file:///Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/vpapp/src/main/kotlin/Activities.kt:20:38 'val systemWindowInsetLeft: Int' is deprecated. Deprecated in Java.
+w: file:///Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/vpapp/src/main/kotlin/Activities.kt:20:71 'val systemWindowInsetTop: Int' is deprecated. Deprecated in Java.
+w: file:///Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/vpapp/src/main/kotlin/Activities.kt:20:105 'val systemWindowInsetRight: Int' is deprecated. Deprecated in Java.
+w: file:///Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/vpapp/src/main/kotlin/Activities.kt:20:142 'val systemWindowInsetBottom: Int' is deprecated. Deprecated in Java.
+w: file:///Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/vpapp/src/main/kotlin/Activities.kt:21:20 'fun consumeSystemWindowInsets(): WindowInsets' is deprecated. Deprecated in Java.
+w: file:///Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/vpapp/src/main/kotlin/Runtime.kt:117:38 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Array<(out) CapturedType(*)!>?'.
+w: file:///Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/vpapp/src/main/kotlin/Runtime.kt:117:107 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Array<(out) CapturedType(*)!>?'.
+w: file:///Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/vpapp/src/main/kotlin/TypeCatalog.kt:102:78 'data class VPConfiguration : Any' is deprecated. Merged to top level OpenId4VPConfig.
+
+> Task :vpapp:compileDebugJavaWithJavac NO-SOURCE
+> Task :vpapp:dexBuilderDebug
+> Task :vpapp:processDebugJavaRes
+> Task :vpapp:mergeDebugGlobalSynthetics
+> Task :vpapp:bundleDebugClassesToCompileJar
+> Task :vpapp:bundleDebugClassesToRuntimeJar
+> Task :vpapp:mergeProjectDexDebug
+> Task :vpapp:mergeDebugJavaResource
+> Task :vpapp:packageDebug
+> Task :vpapp:createDebugApkListingFileRedirect
+> Task :vpapp:assembleDebug
+> Task :vpapp:compileDebugAndroidTestKotlin
+> Task :vpapp:compileDebugAndroidTestJavaWithJavac NO-SOURCE
+> Task :vpapp:dexBuilderDebugAndroidTest
+> Task :vpapp:processDebugAndroidTestJavaRes
+> Task :vpapp:mergeDebugAndroidTestGlobalSynthetics
+> Task :vpapp:mergeProjectDexDebugAndroidTest
+> Task :vpapp:mergeDebugAndroidTestJavaResource
+> Task :vpapp:packageDebugAndroidTest
+> Task :vpapp:createDebugAndroidTestApkListingFileRedirect
+> Task :vpapp:assembleDebugAndroidTest
+
+> Task :vpapp:compileDebugUnitTestKotlin
+w: file:///Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/vpapp/src/test/kotlin/bench/FixtureContracts.kt:87:49 Java type mismatch: inferred type is 'Any?', but 'Any' was expected.
+w: file:///Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/vpapp/src/test/kotlin/bench/FixtureContracts.kt:87:72 Java type mismatch: inferred type is 'Any?', but 'Any' was expected.
+
+> Task :vpapp:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :vpapp:processDebugUnitTestJavaRes
+> Task :vpapp:testDebugUnitTest
+
+> Task :vpapp:publicApiCaseReport
+Public API assertions: 1210/1210 passed, 0 untested
+
+> Task :vpapp:verifyAllPublicApis
+
+[Incubating] Problems report is available at: file:///Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 25s
+70 actionable tasks: 70 executed

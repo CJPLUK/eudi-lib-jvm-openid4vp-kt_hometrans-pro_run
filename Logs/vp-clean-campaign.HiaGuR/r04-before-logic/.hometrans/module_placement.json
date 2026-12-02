@@ -1,0 +1,20 @@
+{
+  "schema": "module-placement/1",
+  "groups": {
+    "activity:MainActivity": {
+      "module": "features/apiconsole",
+      "reason": "catalog 语义直接拥有完整目录筛选、条目数量及导航，Entry HAP 仅承载应用入口与路由容器。"
+    },
+    "activity:ApiActivity": {
+      "module": "features/apiconsole",
+      "reason": "invocation/session 语义拥有 JSON 输入、API 参数信息、运行状态、返回对象引用及异常展示。"
+    }
+  },
+  "unassigned": {
+    "products/apitest": "产品 Entry HAP 的 UIAbility 与路由容器由入口组及 wiring 维护，不另设源码页面组。",
+    "features/presentation": "协议逻辑 HAR，没有独立 UI 页面；公开 API 实现由业务逻辑阶段生成。",
+    "common/platform": "公共平台适配 HAR，没有独立 UI 页面，偏好、网络与密码接口供上层调用。"
+  },
+  "design": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/project_design.md",
+  "ui_module": "products/apitest"
+}

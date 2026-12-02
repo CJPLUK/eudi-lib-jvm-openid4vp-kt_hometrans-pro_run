@@ -1,0 +1,40 @@
+{
+  "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:enrich.spec_gen:1",
+  "file_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-enrich.spec_gen-1",
+  "node": "enrich.spec_gen",
+  "index": 1,
+  "generation": 0,
+  "status": "done",
+  "started_at": "2026-11-27T14:32:21.551Z",
+  "request_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-enrich.spec_gen-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-enrich.spec_gen-1.result.json",
+  "attempt_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-enrich.spec_gen-1.attempt.json",
+  "updated_at": "2026-11-27T14:41:07.937Z",
+  "stdout": "",
+  "stderr": "",
+  "result": {
+    "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:enrich.spec_gen:1",
+    "set_vars": {
+      "RUN_DIR": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/reqgen/run-20261127-143221",
+      "SPEC_DIR": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/reqgen/run-20261127-143221/generation/pages",
+      "RUN_MODE": "new"
+    },
+    "status": "done",
+    "evidence": {
+      "host": {
+        "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:enrich.spec_gen:1",
+        "ok": true,
+        "set_vars": {},
+        "run_dir": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/reqgen/run-20261127-143221",
+        "specs_json": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/reqgen/run-20261127-143221/generation/pages/specs.json",
+        "spec_count": 2,
+        "manifest_items": 2,
+        "delivery_status": "delivered-complete",
+        "completeness": "complete",
+        "incomplete": {},
+        "published": true
+      }
+    }
+  },
+  "outbox_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/outbox/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-enrich.spec_gen-1.json"
+}

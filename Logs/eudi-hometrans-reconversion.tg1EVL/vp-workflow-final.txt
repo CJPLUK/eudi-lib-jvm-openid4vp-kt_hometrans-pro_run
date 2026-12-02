@@ -1,0 +1,10 @@
+已按原流程到达终态，**迁移验收未通过**：UI 未转换，业务规格完成 **0/2**。最终模板工程构建 **SUCCESS**、冷启动 **PASS**。4 项外部签发保持暂停。
+
+实际产物：
+
+- [最终报告及原始失败原因](/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/logic-convert-report.md)
+- [Ledger](/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/stage-ledger.jsonl) · [Manifest](/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/migrate-manifest.md)
+- [最终构建结果](/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/final-build/build-fix-report.md)
+- [业务验收结果](/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/spec-pipeline-report.md)
+
+未绕过门禁；UI 文档解析失败、SPEC G4 失败及业务缺少 UI 锚点等原因均已记录。

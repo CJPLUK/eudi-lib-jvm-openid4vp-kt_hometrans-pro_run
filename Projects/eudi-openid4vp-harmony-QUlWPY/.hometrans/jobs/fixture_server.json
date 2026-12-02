@@ -1,0 +1,20 @@
+{
+ "name": "fixture_server",
+ "argv": [
+  "node",
+  "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/d_prereqs.mjs",
+  "serve",
+  "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/utg_explore/fixtures",
+  "--config",
+  "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/utg_explore/config.json"
+ ],
+ "cwd": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool",
+ "log": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/jobs/fixture_server.log",
+ "started_at": 1795799974.957,
+ "pid": 55746,
+ "state": "stopped",
+ "exit_code": 143,
+ "ended_at": 1795800092.876,
+ "service": true,
+ "child_pid": 55761
+}

@@ -1,0 +1,358 @@
+{
+ "entries": [
+  {
+   "page_dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity",
+   "node": "activity:MainActivity",
+   "relation": "anchor",
+   "tier": "captured",
+   "label": "MainActivity",
+   "capture": {
+    "page_id": "page_0001_MainActivity",
+    "verdict": "accepted",
+    "level": "rich",
+    "reasons": [],
+    "frame": "screenshot.png",
+    "ink_ratio": {
+     "value": 0.53838
+    },
+    "bg_ratio": {
+     "value": 0.42675
+    },
+    "frames": [
+     {
+      "file": "screenshot.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.53838
+      },
+      "dhash": "01351d0901000300"
+     },
+     {
+      "file": "screenshot_scroll_1.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.55592
+      },
+      "dhash": "0115110901010300"
+     },
+     {
+      "file": "screenshot_scroll_10.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.55833
+      },
+      "dhash": "0109090101010300"
+     },
+     {
+      "file": "screenshot_scroll_11.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.54463
+      },
+      "dhash": "0011250909010300"
+     },
+     {
+      "file": "screenshot_scroll_12.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.55598
+      },
+      "dhash": "0901010909010300"
+     },
+     {
+      "file": "screenshot_scroll_13.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.56058
+      },
+      "dhash": "0901015715210300"
+     },
+     {
+      "file": "screenshot_scroll_14.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.54775
+      },
+      "dhash": "0901005727410300"
+     },
+     {
+      "file": "screenshot_scroll_15.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.55828
+      },
+      "dhash": "ab01952b09090300"
+     },
+     {
+      "file": "screenshot_scroll_16.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.55263
+      },
+      "dhash": "0109190101090300"
+     },
+     {
+      "file": "screenshot_scroll_17.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.5665
+      },
+      "dhash": "0101011111010300"
+     },
+     {
+      "file": "screenshot_scroll_18.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.55428
+      },
+      "dhash": "0101014b01010300"
+     },
+     {
+      "file": "screenshot_scroll_19.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.56732
+      },
+      "dhash": "016701096d010300"
+     },
+     {
+      "file": "screenshot_scroll_2.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.54282
+      },
+      "dhash": "01150d0901010300"
+     },
+     {
+      "file": "screenshot_scroll_20.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.56579
+      },
+      "dhash": "01554b0901010300"
+     },
+     {
+      "file": "screenshot_scroll_3.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.53465
+      },
+      "dhash": "012d3d0901010300"
+     },
+     {
+      "file": "screenshot_scroll_4.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.51667
+      },
+      "dhash": "0119090901010300"
+     },
+     {
+      "file": "screenshot_scroll_5.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.5364
+      },
+      "dhash": "015d350911010300"
+     },
+     {
+      "file": "screenshot_scroll_6.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.5602
+      },
+      "dhash": "012b1d0901010300"
+     },
+     {
+      "file": "screenshot_scroll_7.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.57067
+      },
+      "dhash": "013d2d0911010300"
+     },
+     {
+      "file": "screenshot_scroll_8.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.54507
+      },
+      "dhash": "010d090911010300"
+     },
+     {
+      "file": "screenshot_scroll_9.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.55274
+      },
+      "dhash": "0117150911010300"
+     }
+    ],
+    "usable_frames": [
+     "screenshot.png",
+     "screenshot_scroll_1.png",
+     "screenshot_scroll_10.png",
+     "screenshot_scroll_11.png",
+     "screenshot_scroll_12.png",
+     "screenshot_scroll_13.png",
+     "screenshot_scroll_14.png",
+     "screenshot_scroll_15.png",
+     "screenshot_scroll_16.png",
+     "screenshot_scroll_17.png",
+     "screenshot_scroll_18.png",
+     "screenshot_scroll_19.png",
+     "screenshot_scroll_2.png",
+     "screenshot_scroll_20.png",
+     "screenshot_scroll_3.png",
+     "screenshot_scroll_4.png",
+     "screenshot_scroll_5.png",
+     "screenshot_scroll_6.png",
+     "screenshot_scroll_7.png",
+     "screenshot_scroll_8.png",
+     "screenshot_scroll_9.png"
+    ],
+    "written_at": "2026-11-30T11:29:02.637Z"
+   },
+   "scroll": {
+    "frames": 20,
+    "completeness": "truncated",
+    "scrollers": 1,
+    "gap": false,
+    "degraded": true,
+    "verdict": "degraded"
+   },
+   "frames": [
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot.png",
+     "blocked": null
+    },
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view_scroll_1.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_1.png",
+     "blocked": null
+    },
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view_scroll_2.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_2.png",
+     "blocked": null
+    },
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view_scroll_3.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_3.png",
+     "blocked": null
+    },
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view_scroll_4.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_4.png",
+     "blocked": null
+    },
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view_scroll_5.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_5.png",
+     "blocked": null
+    },
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view_scroll_6.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_6.png",
+     "blocked": null
+    },
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view_scroll_7.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_7.png",
+     "blocked": null
+    },
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view_scroll_8.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_8.png",
+     "blocked": null
+    },
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view_scroll_9.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_9.png",
+     "blocked": null
+    },
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view_scroll_10.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_10.png",
+     "blocked": null
+    },
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view_scroll_11.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_11.png",
+     "blocked": null
+    },
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view_scroll_12.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_12.png",
+     "blocked": null
+    },
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view_scroll_13.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_13.png",
+     "blocked": null
+    },
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view_scroll_14.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_14.png",
+     "blocked": null
+    },
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view_scroll_15.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_15.png",
+     "blocked": null
+    },
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view_scroll_16.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_16.png",
+     "blocked": null
+    },
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view_scroll_17.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_17.png",
+     "blocked": null
+    },
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view_scroll_18.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_18.png",
+     "blocked": null
+    },
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view_scroll_19.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_19.png",
+     "blocked": null
+    },
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view_scroll_20.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_20.png",
+     "blocked": null
+    }
+   ],
+   "missing": [],
+   "measure_summary": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/measure_summary.txt",
+   "density": 2.625
+  }
+ ],
+ "uncaptured": []
+}

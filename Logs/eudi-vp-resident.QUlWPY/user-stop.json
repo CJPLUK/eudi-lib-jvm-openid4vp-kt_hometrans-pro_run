@@ -1,0 +1,8 @@
+{
+  "time": "2026-11-27T17:26:01.408878+00:00",
+  "reason": "user_requested_stop",
+  "run_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8",
+  "last_node": "enrich.spec_gen",
+  "last_runner_state": "waiting_external",
+  "workflow_processes_remaining": 0
+}

@@ -1,0 +1,120 @@
+HomeGraph project root: `/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04`
+Paths below are repo-relative to that root. Pass them to Read/Grep as-is, or join as `<root>/<relative>` (use `/`). Do not invent experiment/result directory prefixes.
+
+**Resource hits** (element/string.json — searchable literals, no graph edges)
+- `features/apiconsole/src/main/resources/base/element/string.json:8` — "EUDI OpenID4VP API 测试" → `vp_catalog_title` · bound `features/apiconsole/src/main/ets/pages/MainPage.ets:36` · Grep `$r('app.string.vp_catalog_title')` in `.ets`
+- `features/apiconsole/src/main/resources/base/element/string.json:12` — "每个按钮调用对应的真实公开 API。输入支持 JSON；前次调用产生的 @编号可通过 {\"$ref\":\"@1\"} 传入。网络请求只在点击相关 API 后执行。" → `vp_catalog_description` · bound `features/apiconsole/src/main/ets/pages/MainPage.ets:40` · Grep `$r('app.string.vp_catalog_description')` in `.ets`
+- `features/apiconsole/src/main/resources/base/element/string.json:16` — "搜索类型、方法或 API 编号" → `vp_catalog_search_hint` · bound `features/apiconsole/src/main/ets/pages/MainPage.ets:44` · Grep `$r('app.string.vp_catalog_search_hint')` in `.ets`
+
+**Exploration: MainPage MainViewModel Catalog ApiCall**
+
+Found 40 symbols across 2 files.
+
+**MainPage** — 4 distinct definitions (pin with file basename in a follow-up explore):
+- `MainPage` (`common/platform/src/main/ets/components/MainPage.ets:1`)
+- `MainPage` (`features/apiconsole/src/main/ets/components/MainPage.ets:1`)
+- `MainPage` (`features/apiconsole/src/main/ets/pages/MainPage.ets:6`)
+- `MainPage` (`features/presentation/src/main/ets/components/MainPage.ets:1`)
+
+**Anchors**
+
+- `features/apiconsole/src/main/ets/pages/MainPage.ets` — `MainPage`(component:6), `%AM2$%AM1$build`(method:70), `%AM0$build`(method:51), `%AM1$build`(method:58)
+- `features/apiconsole/src/main/ets/viewmodel/MainViewModel.ets` — `%AM0$filter`(method:42), `MainViewModel`(class:6), `filter`(method:39), `MainViewModel.ets`(file:1)
+- `common/platform/src/main/ets/components/MainPage.ets` — `MainPage`(component:1), `%AM0$build`(method:11), `build`(method:5), `constructor`(method:1)
+- `features/apiconsole/src/main/ets/components/MainPage.ets` — `MainPage`(component:1), `%AM0$build`(method:11), `build`(method:5), `constructor`(method:1)
+- `features/presentation/src/main/ets/components/MainPage.ets` — `MainPage`(component:1), `%AM0$build`(method:11), `build`(method:5), `constructor`(method:1)
+- `features/apiconsole/src/main/ets/model/Catalog.ets` — `Catalog`(class:15), `%AM0$find`(method:30), `find`(method:30), `constructor`(method:1)
+- `features/apiconsole/src/main/ets/model/ApiCall.ets` — `ApiCall`(class:3), `constructor`(method:10), `execute`(method:1), `execute`(method:21)
+- `products/apitest/src/main/ets/pages/Index.ets` — `build`(method:6), `Index`(component:3), `constructor`(method:1)
+
+> Body digests only for the top **2** file(s) below; remaining anchors are path-only.
+
+**Source digests**
+
+> The displayed source ranges are available as evidence. Inspect omitted ranges or changed files when needed; avoid repeating unchanged ranges.
+
+**`features/apiconsole/src/main/ets/pages/MainPage.ets`** — constructor(method), %AM4(method), vm(property), %AM5$%instInit(method), onOpenApi(property), +1 more
+
+```arkts
+1	import { router } from '@kit.ArkUI';
+2	import { common } from '@kit.AbilityKit';
+3	import { ApiCall } from '../model/ApiCall';
+4	import { MainViewModel } from '../viewmodel/MainViewModel';
+5	
+6	@ComponentV2
+7	export struct MainPage {
+8	  @Local vm: MainViewModel = new MainViewModel();
+9	  @Event onOpenApi: (id: string) => void = (id: string): void => {
+10	    router.pushUrl({ url: 'pages/ApiPage', params: { api_id: id } });
+11	  };
+12	
+13	  aboutToAppear(): void {
+14	    const context = this.getUIContext().getHostContext();
+15	    if (context) { this.vm.initialize(context as common.Context); }
+16	  }
+17	
+18	  // EVIDENCE(参考输入证据): 21帧截图与21树全部已读，原生ack44文件 —— 依据: 本轮page_0001_MainActivity/meta.json；完整路径见G001报告。
+```
+
+**`features/apiconsole/src/main/ets/viewmodel/MainViewModel.ets`** — %AM0$filter(method), MainViewModel(class), filter(method), MainViewModel.ets(file), constructor(method), +7 more
+
+```arkts
+1	import { preferences } from '@kit.ArkData';
+2	import { common } from '@kit.AbilityKit';
+3	import { ApiCall } from '../model/ApiCall';
+4	import { Catalog } from '../model/Catalog';
+5	
+6	@ObservedV2
+7	export class MainViewModel {
+8	  @Trace query: string = '';
+9	  @Trace entries: ApiCall[] = Catalog.all;
+10	  @Trace persistenceError: string = '';
+11	  private store: preferences.Preferences | undefined = undefined;
+12	
+13	  // Activities.kt:36-44,65-68; preferences_design.md catalog/search_query.
+14	  initialize(context: common.Context): void {
+15	    try {
+16	      this.store = preferences.getPreferencesSync(context, { name: 'catalog' });
+17	      if (!this.store.hasSync('search_query')) {
+18	        this.store.putSync('search_query', '');
+19	        this.store.flush();
+20	      }
+21	      this.filter(this.store.getSync('search_query', '') as string);
+22	    } catch (error) {
+23	      this.persistenceError = String(error);
+24	      console.error(`catalog preferences: ${this.persistenceError}`);
+25	    }
+26	  }
+27	
+28	  updateQuery(query: string): void {
+29	    this.filter(query);
+30	    try {
+31	      this.store?.putSync('search_query', query);
+32	      this.store?.flush();
+33	    } catch (error) {
+34	      this.persistenceError = String(error);
+35	      console.error(`catalog preferences: ${this.persistenceError}`);
+36	    }
+37	  }
+38	
+39	  private filter(query: string): void {
+40	    this.query = query;
+41	    const key = query.toLowerCase();
+42	    this.entries = Catalog.all.filter((api: ApiCall) =>
+43	      api.title.toLowerCase().includes(key) || api.id.toLowerCase().includes(key));
+44	  }
+45	
+46	  @Computed
+47	  get countLabel(): string {
+48	    return `公开可调用项：${Catalog.all.length}；当前显示：${this.entries.length}`;
+49	  }
+50	}
+51	
+```
+
+
+> Some file sections were trimmed for size. For a specific symbol you still need, run another `homegraph_explore` with its exact name — line-numbered source, cheaper and more complete than Read.
+
+> Retrieval returned the evidence shown above. Check missing requirements, continue the requested edits, and verify the resulting code.
+
+HomeGraph status=full — complete and up to date.

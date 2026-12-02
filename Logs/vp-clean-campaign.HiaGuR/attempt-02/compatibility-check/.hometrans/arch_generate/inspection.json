@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "effective_android_repo": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench",
+    "build_system": "gradle",
+    "build_resolution_mode": "static",
+    "build_confidence": "high",
+    "selected_modules": [
+      ":openid4vp",
+      ":vpapp"
+    ],
+    "requested_variant": "auto",
+    "build_configuration": {
+      "kind": "variant",
+      "requested": "auto"
+    },
+    "selected_source_sets": {
+      ":openid4vp": [
+        "main"
+      ],
+      ":vpapp": [
+        "main",
+        "main"
+      ]
+    },
+    "selected_source_roots": {
+      ":openid4vp": [
+        "openid4vp/src/main"
+      ],
+      ":vpapp": [
+        "api/openid4vp",
+        "vpapp/src/main"
+      ]
+    },
+    "project_kind": "application"
+  },
+  "entry_points": [
+    {
+      "kind": "Activity",
+      "symbol": "BenchActivity",
+      "source_path": "vpapp/src/main/kotlin/Activities.kt",
+      "module": ":vpapp",
+      "source_set": "main",
+      "declaration": "class BenchActivity : Activity()",
+      "confidence": "high",
+      "review_required": false
+    },
+    {
+      "kind": "Launcher",
+      "symbol": "bench.openid4vp.ui.MainActivity",
+      "source_path": "vpapp/src/main/AndroidManifest.xml",
+      "module": ":vpapp",
+      "source_set": "main",
+      "declaration": "{\"actions\": [\"android.intent.action.MAIN\"], \"categories\": [\"android.intent.category.LAUNCHER\"], \"component\": \"bench.openid4vp.ui.MainActivity\", \"data\": []}",
+      "confidence": "high",
+      "review_required": false
+    },
+    {
+      "kind": "ManifestActivity",
+      "symbol": "bench.openid4vp.ui.ApiActivity",
+      "source_path": "vpapp/src/main/AndroidManifest.xml",
+      "module": ":vpapp",
+      "source_set": "main",
+      "declaration": "<activity xmlns:ns0=\"http://schemas.android.com/apk/res/android\" ns0:name=\"bench.openid4vp.ui.ApiActivity\" ns0:exported=\"false\" />",
+      "confidence": "high",
+      "review_required": false
+    },
+    {
+      "kind": "ManifestActivity",
+      "symbol": "bench.openid4vp.ui.MainActivity",
+      "source_path": "vpapp/src/main/AndroidManifest.xml",
+      "module": ":vpapp",
+      "source_set": "main",
+      "declaration": "<activity xmlns:ns0=\"http://schemas.android.com/apk/res/android\" ns0:name=\"bench.openid4vp.ui.MainActivity\" ns0:exported=\"true\"><intent-filter><action ns0:name=\"android.intent.action.MAIN\" /><category ns0:name=\"android.intent.category.LAUNCHER\" /></intent-filter></activity>",
+      "confidence": "high",
+      "review_required": false
+    }
+  ],
+  "background_capabilities": [],
+  "system_integrations": [
+    {
+      "kind": "ExportedComponent",
+      "symbol": "bench.openid4vp.ui.MainActivity",
+      "source_path": "vpapp/src/main/AndroidManifest.xml",
+      "module": ":vpapp",
+      "source_set": "main",
+      "declaration": "<activity xmlns:ns0=\"http://schemas.android.com/apk/res/android\" ns0:name=\"bench.openid4vp.ui.MainActivity\" ns0:exported=\"true\"><intent-filter><action ns0:name=\"android.intent.action.MAIN\" /><category ns0:name=\"android.intent.category.LAUNCHER\" /></intent-filter></activity>",
+      "confidence": "high",
+      "review_required": false
+    }
+  ],
+  "platform_configurations": [
+    {
+      "kind": "uses-permission",
+      "symbol": "android.permission.INTERNET",
+      "source_path": "vpapp/src/main/AndroidManifest.xml",
+      "module": ":vpapp",
+      "source_set": "main",
+      "declaration": "<uses-permission xmlns:ns0=\"http://schemas.android.com/apk/res/android\" ns0:name=\"android.permission.INTERNET\" />",
+      "confidence": "high",
+      "review_required": false
+    }
+  ],
+  "dynamic_review_candidates": [
+    {
+      "kind": "FeatureFlag",
+      "symbol": "ResultOps:FeatureFlag",
+      "source_path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/ResultOps.kt",
+      "module": ":openid4vp",
+      "source_set": "main",
+      "declaration": "Experiment",
+      "confidence": "medium",
+      "review_required": true
+    },
+    {
+      "kind": "FeatureFlag",
+      "symbol": "Runtime:FeatureFlag",
+      "source_path": "vpapp/src/main/kotlin/Runtime.kt",
+      "module": ":vpapp",
+      "source_set": "main",
+      "declaration": "Experiment",
+      "confidence": "medium",
+      "review_required": true
+    },
+    {
+      "kind": "Reflection",
+      "symbol": "Activities:Reflection",
+      "source_path": "vpapp/src/main/kotlin/Activities.kt",
+      "module": ":vpapp",
+      "source_set": "main",
+      "declaration": ".javaClass",
+      "confidence": "medium",
+      "review_required": true
+    },
+    {
+      "kind": "Reflection",
+      "symbol": "Runtime:Reflection",
+      "source_path": "vpapp/src/main/kotlin/Runtime.kt",
+      "module": ":vpapp",
+      "source_set": "main",
+      "declaration": "kotlin.reflect",
+      "confidence": "medium",
+      "review_required": true
+    },
+    {
+      "kind": "Reflection",
+      "symbol": "TypeCatalog:Reflection",
+      "source_path": "vpapp/src/main/kotlin/TypeCatalog.kt",
+      "module": ":vpapp",
+      "source_set": "main",
+      "declaration": "kotlin.reflect",
+      "confidence": "medium",
+      "review_required": true
+    }
+  ],
+  "public_api_surfaces": [],
+  "database_schemas": [],
+  "preference_stores": [
+    {
+      "name": "catalog",
+      "kind": "SharedPreferences",
+      "confidence": "authoritative",
+      "sources": [
+        "vpapp/src/main/kotlin/Activities.kt"
+      ],
+      "keys": [
+        {
+          "key": "search_query",
+          "type": "String",
+          "default": "\"\"",
+          "source_path": "vpapp/src/main/kotlin/Activities.kt",
+          "confidence": "authoritative"
+        }
+      ]
+    }
+  ],
+  "storage_presence": {
+    "database": false,
+    "preferences": true
+  },
+  "warnings": [
+    {
+      "code": "gradle_declared_source_sets",
+      "message": "The module declares sourceSets.main directories in its build script; those were scanned instead of the src/<set> convention.",
+      "module": ":vpapp",
+      "source_dirs": [
+        "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/api/openid4vp"
+      ]
+    }
+  ],
+  "summary": {
+    "entry_points": 4,
+    "background_capabilities": 0,
+    "system_integrations": 1,
+    "platform_configurations": 1,
+    "dynamic_review_candidates": 5,
+    "public_api_surfaces": 0,
+    "databases": 0,
+    "preference_stores": 1,
+    "warnings": 1
+  }
+}

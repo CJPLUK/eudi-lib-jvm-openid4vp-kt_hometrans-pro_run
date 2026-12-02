@@ -1,0 +1,132 @@
+{
+  "attempt": 1,
+  "discovery_digest": "872f33ad38809b3d7c8098854b038fef57d4bff1f51cc45c06b4c5fae4eea07b",
+  "page_digests": {
+    "activity:ApiActivity": "9040dc6ffca9fe70885312b2c198cf5dc230e16173159adcbfb1875caa4db26f",
+    "activity:MainActivity": "b41a2718897e6bad05cff4581b9f1a1ee627a902b6de082a54b6f0294f1633db"
+  },
+  "drafts_digest": "bc3116a741315b3525ddc0dd0f1286980bb14a2faf39d97b8073b7b85157ddfe",
+  "status": "completed",
+  "reviews": [
+    {
+      "assertion_id": "ba_eb697a2338ddd732a067d2cace7f21beaad46746636abf7db5771d01fd98172f",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_1df56c9c72eebb0fcfac2884f5e8cf397fa477c0307f77cd64d408c007192d2f",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_0731e3d05f7fede12cadf5d2dd3455d09f42c2f9cc1ee52e0c2ce2bd35d8fade",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_3c6b7c7fd0e616b478a5e7d975d56c8240d7fd6608c790bfbeb7a7a032555484",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_3547e69e4bfb47cb82dab82cfd58da17663bc1c066a2316aa6dc7f0df239290d",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_9ae722a7b0ef93a02d7359725e924d58bdb54283a6018b87ae873073580c46e2",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_82fee18ae4cf9eb14275ce0a44ed9bd30cc243bda04c3763f2a96e6bc6202f77",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_85567246fde444c7f6426965d7ec114bfba2c981549ad886422fb2199e26f09a",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_e7ab04554560a848f350363005f1484f243f47a71fa79ed834c3df73849ae879",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_1968fe68d3daabb0ee738f3b77e3e93907b67d51794afd26065c36a9cba687be",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_24723b42eb3714ce500411f4d21f4080a3b959ed878e82ccf192c535bf14858e",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_0acd498625577c6bf65a2b49f4d21dfa06c700648a945fb6cf309588b9827568",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_fb2e53ae5a5ee1c9d38ed139c6cb382d255102ee25f3b918bfbdf19ba9a4ab09",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_b4cd27c2c2fe68835d26a51d28bfa62403bfa59b99f062413bc288f52687c5b6",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_83cb4e94e41c4682bbd6e5480b4716318b59ad7705f362721607df0492c133cf",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_87b422063fd7301c1ff8b7811212ec1a045d0ec46cc93f19183a80b3a063b288",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_218bf1fbae4447acd59e8cb3bb07d4988d34ba0b73db194cd2bd3ba56ab5787c",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_2b9596e93cd3ee65a5429e330da9ee5a1665d856859b78fa9e8b87e446a560e9",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_480f7caa154e3e793bbf9000989eecb25e4d7bea57b0aff88a266066b74592f4",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_a5e54753ce35e66703d54477f55e3af7828714b987bd4891e3324dd4ff801c09",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_fb9c3300b9f6978e31ff5342cb036d73c1dacccad82d2f26d2414f886c1540a6",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_08bbd2dd596e4c5042bfe6a387da5fc2b63918707251071417faf60fc6d76ed5",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    },
+    {
+      "assertion_id": "ba_bc931026531c998243bf8d93c12c3f331a8cd30b941556edecb40e48759fdb4f",
+      "evidence_status": "supported",
+      "coverage_status": "covered"
+    }
+  ]
+}

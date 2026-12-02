@@ -1,0 +1,589 @@
+{
+  "target_directory": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06",
+  "target_directory_name": "vp-harmony-HiaGuR-logic06",
+  "hometrans_directory": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans",
+  "module_understanding_directory": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/module_understanding",
+  "content_scan_directories": [
+    "products/apitest",
+    "features/apiconsole",
+    "features/presentation",
+    "common/platform"
+  ],
+  "content_scan_resolution": {
+    "requires_user_input": false,
+    "target_directory": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06",
+    "build_profile_path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/build-profile.json5",
+    "content_scan_directories": [
+      "products/apitest",
+      "features/apiconsole",
+      "features/presentation",
+      "common/platform"
+    ],
+    "resolution": "build_profile_modules"
+  },
+  "scope_mode": "project-source",
+  "module_types": {
+    "products/apitest": "HAP",
+    "features/apiconsole": "HAR",
+    "features/presentation": "HAR",
+    "common/platform": "HAR"
+  },
+  "module_update_plan_path": "module_update_plan.json",
+  "incremental_state_path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/module_understanding/.module_semantic_docs_state.json",
+  "project_structure_tree": "common/\n└── platform/  # HAR\n    └── src/\n        └── main/\n            └── ets/\n                ├── components/\n                ├── preferences/\n                ├── security/\n                └── transport/\nfeatures/\n├── apiconsole/  # HAR\n│   └── src/\n│       └── main/\n│           └── ets/\n│               ├── catalog/\n│               ├── components/\n│               ├── invocation/\n│               ├── model/\n│               ├── pages/\n│               ├── session/\n│               └── viewmodel/\n└── presentation/  # HAR\n    └── src/\n        └── main/\n            └── ets/\n                ├── components/\n                ├── model/\n                ├── query/\n                ├── request/\n                └── response/\nproducts/\n└── apitest/  # HAP\n    └── src/\n        └── main/\n            └── ets/\n                ├── application/\n                ├── applicationability/\n                └── pages/",
+  "module_dirs": [
+    {
+      "path": "common",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "platform"
+      ],
+      "direct_module_structure_tree": "./\n└── platform/",
+      "module_design_structure_tree": "./\n└── platform/",
+      "module_design_path": "common/module_design.md"
+    },
+    {
+      "path": "common/platform",
+      "direct_source_files": [
+        "BuildProfile.ets",
+        "Index.ets"
+      ],
+      "direct_child_dirs": [
+        "src"
+      ],
+      "direct_module_structure_tree": "./\n├── BuildProfile.ets\n├── Index.ets\n└── src/",
+      "module_design_structure_tree": "./\n├── BuildProfile.ets\n├── Index.ets\n└── src/\n    └── main/\n        └── ets/\n            └── components/",
+      "module_design_path": "common/platform/module_design.md"
+    },
+    {
+      "path": "common/platform/src",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "main"
+      ],
+      "direct_module_structure_tree": "./\n└── main/",
+      "module_design_structure_tree": "./\n└── main/\n    └── ets/\n        └── components/",
+      "module_design_path": "common/platform/src/module_design.md"
+    },
+    {
+      "path": "common/platform/src/main",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "ets"
+      ],
+      "direct_module_structure_tree": "./\n└── ets/",
+      "module_design_structure_tree": "./\n└── ets/\n    └── components/",
+      "module_design_path": "common/platform/src/main/module_design.md"
+    },
+    {
+      "path": "common/platform/src/main/ets",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "components",
+        "preferences",
+        "security",
+        "transport"
+      ],
+      "direct_module_structure_tree": "./\n├── components/\n├── preferences/\n├── security/\n└── transport/",
+      "module_design_structure_tree": "./\n├── components/\n├── preferences/\n├── security/\n└── transport/",
+      "module_design_path": "common/platform/src/main/ets/module_design.md"
+    },
+    {
+      "path": "common/platform/src/main/ets/components",
+      "direct_source_files": [
+        "MainPage.ets"
+      ],
+      "direct_child_dirs": [],
+      "direct_module_structure_tree": "./\n└── MainPage.ets",
+      "module_design_structure_tree": "./\n└── MainPage.ets",
+      "module_design_path": "common/platform/src/main/ets/components/module_design.md"
+    },
+    {
+      "path": "features",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "apiconsole",
+        "presentation"
+      ],
+      "direct_module_structure_tree": "./\n├── apiconsole/\n└── presentation/",
+      "module_design_structure_tree": "./\n├── apiconsole/\n└── presentation/",
+      "module_design_path": "features/module_design.md"
+    },
+    {
+      "path": "features/apiconsole",
+      "direct_source_files": [
+        "BuildProfile.ets",
+        "Index.ets"
+      ],
+      "direct_child_dirs": [
+        "src"
+      ],
+      "direct_module_structure_tree": "./\n├── BuildProfile.ets\n├── Index.ets\n└── src/",
+      "module_design_structure_tree": "./\n├── BuildProfile.ets\n├── Index.ets\n└── src/\n    └── main/\n        └── ets/\n            ├── components/\n            ├── model/\n            ├── pages/\n            └── viewmodel/",
+      "module_design_path": "features/apiconsole/module_design.md"
+    },
+    {
+      "path": "features/apiconsole/src",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "main"
+      ],
+      "direct_module_structure_tree": "./\n└── main/",
+      "module_design_structure_tree": "./\n└── main/\n    └── ets/\n        ├── components/\n        ├── model/\n        ├── pages/\n        └── viewmodel/",
+      "module_design_path": "features/apiconsole/src/module_design.md"
+    },
+    {
+      "path": "features/apiconsole/src/main",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "ets"
+      ],
+      "direct_module_structure_tree": "./\n└── ets/",
+      "module_design_structure_tree": "./\n└── ets/\n    ├── components/\n    ├── model/\n    ├── pages/\n    └── viewmodel/",
+      "module_design_path": "features/apiconsole/src/main/module_design.md"
+    },
+    {
+      "path": "features/apiconsole/src/main/ets",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "catalog",
+        "components",
+        "invocation",
+        "model",
+        "pages",
+        "session",
+        "viewmodel"
+      ],
+      "direct_module_structure_tree": "./\n├── catalog/\n├── components/\n├── invocation/\n├── model/\n├── pages/\n├── session/\n└── viewmodel/",
+      "module_design_structure_tree": "./\n├── catalog/\n├── components/\n├── invocation/\n├── model/\n├── pages/\n├── session/\n└── viewmodel/",
+      "module_design_path": "features/apiconsole/src/main/ets/module_design.md"
+    },
+    {
+      "path": "features/apiconsole/src/main/ets/components",
+      "direct_source_files": [
+        "MainPage.ets"
+      ],
+      "direct_child_dirs": [],
+      "direct_module_structure_tree": "./\n└── MainPage.ets",
+      "module_design_structure_tree": "./\n└── MainPage.ets",
+      "module_design_path": "features/apiconsole/src/main/ets/components/module_design.md"
+    },
+    {
+      "path": "features/apiconsole/src/main/ets/model",
+      "direct_source_files": [
+        "ApiCall.ets",
+        "Catalog.ets",
+        "Catalog0.ets",
+        "Catalog1.ets",
+        "Catalog10.ets",
+        "Catalog11.ets",
+        "Catalog2.ets",
+        "Catalog3.ets",
+        "Catalog4.ets",
+        "Catalog5.ets",
+        "Catalog6.ets",
+        "Catalog7.ets",
+        "Catalog8.ets",
+        "Catalog9.ets"
+      ],
+      "direct_child_dirs": [],
+      "direct_module_structure_tree": "./\n├── ApiCall.ets\n├── Catalog.ets\n├── Catalog0.ets\n├── Catalog1.ets\n├── Catalog10.ets\n├── Catalog11.ets\n├── Catalog2.ets\n├── Catalog3.ets\n├── Catalog4.ets\n├── Catalog5.ets\n├── Catalog6.ets\n├── Catalog7.ets\n├── Catalog8.ets\n└── Catalog9.ets",
+      "module_design_structure_tree": "./\n├── ApiCall.ets\n├── Catalog.ets\n├── Catalog0.ets\n├── Catalog1.ets\n├── Catalog10.ets\n├── Catalog11.ets\n├── Catalog2.ets\n├── Catalog3.ets\n├── Catalog4.ets\n├── Catalog5.ets\n├── Catalog6.ets\n├── Catalog7.ets\n├── Catalog8.ets\n└── Catalog9.ets",
+      "module_design_path": "features/apiconsole/src/main/ets/model/module_design.md"
+    },
+    {
+      "path": "features/apiconsole/src/main/ets/pages",
+      "direct_source_files": [
+        "ApiPage.ets",
+        "MainPage.ets"
+      ],
+      "direct_child_dirs": [],
+      "direct_module_structure_tree": "./\n├── ApiPage.ets\n└── MainPage.ets",
+      "module_design_structure_tree": "./\n├── ApiPage.ets\n└── MainPage.ets",
+      "module_design_path": "features/apiconsole/src/main/ets/pages/module_design.md"
+    },
+    {
+      "path": "features/apiconsole/src/main/ets/viewmodel",
+      "direct_source_files": [
+        "ApiViewModel.ets",
+        "MainViewModel.ets"
+      ],
+      "direct_child_dirs": [],
+      "direct_module_structure_tree": "./\n├── ApiViewModel.ets\n└── MainViewModel.ets",
+      "module_design_structure_tree": "./\n├── ApiViewModel.ets\n└── MainViewModel.ets",
+      "module_design_path": "features/apiconsole/src/main/ets/viewmodel/module_design.md"
+    },
+    {
+      "path": "features/presentation",
+      "direct_source_files": [
+        "BuildProfile.ets",
+        "Index.ets"
+      ],
+      "direct_child_dirs": [
+        "src"
+      ],
+      "direct_module_structure_tree": "./\n├── BuildProfile.ets\n├── Index.ets\n└── src/",
+      "module_design_structure_tree": "./\n├── BuildProfile.ets\n├── Index.ets\n└── src/\n    └── main/\n        └── ets/\n            └── components/",
+      "module_design_path": "features/presentation/module_design.md"
+    },
+    {
+      "path": "features/presentation/src",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "main"
+      ],
+      "direct_module_structure_tree": "./\n└── main/",
+      "module_design_structure_tree": "./\n└── main/\n    └── ets/\n        └── components/",
+      "module_design_path": "features/presentation/src/module_design.md"
+    },
+    {
+      "path": "features/presentation/src/main",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "ets"
+      ],
+      "direct_module_structure_tree": "./\n└── ets/",
+      "module_design_structure_tree": "./\n└── ets/\n    └── components/",
+      "module_design_path": "features/presentation/src/main/module_design.md"
+    },
+    {
+      "path": "features/presentation/src/main/ets",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "components",
+        "model",
+        "query",
+        "request",
+        "response"
+      ],
+      "direct_module_structure_tree": "./\n├── components/\n├── model/\n├── query/\n├── request/\n└── response/",
+      "module_design_structure_tree": "./\n├── components/\n├── model/\n├── query/\n├── request/\n└── response/",
+      "module_design_path": "features/presentation/src/main/ets/module_design.md"
+    },
+    {
+      "path": "features/presentation/src/main/ets/components",
+      "direct_source_files": [
+        "MainPage.ets"
+      ],
+      "direct_child_dirs": [],
+      "direct_module_structure_tree": "./\n└── MainPage.ets",
+      "module_design_structure_tree": "./\n└── MainPage.ets",
+      "module_design_path": "features/presentation/src/main/ets/components/module_design.md"
+    },
+    {
+      "path": "products",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "apitest"
+      ],
+      "direct_module_structure_tree": "./\n└── apitest/",
+      "module_design_structure_tree": "./\n└── apitest/\n    └── src/\n        └── main/\n            └── ets/\n                ├── applicationability/\n                └── pages/",
+      "module_design_path": "products/module_design.md"
+    },
+    {
+      "path": "products/apitest",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "src"
+      ],
+      "direct_module_structure_tree": "./\n└── src/",
+      "module_design_structure_tree": "./\n└── src/\n    └── main/\n        └── ets/\n            ├── applicationability/\n            └── pages/",
+      "module_design_path": "products/apitest/module_design.md"
+    },
+    {
+      "path": "products/apitest/src",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "main"
+      ],
+      "direct_module_structure_tree": "./\n└── main/",
+      "module_design_structure_tree": "./\n└── main/\n    └── ets/\n        ├── applicationability/\n        └── pages/",
+      "module_design_path": "products/apitest/src/module_design.md"
+    },
+    {
+      "path": "products/apitest/src/main",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "ets"
+      ],
+      "direct_module_structure_tree": "./\n└── ets/",
+      "module_design_structure_tree": "./\n└── ets/\n    ├── applicationability/\n    └── pages/",
+      "module_design_path": "products/apitest/src/main/module_design.md"
+    },
+    {
+      "path": "products/apitest/src/main/ets",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "application",
+        "applicationability",
+        "pages"
+      ],
+      "direct_module_structure_tree": "./\n├── application/\n├── applicationability/\n└── pages/",
+      "module_design_structure_tree": "./\n├── application/\n├── applicationability/\n└── pages/",
+      "module_design_path": "products/apitest/src/main/ets/module_design.md"
+    },
+    {
+      "path": "products/apitest/src/main/ets/applicationability",
+      "direct_source_files": [
+        "ApplicationAbility.ets"
+      ],
+      "direct_child_dirs": [],
+      "direct_module_structure_tree": "./\n└── ApplicationAbility.ets",
+      "module_design_structure_tree": "./\n└── ApplicationAbility.ets",
+      "module_design_path": "products/apitest/src/main/ets/applicationability/module_design.md"
+    },
+    {
+      "path": "products/apitest/src/main/ets/pages",
+      "direct_source_files": [
+        "ApiPage.ets",
+        "Index.ets"
+      ],
+      "direct_child_dirs": [],
+      "direct_module_structure_tree": "./\n├── ApiPage.ets\n└── Index.ets",
+      "module_design_structure_tree": "./\n├── ApiPage.ets\n└── Index.ets",
+      "module_design_path": "products/apitest/src/main/ets/pages/module_design.md"
+    }
+  ],
+  "structural_dirs": [
+    ".",
+    "common",
+    "common/platform/src",
+    "common/platform/src/main",
+    "common/platform/src/main/ets",
+    "common/platform/src/main/ets/preferences",
+    "common/platform/src/main/ets/security",
+    "common/platform/src/main/ets/transport",
+    "features",
+    "features/apiconsole/src",
+    "features/apiconsole/src/main",
+    "features/apiconsole/src/main/ets",
+    "features/apiconsole/src/main/ets/catalog",
+    "features/apiconsole/src/main/ets/invocation",
+    "features/apiconsole/src/main/ets/session",
+    "features/presentation/src",
+    "features/presentation/src/main",
+    "features/presentation/src/main/ets",
+    "features/presentation/src/main/ets/model",
+    "features/presentation/src/main/ets/query",
+    "features/presentation/src/main/ets/request",
+    "features/presentation/src/main/ets/response",
+    "products",
+    "products/apitest",
+    "products/apitest/src",
+    "products/apitest/src/main",
+    "products/apitest/src/main/ets",
+    "products/apitest/src/main/ets/application"
+  ],
+  "transitive_structural_dirs": [
+    ".",
+    "common",
+    "common/platform/src",
+    "common/platform/src/main",
+    "common/platform/src/main/ets",
+    "features",
+    "features/apiconsole/src",
+    "features/apiconsole/src/main",
+    "features/apiconsole/src/main/ets",
+    "features/presentation/src",
+    "features/presentation/src/main",
+    "features/presentation/src/main/ets",
+    "products",
+    "products/apitest",
+    "products/apitest/src",
+    "products/apitest/src/main",
+    "products/apitest/src/main/ets"
+  ],
+  "plain_structural_dirs": [
+    "common/platform/src/main/ets/preferences",
+    "common/platform/src/main/ets/security",
+    "common/platform/src/main/ets/transport",
+    "features/apiconsole/src/main/ets/catalog",
+    "features/apiconsole/src/main/ets/invocation",
+    "features/apiconsole/src/main/ets/session",
+    "features/presentation/src/main/ets/model",
+    "features/presentation/src/main/ets/query",
+    "features/presentation/src/main/ets/request",
+    "features/presentation/src/main/ets/response",
+    "products/apitest/src/main/ets/application"
+  ],
+  "excluded_dirs": [
+    "common/platform/build",
+    "common/platform/src/main/resources",
+    "common/platform/src/ohosTest",
+    "common/platform/src/test",
+    "features/apiconsole/build",
+    "features/apiconsole/oh_modules",
+    "features/apiconsole/src/main/resources",
+    "features/apiconsole/src/ohosTest",
+    "features/apiconsole/src/test",
+    "features/presentation/build",
+    "features/presentation/oh_modules",
+    "features/presentation/src/main/resources",
+    "features/presentation/src/ohosTest",
+    "features/presentation/src/test",
+    "products/apitest/build",
+    "products/apitest/oh_modules",
+    "products/apitest/src/main/resources",
+    "products/apitest/src/mock",
+    "products/apitest/src/ohosTest",
+    "products/apitest/src/test"
+  ],
+  "existing_generated_docs": [
+    {
+      "path": "project_design.md",
+      "associated_directory": ".",
+      "type": "project_design"
+    },
+    {
+      "path": "common/module_design.md",
+      "associated_directory": "common",
+      "type": "module_design"
+    },
+    {
+      "path": "common/platform/module_design.md",
+      "associated_directory": "common/platform",
+      "type": "module_design"
+    },
+    {
+      "path": "common/platform/src/module_design.md",
+      "associated_directory": "common/platform/src",
+      "type": "module_design"
+    },
+    {
+      "path": "common/platform/src/main/module_design.md",
+      "associated_directory": "common/platform/src/main",
+      "type": "module_design"
+    },
+    {
+      "path": "common/platform/src/main/ets/module_design.md",
+      "associated_directory": "common/platform/src/main/ets",
+      "type": "module_design"
+    },
+    {
+      "path": "common/platform/src/main/ets/components/module_design.md",
+      "associated_directory": "common/platform/src/main/ets/components",
+      "type": "module_design"
+    },
+    {
+      "path": "features/module_design.md",
+      "associated_directory": "features",
+      "type": "module_design"
+    },
+    {
+      "path": "features/apiconsole/module_design.md",
+      "associated_directory": "features/apiconsole",
+      "type": "module_design"
+    },
+    {
+      "path": "features/apiconsole/src/module_design.md",
+      "associated_directory": "features/apiconsole/src",
+      "type": "module_design"
+    },
+    {
+      "path": "features/apiconsole/src/main/module_design.md",
+      "associated_directory": "features/apiconsole/src/main",
+      "type": "module_design"
+    },
+    {
+      "path": "features/apiconsole/src/main/ets/module_design.md",
+      "associated_directory": "features/apiconsole/src/main/ets",
+      "type": "module_design"
+    },
+    {
+      "path": "features/apiconsole/src/main/ets/components/module_design.md",
+      "associated_directory": "features/apiconsole/src/main/ets/components",
+      "type": "module_design"
+    },
+    {
+      "path": "features/apiconsole/src/main/ets/model/module_design.md",
+      "associated_directory": "features/apiconsole/src/main/ets/model",
+      "type": "module_design"
+    },
+    {
+      "path": "features/apiconsole/src/main/ets/pages/module_design.md",
+      "associated_directory": "features/apiconsole/src/main/ets/pages",
+      "type": "module_design"
+    },
+    {
+      "path": "features/apiconsole/src/main/ets/viewmodel/module_design.md",
+      "associated_directory": "features/apiconsole/src/main/ets/viewmodel",
+      "type": "module_design"
+    },
+    {
+      "path": "features/presentation/module_design.md",
+      "associated_directory": "features/presentation",
+      "type": "module_design"
+    },
+    {
+      "path": "features/presentation/src/module_design.md",
+      "associated_directory": "features/presentation/src",
+      "type": "module_design"
+    },
+    {
+      "path": "features/presentation/src/main/module_design.md",
+      "associated_directory": "features/presentation/src/main",
+      "type": "module_design"
+    },
+    {
+      "path": "features/presentation/src/main/ets/module_design.md",
+      "associated_directory": "features/presentation/src/main/ets",
+      "type": "module_design"
+    },
+    {
+      "path": "features/presentation/src/main/ets/components/module_design.md",
+      "associated_directory": "features/presentation/src/main/ets/components",
+      "type": "module_design"
+    },
+    {
+      "path": "products/module_design.md",
+      "associated_directory": "products",
+      "type": "module_design"
+    },
+    {
+      "path": "products/apitest/module_design.md",
+      "associated_directory": "products/apitest",
+      "type": "module_design"
+    },
+    {
+      "path": "products/apitest/src/module_design.md",
+      "associated_directory": "products/apitest/src",
+      "type": "module_design"
+    },
+    {
+      "path": "products/apitest/src/main/module_design.md",
+      "associated_directory": "products/apitest/src/main",
+      "type": "module_design"
+    },
+    {
+      "path": "products/apitest/src/main/ets/module_design.md",
+      "associated_directory": "products/apitest/src/main/ets",
+      "type": "module_design"
+    },
+    {
+      "path": "products/apitest/src/main/ets/applicationability/module_design.md",
+      "associated_directory": "products/apitest/src/main/ets/applicationability",
+      "type": "module_design"
+    },
+    {
+      "path": "products/apitest/src/main/ets/pages/module_design.md",
+      "associated_directory": "products/apitest/src/main/ets/pages",
+      "type": "module_design"
+    }
+  ],
+  "scanner_outputs": {
+    "module_understanding": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/module_understanding/module_understanding.json",
+    "project_directory_structure": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/module_understanding/project_directory_structure.json",
+    "module_structure": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/module_understanding/module_structure.json",
+    "module_update_plan": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/module_understanding/module_update_plan.json",
+    "incremental_state": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/module_understanding/.module_semantic_docs_state.json"
+  },
+  "counts": {
+    "effective_dirs": 39,
+    "module_dirs": 27,
+    "direct_source_module_dirs": 11,
+    "structural_dirs": 28,
+    "transitive_structural_dirs": 17,
+    "plain_structural_dirs": 11,
+    "excluded_dirs": 20
+  }
+}

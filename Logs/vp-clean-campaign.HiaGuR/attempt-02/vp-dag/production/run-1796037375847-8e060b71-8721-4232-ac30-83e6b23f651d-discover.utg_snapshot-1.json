@@ -1,0 +1,56 @@
+{
+  "schema": "a2h-production-attempt/v1",
+  "run_id": "run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d",
+  "node": "discover.utg_snapshot",
+  "attempt_id": "run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d:discover.utg_snapshot:1",
+  "cursor": 1,
+  "vars": {},
+  "history": [
+    {
+      "action": "precondition",
+      "output": {
+        "script": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-app-migrate/scripts/human_review_gate.mjs",
+        "args": [
+          "--gate",
+          "arch",
+          "--hmos",
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02",
+          "--checkpoint",
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/app-migrate/checkpoints/arch-reviewed.ok",
+          "--assert-ready"
+        ],
+        "exit_code": 0,
+        "stdout": "[OK] Gate satisfied: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/app-migrate/checkpoints/arch-reviewed.ok (confirmed_by=auto, confirmed_at=2026-11-30T11:24:20Z)\n",
+        "stderr": "",
+        "json": null
+      }
+    },
+    {
+      "action": "ensure_utg_snapshot",
+      "index": 0,
+      "output": {
+        "script": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-app-migrate/scripts/ensure_utg_snapshot.mjs",
+        "args": [
+          "--from",
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/app-migrate/utg_static",
+          "--to",
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/app-migrate/utg_snapshot"
+        ],
+        "exit_code": 0,
+        "stdout": "{\"action\":\"copied\",\"reason\":\"missing\",\"from_digest\":\"1a2b59dc98d7b82f49a7a773b6df36ad15a566575b5daa5bd2d5c475001cc115\",\"to_digest\":\"1a2b59dc98d7b82f49a7a773b6df36ad15a566575b5daa5bd2d5c475001cc115\"}\n",
+        "stderr": "",
+        "json": {
+          "action": "copied",
+          "reason": "missing",
+          "from_digest": "1a2b59dc98d7b82f49a7a773b6df36ad15a566575b5daa5bd2d5c475001cc115",
+          "to_digest": "1a2b59dc98d7b82f49a7a773b6df36ad15a566575b5daa5bd2d5c475001cc115"
+        }
+      }
+    }
+  ],
+  "wait": null,
+  "phase": "actions",
+  "preflight_passed": false,
+  "updated_at": "2026-11-30T11:24:20.503Z",
+  "precondition_done": true
+}

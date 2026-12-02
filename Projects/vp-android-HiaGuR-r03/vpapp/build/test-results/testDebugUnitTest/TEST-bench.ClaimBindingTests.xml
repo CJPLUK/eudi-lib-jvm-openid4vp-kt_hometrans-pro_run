@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="bench.ClaimBindingTests" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-30T12:39:19.642Z" hostname="local-user" time="0.068">
+  <properties/>
+  <testcase name="openid4vp_658 openid4vp_659 JSON shape" classname="bench.ClaimBindingTests" time="0.061"/>
+  <testcase name="openid4vp_633 openid4vp_634 openid4vp_635 openid4vp_636 openid4vp_637 openid4vp_638 openid4vp_639 openid4vp_640 openid4vp_641 openid4vp_645 openid4vp_654 openid4vp_655 exact claim path operations" classname="bench.ClaimBindingTests" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

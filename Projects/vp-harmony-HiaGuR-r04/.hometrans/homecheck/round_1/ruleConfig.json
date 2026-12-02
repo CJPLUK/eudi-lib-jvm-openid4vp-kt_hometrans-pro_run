@@ -1,0 +1,30 @@
+{
+  "files": [
+    "**/*.ets",
+    "**/*.ts"
+  ],
+  "ignore": [
+    "**/ohosTest/**/*",
+    "**/node_modules/**/*",
+    "**/build/**/*",
+    "**/hvigorfile/**/*",
+    "**/oh_modules/**/*",
+    "**/.preview/**/*",
+    "**/.hometrans/**/*",
+    "**/.homegraph/**/*"
+  ],
+  "rules": {},
+  "ruleSet": [
+    "plugin:@arkui-semantic-correctness/all",
+    "plugin:@correctness/all",
+    "plugin:@hometrans/all"
+  ],
+  "overrides": [],
+  "extRuleSet": [
+    {
+      "ruleSetName": "@hometrans/migration-rules",
+      "packagePath": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-spec-design-pipeline/rules/migration-rules",
+      "rules": {}
+    }
+  ]
+}

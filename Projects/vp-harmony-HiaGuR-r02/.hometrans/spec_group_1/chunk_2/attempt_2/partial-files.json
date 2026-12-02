@@ -1,0 +1,53 @@
+{
+  "unitId": "chunk:g1c2",
+  "attempt": 2,
+  "at": "2026-11-30T12:42:13.705Z",
+  "committed": false,
+  "files": [
+    {
+      "file": "common/runtimeservices/src/main/ets/transport/ProtocolHttpClient.ets",
+      "bytes": 4352,
+      "sha256": "dbb5ae5dd7dfc871fcd68904bfd8e0e8526c43584a0a393d756a223c748288c8"
+    },
+    {
+      "file": "common/runtimeservices/src/main/ets/cryptography/Base64Url.ets",
+      "bytes": 724,
+      "sha256": "f8ae83860269d9f4311eb2c4858c1e3da66d53051f7fecfa6ea75248cccdc92a"
+    },
+    {
+      "file": "features/presentationprotocol/src/main/ets/requests/TransactionData.ets",
+      "bytes": 4157,
+      "sha256": "7fd12977118710d8a6bf7b6b79c056f1971ffb34370cf041535a7c839f7a2206"
+    },
+    {
+      "file": "features/presentationprotocol/src/main/ets/requests/ProtocolConfiguration.ets",
+      "bytes": 4891,
+      "sha256": "5a0b5092eb1344a83e2fc7e68753dab034245db42ac74f5dbab3bb8794be9575"
+    },
+    {
+      "file": "features/apiworkbench/src/main/ets/execution/RuntimeValues.ets",
+      "bytes": 9082,
+      "sha256": "862a28c783ad794fb2c9be00dbc9b4ee459d8eab25ff9ceac134c841147165a6"
+    },
+    {
+      "file": "features/apiworkbench/src/main/ets/execution/ClaimPathBindings.ets",
+      "bytes": 6249,
+      "sha256": "a090b3b26a8993e866200a3e13101c1a759ee35aca379e6895c986c2651f5cac"
+    },
+    {
+      "file": "features/presentationprotocol/src/main/ets/queries/DcqlSerializer.ets",
+      "bytes": 566,
+      "sha256": "4808838681e84c1b77943b9c2b5f36143624a2ded689929e611882e15ae7722e"
+    },
+    {
+      "file": "features/presentationprotocol/src/main/ets/queries/ClaimPath.ets",
+      "bytes": 2235,
+      "sha256": "f2090459a640157ffc3ec97f4905643a4364eedc07fb4b02496e161eceaf1268"
+    },
+    {
+      "file": "features/presentationprotocol/src/main/ets/queries/Dcql.ets",
+      "bytes": 11984,
+      "sha256": "7f4b70a3ead5d160f868c9e43c4347432a205d82bf14d40075fc88597ebe6205"
+    }
+  ]
+}

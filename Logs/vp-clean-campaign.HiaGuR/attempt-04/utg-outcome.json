@@ -1,0 +1,13 @@
+{
+  "attempt_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a:discover.utg_static:1",
+  "ok": true,
+  "set_vars": {},
+  "utg_workspace": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/utg_static",
+  "nodes": 2,
+  "edges": 1,
+  "view_interactions_answered": 2,
+  "nl_hints_answered": 1,
+  "state_guard_answered": 0,
+  "state_guard_abstained": 0,
+  "note": "Static audited: activity=2; startActivity-explicit=1; non-entry orphan=0, unknown=0, SANITY=0. View interactions reviewed 2 (navigation1/action1), unresolved0/ownerless0; state_guard empty. activity_widgets nodes0/widgets0/planned0/no_source2; XML onClick/setOnClickListener and bounded source windows limitations retained in interaction_audit. Unlabelled structural edge1 supplied executable any-row nl_hint (hint_check bad0). Device locale query empty; pipeline default en linted Chinese hint, but source UI is Chinese; recorded rather than falsifying locale. Runtime-only widgets and actual execution unverified at this stage."
+}

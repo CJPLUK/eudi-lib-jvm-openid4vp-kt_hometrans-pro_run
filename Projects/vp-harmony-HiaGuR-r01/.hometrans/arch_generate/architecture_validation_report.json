@@ -1,0 +1,71 @@
+{
+  "schema_version": "2.0",
+  "validation_status": "complete_with_warnings",
+  "blocking_errors": [],
+  "warnings": [
+    {
+      "code": "uppercase_module_path",
+      "message": "Lowercase module paths are recommended for stable project generation",
+      "path": "features/ApiWorkbench/src/main/ets/catalog",
+      "segment": "ApiWorkbench"
+    },
+    {
+      "code": "uppercase_module_path",
+      "message": "Lowercase module paths are recommended for stable project generation",
+      "path": "features/ApiWorkbench/src/main/ets/invocation",
+      "segment": "ApiWorkbench"
+    },
+    {
+      "code": "uppercase_module_path",
+      "message": "Lowercase module paths are recommended for stable project generation",
+      "path": "features/PresentationProtocol/src/main/ets/requests",
+      "segment": "PresentationProtocol"
+    },
+    {
+      "code": "uppercase_module_path",
+      "message": "Lowercase module paths are recommended for stable project generation",
+      "path": "features/PresentationProtocol/src/main/ets/responses",
+      "segment": "PresentationProtocol"
+    },
+    {
+      "code": "uppercase_module_path",
+      "message": "Lowercase module paths are recommended for stable project generation",
+      "path": "features/PresentationProtocol/src/main/ets/queries",
+      "segment": "PresentationProtocol"
+    },
+    {
+      "code": "uppercase_module_path",
+      "message": "Lowercase module paths are recommended for stable project generation",
+      "path": "common/PlatformServices/src/main/ets/transport",
+      "segment": "PlatformServices"
+    },
+    {
+      "code": "uppercase_module_path",
+      "message": "Lowercase module paths are recommended for stable project generation",
+      "path": "common/PlatformServices/src/main/ets/cryptography",
+      "segment": "PlatformServices"
+    },
+    {
+      "code": "uppercase_module_path",
+      "message": "Lowercase module paths are recommended for stable project generation",
+      "path": "common/PlatformServices/src/main/ets/preferences",
+      "segment": "PlatformServices"
+    }
+  ],
+  "document": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/project_design.md",
+  "packaging_mode": "layered",
+  "conversion_mode": "direct",
+  "project_kind": "application",
+  "allow_existing": false,
+  "existing_annotations": [],
+  "statistics": {
+    "tree_paths": 33,
+    "leaf_paths": 14,
+    "semantic_rows": 10,
+    "existing_annotations": 0
+  },
+  "semantic_review": {
+    "performed_by_script": false,
+    "note": "Business-domain correctness, capability cohesion, and source-to-target architectural fidelity require HomeGraph-assisted or explicitly degraded local model review. In logical mode this includes Android-to-logical abstraction and logical-to-HarmonyOS projection; in direct mode it includes responsibility-preserving conversion with only necessary boundary changes."
+  }
+}

@@ -1,0 +1,451 @@
+{
+  "run_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a",
+  "node": "bootstrap",
+  "node_id": "bootstrap",
+  "node_definition": {
+    "id": "bootstrap",
+    "lane": "boot",
+    "type": "local",
+    "runner": {
+      "action": "production",
+      "kind": "bootstrap"
+    },
+    "user_facing": {
+      "announce": "fail_only",
+      "name": "启动检查",
+      "done": "启动检查通过，按你选的方式开始迁移。",
+      "failed": "启动检查没通过：{reason}。按上面的检查表改完再重跑。"
+    },
+    "needs": [],
+    "actions": [
+      {
+        "plan_resume": {
+          "when": "${PROFILE} == 'resume' or ${FROM_NODE} != 'bootstrap'",
+          "script": "${SKILLS_ROOT}/a2h-app-migrate/scripts/resume_plan.mjs",
+          "runner": "node",
+          "args": "--workflow ${SKILLS_ROOT}/a2h-app-migrate/references/workflow.yaml --ledger ${LEDGER} --from-node ${FROM_NODE} [--base-profile ${RESUME_BASE_PROFILE} 仅当非空] --engine ${SPEC_ENGINE} --engine-given ${SPEC_ENGINE_GIVEN}",
+          "exit_0": "PROFILE = JSON.base_profile（之后按它裁剪泳道、传给预检）；SPEC_ENGINE = JSON.spec_engine（原运行引擎；显式切换已在脚本里 exit 2）；\n对 JSON.reuse 的每个 REUSE_X：\ntrue / false 直接用；\"probe\" → 该变量的探测项完成为 true，否则 false。\nJSON.require_probes 里的探测项必须完成，否则 hard_stop 并列出缺的产物；\nJSON.inherited（沿用原运行的跳过 / 失败、不重跑）原样告知用户。ask_run_config_once 不再问复用。\n",
+          "exit_2": "hard_stop",
+          "exit_3": "hard_stop"
+        }
+      },
+      {
+        "infer_android_root": {
+          "script": "${SKILLS_ROOT}/a2h-app-migrate/scripts/infer_android_root.mjs",
+          "runner": "node",
+          "args": "--android=${ANDROID} --apk=${APK_PATH}",
+          "exit_0": "JSON.replaced 为 true → ANDROID = JSON.android，把 JSON.note 原样告知用户，不要追问路径。\n为 false → 保持用户给的 ANDROID（APK 路径没有 /build/outputs/apk，或给定路径本身就是合格工程根）。\n",
+          "exit_2": "hard_stop"
+        }
+      },
+      {
+        "resolve_run_dir_show": {
+          "script": "${SKILLS_ROOT}/a2h-app-migrate/scripts/run_dir.mjs",
+          "runner": "node",
+          "args": "--work ${WORK} --show --json --engine ${SPEC_ENGINE}",
+          "skip_if": "用户显式提供了非空 run_dir",
+          "exit_0": "RUN_DIR = JSON.run_dir；SPEC_DIR = JSON.spec_dir",
+          "exit_1": "还没有指针（首次运行 / 指针不可读）：RUN_DIR / SPEC_DIR 保持原值不覆盖，继续（探测 3 自然为未完成）",
+          "exit_2": "hard_stop"
+        }
+      },
+      {
+        "describe_run_dir": {
+          "script": "${SKILLS_ROOT}/a2h-app-migrate/scripts/run_dir.mjs",
+          "runner": "node",
+          "args": "--work ${WORK} --describe ${RUN_DIR} --engine ${SPEC_ENGINE}",
+          "when": "用户显式提供了非空 run_dir",
+          "exit_0": "SPEC_DIR = JSON.spec_dir（用户显式给的 run 一定非空）",
+          "exit_2": "hard_stop"
+        }
+      },
+      {
+        "probe_all_artifacts": {
+          "entries": {
+            "1": {
+              "node": "discover.utg_static",
+              "skill": "a2h-utg-static",
+              "all": [
+                "${UTG_DIR}/utg.json",
+                "${UTG_DIR}/click_paths.json"
+              ],
+              "check": {
+                "runner": "node",
+                "script": "${SKILLS_ROOT}/a2h-app-migrate/scripts/check_utg_static_done.mjs",
+                "args": "--workspace ${UTG_DIR} --project ${ANDROID}"
+              }
+            },
+            "2": {
+              "node": "discover.arch",
+              "skill": "a2h-arch-generate",
+              "all": [
+                "${HOMETRANS_DIR}/project_design.md",
+                "${HOMETRANS_DIR}/database_design.md",
+                "${HOMETRANS_DIR}/preferences_design.md"
+              ],
+              "check": {
+                "runner": "node",
+                "script": "${SKILLS_ROOT}/a2h-app-migrate/scripts/check_arch_done.mjs",
+                "args": "--hmos ${HMOS}"
+              }
+            },
+            "3": {
+              "node": "enrich.spec_gen",
+              "skill": "a2h-spec-generate | a2h-page-specgen（按 ${SPEC_ENGINE}）",
+              "all": [
+                "${SPEC_DIR}/specs.json"
+              ],
+              "check": {
+                "runner": "node",
+                "script": "${SKILLS_ROOT}/a2h-app-migrate/scripts/check_spec_gen_done.mjs",
+                "args": "--run-dir ${RUN_DIR}"
+              }
+            },
+            "4": {
+              "node": "ui.batch",
+              "skill": "a2h-batch-ui-align",
+              "all": [
+                "${HMOS}/.hometrans/batch_report.md"
+              ],
+              "check": {
+                "runner": "node",
+                "script": "${SKILLS_ROOT}/a2h-app-migrate/scripts/check_ui_batch_done.mjs",
+                "args": "--hmos ${HMOS}"
+              }
+            },
+            "5": {
+              "node": "enrich.module_docs",
+              "skill": "a2h-module-semantic-docs",
+              "all": [
+                "${HOMETRANS_DIR}/module_understanding/.module_semantic_docs_state.json"
+              ],
+              "check": {
+                "runner": "node",
+                "script": "${SKILLS_ROOT}/a2h-app-migrate/scripts/check_module_docs_done.mjs",
+                "args": "--hmos ${HMOS} --probe"
+              }
+            },
+            "6": {
+              "node": "adopt.specs_json",
+              "skill": "(采纳)",
+              "any": [
+                "${SPECS_JSON}",
+                "${SPEC_DIR}/specs.json"
+              ]
+            },
+            "7": {
+              "node": "logic.spec_pipeline",
+              "skill": "a2h-spec-design-pipeline",
+              "all": [
+                "${HMOS}/.hometrans/spec_pipeline_state.json"
+              ],
+              "check": {
+                "runner": "node",
+                "script": "${SKILLS_ROOT}/a2h-app-migrate/scripts/check_spec_pipeline_done.mjs",
+                "args": "--state ${HMOS}/.hometrans/spec_pipeline_state.json --specs-json ${SPECS_JSON} --android ${ANDROID} --design-dir ${DESIGN_DIR} --wave-width ${WAVE_WIDTH} --max-scenarios-per-chunk ${MAX_SCENARIOS_PER_CHUNK} --engine-mode ${ENGINE_MODE}"
+              }
+            },
+            "8": {
+              "node": "logic.finalize",
+              "skill": "(报告)",
+              "all": [
+                "${LOGIC_REPORT}"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "ask_run_config_once": {
+          "interaction": {
+            "mode_var": "INTERACTION_MODE",
+            "choices": [
+              "auto",
+              "interactive"
+            ],
+            "prompt_default": "interactive",
+            "skip_if_already_set": true,
+            "meaning": {
+              "auto": "见 policy.human_interaction（auto）。",
+              "interactive": "见 policy.human_interaction（interactive）。"
+            }
+          },
+          "interactive_gates": {
+            "var": "INTERACTIVE_GATES",
+            "multiple": true,
+            "optional": true,
+            "choices": [
+              "review.arch",
+              "review.spec_gen",
+              "review.ui_batch"
+            ],
+            "prompt_default": "review.arch,review.spec_gen,review.ui_batch",
+            "ask_only_when": "${INTERACTION_MODE} == interactive",
+            "skip_if_already_set": true,
+            "force_empty_when": "${INTERACTION_MODE} == auto",
+            "unanswered": {
+              "auto": "",
+              "interactive": "review.arch,review.spec_gen,review.ui_batch"
+            },
+            "meaning": "见 policy.human_interaction（INTERACTIVE_GATES）。"
+          },
+          "reuse": {
+            "mode_var": "REUSE_ALL",
+            "write_manifest": "采纳检查点",
+            "map": {
+              "REUSE_DISCOVER_UTG": [
+                1
+              ],
+              "REUSE_DISCOVER_ARCH": [
+                2
+              ],
+              "REUSE_SPEC_GENERATE": [
+                3
+              ],
+              "REUSE_UI_BATCH": [
+                4
+              ],
+              "REUSE_MODULE_DOCS": [
+                5
+              ],
+              "REUSE_LOGIC_PIPELINE": [
+                7
+              ]
+            },
+            "force_false_when": {
+              "${PROFILE} == incremental": [
+                "REUSE_UI_BATCH",
+                "REUSE_SPEC_GENERATE",
+                "REUSE_LOGIC_PIPELINE"
+              ]
+            }
+          },
+          "config_vars": [],
+          "ask_if_missing": {
+            "APK_PATH": "${APK_PATH} == null and ${REUSE_UI_BATCH} != true",
+            "SCOPE": "${PROFILE} == incremental and ${SCOPE} == '' and ${SCOPE_DOC} == '' and ${ANDROID_DIFF} == '' and ${SCOPE_FILE} == ''"
+          },
+          "prompt_template": "【a2h-app-migrate 启动配置】\n细则见 policy.human_interaction。不要向用户说明调度，也不要问串行或并行（无 SCHEDULE_MODE）。\n禁止把人工检查闸门和运行方式放在同一次提问。\n1) 运行方式 INTERACTION_MODE（必答，单选；这一次不要带人工检查选项）：\n   - `auto` — 全流程自动。选了 auto 后不要再展示需要人工 check 的闸门，INTERACTIVE_GATES 记空串。\n   - `interactive` — 主动式：运行方式答完后，再单独问要停等的检查点\n   命令行已传入 INTERACTION_MODE 时跳过本项。\n2) 仅当运行方式为 interactive，且命令行未传入 INTERACTIVE_GATES 时，另起一次提问。\n   选了 auto 后不要再展示需要人工 check 的闸门，本项整段省略。\n   INTERACTIVE_GATES（多选；不答则默认全选）\n   调用提问工具时必须 optional=true 且 multiple=true。\n   选项只有下面 3 项，按此顺序，禁止省略，禁止再加 all、none 或 skip：\n   - `review.arch` — 看一遍架构说明（工程结构、数据库、偏好设置）\n   - `review.spec_gen` — 看一遍功能清单（没写完的功能会列出来）\n   - `review.ui_batch` — 看一遍转好的界面\n   不答则默认全选这三项。勾选 / 未勾选语义见 policy.human_interaction。\n3) 已探测到的产物是否复用（REUSE_* / 全部复用 / 全部重跑）\n   可与第 1 项同一次提问；不要把第 2 项并进去。\n4) 若 UI 链路会运行且未传 apk_path：Android APK 的绝对路径（资源转换的唯一来源）\n5) 若 PROFILE=incremental 且未传 scope：这次要迁哪些页面（页面名 / 模块 / UTG 节点 id 均可；\n   具体页面清单会在界面转换开始时列出来请你确认）\n（告知，无需回复）本次会在 Android 工程与鸿蒙工程目录下建立 .homegraph 代码索引\n（arch / spec 生成 / 语义文档都依赖它）。\n只连鸿蒙模拟器（hdc 目标均为 127.0.0.1:）时不检查 devecocli 登录，也不要求 devecocli auth login。\n有真机且工程未签名，或本轮逻辑链路要跑且不是「仅模拟器」时，预检会检查是否已登录；\n未登录直接失败，请先执行 devecocli auth login。\n在线目标含模拟器（127.0.0.1:）时，预检经 hdc shell ping 探测模拟器的公网连通性，不通只 WARN；真机不查。\n若已在命令行传入 INTERACTION_MODE，跳过第 1 项；\n若已传入 INTERACTIVE_GATES（且 mode=interactive），跳过第 2 项。\nmode=auto 时第 2 项不得出现。\n"
+        }
+      },
+      {
+        "infer_android_root_after_config": {
+          "script": "${SKILLS_ROOT}/a2h-app-migrate/scripts/infer_android_root.mjs",
+          "runner": "node",
+          "args": "--android=${ANDROID} --apk=${APK_PATH}",
+          "exit_0": "规则与 infer_android_root 相同。JSON.replaced 为 true → ANDROID = JSON.android，告知 JSON.note，\n并用新的 ANDROID 重跑 probe_all_artifacts（只读）后再进预检。禁止等预检 FAIL 后再追问 Android 路径。\n",
+          "exit_2": "hard_stop"
+        }
+      },
+      {
+        "run_env_preflight": {
+          "script": "${SKILLS_ROOT}/a2h-app-migrate/scripts/env_preflight.mjs",
+          "runner": "node",
+          "mandatory": true,
+          "exit_nonzero": "hard_stop",
+          "output": "report",
+          "args": {
+            "android": "${ANDROID}",
+            "hmos": "${HMOS}",
+            "work": "${WORK}",
+            "run_dir": "${RUN_DIR}",
+            "ui_info_root": "${UI_INFO_ROOT}",
+            "skills_root": "${SKILLS_ROOT}",
+            "profile": "${PROFILE}",
+            "scope_request": "${SCOPE}",
+            "scope_doc": "${SCOPE_DOC}",
+            "android_diff": "${ANDROID_DIFF}",
+            "scope_file": "${SCOPE_FILE}",
+            "engine_mode": "${ENGINE_MODE}",
+            "wave_width": "${WAVE_WIDTH}",
+            "max_scenarios_per_chunk": "${MAX_SCENARIOS_PER_CHUNK}",
+            "spec_concurrency": "${SPEC_CONCURRENCY}",
+            "spec_engine": "${SPEC_ENGINE}",
+            "specs_json": "${SPECS_JSON}",
+            "specs_json_is_default": "${SPECS_JSON_IS_DEFAULT}",
+            "specs_json_required": "(${SKIP_SPEC_GENERATE} or ${REUSE_SPEC_GENERATE} == true) and not ${SKIP_LOGIC}",
+            "skip_logic": "${SKIP_LOGIC}",
+            "skip_spec_gen": "${SKIP_SPEC_GENERATE} or ${REUSE_SPEC_GENERATE} == true",
+            "skip_arch": "${REUSE_DISCOVER_ARCH} == true or ${SKIP_DISCOVER_ARCH}",
+            "skip_logic_pipeline": "${SKIP_LOGIC_PIPELINE} or ${REUSE_LOGIC_PIPELINE} == true",
+            "ui_reused": "${REUSE_UI_BATCH} == true",
+            "apk": "${APK_PATH}",
+            "app_module": "${APP_MODULE}",
+            "adb_serial": "${ADB_SERIAL}",
+            "interaction_mode": "${INTERACTION_MODE}",
+            "interactive_gates": "${INTERACTIVE_GATES}"
+          }
+        }
+      },
+      {
+        "set_vars_from_preflight": {
+          "source": "PREFLIGHT_VARS",
+          "keep_when_empty": [
+            "ADB_SERIAL"
+          ],
+          "HMOS_MODE": "hmos_mode",
+          "SERIALIZE_DISCOVER": "serialize_discover",
+          "APP_MODULE": "app_module",
+          "DEVECO_HOME": "deveco_home",
+          "ADB_SERIAL": "adb_serial",
+          "ADB_PATH": "adb_path",
+          "PROFILE": "profile",
+          "ENGINE_MODE": "engine_mode",
+          "WAVE_WIDTH": "wave_width",
+          "MAX_SCENARIOS_PER_CHUNK": "max_scenarios_per_chunk",
+          "SPEC_CONCURRENCY": "spec_concurrency",
+          "SPEC_ENGINE": "spec_engine",
+          "INTERACTION_MODE": "interaction_mode",
+          "INTERACTIVE_GATES": "interactive_gates"
+        }
+      },
+      {
+        "incremental_history": {
+          "when": "${PROFILE} == incremental",
+          "script": "${SKILLS_ROOT}/a2h-app-migrate/scripts/migration_manifest.mjs",
+          "runner": "node",
+          "args": "--hmos ${HMOS} --summary",
+          "exit_0": "按 JSON.history 告诉用户一句话（不要贴 JSON）：\n· none → \"这个鸿蒙工程之前没有用本工具迁过，按首次增量处理。\"\n· ledger → \"这个工程已迁过 {len(JSON.ui_done)} 个页面的界面、{len(JSON.logic_done)} 个页面的业务逻辑（共 {JSON.runs} 轮），已完成 {len(JSON.features_done)} 个功能；\n  这次确认范围时会把它们标出来。\" 并置 MIGRATED_PAGES = JSON.ui_done（逗号分隔），传给 ui.batch。\n· unledgered → \"这个工程有以前的迁移进度，但没有迁移台账；这次按首次增量处理，已有文件仍会被识别、不会被覆盖。\"\n",
+          "exit_nonzero": "只记 warning（台账是记账，不阻断迁移），按 none 继续"
+        }
+      },
+      {
+        "incremental_diagnose": {
+          "when": "${PROFILE} == incremental",
+          "script": "${SKILLS_ROOT}/a2h-app-migrate/scripts/diagnose.mjs",
+          "runner": "node",
+          "args": "--hmos ${HMOS} --work ${WORK} --android ${ANDROID} --out ${WORK}/diagnose.json",
+          "exit_0": "按 JSON.scenario 告诉用户一句话，并把 artifacts 里 action 为 repair / rebuild 的项逐条列出（名称 + detail）：\n· 3 → 首次增量；· 1 → 上次迁移的记录完整，只处理变化；· 2 → 上次迁移的记录不完整，先修复。\nledger 的 action 为 rebuild 或 repair → 先跑\n  node ${SKILLS_ROOT}/a2h-app-migrate/scripts/migration_manifest.mjs --hmos ${HMOS} --rebuild --ui-info ${UI_INFO_ROOT}\n（从旧进度重建台账，记录标 reconstructed），把 JSON.sources / JSON.unmapped 告诉用户，再重跑本诊断。\nstatic page graph / architecture docs 的 rebuild 由 discover.utg_static / discover.arch 照常完成，不在这里处理。\nJSON.recommend 存在 → 告诉用户“源码变化的已迁页面 {why.changed} 个、新页面 {why.new} 个，可用 scope=auto 迁这些”。\n",
+          "exit_nonzero": "只记 warning，按 scenario 3 继续"
+        }
+      },
+      {
+        "probe_image_read": {
+          "skip_when": "${IMAGE_READ} != 'probe' or ${REUSE_UI_BATCH} == true",
+          "steps": "1) node ${SKILLS_ROOT}/a2h-batch-ui-align/scripts/image_probe.mjs prepare --dir <PROBE_DIR>\n   → stdout 一行 JSON {image, state, prompt}。（与 a2h-batch-ui-align Step 1 共用同一脚本；不传 --hp，结论只交给编排器 tip。）\n   PROBE_DIR 必须在子代理本来就要读的工程目录里，不用系统临时目录：宿主只许读工作区时，子代理读临时目录\n   被拒会被判成 image_read=false。HMOS_MODE == existing_project → ${WORK}/image_probe；\n   scaffold_new → ${ANDROID}/.hometrans-image-probe（此时 ${HMOS} 还不能写，见 policy.parallel_rule）。\n2) 派**一个一次性子代理**（宿主的子代理工具，前台、不要后台；不要复用任何会话），prompt 用 JSON.prompt 原样。\n   **禁止主会话自己 read 这张图**：宿主不收图片时会话会永久损坏，编排器自己就挂了。\n3) node ${SKILLS_ROOT}/a2h-batch-ui-align/scripts/image_probe.mjs verify --state <state> --reply-file <reply 文件> --cleanup\n   （--cleanup：判完把整个 <PROBE_DIR> 连同里面的探测图、state、标记文件和任何其它文件一起删掉，不在工程里留痕。）\n   先把子代理回复原文（或调用报错的文字，如 messages.content.type 非法）原样写进一个文件再传；不要放在命令行引号里（报错常是 JSON，含引号、$、反引号）。报错时结论同样是 false。\n   reply 文件可以写在 <PROBE_DIR> 里（会被一并删掉），不要写到 ${ANDROID} 或 ${HMOS} 的其它位置。\n   → IMAGE_READ = JSON.image_read（true|false）；reason 可记进本轮 MANIFEST 预检段备查，\n     **不得**写成跨轮配置，下一轮 IMAGE_READ 仍从默认 probe 起；**不得**传给 ui.batch。\n4) 本步任何意外（脚本非 0、子代理工具不可用）→ IMAGE_READ = false 并记原因；不 hard_stop。\n5) **无论前面成败，最后都跑一次**（第 3 步已删干净时它什么都不做）：\n   node ${SKILLS_ROOT}/a2h-batch-ui-align/scripts/image_probe.mjs cleanup --dir <PROBE_DIR>\n   → stdout {removed, left}。left 非 null（如 Windows 上文件被占用）时，用 shell 删掉整个 <PROBE_DIR> 再继续；\n   仍删不掉就在本轮 MANIFEST 预检段记下路径，不 hard_stop。\n"
+        }
+      },
+      {
+        "tip_image_read_false": {
+          "skip_when": "${IMAGE_READ} != false or ${REUSE_UI_BATCH} == true",
+          "tip": "向用户发一条提示后**立即继续**（不 hard_stop、不停等、不改本轮 IMAGE_READ）。文案须含：\n「当前会话的模型/宿主不能识别图片。本轮若跑 UI，叶子还会再探测一次；若仍不能读图，会改走不读截图路径。\n若希望由模型识别截图，请在 editor 换成多模态模型（推荐 Qwen3.8-Max、Kimi-K3、Opus-5）并开启视觉/图片输入，\n然后**新开一个会话**，重新输入原来的迁移命令——读图结论只在本轮有效、不跨轮保存。」\n"
+        }
+      }
+    ],
+    "success": [
+      {
+        "when": "${ENV_PREFLIGHT_PASSED} == true"
+      }
+    ],
+    "on_fail": "hard_stop"
+  },
+  "node_state": {
+    "status": "running",
+    "attempt_count": 1,
+    "current_attempt_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a:bootstrap:1",
+    "reason": "",
+    "generation": 0
+  },
+  "runner": {
+    "action": "production",
+    "kind": "bootstrap"
+  },
+  "invoke": null,
+  "vars": {
+    "ANDROID": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r04",
+    "HMOS": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04",
+    "APK_PATH": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r04/vpapp/build/outputs/apk/debug/vpapp-debug.apk",
+    "APP_MODULE": ":vpapp",
+    "DEVECO_HOME": "",
+    "ADB_SERIAL": "emulator-5680",
+    "ADB_PATH": "",
+    "WORK": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate",
+    "SPECS_JSON": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/<run-id>/generation/pages/specs.json",
+    "SPECS_JSON_IS_DEFAULT": true,
+    "HMOS_MODE": "",
+    "SERIALIZE_DISCOVER": false,
+    "PROFILE": "full",
+    "SCOPE": "",
+    "SCOPE_ID": "",
+    "SCOPE_JSON": "",
+    "SCOPE_DOC": "",
+    "ANDROID_DIFF": "",
+    "REQ_HISTORY": "",
+    "SCOPE_FILE": "",
+    "FEATURE_SCOPE": false,
+    "SCOPE_PAGES": "",
+    "MIGRATED_PAGES": "",
+    "FROM_NODE": "bootstrap",
+    "RESUME_BASE_PROFILE": "",
+    "LAYERED_ARCHITECTURE": true,
+    "ARCH_SCOPE": "full",
+    "FOLLOW_SOURCE": true,
+    "SKIP_LOGIC": false,
+    "ENGINE_MODE": "auto",
+    "SPEC_ENGINE": "page-specgen",
+    "SPEC_ENGINE_GIVEN": false,
+    "DESIGN_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/spec_design",
+    "WAVE_WIDTH": 10,
+    "MAX_SCENARIOS_PER_CHUNK": 32,
+    "REUSE_ALL": "false",
+    "REUSE_DISCOVER_ARCH": "ask",
+    "REUSE_DISCOVER_UTG": "ask",
+    "SKIP_DISCOVER_ARCH": false,
+    "REUSE_SPEC_GENERATE": "ask",
+    "SKIP_SPEC_GENERATE": false,
+    "REUSE_UI_BATCH": "ask",
+    "REUSE_MODULE_DOCS": "ask",
+    "SKIP_MODULE_DOCS": false,
+    "REUSE_LOGIC_PIPELINE": "ask",
+    "SKIP_LOGIC_PIPELINE": false,
+    "INTERACTION_MODE": "auto",
+    "IMAGE_READ": "probe",
+    "INTERACTIVE_GATES": "",
+    "SPEC_CONCURRENCY": 8,
+    "RUN_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/<run-id>",
+    "RUN_DIR_GIVEN": false,
+    "UTG_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/utg_static",
+    "UI_UTG_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/utg_static",
+    "UTG_SNAPSHOT": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/utg_snapshot",
+    "UI_INFO_ROOT": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info",
+    "HOMETRANS_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans",
+    "SPEC_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/<run-id>/generation/pages",
+    "CHECKPOINT_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/checkpoints",
+    "MANIFEST": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/migrate-manifest.md",
+    "LEDGER": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/stage-ledger.jsonl",
+    "RESUME_SUMMARIES_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/resume_summaries",
+    "ARCH_ARTIFACTS": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/arch_generate",
+    "LOGIC_REPORT": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/logic-convert-report.md",
+    "SKILLS_ROOT": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills",
+    "DAG_RUN_DIR": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag",
+    "DAG_STATE": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag/dag-run-state.json",
+    "WORKFLOW": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-app-migrate/references/workflow.yaml",
+    "LOGIC_STATE": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/spec_pipeline_state.json"
+  },
+  "paths": {
+    "dag_run_dir": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag",
+    "run_dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/<run-id>",
+    "work": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate",
+    "hmos": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04",
+    "ledger": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/stage-ledger.jsonl",
+    "state_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag/dag-run-state.json",
+    "logic_report": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/logic-convert-report.md",
+    "logic_state": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/spec_pipeline_state.json"
+  },
+  "attempt_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a:bootstrap:1",
+  "attempt": {
+    "attempt_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a:bootstrap:1",
+    "file_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a-bootstrap-1",
+    "node": "bootstrap",
+    "index": 1,
+    "generation": 0,
+    "status": "running",
+    "started_at": "2026-11-30T13:05:15.760Z",
+    "request_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag/attempts/run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a-bootstrap-1.request.json",
+    "result_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag/attempts/run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a-bootstrap-1.result.json",
+    "attempt_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag/attempts/run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a-bootstrap-1.attempt.json",
+    "updated_at": "2026-11-30T13:05:15.760Z"
+  },
+  "request_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag/attempts/run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a-bootstrap-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag/attempts/run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a-bootstrap-1.result.json"
+}

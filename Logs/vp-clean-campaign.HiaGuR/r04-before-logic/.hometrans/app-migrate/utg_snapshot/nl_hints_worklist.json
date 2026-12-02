@@ -1,0 +1,34 @@
+{
+  "project": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r04",
+  "count": 1,
+  "hint_language": "en",
+  "hint_language_note": "Write every nl_hint in English — this app's own UI language. The explorer (a2h-utg-explorer compile_tasks) taps the quoted text of each hint on the live screen, which is in English, so text in another language matches nothing. Quote on-screen text exactly as the UI renders it. Every item also carries `write_in_language`.",
+  "hint_grammar": "Hint grammar (the explorer compiles it, anything else is needs_external): every clause with a tap/long-press verb (点击/选择/长按/tap/…) must QUOTE its on-screen target — 「设置」, “Settings” — OUTSIDE parentheses (parenthesised text is stripped as commentary), or name it as 〔id:resource_name〕, or be an any-row phrase (任意一个…条目 / the first row). An icon without text: quote its contentDescription. Start with （无需操作） for a page that opens without a gesture. Typing/swipe clauses need a quoted target.",
+  "action_override_note": "action_override: leave it EMPTY for a plain tap (the explorer performs the `action` field of the item). Fill it only when the gesture differs: double_tap / long_press / swipe-left / swipe-right / swipe-up / swipe-down, or default. `default` means NO gesture at all: the page opens by itself (a timer, a lifecycle callback, a default child). It is not \"the default tap\": a `default` step is dropped from every replay path, and apply ignores it on a step with a trigger view or next to a hint that says to tap.",
+  "items": [
+    {
+      "key": "Api|activity:ApiActivity",
+      "label": "Api",
+      "target_id": "activity:ApiActivity",
+      "target_kind": "activity",
+      "parent_id": "activity:MainActivity",
+      "declared_at": "vpapp/src/main/AndroidManifest.xml",
+      "trigger": "onClick@vpapp/src/main/kotlin/Activities.kt:59",
+      "trigger_context": "                list.addView(Button(this).also { button ->\n                    button.text=\"${api.title}\\n${api.id}\"\n                    button.isAllCaps=false\n                    button.setOnClickListener {\n                        startActivity(Intent(this, ApiActivity::class.java).putExtra(\"api_id\",api.id))\n                    }\n                })\n            }\n        }\n        search.addTextChangedListener(object : TextWatcher {\n            override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) = Unit\n            override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) = Unit\n            override fun afterTextChanged(s: Editable?) {\n                preferences.edit().putString(\"search_query\", s?.toString().orEmpty()).apply()\n                refresh()\n            }",
+      "source_context": "<manifest xmlns:android=\"http://schemas.android.com/apk/res/android\"><uses-permission android:name=\"android.permission.INTERNET\"/><application android:icon=\"@drawable/ic_bench_launcher\" android:label=\"@string/app_name\" android:theme=\"@android:style/Theme.Material.Light.NoActionBar\" android:allowBackup=\"false\" android:usesCleartextTraffic=\"false\"><activity android:name=\"bench.openid4vp.ui.MainActivity\" android:exported=\"true\"><intent-filter><action android:name=\"android.intent.action.MAIN\"/><category android:name=\"android.intent.category.LAUNCHER\"/></intent-filter></activity><activity android:name=\"bench.openid4vp.ui.ApiActivity\" android:exported=\"false\"/></application></manifest>",
+      "other_entry_points": [],
+      "strings": {
+        "app_name": "EUDI openid4vp Bench"
+      },
+      "reasons": [
+        "code-name"
+      ],
+      "action": "tap",
+      "write_in_language": "en",
+      "nl_hint": "",
+      "action_override": "",
+      "not_clickable": false,
+      "evidence": ""
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+
+> Configure project :api-tools
+w: ⚠️ Deprecated Gradle Version
+The used Gradle version (Gradle 8.14.3) is deprecated and will not be supported in future Kotlin Gradle Plugin releases.
+The minimum supported Gradle version will become Gradle 8.14.4 in Kotlin 2.5.0.
+
+This warning can be suppressed in 'gradle.properties':
+    kotlin.suppressGradlePluginWarnings=DeprecatedGradleVersionWarning
+Solution: Please update the Gradle version to at least Gradle 8.14.4.
+
+
+> Task :api-tools:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :openid4vci:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :openid4vci:compileKotlin UP-TO-DATE
+> Task :openid4vci:compileJava NO-SOURCE
+> Task :openid4vp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :openid4vp:compileKotlin UP-TO-DATE
+> Task :openid4vp:compileJava NO-SOURCE
+> Task :api-tools:processResources NO-SOURCE
+> Task :openid4vci:processResources NO-SOURCE
+> Task :openid4vci:classes UP-TO-DATE
+> Task :openid4vci:jar UP-TO-DATE
+> Task :openid4vp:processResources NO-SOURCE
+> Task :openid4vp:classes UP-TO-DATE
+> Task :openid4vp:jar UP-TO-DATE
+
+> Task :api-tools:compileKotlin
+w: file:///Volumes/AndroidDev/Projects/eudi-bench/api-tools/src/main/kotlin/bench/tools/ApiAbiAudit.kt:24:49 Unnecessary non-null assertion (!!) on a non-null receiver of type 'Class<*>'.
+w: file:///Volumes/AndroidDev/Projects/eudi-bench/api-tools/src/main/kotlin/bench/tools/ApiInventory.kt:48:29 Check for instance is always 'true'.
+w: file:///Volumes/AndroidDev/Projects/eudi-bench/api-tools/src/main/kotlin/bench/tools/ApiInventory.kt:83:32 Duplicate branch condition in 'when'.
+
+> Task :api-tools:compileJava NO-SOURCE
+> Task :api-tools:classes UP-TO-DATE
+
+> Task :api-tools:audit
+openid4vp: 697 -> 1120; added 423 compiled public functions
+openid4vci: 1291 -> 1830; added 539 compiled public functions
+
+[Incubating] Problems report is available at: file:///Volumes/AndroidDev/Projects/eudi-bench/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 3s
+6 actionable tasks: 2 executed, 4 up-to-date

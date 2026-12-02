@@ -1,0 +1,16 @@
+arkts_static_check — 扫描 24 个 .ets 文件(4 个模块: features/apiconsole, features/presentation, common/platform, products/apitest)
+
+[GATE] 零歧义缺陷,必须清零 —— 0 条
+  (none)
+
+[CANDIDATES] 仅供人工核对,不判定对错 —— 3 条
+  container-align-unset      features/apiconsole: components/MainPage.ets:14
+                             Column directly contains a Text child but has no explicit .alignItems() — that is this container's **horizontal** alignment attribute (horizontal is the cross axis alignItems for Column, the main axis justifyContent for Row). Android LinearLayout / Compose Column default to start. If the Android side sets no horizontal gravity, translate it explicitly as .alignItems(HorizontalAlign.Start); if it really should be centered (empty-state illustration, icon inside a button), ignore this entry. Note: an existing .alignItems(VerticalAlign.*) on a Row controls the vertical axis and does not satisfy this entry
+  container-align-unset      features/presentation: components/MainPage.ets:14
+                             Column directly contains a Text child but has no explicit .alignItems() — that is this container's **horizontal** alignment attribute (horizontal is the cross axis alignItems for Column, the main axis justifyContent for Row). Android LinearLayout / Compose Column default to start. If the Android side sets no horizontal gravity, translate it explicitly as .alignItems(HorizontalAlign.Start); if it really should be centered (empty-state illustration, icon inside a button), ignore this entry. Note: an existing .alignItems(VerticalAlign.*) on a Row controls the vertical axis and does not satisfy this entry
+  container-align-unset      common/platform: components/MainPage.ets:14
+                             Column directly contains a Text child but has no explicit .alignItems() — that is this container's **horizontal** alignment attribute (horizontal is the cross axis alignItems for Column, the main axis justifyContent for Row). Android LinearLayout / Compose Column default to start. If the Android side sets no horizontal gravity, translate it explicitly as .alignItems(HorizontalAlign.Start); if it really should be centered (empty-state illustration, icon inside a button), ignore this entry. Note: an existing .alignItems(VerticalAlign.*) on a Row controls the vertical axis and does not satisfy this entry
+
+  ↑ Whether these positions are right depends on the Android source intent (anchor direction, stacking order, immersive or not),
+    which lexical analysis cannot decide. Annotate the source of each one in Phase 5 「位置锚点证据」「交互可达性证据」
+    「窗口模式证据」; do not change code just because this section has output.

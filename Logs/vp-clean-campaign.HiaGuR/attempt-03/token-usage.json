@@ -1,0 +1,114 @@
+{
+  "time": "2026-11-30T13:03:17.545208+00:00",
+  "run_id": "run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b",
+  "runner_status": "waiting_external",
+  "root": "01a22c7f-8642-7a81-862e-1a4fe3145426",
+  "scope": "Workflow root thread and its recursively related workers; cumulative totals counted once per thread. Cached input is included in input.",
+  "session_count": 9,
+  "usage": {
+    "input_tokens": 29008595,
+    "cached_input_tokens": 28356096,
+    "output_tokens": 42306,
+    "reasoning_output_tokens": 5365,
+    "cache_write_input_tokens": 0,
+    "total_tokens": 29050901,
+    "uncached_input_tokens": 652499
+  },
+  "input_tokens": 29008595,
+  "cached_input_tokens": 28356096,
+  "output_tokens": 42306,
+  "reasoning_output_tokens": 5365,
+  "cache_write_input_tokens": 0,
+  "total_tokens": 29050901,
+  "uncached_input_tokens": 652499,
+  "per_session": {
+    "01a22c7f-8642-7a81-862e-1a4fe3145426": {
+      "input_tokens": 17451139,
+      "cached_input_tokens": 17184768,
+      "output_tokens": 23966,
+      "reasoning_output_tokens": 2816,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 17475105,
+      "uncached_input_tokens": 266371
+    },
+    "01a22c7f-f55c-78d1-b415-4d87d43d689e": {
+      "input_tokens": 41014,
+      "cached_input_tokens": 20224,
+      "output_tokens": 60,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 41074,
+      "uncached_input_tokens": 20790
+    },
+    "01a22c81-7695-7e71-9cec-b4a2dc029bcb": {
+      "input_tokens": 1107773,
+      "cached_input_tokens": 1064704,
+      "output_tokens": 3515,
+      "reasoning_output_tokens": 374,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 1111288,
+      "uncached_input_tokens": 43069
+    },
+    "01a22c81-8968-7b02-a0f7-ff8bb0ad9ade": {
+      "input_tokens": 2568282,
+      "cached_input_tokens": 2536832,
+      "output_tokens": 4926,
+      "reasoning_output_tokens": 726,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 2573208,
+      "uncached_input_tokens": 31450
+    },
+    "01a22c81-9c8a-79f0-90ec-b920cef11d82": {
+      "input_tokens": 924326,
+      "cached_input_tokens": 899328,
+      "output_tokens": 2363,
+      "reasoning_output_tokens": 244,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 926689,
+      "uncached_input_tokens": 24998
+    },
+    "01a22c87-2c68-7143-8959-05cb58227f6b": {
+      "input_tokens": 620015,
+      "cached_input_tokens": 569728,
+      "output_tokens": 840,
+      "reasoning_output_tokens": 40,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 620855,
+      "uncached_input_tokens": 50287
+    },
+    "01a22c87-6279-7cd1-aa57-df4986840085": {
+      "input_tokens": 818215,
+      "cached_input_tokens": 771456,
+      "output_tokens": 691,
+      "reasoning_output_tokens": 79,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 818906,
+      "uncached_input_tokens": 46759
+    },
+    "01a22c88-db5a-7ce1-98d6-8b0687d8efd0": {
+      "input_tokens": 41014,
+      "cached_input_tokens": 39552,
+      "output_tokens": 60,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 41074,
+      "uncached_input_tokens": 1462
+    },
+    "01a22c89-4c96-7040-8802-aea0dc2652a2": {
+      "input_tokens": 5436817,
+      "cached_input_tokens": 5269504,
+      "output_tokens": 5885,
+      "reasoning_output_tokens": 1086,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 5442702,
+      "uncached_input_tokens": 167313
+    }
+  },
+  "event_source_differences": [],
+  "unlinked_host_threads": [],
+  "host_stopped": true,
+  "host_last_message": {
+    "time": "2026-11-30T13:03:17.273487+00:00",
+    "end": "app-server closed stdout"
+  }
+}

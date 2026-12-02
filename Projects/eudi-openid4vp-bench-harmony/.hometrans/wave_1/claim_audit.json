@@ -1,0 +1,14 @@
+{
+  "wave": 1,
+  "base": "b9d24f3a688e9d9d5898764cff3929f860b80cc7",
+  "groups": {
+    "1": {
+      "files_changed": 0,
+      "empty_diff": true,
+      "registry_edits": [],
+      "resolver_edits": [],
+      "resolver_registry_edits": []
+    }
+  },
+  "cross_group_overlaps": []
+}

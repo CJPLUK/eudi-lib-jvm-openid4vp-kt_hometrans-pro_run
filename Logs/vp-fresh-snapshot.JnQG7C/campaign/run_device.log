@@ -1,0 +1,3 @@
+
+=== run_device.mjs /Volumes/AndroidDev/Logs/vp-fresh-snapshot.JnQG7C/campaign --config (62s, exit 0)
+{"task": "edge-c34f4aa2f8e4973f", "attempted_this_run": 1, "confirmed": 1, "atomic_actions": 24, "target": "activity:ApiActivity"}

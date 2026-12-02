@@ -1,0 +1,75 @@
+Starting a Gradle Daemon, 1 busy and 10 stopped Daemons could not be reused, use --status for details
+
+> Configure project :openid4vp
+w: ⚠️ Deprecated Gradle Version
+The used Gradle version (Gradle 8.14.3) is deprecated and will not be supported in future Kotlin Gradle Plugin releases.
+The minimum supported Gradle version will become Gradle 8.14.4 in Kotlin 2.5.0.
+
+This warning can be suppressed in 'gradle.properties':
+    kotlin.suppressGradlePluginWarnings=DeprecatedGradleVersionWarning
+Solution: Please update the Gradle version to at least Gradle 8.14.4.
+
+Warning: SDK processing. This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+
+> Task :openid4vp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :openid4vp:compileKotlin UP-TO-DATE
+> Task :openid4vp:compileJava NO-SOURCE
+> Task :openid4vp:processResources NO-SOURCE
+> Task :openid4vp:classes UP-TO-DATE
+> Task :openid4vp:jar UP-TO-DATE
+> Task :vpapp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :vpapp:preBuild UP-TO-DATE
+> Task :vpapp:preDebugBuild UP-TO-DATE
+> Task :vpapp:checkDebugAarMetadata UP-TO-DATE
+> Task :vpapp:generateDebugResValues UP-TO-DATE
+> Task :vpapp:mapDebugSourceSetPaths UP-TO-DATE
+> Task :vpapp:generateDebugResources UP-TO-DATE
+> Task :vpapp:mergeDebugResources UP-TO-DATE
+> Task :vpapp:packageDebugResources UP-TO-DATE
+> Task :vpapp:parseDebugLocalResources UP-TO-DATE
+> Task :vpapp:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :vpapp:extractDeepLinksDebug UP-TO-DATE
+> Task :vpapp:processDebugMainManifest UP-TO-DATE
+> Task :vpapp:processDebugManifest UP-TO-DATE
+> Task :vpapp:processDebugManifestForPackage UP-TO-DATE
+> Task :vpapp:processDebugResources UP-TO-DATE
+> Task :vpapp:compileDebugKotlin UP-TO-DATE
+> Task :vpapp:javaPreCompileDebug UP-TO-DATE
+> Task :vpapp:compileDebugJavaWithJavac NO-SOURCE
+> Task :vpapp:bundleDebugClassesToRuntimeJar UP-TO-DATE
+> Task :vpapp:bundleDebugClassesToCompileJar UP-TO-DATE
+> Task :vpapp:compileDebugUnitTestKotlin UP-TO-DATE
+> Task :vpapp:preDebugUnitTestBuild UP-TO-DATE
+> Task :vpapp:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :vpapp:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :vpapp:processDebugJavaRes UP-TO-DATE
+> Task :vpapp:processDebugUnitTestJavaRes UP-TO-DATE
+> Task :vpapp:testDebugUnitTest UP-TO-DATE
+> Task :vpapp:publicApiCaseReport UP-TO-DATE
+> Task :vpapp:verifyAllPublicApis FAILED
+
+[Incubating] Problems report is available at: file:///Volumes/AndroidDev/Projects/eudi-openid4vp-bench/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* Where:
+Build file '/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/build.gradle' line: 87
+
+* What went wrong:
+Execution failed for task ':vpapp:verifyAllPublicApis'.
+> Public API assertions incomplete: 452/1210 passed. See /Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/build/reports/public-api/cases.json
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 5s
+26 actionable tasks: 1 executed, 25 up-to-date

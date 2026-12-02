@@ -1,0 +1,153 @@
+HomeGraph project root: `/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r04`
+Paths below are repo-relative to that root. Pass them to Read/Grep as-is, or join as `<root>/<relative>` (use `/`). Do not invent experiment/result directory prefixes.
+
+**Exploration: Inputs Values OpenId4Vp DefaultRequestResolverOverHttp**
+
+Found 17 symbols across 2 files.
+
+**Anchors**
+
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt` — `DefaultRequestResolverOverHttp`(class:182), `resolveRequestUri`(method:186), `resolveRequestUri`(method:191), `validateRequestObject`(method:223)
+- `vpapp/src/main/kotlin/Runtime.kt` — `values`(method:51), `Inputs`(class:43), `decode`(function:53), `value`(method:44)
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/OpenId4Vp.kt` — `OpenId4Vp`(interface:37), `eu.europa.ec.eudi.openid4vp`(namespace:16), `overRedirects`(method:50), `resolveRequestUri`(function:61)
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt` — `Default`(constant:389), `Default`(constant:438), `ErrorDispatchPolicy`(enum:450), `SupportedRequestUriMethods`(interface:331)
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt` — `AuthorizationRequestOverHttpResolver`(interface:702), `resolveRequestUri`(method:706), `nonDispatchable`(method:670), `Resolution`(interface:650)
+- `vpapp/src/main/kotlin/Activities.kt` — `onCreate`(method:79)
+
+> Body digests only for the top **2** file(s) below; remaining anchors are path-only.
+
+**Source digests**
+
+> The displayed source ranges are available as evidence. Inspect omitted ranges or changed files when needed; avoid repeating unchanged ranges.
+
+**`openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt`** — calls(calls), resolveRequestUri(method), dispatchErrorDetailsOrNull(calls), ErrorDispatchPolicy(references), instantiates(instantiates), +13 more
+
+```kotlin
+180	}
+181	
+182	internal class DefaultRequestResolverOverHttp(
+183	    private val openId4VPConfig: OpenId4VPConfig,
+184	    private val httpClient: HttpClient,
+185	) : AuthorizationRequestOverHttpResolver {
+186	    override suspend fun resolveRequestUri(uri: String): Resolution =
+187	        with(httpClient) {
+188	            resolveRequestUri(uri)
+189	        }
+190	
+191	    private suspend fun HttpClient.resolveRequestUri(uri: String): Resolution {
+192	        val fetchedRequest =
+193	            try {
+194	                fetchRequest(uri)
+195	            } catch (e: AuthorizationRequestException) {
+196	                return Resolution.Invalid.nonDispatchable(e.error)
+197	            }
+198	
+199	        val authenticatedRequest =
+200	            try {
+201	                authenticateRequest(fetchedRequest)
+202	            } catch (e: AuthorizationRequestException) {
+203	                val dispatchDetails =
+204	                    when (openId4VPConfig.errorDispatchPolicy) {
+205	                        ErrorDispatchPolicy.AllClients -> dispatchErrorDetailsOrNull(fetchedRequest, openId4VPConfig)
+206	                        ErrorDispatchPolicy.OnlyAuthenticatedClients -> null
+207	                    }
+208	                return Resolution.Invalid(e.error, dispatchDetails)
+209	            }
+210	
+211	        val resolved =
+212	            try {
+213	                validateRequestObject(authenticatedRequest)
+214	            } catch (e: AuthorizationRequestException) {
+215	                val dispatchDetails =
+216	                    dispatchErrorDetailsOrNull(authenticatedRequest.requestObject, authenticatedRequest.client, openId4VPConfig)
+217	                return Resolution.Invalid(e.error, dispatchDetails)
+218	            }
+219	
+220	        return Resolution.Success(resolved)
+221	    }
+222	
+223	    private fun validateRequestObject(authenticatedRequest: AuthenticatedRequest): ResolvedRequestObject {
+224	        val requestValidator = RequestObjectValidator(openId4VPConfig)
+225	        return requestValidator.validateHttpRequestObject(authenticatedRequest)
+226	    }
+227	
+228	    private suspend fun HttpClient.fetchRequest(uri: String): ReceivedRequest {
+229	        val unvalidatedRequest = UnvalidatedRequest.make(uri).getOrThrow()
+230	        val requestFetcher = RequestFetcher(this, openId4VPConfig)
+231	        return requestFetcher.fetchRequest(unvalidatedRequest)
+232	    }
+233	
+234	    private suspend fun authenticateRequest(receivedRequest: ReceivedRequest): AuthenticatedRequest {
+235	        val requestAuthenticator = RequestAuthenticator(openId4VPConfig)
+236	        return requestAuthenticator.authenticateRequestOverHttp(receivedRequest)
+237	    }
+238	}
+239	
+240	/**
+```
+
+**`vpapp/src/main/kotlin/Runtime.kt`** — decode(calls), calls(calls), Values(references), Values(class), Inputs(class), +6 more
+> ⚠ Filename does not match primary declaration: file `Runtime` vs `Inputs` — prefer the declaration name for edits and follow-up queries.
+
+```kotlin
+26	object Values {
+27	    private val next = AtomicInteger()
+28	    val objects = ConcurrentHashMap<String, Any>()
+29	    fun store(value: Any?): String {
+30	        if (value == null) return "null"
+31	        if (value is Result<*>) return store(value.getOrThrow())
+32	        val id = "@${next.incrementAndGet()}"
+33	        objects[id] = value
+34	        val text = runCatching { value.toString() }.getOrDefault(value.javaClass.name)
+35	        val children = when(value) {
+36	            is Pair<*,*> -> "\nfirst = ${store(value.first)}\nsecond = ${store(value.second)}"
+37	            is List<*> -> value.take(20).mapIndexed { n,v -> "[$n] = ${store(v)}" }.joinToString("\n",prefix="\n")
+38	            else -> ""
+39	        }
+40	        return "$id : ${value.javaClass.name}\n$text$children"
+41	    }
+42	}
+43	class Inputs(val args: JsonObject) {
+44	    inline fun <reified T> value(name: String): T = decode(typeOf<T>(), args[name], name) as T
+45	    inline fun <reified T> callback(name: String): T = decode(typeOf<T>(), (args[name] as? JsonObject)?.get("\$return"), name) as T
+46	    @Suppress("UNCHECKED_CAST")
+47	    fun <F : Any> callbackOr(name: String, fixture: F): F {
+48	        val id = (args[name] as? JsonObject)?.get("\$ref")?.jsonPrimitive?.content ?: return fixture
+49	        return (Values.objects[id] ?: error("Unknown callback reference $id")) as F
+50	    }
+
+... (gap) ...
+
+73	        Double::class -> text?.toDoubleOrNull() ?: 1.0
+74	        Float::class -> text?.toFloatOrNull() ?: 1f
+75	        Unit::class -> Unit
+76	        Any::class -> json ?: JsonNull
+77	        JsonElement::class -> json ?: JsonNull
+78	        JsonObject::class -> json as? JsonObject ?: JsonObject(emptyMap())
+79	        JsonArray::class -> json as? JsonArray ?: JsonArray(emptyList())
+80	        JsonPrimitive::class -> json as? JsonPrimitive ?: JsonPrimitive("")
+81	        URI::class -> URI(text ?: "https://issuer.example")
+82	        URL::class -> URL(text ?: "https://issuer.example")
+83	        Instant::class -> if(text == null) Instant.now() else Instant.parse(text)
+84	        Duration::class -> Duration.parse(text ?: "PT5M")
+85	        Clock::class -> if(text == null) Clock.systemUTC() else Clock.fixed(Instant.parse(text), ZoneOffset.UTC)
+86	        SecureRandom::class -> SecureRandom()
+87	        ByteArray::class -> if(text == null) byteArrayOf() else java.util.Base64.getUrlDecoder().decode(text)
+88	        HttpClient::class -> {
+89	            val obj = json as? JsonObject
+90	            val responses = obj?.get("responses") as? JsonObject
+91	            if(responses == null) HttpClient(CIO) { install(ContentNegotiation) { json(Json { ignoreUnknownKeys=true }) }; expectSuccess=false }
+92	            else HttpClient(MockEngine { request ->
+93	                val response = responses[request.url.toString()]?.jsonObject ?: error("No mock response for ${request.url}")
+94	                respond(response["body"]?.jsonPrimitive?.content ?: "{}", HttpStatusCode.fromValue(response["status"]?.jsonPrimitive?.int ?: 200), headersOf(HttpHeaders.ContentType,"application/json"))
+95	            }) { install(ContentNegotiation) { json(Json { ignoreUnknownKeys=true }) } }
+96	        }
+97	        JWSAlgorithm::class -> JWSAlgorithm.parse(text ?: "ES256")
+```
+
+
+> Some file sections were trimmed for size. For a specific symbol you still need, run another `homegraph_explore` with its exact name — line-numbered source, cheaper and more complete than Read.
+
+> Retrieval returned the evidence shown above. Check missing requirements, continue the requested edits, and verify the resulting code.
+
+HomeGraph status=full — complete and up to date.

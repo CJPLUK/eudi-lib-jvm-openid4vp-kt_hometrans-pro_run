@@ -1,0 +1,2284 @@
+✔ Android route-wrapper entries retain actual call sites, literal/default/effective values, and computed unknowns (20.459292ms)
+▶ wrapper resolution ignores unrelated simple-name declarations and preserves source-page identity
+  ✔ an unrelated toCategory declaration does not make the qualified wrapper ambiguous (6.322375ms)
+  ✔ identical wrapper locations from different source pages remain separate candidates (26.752167ms)
+✔ wrapper resolution ignores unrelated simple-name declarations and preserves source-page identity (33.344ms)
+✔ Kotlin HomeGraph :: qualified names resolve only the requested wrapper declaration (73.279042ms)
+▶ Android wrapper failures stay scoped and partial without fabricated defaults
+  ✔ ambiguous declaration (84.840042ms)
+  ✔ unreadable declaration (65.990583ms)
+  ✔ malformed call (88.167083ms)
+  ✔ malformed declaration (104.6145ms)
+✔ Android wrapper failures stay scoped and partial without fabricated defaults (344.377125ms)
+✔ literal positional wrapper arguments map to declaration parameters without inheriting defaults (129.527209ms)
+✔ computed positional wrapper arguments map to declaration parameters and stay unresolved (131.241625ms)
+▶ Kotlin call-site string templates are computed arguments, never literals
+  ✔ normal string $routeId (98.913209ms)
+  ✔ normal string ${routeId} (106.178375ms)
+  ✔ raw string $routeId (88.365209ms)
+  ✔ raw string ${routeId} (112.236542ms)
+✔ Kotlin call-site string templates are computed arguments, never literals (406.184917ms)
+▶ Kotlin declaration string templates are computed defaults, never literals
+  ✔ normal string $routeId (117.693209ms)
+  ✔ normal string ${routeId} (140.297542ms)
+  ✔ raw string $routeId (138.380666ms)
+  ✔ raw string ${routeId} (161.028375ms)
+✔ Kotlin declaration string templates are computed defaults, never literals (558.0035ms)
+▶ escaped-dollar Kotlin strings remain literal at call sites and in declaration defaults
+  ✔ call-site escaped $routeId (117.386167ms)
+  ✔ call-site escaped ${routeId} (84.1185ms)
+  ✔ default escaped $routeId (86.594708ms)
+  ✔ default escaped ${routeId} (109.016125ms)
+✔ escaped-dollar Kotlin strings remain literal at call sites and in declaration defaults (397.595541ms)
+✔ call-site location alone preserves distinct IDs while identical semantic paths dedupe (76.07325ms)
+✔ equality expressions stay computed and do not shift positional wrapper arguments (110.866417ms)
+✔ Kotlin template quotes and commas do not create phantom wrapper parameters (97.824083ms)
+✔ Android footprint discovery preserves ViewModel request construction, named state reads, and request-class encoding (11.048875ms)
+✔ a failed DB call lookup keeps the page partial instead of publishing no operations (4.941916ms)
+✔ operation ownership separates the page's module from external dependencies (0.15ms)
+✔ a failed callable-ownership lookup keeps the page partial (28.928708ms)
+✔ a failed graph read with no discoverable call still publishes a partial operation (7.9205ms)
+✔ duplicate Android request classes use the caller's actual instantiates target (101.84175ms)
+✔ actually ambiguous Android request classes stay partial with class-specific guidance (64.789166ms)
+✔ Android direct-call discovery rejects comment, string, and Retrofit declaration phantoms (80.155709ms)
+✔ Android Java declaration suppression rejects multiline throws signatures and preserves real calls (81.504166ms)
+✔ Android constructor state reads include only direct identifier values (93.235083ms)
+✔ Android request-class encoding anchors at the HomeGraph declaration line (105.587458ms)
+✔ Android request-class encoding accepts an annotation HomeGraph start line (98.157833ms)
+✔ Android request-class query preparation and execution failures stay partial at the call site (109.426708ms)
+✔ Android source masking is bounded per URI across endpoints and candidates (42.51725ms)
+✔ Android operation ownership follows the page call path, not every footprint method (90.738542ms)
+✔ non-Kotlin direct transport discovery remains a positive control (30.052541ms)
+✔ Kotlin template parentheses do not truncate the real transport call (23.882458ms)
+✔ two independent pages pass one group digest with distinct page digests (241.542666ms)
+✔ two sibling units sharing one page pass the group digest once (165.079417ms)
+✔ changing one group draft without rebinding drafts_digest fails once at group scope (297.743458ms)
+✔ an attempt mismatch in the pre-audit or post-review is a G4 failure (550.410209ms)
+✔ missing pre-audit or post-review is partial, not a failure (385.730125ms)
+✔ missing discovery with pre-audit state or behavior links is a G4 failure (634.016292ms)
+✔ a genuine not-yet-run audit with no pre-audit or behavior links stays partial (153.760834ms)
+✔ missing or extra page entries are G4 failures (351.232959ms)
+✔ pre-audit group digest covers the full discovery document (363.384167ms)
+✔ a post-review assertion outside every page assertion set is G4 review-extra (343.48675ms)
+✔ missing discovery still rejects a non-array coverage.behaviors before partial fallback (168.682291ms)
+✔ the artifact fence covers immutable evidence and detects replacement or appearance (299.987958ms)
+✔ missing required link, unsupported evidence, and semantic mismatch are hard failures (23.723584ms)
+✔ valid unknown and incomplete semantic review are partial with different authoring states (14.806625ms)
+✔ a missing semantic review is partial rather than a pass (10.51ms)
+✔ a non-zero interaction scan aggregate is reconciled by the post-audit (8.23675ms)
+✔ source-changed with related unknown and insufficient review is partial (11.048958ms)
+✔ a canonical-linked duplicate waiver passes and is counted separately (8.27625ms)
+✔ a duplicate waiver without an explicit semantic-equivalence review fails (7.844125ms)
+✔ a duplicate waiver must name the planned canonical, not another specified assertion (4.047625ms)
+✔ a same-behavior-key specified sibling cannot be swapped in as the canonical (7.858458ms)
+✔ a refuted no-user-observable candidate has a legal waiver path (18.1065ms)
+✔ unrelated unknown, stale digest, specified source-changed, invalid waiver, and invalid links fail (62.689166ms)
+✔ a gate precondition must be restated when the page is not gated at entry (8.474833ms)
+✔ a scenario that states the gate satisfies the precondition check (7.501083ms)
+✔ a page gated at entry does not restate the gate in every action scenario (8.153917ms)
+✔ an ASCII gate token only counts as a whole word (3.816292ms)
+✔ a scenario that states the pay gate satisfies the precondition check (7.928ms)
+✔ draft waiver evidence must be current and valid, not stale or source-changed (22.147417ms)
+✔ candidate and planned waiver evidence must be current and valid after authoring (11.520042ms)
+✔ a terminal evidence review without a planned disposition is a hard failure (4.359ms)
+✔ deleting a planned disposition and its link cannot become genuine partial (21.680584ms)
+✔ the semantic_equivalence string alias is not accepted (4.141667ms)
+✔ a link that contradicts its planned disposition is a conflict, not a waiver (7.987416ms)
+✔ a refuted review cannot keep an assertion specified (7.731125ms)
+✔ tampered Evidence fails the plan anchor (10.236125ms)
+✔ attempt mutation in discovery, pre-audit, or post-review is a hard failure (23.873333ms)
+✔ discovery digest mutation in pre-audit, post-review, or the draft is a hard failure (27.842083ms)
+✔ group drafts_digest is validated once at group scope (12.001667ms)
+✔ group drafts_digest accepts the canonical sorted draft set (8.68925ms)
+✔ the single-page evaluator never recomputes the group drafts_digest (8.491459ms)
+✔ sibling drafts for one page are validated together but linked independently (4.254042ms)
+✔ a duplicate link inside one draft is a conflict (7.48175ms)
+✔ completed pre-audit allows related discovery unknowns without calling them passes (7.596625ms)
+✔ re-anchored entry unknowns are valid evidence for the pre-audit (1.944833ms)
+✔ invalid evidence, conflict, unrelated unknown, and supported-plus-unknown are hard failures (3.311167ms)
+✔ deleting an immutable assertion or forging closed inventory is a hard failure (1.150125ms)
+✔ reviewed zero-behavior SourceUnits resolve without inventing assertions (4.567833ms)
+✔ required evidence units do not owe target-page interaction scan records (1.813167ms)
+✔ a missing persisted interaction scan is incomplete while forged or duplicate scan state fails (1.871042ms)
+✔ a missing or forged lifecycle scan record is unfinished work or a hard failure (1.271459ms)
+✔ a lifecycle truncation is declared only by its own unknown, never the interaction one (2.193875ms)
+✔ a completed truncation resolution closes an interaction scan in a zero-assertion review (0.789959ms)
+✔ a truncation resolution closes only a review whose assertion set matches (0.849833ms)
+✔ a truncation resolution needs every attributed candidate lawfully closed (0.512541ms)
+✔ missing, duplicate, extra, or stale-digest SourceUnit reviews fail reconciliation (1.494375ms)
+✔ a trigger-only candidate can be refuted and legally waived (0.339375ms)
+✔ candidate and planned waiver evidence must be current and valid (32.548542ms)
+✔ a terminal evidence review without a planned disposition is a hard failure (0.473416ms)
+✔ a composition review-incomplete unknown keeps pre-audit coverage partial (0.391458ms)
+✔ a pending candidate review is incomplete rather than a waiver or pass (0.46725ms)
+✔ new current evidence resolves an initial stale unknown (0.44075ms)
+✔ distinct evidence-backed branches do not become a conflict group (0.305667ms)
+✔ recorded stale evidence requires rediscovery but does not fake an incomplete audit (0.270208ms)
+✔ a stale assertion cannot remain specified (0.201667ms)
+✔ synchronized Evidence and discovery tampering cannot replace the plan anchor (0.245667ms)
+✔ self-consistent but unanchored history cannot downgrade invalid evidence (0.193458ms)
+✔ composition root tampering fails the Evidence anchor (0.2045ms)
+✔ unfinished source or evidence review is incomplete rather than passed (0.200833ms)
+✔ runPreAudit writes a group audit with page digests and never edits immutable evidence (114.287667ms)
+✔ runPreAudit fails every page when the ledger plan_version does not match plan.json (107.398083ms)
+✔ synchronized evidence and discovery tampering with unanchored history fails pre-audit (238.656584ms)
+✔ runPreAudit refuses a discovery document for another attempt (155.325834ms)
+✔ pre CLI exits 0 for a completed audit and 1 for a failed one (271.756417ms)
+✔ page and group discovery digests are deterministic and track content (209.816959ms)
+✔ group discovery_digest covers the full discovery document (180.514792ms)
+✔ completed and incomplete pre-audits both permit drafting while failed does not (1.458917ms)
+✔ C1 planned unknown requires a named unresolved unknown with direct relevance (4.064417ms)
+✔ C2 terminal candidate reviews without a disposition are hard failures (1.438875ms)
+✔ C3 duplicate-assertion needs a same-behavior group, a reviewed specified target, and semantic equivalence (3.245542ms)
+✔ I1 a failed resolution leaves its unknown unresolved and coverage partial (0.505542ms)
+✔ I2 supported plus unknown fails even when the planned review is incomplete (0.523666ms)
+✔ I3 malformed anchored evidence writes a failed audit instead of crashing the CLI (339.450791ms)
+✔ I4 zero-behavior review-incomplete unknown needs an explicit digest-matched resolution (0.948583ms)
+✔ I5 candidate-scoped behavior unknowns obey the field contract (1.481708ms)
+✔ I6 incomplete or failed audits never report complete coverage (0.5285ms)
+✔ promoted component requires an interaction claim at the specified scenario (212.335042ms)
+✔ waived component uses exclusion and unknown component stays partial without hard-fail (510.65525ms)
+✔ promoted component needs a claim in full evaluation but only defers it when partial (514.164458ms)
+✔ waived component needs an exclusion in full evaluation but only defers it when partial (580.166875ms)
+✔ a present but wrong claimed scenario stays a hard failure even when partial (220.262166ms)
+✔ an unknown component stays accounted partial under partial evaluation too (230.985333ms)
+✔ a non-candidate interaction keeps the legacy claim requirement (265.5925ms)
+✔ same-location candidates enforce promoted claims and waived exclusions independently (616.081917ms)
+✔ a navigation candidate at an interaction location does not defer the legacy claim (304.760834ms)
+✔ same-location candidates are each validated against their own draft's claim (87.848416ms)
+✔ a wrong claim in one draft fails only that draft's candidate (89.411667ms)
+✔ a claim in the sibling draft cannot satisfy this draft's scenario (68.223375ms)
+✔ folded origins remain SourceUnits and unresolved origins make inventory partial (6.923041ms)
+✔ a page with no resolvable primary source keeps a composition gap even without declared_at (0.246667ms)
+✔ a trigger-only widget remains a candidate without an invented outcome (0.735708ms)
+✔ structural output and IDs are stable regardless of footprint insertion order (1.015083ms)
+✔ reversed roots, history inputs, unresolved references, candidates, and evidence refs keep one digest (5.416ms)
+✔ a resolved host/embedded/peer composition is closed and keeps every origin (0.689542ms)
+✔ an unresolved origin is preserved even when no traversal row names it (0.275ms)
+✔ a primary source that cannot be resolved records a stripped locator and stays partial (0.144375ms)
+✔ an unreadable primary source is an unread SourceUnit and inventory stays partial (0.224959ms)
+✔ snapshot_digest also changes when a UTG-only navigation edge changes (1.622083ms)
+✔ a real UTG trigger cites its exact source line rather than the whole primary file (0.794375ms)
+✔ a trigger recorded in a folded overlay cites that overlay, not the host body (0.43ms)
+✔ an unlocatable navigation is a candidate with a review-incomplete unknown, never an unsupported assertion (0.392166ms)
+✔ a guarded navigation carries preconditions and its branch while an unguarded one stays unconditional (0.261ms)
+✔ guarded and unguarded navigations to one target remain distinct branches (0.188333ms)
+✔ page required_state becomes navigation preconditions instead of unconditional (0.206584ms)
+✔ a non-navigation edge guard inherits the target page's gate and unmet redirect (0.934708ms)
+✔ a source already gated on the axis does not inherit a duplicate target gate (1.244ms)
+✔ structural edges never inherit the target page's gate (0.814459ms)
+✔ an unguarded user transition inherits the target page's gate (0.317666ms)
+✔ an edge guard on another axis does not cover the target page's gate (0.552084ms)
+✔ an oauth edge guard covers the target page's login gate (0.339833ms)
+✔ a prose edge guard does not cover the target page's gate (0.287ms)
+✔ environment axes keep one classification across guard spellings (0.045625ms)
+✔ a navigation-kind edge guard keeps its own axis instead of inheriting it again (0.375125ms)
+✔ a missing target page record keeps the edge's own guard only (0.579583ms)
+✔ an unrepresentable target gate becomes a candidate and review-incomplete unknown (0.579792ms)
+✔ an unrepresentable guard becomes a candidate and review-incomplete unknown (0.957709ms)
+✔ entry unknowns are re-anchored to the current snapshot for the audit (0.274834ms)
+✔ same-file folded and peer origins resolve to one stable SourceUnit role (0.471083ms)
+✔ a scanner signal is a pending candidate and never claims an outcome (0.286125ms)
+✔ required producer evidence is snapshotted but never scanned as target-page UI (2.2175ms)
+✔ a truncated scan records review-incomplete with its cause (0.691375ms)
+✔ no source and skipped scans each record their own incompleteness (0.291834ms)
+✔ scans embedded and supporting units independently with source evidence (0.707083ms)
+✔ a readable non-code SourceUnit needs no scan record and creates no unknown (0.232291ms)
+✔ a page record aggregates embedded and supporting unit signals (0.446917ms)
+✔ a component hint cites every occurrence of its owning component (0.848667ms)
+✔ promotion requires a terminal supported review carrying every behavior field (0.347084ms)
+✔ refuted and insufficient reviews produce a conclusion and an unknown, never an assertion (0.082875ms)
+✔ two promoted candidates merge into one assertion with unioned ownership (0.163542ms)
+✔ an assertion without a candidate carries an empty ownership set (0.075125ms)
+✔ exact duplicates merge evidence refs and behavior_key conflicts are grouped (0.194917ms)
+✔ writeBehaviorEvidence writes composition and ledger files under the page stem (65.751709ms)
+✔ a guard with redirect_when_unmet adds the unmet branch; a page interceptor adds the entry gate (0.424041ms)
+✔ inventory keeps every navigation *_interceptor with a redirect (0.188125ms)
+✔ an architecture that documents login interception with no UTG guard is a run-level gap (42.429584ms)
+✔ scanLifecycleUnits skips load-on-enter duplicates and records a per-unit scan state (1.4085ms)
+✔ lifecycle hits become lifecycle-signal candidates anchored to the current snapshot (8.31125ms)
+✔ same-signal lifecycle hits collapse into one reviewable candidate per unit (7.60625ms)
+✔ a refresh-state producer and consumer land on the pages that own them (0.8895ms)
+✔ an owned required-evidence unit is scanned, a shared one mints nothing (0.794625ms)
+✔ without an owner resolver a shared signal is still copied to every page (1.040125ms)
+✔ a folded-in dialog keeps its lifecycle signal on the host page (1.568709ms)
+✔ a traversal grandchild only this page references still mints (1.371542ms)
+✔ a body-less page keeps its own composition instead of losing everything (0.865792ms)
+✔ a shared no-owner signal records an attribution gap instead of vanishing (0.828667ms)
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-gWnQYF/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-MplCNp/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-M8GPxC/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-HELVEz/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-TzeGwj/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-wWxErV/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-wWxErV/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-NxnGhG/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-aW0S8D/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-qbNi8s/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-GRgV6k/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-XWWKF0/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-MXnFzY/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-FxF34G/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-loN77H/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-tBSIEA/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-prWBpA/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-XUTmZD/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-XpZZtg/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-Fq6a9W/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-XpZZtg/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-XWWKF0/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-MXnFzY/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-FxF34G/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-WXlUNW/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-oYHLlP/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-jk6cZ0/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-wo3dqD/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-eFUDhB/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-xMn3bA/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-yODSB9/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-RYS18r/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-Aha5lP/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+✔ finalize keeps each group's artifact baseline scoped to that group (1031.339708ms)
+✔ finalize binds independent group baselines to their own attempts (1068.079791ms)
+✔ the union artifact check still rejects drift in a later group (929.948459ms)
+✔ partial finalization writes coverage report but preserves specs.json and SPEC bodies (121.560542ms)
+✔ a resolved composition gap delivers complete and keeps the raw reference as a diagnostic (339.383375ms)
+✔ a published gate-failed run still exits 0 and declares its failed shards (354.349666ms)
+✔ the orchestrator's completion check accepts exactly what finalize published (254.578208ms)
+✔ specs.json skips unrendered units and stays contiguous instead of aborting (0.12575ms)
+✔ finalize detects live drift for a zero-assertion SourceUnit (343.247667ms)
+✔ an unavailable source root fails closed instead of disabling live drift (500.400875ms)
+✔ a pre verdict recorded after drift is accepted without pre-audit-mismatch (217.634041ms)
+✔ a tampered discovery matches neither drift projection (252.245167ms)
+✔ G7 and G8 remain warnings in complete, partial, and hard-failure runs (258.444791ms)
+✔ open composition and explicit failed review stay partial; missing or tampered audit artifacts fail (1668.367ms)
+✖ unchanged input produces byte-identical reports and complete/partial coder inputs (544.245125ms)
+✔ G7/G8 do not change the expected delivery or CLI exit state (677.25575ms)
+✔ coverage report carries plan identity, inventory state, dispositions, links, unknowns, counts, and failures (190.51175ms)
+✔ unknown constructs and open composition appear as page unknowns with locations (388.964291ms)
+✔ a run-level behavior unknown alone downgrades delivery to partial (182.989166ms)
+✔ partial CLI states delivered-partial and its unresolved evidence areas, and failed never claims completion (813.132208ms)
+✔ finalize refuses plan/ledger identity drift before rendering or writing outputs (155.557625ms)
+✔ finalize refuses plan content drift before rendering or writing outputs (167.856042ms)
+✔ the artifact fence detects a replaced post-review before any output write (223.084875ms)
+✔ a behavior-anchored plan page without an audited state keeps an explicit partial placeholder (0.300916ms)
+✔ a purpose-built plan whose every behavior page is unaudited is delivered-partial, not complete (0.10975ms)
+✔ finalize cannot claim delivered-complete when a behavior-anchored plan page was never audited (287.816583ms)
+✔ a changed artifact cannot replace its validated baseline digest (174.990875ms)
+✔ an evidence file missing at baseline cannot appear later (209.050625ms)
+✔ report link collection accepts only real arrays (0.088ms)
+✔ an embedded child SourceUnit's promoted scenario reaches the host SPEC (238.770042ms)
+✔ partial delivery keeps every specified scenario and its SPEC body identical to complete (590.83625ms)
+✔ a late group refresh cannot re-baseline an earlier group's shared artifact (234.39875ms)
+✔ a failed group with missing audit artifacts is published as a failed shard, not awaited (339.6705ms)
+✔ a live group with a missing audit artifact still blocks finalization (223.658583ms)
+✔ IDs are deterministic and outcomes do not change behavior_key (2.830958ms)
+✔ current, recorded stale, unrecorded, and unread evidence are distinct (4.139708ms)
+✔ a current snapshot unit recorded as not read stays unknown even with a valid digest (1.203125ms)
+✔ a malformed span is invalid before source drift can make it unknown (1.778375ms)
+✔ a non-integer line_count makes every span invalid (0.818709ms)
+✔ cosmetic differences normalize away while invalid spans and source escapes stay invalid (14.567583ms)
+✔ an exact duplicate immutable assertion merges ownership instead of overwriting it (2.551208ms)
+✔ deleting an immutable assertion from discovery is a hard failure (0.2625ms)
+✔ forged inventory, unresolved references, and SourceUnits cannot replace evidence (0.526667ms)
+✔ a review-required SourceUnit resolves only through a digest-matched terminal review (0.3755ms)
+✔ stale evidence resolves only with new current evidence and resulting assertion IDs (1.329625ms)
+✔ an unresolved carried unknown stays in unresolved_unknowns (0.319375ms)
+✔ an unreviewed candidate is unfinished while deleting it from discovery is a hard failure (0.324542ms)
+✔ a candidate unknown disposition must own its unknown (0.253ms)
+✔ a composition review-incomplete unknown is not implicitly resolved by a SourceUnit review (0.276875ms)
+✔ SourceUnit reviews reconcile exactly with current SourceUnit IDs and digests (0.496ms)
+✔ missing SourceUnit review closure is incomplete, not a forged failure (0.168375ms)
+✔ review attribution is exact and independent of evidence validity (0.243125ms)
+✔ missing conclusion and missing assertion_ids are incomplete, not failures (0.31725ms)
+✔ assertions-found cannot have an empty attribution set (0.15675ms)
+✔ illegal conclusions and malformed attribution shapes are hard failures (0.449ms)
+✔ unknown, duplicate, and non-attributed assertion IDs are hard failures (0.950375ms)
+✔ a known assertion with no unit attribution is not a legal review entry (0.173666ms)
+✔ no-assertions-found cannot list attributed assertions (0.12125ms)
+✔ a stale but correctly mapped reference keeps exact unit attribution (0.139542ms)
+✔ canonically equivalent evidence URIs attribute to the same SourceUnit (0.527833ms)
+✔ a truncated unit stays open while an alias-referencing candidate is unsettled (0.603459ms)
+✔ an owned lifecycle-signal candidate waived as an external surface is a hard failure (0.171291ms)
+✔ lifecycle external-surface waivers stay legal outside the ownership conflict (0.505333ms)
+✔ an excluded-source waiver without a recorded exclusion is a hard failure (0.750333ms)
+✔ one assertion attributed to two SourceUnits closes both reviews (6.44925ms)
+✔ candidate evidence contributes SourceUnits that the assertion itself does not cite (0.361292ms)
+✔ a promotion owns its assertion only through candidate_ids membership (0.176583ms)
+✔ candidate_ids must be an array of unique non-empty strings (0.270333ms)
+✔ unsupported evidence is a hard failure even when the disposition is incomplete or absent (0.247292ms)
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-pCpXXp/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-DbMUpk/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-7MWNl5/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-PrZehd/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-8qDFhV/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-8qDFhV/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-SvKruU/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-4wVLLM/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-efCFzK/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-23jCyS/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-n4oFYV/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+✔ 1. composition: host, embedded overlay, and peer are all inspected (20.270292ms)
+✔ 2. open composition: unresolved reference delivers partial with exit 0 (609.286292ms)
+✔ 3. known omission: missing link hard-fails while stale evidence coexists (236.218833ms)
+✔ 4. unknown relevance: unrelated unknown and supported+unknown hard-fail (1.2395ms)
+✔ 5. unknown construct: terminal insufficient is partial, never complete (729.142834ms)
+✔ 6. evidence validity: empty or invalid evidence fails; unfinished review is partial (6.493084ms)
+✔ 7. stale evidence: stale is partial and valid rediscovery clears it (1.034125ms)
+✔ 8. no evidence: candidates stay candidates; unsupported assertions fail (0.96975ms)
+✔ 9. waivers: valid canonical/refuted waivers pass, invalid ones fail (41.869875ms)
+✔ 10. links: invalid scenario/step indices and semantic mismatch hard-fail (25.031208ms)
+✔ 11. audit completion: missing artifacts and tampered pre-audit fail; explicit failed review stays partial (1144.756916ms)
+✔ 12. conflicts: same-key conflict fails; distinct evidence-backed branches pass (1.663875ms)
+✔ 13. adapter parity: JVM and Vue signals produce equivalent behavior and coverage (2.839333ms)
+✔ 14. determinism: two finalizes over unchanged input are byte-identical (689.261292ms)
+✖ 15. downstream isolation: complete and partial runs carry identical coder inputs (790.319959ms)
+✔ 16. warning independence: G7/G8 stay warnings across every delivery state (1314.996458ms)
+✔ 17. existing gates: a legacy behavior-free group keeps G1-G8 and no G9 (0.290125ms)
+✔ the four contract kinds are the neutral data shapes, in authoring order (0.596ms)
+✔ an endpoint contributes method, url, parameter names and response fields (1.357125ms)
+✔ an endpoint contributes each parameter's default and value source (0.432667ms)
+✔ a store contributes key, default and the COMPLETE enumeration (0.208292ms)
+✔ entities contribute field names and units (0.096291ms)
+✔ rules are not token-checked, so they contribute no tokens (0.044ms)
+✔ values the body rules forbid verbatim are not required in the steps (0.271792ms)
+✔ tokens are de-duplicated and keep kind/label provenance (0.09ms)
+✔ empty values never become tokens (0.110667ms)
+✔ a rule needs a statement to be usable (0.13875ms)
+✔ a data entry needs at least one fact token to be usable (0.098333ms)
+✔ a partially filled data entry is still usable (0.067209ms)
+✔ a value the body rules forbid is not a writable fact (0.089541ms)
+✔ malformed entries are never repaired into a guess (0.126459ms)
+✔ hasUnusableDeclaration only reports declarations that would be dropped (0.074584ms)
+✔ an empty entry is not an error, because it declares nothing (0.040542ms)
+✔ factTokens is deterministic (0.192125ms)
+✔ claim only accepts pending and rejected claims write nothing (93.003542ms)
+✔ claim rejects an unknown group without writing (80.034333ms)
+✔ claim generates a six-character token and the next attempt (72.318709ms)
+✔ beat proves existence and revives an orphan (137.784916ms)
+✔ confirm accepts claimed, live and orphaned attempts (165.978459ms)
+✔ start accepts claimed, live and orphaned attempts (160.83125ms)
+✔ stale confirm, start and beat are no-ops that write nothing (129.931334ms)
+✔ proof for an unknown group is stale and writes nothing (66.03775ms)
+✔ submitted confirm is a terminal no-op without an event (155.806917ms)
+✔ submitted start is a terminal no-op without an event (140.897333ms)
+✔ submitted beat is a terminal no-op without an event (133.234208ms)
+✔ failed confirm is a terminal no-op without an event (153.859709ms)
+✔ failed start is a terminal no-op without an event (106.9395ms)
+✔ failed beat is a terminal no-op without an event (77.73025ms)
+✔ proof from pending is illegal and writes nothing (64.0035ms)
+✔ confirm API rejects a missing or blank agentId without writing an event (377.771292ms)
+✔ retry only accepts failed and writes a boolean force field (168.097042ms)
+✔ retry rejects force while budget remains and writes nothing (140.193375ms)
+✔ force retry preserves monotonic attempt and starts a new budget (363.864333ms)
+✔ retry honors a caller-provided maxAttempts budget (186.372625ms)
+✔ withLockRetry propagates ledger busy without running the write (2090.718083ms)
+✔ CLI prints stale and terminal JSON as successful no-ops (220.425875ms)
+✔ CLI rejects an illegal transition without appending (96.026542ms)
+✔ CLI retry --force records force after the budget is exhausted (128.463625ms)
+✔ two producers on one UTG edge produce two stable candidates and required current SourceUnits (10.808458ms)
+✔ launcher, cold start, restoration, deep links, folded origins, outbound and zero-inbound entries are explicit (4.675375ms)
+✔ a required cap omission is explicit (1511.13375ms)
+✔ one producer remains distinct at multiple call sites and preserves variant evidence (1.568334ms)
+✔ manifest entry kinds stay distinct and object-shaped deep links survive discovery and enrichment (1.681ms)
+✔ outbound resolution rejects labels, unrelated files, duplicates, and unverified dynamic dispatch (1.962833ms)
+✔ multi-edge discovery and enrichment are byte-identical under real input reordering (8.604709ms)
+✔ symbol table keeps structured tokens and drops plain words (1.283834ms)
+✔ admission needs structure, not just length or capitals (0.1585ms)
+✔ dotted tokens: a member access yields its segment, a package path yields the whole name (0.11075ms)
+✔ a bare hostname is not a project symbol; a capitalised FQCN is (0.092709ms)
+✔ length floor is an implementation choice and is applied after structure (17.2965ms)
+✔ an unreadable file throws instead of yielding a short table (0.417541ms)
+✔ language keywords and universal members stay out even though they pass the structure rule (11.540834ms)
+✔ a table seeded from prose alone is empty (8.006375ms)
+✔ a trailing // comment is stripped, a // inside a string is not (0.305084ms)
+✔ a commented-out route never becomes a live endpoint (148.430375ms)
+✔ an unbalanced ${ does not turn a commented-out route into an endpoint (151.299541ms)
+✔ a LEGAL multi-line template does not turn the comment after it into an endpoint (124.674292ms)
+✔ comment stripping keeps the declarations a trailing comment would otherwise kill (291.219959ms)
+✔ a nested template quote does not blank the rest of the file (146.898375ms)
+✔ comment stripping recovers inside the line, never at end of file (0.466875ms)
+✔ only a language qualifier is a language; every configuration qualifier is default (0.096417ms)
+✔ a configuration variant gets its own column, and a language keeps its region suffix (0.074667ms)
+✔ lib sources resolve from a version catalogue or come back null (7.096917ms)
+✔ the catalogue's three library forms all yield a coordinate and version (0.116375ms)
+✔ the resolver reads Gradle's real cache layout, not a mirrored guess (105.413167ms)
+✔ a found sources.jar yields its absolute path and its sha256 (38.252125ms)
+✔ GRADLE_USER_HOME is honoured when no explicit root is passed (40.177792ms)
+✔ a gradle file's direct dependency strings are read, comments excluded (0.139208ms)
+✔ the canonical gradle/ layout is read as well as the project root (22.818667ms)
+✔ a present but unreadable jar is unresolved, not resolved-without-hash (30.98825ms)
+✔ a directory named like a jar shadows its contents rather than being descended into (42.236834ms)
+✔ a scoped npm package resolves through two node_modules path segments (41.697333ms)
+✔ package.json dependencies and devDependencies both count, and npm resolves through node_modules (35.670875ms)
+✔ an npm manifest present but unreadable does not count as resolved (16.284708ms)
+✔ a missing source project throws; a missing cache does not (15.673375ms)
+✔ buildFacts writes all six facts files, each parsing as JSON (138.015792ms)
+✔ buildFacts content reflects the fixture project (141.994625ms)
+✔ proto repeated flags reach entities.json (141.948417ms)
+✔ MMKV decode calls narrow to their own type (148.960833ms)
+✔ i18n/<lang>.js merges into the same key -> language map as strings.xml (186.862708ms)
+✔ symbols.json is {symbols: [...]} and the parsed file actually drives checkBody (167.257625ms)
+✔ libs.json keeps its shipped shape (141.747833ms)
+✔ buildFacts is byte-stable across runs and rejects a missing project (305.964875ms)
+✔ a coordinate declared twice is reported once (19.846375ms)
+✔ a ListPreference yields its key, default and COMPLETE enumeration (127.823833ms)
+✔ an enumeration with one unresolvable item is withheld whole, never emitted short (116.185084ms)
+✔ a preference key written as a resource reference resolves to the resource VALUE (113.995958ms)
+✔ a preference key referencing a missing resource is not a store at all (92.94475ms)
+✔ a templated DataStore key is not emitted as a key (116.004084ms)
+✔ a preference element without a key is not a store (86.062833ms)
+✔ a class that holds a SharedPreferences field is itself a pref-shaped receiver (97.073417ms)
+✔ a DataStore key containing a $ template is not emitted (94.692625ms)
+✔ a key containing a % format placeholder is not emitted (87.999083ms)
+✔ Retrofit literal path is read with method and function (91.76675ms)
+✔ Retrofit constant-reference path is resolved from the same file's constants (83.17875ms)
+✔ Retrofit bare annotation with @Url yields path null but keeps method and function (96.828041ms)
+✔ Room @Query operations are attached to the matching entity by return type (74.0115ms)
+✔ Room @Insert/@Update/@Delete operations are attached to entity by first parameter type (91.063375ms)
+✔ Room DAO ops in same file as @Entity do not produce spurious room-dao-ref placeholder (81.800875ms)
+✔ Room @Entity fields are still scanned when @Dao is also in the file (64.065208ms)
+✔ a preference receiver declared in another file still yields its keys (46.771667ms)
+✔ a receiver declared as a non-store type is rejected even with the project-wide table (66.18675ms)
+✔ moko-resources copy is read, with `base` as the default column (85.705625ms)
+✔ a three-letter moko language keeps its own column instead of colliding with default (86.556292ms)
+✔ a same-file constant resolves to its literal key; a parameter does not become one (80.550792ms)
+✔ uni.setStorageSync resolves a same-file key constant and ignores a parameter (70.36775ms)
+✔ one entry per store key, even when several files name it (93.784167ms)
+✔ an OkHttp chain yields its query-parameter names and its method (79.266458ms)
+✔ a uni-app service layer reports its query names and base URL without inventing a method (81.839167ms)
+✔ a .vue template attribute is not a query parameter (77.763541ms)
+✔ the new scanners are deterministic across runs (137.131333ms)
+✔ facts uniformly exclude vendored and generated source, including the unique uni_modules token (91.353125ms)
+✔ so-id is contiguous from 1 in spec_units order (1.001ms)
+✔ content_sha256 digests the rendered SPEC text: equal bytes equal digest, run after run (0.422125ms)
+✔ manifestScope: a scoped plan publishes its scope; a whole-app plan publishes none (0.291542ms)
+✔ an unmatched scope member is a declared hole, never a silent drop (0.165625ms)
+✔ a hole in so-id is a fatal assertion (0.248417ms)
+✔ deps land on the first row of the group only (0.097ms)
+✔ deps_reason is an array of strings (0.06725ms)
+✔ a missing rendered path is a declared hole, not a thrown builder error (0.075292ms)
+✔ deps_reason never names a dependency group that published nothing (0.061084ms)
+✔ areas is omitted when the only gap is a failed shard (0.118ms)
+✔ an unrendered unit is a published hole: the CLI exits 0 and names it (282.346334ms)
+✔ finalize CLI prints the independent downstream scenario budget (271.3425ms)
+✔ finalize CLI records G7 and G8 warnings without failing (304.365916ms)
+✔ a scope's no-UI unit that no shared unit covers is a declared hole (0.121708ms)
+✔ declared_at pointing at a source file is used directly (0.862667ms)
+✔ registration file shared by >1 pages resolves label through homegraph (0.165625ms)
+✔ declared_at with :line suffix is stripped before sharedDeclaredAt lookup (0.061916ms)
+✔ declared_at AndroidManifest.xml resolves by label through homegraph (0.076166ms)
+✔ uniapp hybrid-page consumes a complete resolved UTG artifact (0.126875ms)
+▶ every complete UniApp artifact field is mandatory before resolution
+  ✔ missing app_root stays unresolved without declaration/source fallback (0.300375ms)
+  ✔ missing route stays unresolved without declaration/source fallback (0.048833ms)
+  ✔ missing origin_kind stays unresolved without declaration/source fallback (0.049375ms)
+  ✔ missing source_file stays unresolved without declaration/source fallback (0.066333ms)
+  ✔ missing resolved_file stays unresolved without declaration/source fallback (0.081209ms)
+  ✔ missing sfc_status stays unresolved without declaration/source fallback (0.037667ms)
+  ✔ missing sfc_reason stays unresolved without declaration/source fallback (0.027791ms)
+  ✔ missing sfc_candidates stays unresolved without declaration/source fallback (0.030833ms)
+  ✔ missing evidence_digest stays unresolved without declaration/source fallback (0.026ms)
+  ✔ missing provenance_variants stays unresolved without declaration/source fallback (0.03175ms)
+  ✔ wrongly typed app_root stays unresolved (0.046042ms)
+  ✔ wrongly typed route stays unresolved (0.028875ms)
+  ✔ wrongly typed origin_kind stays unresolved (0.029625ms)
+  ✔ wrongly typed source_file stays unresolved (0.02225ms)
+  ✔ wrongly typed resolved_file stays unresolved (0.0215ms)
+  ✔ wrongly typed sfc_status stays unresolved (0.022375ms)
+  ✔ wrongly typed sfc_reason stays unresolved (0.022459ms)
+  ✔ wrongly typed sfc_candidates stays unresolved (0.020125ms)
+  ✔ wrongly typed evidence_digest stays unresolved (0.026666ms)
+  ✔ wrongly typed provenance_variants stays unresolved (0.022958ms)
+  ✔ empty app_root stays unresolved (0.027959ms)
+  ✔ empty route stays unresolved (0.017417ms)
+  ✔ empty origin_kind stays unresolved (0.028375ms)
+  ✔ empty source_file stays unresolved (0.019875ms)
+  ✔ empty resolved_file stays unresolved (0.016917ms)
+  ✔ empty evidence_digest stays unresolved (0.016792ms)
+  ✔ an empty provenance_variants array stays unresolved (0.02525ms)
+✔ every complete UniApp artifact field is mandatory before resolution (2.015042ms)
+✔ all rungs failing yields unresolved, never a guess (0.05525ms)
+✔ isRuntime covers the six RUNTIME alternatives (0.128083ms)
+✔ sharedDeclaredAt strips :line, counts, and ignores non-source declarations (0.075625ms)
+✔ a shared registration file with no homegraph hit is unresolved, not the reg file (0.036209ms)
+✔ rung 2 resolves a function-kind Compose route through the real DB (1356.727667ms)
+✔ rung 3 resolves a function-kind label too (974.997125ms)
+✔ a label resolving to the declared_at file is a miss, not a reg-label hit (714.712375ms)
+✔ a :line suffix does not defeat the self-reference guard (548.056792ms)
+✔ a subpackage page id cannot probe a missing UTG location (482.813792ms)
+✔ a resolved nested UTG location is consumed verbatim (0.117ms)
+✔ a conflicting declaration cannot override a resolved UniApp artifact (0.0935ms)
+✔ conflicting declarations cannot rescue partial or legacy UniApp records (0.08625ms)
+✔ a source file wins over AndroidManifest-shaped kind conditions (495.903708ms)
+✔ an .ets declared_at is a source file (ArkTS pages) (0.09175ms)
+✔ a .js declared_at is a source file for a non-UniApp page (0.097ms)
+✔ a hybrid-page id alone cannot authorize a declared-source fallback (0.054ms)
+✔ partial and legacy UniApp records never probe source files (733.790209ms)
+✔ the hybrid-page condition consumes UTG fields without a pages.json declared_at (0.22725ms)
+✔ a non-source, non-manifest, non-uniapp declared_at is unresolved (0.075583ms)
+✔ resolvePageFiles requires a page object (0.210875ms)
+✔ uniapp footprint: route -> .vue, runtime dropped, consumed never writable (597.829417ms)
+✔ manifest page footprint reaches the writable ViewModel (503.220459ms)
+✔ pages sharing one registration file get distinct footprints (277.797666ms)
+✔ ctx is forwarded to roleOf: a sourceRoots miss counts as runtime (414.116ms)
+✔ a null ctx key is treated as not-determined, not as a roleOf error (291.623375ms)
+✔ ctx is forwarded to roleOf: a wiring path stops being writable (434.353333ms)
+✔ an unresolved page yields empty sets and a null resolvedFile (381.867416ms)
+✔ computeFootprint refuses to run without an index (0.079167ms)
+✔ computeFootprint returns exactly all/writable/resolvedFile/origin_units/unresolved (415.976417ms)
+✔ computeFootprint resolves every source origin and keeps traversal-unresolved references (156.090792ms)
+✔ a shared-declaration origin resolves through its preserved label (543.598541ms)
+✔ an unresolved primary page still carries empty origin and unresolved collections (638.437709ms)
+✔ depth 3 reaches the third hop and stops (610.06875ms)
+✔ a role-runtime file (uni_modules) is excluded from all and writable (777.984041ms)
+✔ a path-runtime file (dist, node_modules) is excluded from all (772.719584ms)
+✔ a missing sourceProject raises a named TypeError, not a path error (743.366916ms)
+✔ pages must be an array (0.204208ms)
+✔ every `by` a rung can return is a RESOLVE_BY value (0.203167ms)
+✔ owner index resolves a body and the file its body imports (0.2175ms)
+✔ owner index leaves shared infrastructure unattributed (0.06325ms)
+✔ owner index shares a body that backs two page records (0.04825ms)
+✔ owner index is offline-safe and memoises each file (0.0655ms)
+✔ owner index never attributes a file that page bodies merely inherit (258.323959ms)
+✔ runtime paths are excluded (0.562833ms)
+✔ consumed components and base classes are never writable (0.298042ms)
+✔ wiring files are never writable (0.056416ms)
+✔ common writable suffixes are recognised on both platforms (0.338333ms)
+✔ bucketOf maps suffixes and uniapp dirs (0.124375ms)
+✔ uniapp writable recognises the configured directory families (0.0945ms)
+✔ /enums/ is consumed for JVM sources only; uniapp constant/ stays writable (0.069792ms)
+✔ unclassified files are never writable (0.096292ms)
+✔ uni_modules is runtime (third-party component library) (0.047625ms)
+✔ wiring is two-step: path regex without ctx, explicit set with ctx (0.105ms)
+✔ windows separators are normalised before matching (0.058084ms)
+✔ consumed outranks writable on paths that would otherwise be writable (0.049208ms)
+✔ degenerate separators normalise before the wiring-set comparison (0.373875ms)
+✔ sourceRoots gates vendored files when supplied (0.086042ms)
+✔ sourceRoots absent is the caller's not-determined state, never a guess (0.052042ms)
+✔ sourceRoots present but invalid throws instead of silently ungating (0.264958ms)
+✔ wiringPaths present but not a Set throws (0.045292ms)
+✔ bucketOf prefers the longer suffix and the nearest directory (0.057ms)
+✔ RUNTIME_RE keeps the six configured alternatives and ignores ordinary sources (0.049875ms)
+✔ writeTextAtomic writes BOM-free UTF-8 (22.603916ms)
+✔ writeJsonAtomic round-trips through readJson (17.601541ms)
+✔ slugify folds non-alphanumerics (0.467375ms)
+✔ toPosix converts backslashes (0.050125ms)
+✔ partial gates defer missing sibling and page-union coverage (2.086ms)
+✔ partial gates still reject local content errors (0.444542ms)
+✔ full gates still require every draft (0.132583ms)
+✔ partial gates reject non-empty page-level contracts and facts never merged into steps (0.813ms)
+✔ partial gates report G4 and G6 when the page record and steps are missing (0.372833ms)
+✔ partial behavior groups defer missing siblings and keep the page partial (254.414708ms)
+✔ a compliant draft passes every gate (5.359041ms)
+✔ G4 step 1 rejects a coverage list that silently drops an edge (0.640541ms)
+✔ G4 step 3 rejects a claim whose token never appears in the scenario (1.067292ms)
+✔ G2 rejects a H1 without the space before SPEC (0.253375ms)
+✔ G2 rejects a BOM (0.165542ms)
+✔ 33 scenarios pass all active gates (0.66925ms)
+✔ G7 warns in both directions and respects the exact two-times boundary (0.239542ms)
+✔ G8 warns about missing dependency reasons without blocking delivery (0.193834ms)
+✔ G8 accepts the dependency reasons emitted by buildPlan (6.886083ms)
+✔ widget claim tokens retain their existing lookup (0.090375ms)
+✔ G3 exempts URL scheme ports from source-ref violations (0.101166ms)
+✔ G3 exempts a URL port glued to Chinese prose (0.107458ms)
+✔ G3 rejects bare source-ref in body (0.103417ms)
+✔ G3 checks only body before 安卓代码参考 section (0.059125ms)
+✔ G3 with symbols detects project symbol in body (0.104666ms)
+✔ G3 does not report a symbol the gate requires as a fact token (0.678375ms)
+✔ G3 still reports a project symbol that is not a required fact (0.349291ms)
+✔ G3 without symbols still catches framework patterns (0.15875ms)
+✔ G4 judges coverage per page_id across multiple SPECs (0.196791ms)
+✔ G6 checks summary has at least 60 Han characters (0.102083ms)
+✔ G6 checks steps have at least 8 Han characters (0.092125ms)
+✔ symbols parameter must be a Set (0.169834ms)
+✔ G1 rejects a spec_units page_id that is not in group.pages (0.083125ms)
+✔ G4 accepts an excluded item in the documented {item, reason} shape (0.060584ms)
+✔ G4 also accepts a plain string in excluded (backwards compat) (0.058458ms)
+✔ G4 pushes a failure when a scenario has no steps array (0.154958ms)
+✔ G6 rejects absent steps on a page SPEC (0.119375ms)
+✔ G6 rejects absent steps on a shared SPEC (0.078667ms)
+✔ G6 rejects null steps on a page SPEC (0.055125ms)
+✔ G6 rejects null steps on a shared SPEC (0.031417ms)
+✔ G6 rejects object steps on a page SPEC (0.103875ms)
+✔ G6 rejects object steps on a shared SPEC (0.034625ms)
+✔ G6 rejects empty array steps on a page SPEC (0.07675ms)
+✔ G6 rejects empty array steps on a shared SPEC (0.032167ms)
+✔ a missing pageRecord produces both G4 and the scenario-specific G6 (0.064125ms)
+✔ valid shared content passes G6 (0.044458ms)
+✔ G6 returns a diagnostic for absent scenarios on a shared SPEC (0.083292ms)
+✔ G6 returns a diagnostic for null scenarios on a shared SPEC (0.035584ms)
+✔ G6 returns a diagnostic for object scenarios on a shared SPEC (0.035958ms)
+✔ G7 does not compare a shared SPEC's fixed unit estimate with its scenario count (0.050417ms)
+✔ G6 rejects the exact vague step: 进行相应处理 (0.11525ms)
+✔ G6 rejects the exact vague step: 执行相应处理 (0.071458ms)
+✔ G6 rejects the exact vague step: 做相应处理 (0.050375ms)
+✔ G6 rejects the exact vague step: 执行必要校验 (0.051333ms)
+✔ G6 rejects the exact vague step: 执行必要的校验 (0.049083ms)
+✔ G6 rejects the exact vague step: 按规则处理 (0.0445ms)
+✔ G6 rejects the exact vague step: 按相应规则处理 (0.043417ms)
+✔ G6 rejects the exact vague step: 请求失败后显示错误提示 (0.047583ms)
+✔ G6 rejects the exact vague step: 搜索失败后显示错误提示 (0.050375ms)
+✔ G6 rejects the exact vague step: 同上 (0.048625ms)
+✔ G6 rejects a vague shared step (0.037625ms)
+✔ G6 rejects the cross-scenario reference: 按场景2相同规则 (0.05275ms)
+✔ G6 rejects the cross-scenario reference: 按场景二相同规则处理 (0.044041ms)
+✔ G6 rejects the cross-scenario reference: 按场景两一致规则 (0.043125ms)
+✔ G6 rejects the cross-scenario reference: 按场景十相同规则 (0.051583ms)
+✔ G6 accepts a concrete step that is not an exact closed-list match: 请求失败后显示错误提示，具体文本取自服务端响应 (0.049916ms)
+✔ G6 accepts a concrete step that is not an exact closed-list match: 请求结束后停止加载并保留旧内容，不显示额外提示 (0.041792ms)
+✔ G6 accepts a concrete step that is not an exact closed-list match: 网络异常时执行相应处理并记录可见状态 (0.041917ms)
+✔ G6 accepts a concrete step that is not an exact closed-list match: 执行相应处理后更新页面状态 (0.041167ms)
+✔ G6 accepts a concrete step that is not an exact closed-list match: 按钮文案为“同上”时保持原文 (0.373458ms)
+✔ G6 accepts a concrete step that is not an exact closed-list match: 按场景二相同规则处理后再展示服务端结果 (0.043667ms)
+✔ G6 accepts a concise one-step navigation (0.163458ms)
+✔ G6 retains the exact 60-Han summary and 8-Han step boundaries (0.11875ms)
+✔ G4 and G6 coerce null, numeric, and plain-object steps without throwing (0.227709ms)
+✔ G2 rejects endpoint fields the fact base cannot carry into the steps (0.234458ms)
+✔ G2 rejects response fields that are not strings (0.152791ms)
+✔ G2 requires a parameter's default and source in the merged steps (0.467083ms)
+✔ G2 treats empty page-level contracts declarations as absent (0.184959ms)
+✔ G2 rejects non-empty page-level contracts declarations (0.184875ms)
+✔ G2 rejects a page-level contracts container even when every kind is empty (0.15ms)
+✔ G2 passes when every contract fact appears in the consuming scenario's steps (0.175959ms)
+✔ G2 rejects contract facts that never reach the steps (0.125959ms)
+✔ G2 checks endpoint method, url, parameter names and response fields (0.38025ms)
+✔ G2 reports every missing fact in one message (0.11325ms)
+✔ G2 requires every numeric enum value, not just a value containing its digits (0.299667ms)
+✔ G2 matches a unit label attached to its number (0.209875ms)
+✔ G2 does not require layout units that the body rules forbid (0.113542ms)
+✔ G2 reports an entry whose fields carry no fact token (0.08325ms)
+✔ G2 does not token-check free-form rule statements (0.066791ms)
+✔ G2 rejects a non-empty scenario contract that carries no usable fact (0.071416ms)
+✔ G2 rejects a non-array kind string as an unusable scenario contract (0.070167ms)
+✔ G2 rejects a non-array kind object as an unusable scenario contract (0.057ms)
+✔ G2 rejects a non-empty top-level array as an unusable scenario contract (0.052666ms)
+✔ G2 rejects a non-empty scalar as an unusable scenario contract (0.055167ms)
+✔ G2 rejects invalid entries mixed with usable entries (0.063042ms)
+✔ G2 rejects an unknown contract kind mixed with a usable kind (0.065792ms)
+✔ G2 treats empty objects and empty kind arrays as absent contracts (0.270416ms)
+✔ G2 rejects any 实现契约 heading, wherever it appears (0.679416ms)
+✔ G3 rejects contract-only syntax copied into the merged steps (0.186291ms)
+✔ G3 rejects framework names inside steps carrying merged facts (0.108958ms)
+✔ G3 accepts a scheme-qualified endpoint URL in a merged step (0.066084ms)
+✔ shared SPECs also support merged facts (0.09325ms)
+✔ G2 rejects a scenario heading with the wrong single-scenario number (0.063959ms)
+✔ G2 rejects swapped scenario numbers in a multi-scenario document (0.066833ms)
+✔ G2 rejects a missing scenario heading even when that scenario has no contract (0.0755ms)
+✔ G2 rejects an extra scenario heading even when it has no contract (0.073125ms)
+✔ G2 rejects an extra scenario heading without whitespace after the hashes (0.063417ms)
+✔ G2 rejects an extra scenario heading after 安卓代码参考: ## 场景三 (0.068167ms)
+✔ G2 rejects an extra scenario heading after 安卓代码参考: ##场景三 (0.050417ms)
+✔ a behavior-enabled complete group passes G4 and exposes behavior (266.99275ms)
+✔ a missing post-review stays partial during submission; finalization applies the readiness barrier (268.205958ms)
+✔ malformed, digest-mismatched, attempt-mismatched, and ledger-mismatched post artifacts are G4 failures (873.644542ms)
+✔ tampered Evidence or plan content is a G4 failure (357.2995ms)
+✔ behavior groups keep G7 and G8 as warnings only (161.642417ms)
+✔ G4 accepts any claim_token when one line carries several interactions (0.12175ms)
+✔ G4 lists every expected token when no same-line interaction token matches (0.105583ms)
+✔ legacy plans without behavior never read the behavior ledger (0.129083ms)
+✔ v3 evidenceSnapshotDigest changes when an operation candidate is removed (493.225792ms)
+✔ v3 ledger round-trips non-empty graph, operation, entry, assertion, unknown, and outbound evidence (376.40325ms)
+✔ an authentic v2 ledger keeps its original anchor and evaluates as legacy partial without evidence-anchor failure (371.85075ms)
+✔ source drift with indexAction none yields graph-source-changed and downgrades evaluateBehaviorGroup (312.74725ms)
+✔ observation timestamps stay distinct but do not affect the v3 snapshot digest (303.663375ms)
+✔ t1/t2 graph-query unknowns carry forward without immutable-unknown while retaining observation metadata (249.147083ms)
+✔ reconciliation protects v3 content but treats observation timestamps as audit metadata (262.281791ms)
+✔ contains edges never connect files (484.080583ms)
+✔ depth limits traversal (398.78825ms)
+✔ bfsFiles drops NULL file_path from the result (320.463584ms)
+✔ bfsFileEvidence keeps a NULL file_path target as an unresolved reference (273.827542ms)
+✔ bfsFiles is exactly the resolved set of bfsFileEvidence (171.524666ms)
+✔ the depth profile boundary stops collecting unresolved references too (268.986833ms)
+✔ openReadOnly opens the DB read-only (229.458375ms)
+✔ openReadOnly survives a '#' in the directory name (179.850375ms)
+✔ findClassFile resolves a manifest label to a source file (254.43125ms)
+✔ findClassFile breaks collisions by lowest file_path (243.79525ms)
+✔ findClassFile matches interfaces and structs, not just classes (233.697292ms)
+✔ findLabelFile resolves a function-kind label (Compose route) (328.747792ms)
+✔ findLabelFile resolves classes, interfaces and structs too (323.322958ms)
+✔ findLabelFile keeps the lowest-file_path tie-break (304.456834ms)
+✔ findLabelFile returns null for an unknown name (208.112791ms)
+✔ findClassFile stays class-only: a function label does not resolve through it (278.0745ms)
+✔ fileNodeCount counts kind='file' nodes (229.039459ms)
+✔ EXCLUDED_EDGE_KINDS is exactly contains (0.075666ms)
+✔ TRAVERSED_EDGE_KINDS excludes contains and lists the six kinds (0.034792ms)
+✔ symbol and library references never become composition gaps (160.93275ms)
+✔ a reference to a known project symbol stays a composition gap (155.440458ms)
+✔ a fully qualified external reference is not a project source, but its simple name is (79.346458ms)
+✔ a project-qualified reference whose package matches the file path stays a gap (30.549208ms)
+✔ a generic supertype still names the project type it extends (226.724542ms)
+✔ a file node keeps its source even though its name carries the extension (183.046666ms)
+✔ nested types and Kotlin file facades keep their source unit (68.969917ms)
+✔ a package-qualified nested type keeps its outer project file (243.451541ms)
+✔ a static member import is not a missing source unit (241.741292ms)
+✔ vendored runtime trees are never project source units (209.928917ms)
+✔ uniapp path specifiers resolve to project files, packages stay diagnostics (305.015042ms)
+✔ Vue props, type parameters, and raw parser expressions never become gaps (207.205166ms)
+✔ declaration referrers follow imports of the type, not calls of its members (298.66925ms)
+✔ ownership edges are imports, references and instantiates, never inheritance or calls (206.104125ms)
+✔ real callers/callees envelopes are parsed as rows, not malformed output (0.822542ms)
+✔ an empty callers envelope is a clean empty result, never malformed output (0.066125ms)
+✔ a symbol the index does not carry is a clean empty result, not malformed output (0.102125ms)
+✔ limit hits and malformed output become partial (0.13775ms)
+✔ secured transport preserves logical JSON, limits, version calls, and metacharacters (0.357375ms)
+✔ REAL spawnSync query probe prevents marker/whoami commands and preserves exact source and symbol argv (464.279084ms)
+ℹ REAL query spawn results: [{"command":"homegraph","args":["version"],"status":0,"stdout":"1.6.1\n","stderr":""},{"command":"homegraph","args":["callers","-p","C:\\definitely-not-a-dir&whoami","-l","7","-j","Router.go&echo HOMETRANS_SECOND_COMMAND>%HOMETRANS_TEST_SECOND_COMMAND%"],"status":0,"stdout":"[]\n","stderr":""}]
+ℹ REAL query fake argv: [["version"],["callers","-p","C:\\definitely-not-a-dir&whoami","-l","7","-j","Router.go&echo HOMETRANS_SECOND_COMMAND>%HOMETRANS_TEST_SECOND_COMMAND%"]]
+ℹ REAL query second-command marker exists: false
+✔ REAL spawnSync query probe treats embedded quotes and shell syntax in source and symbol as data (325.600958ms)
+ℹ REAL quoted query spawn results: [{"command":"homegraph","args":["version"],"status":0,"stdout":"1.6.1\n","stderr":""},{"command":"homegraph","args":["callers","-p","C:\\definitely-not-a-dir\"&whoami&echo QUERY_SOURCE_SECOND_COMMAND>\"/var/folders/local/temp/T/homegraph-real-transport-JT1jzp/query-source-second-command-marker\"&rem \"","-l","7","-j","Router.go"],"status":0,"stdout":"[]\n","stderr":""},{"command":"homegraph","args":["version"],"status":0,"stdout":"1.6.1\n","stderr":""},{"command":"homegraph","args":["callers","-p","C:\\definitely-not-a-dir","-l","7","-j","Router.go\"&whoami&echo QUERY_SYMBOL_SECOND_COMMAND>\"/var/folders/local/temp/T/homegraph-real-transport-JT1jzp/query-symbol-second-command-marker\"&rem \""],"status":0,"stdout":"[]\n","stderr":""}]
+ℹ REAL quoted query fake argv: [["version"],["callers","-p","C:\\definitely-not-a-dir\"&whoami&echo QUERY_SOURCE_SECOND_COMMAND>\"/var/folders/local/temp/T/homegraph-real-transport-JT1jzp/query-source-second-command-marker\"&rem \"","-l","7","-j","Router.go"],["version"],["callers","-p","C:\\definitely-not-a-dir","-l","7","-j","Router.go\"&whoami&echo QUERY_SYMBOL_SECOND_COMMAND>\"/var/folders/local/temp/T/homegraph-real-transport-JT1jzp/query-symbol-second-command-marker\"&rem \""]]
+ℹ REAL quoted query markers: {"source":false,"symbol":false}
+﹣ Windows resolver and launcher failures are partial without any fallback shell (0.096792ms) # Windows launcher resolution
+✔ unsupported commands and process failures stay partial (0.229667ms)
+✔ full pipeline: prepare → claim → start → submit → finalize (5090.068458ms)
+✔ prepare rejects non-v2 output before touching existing files (78.186542ms)
+✔ prepare rejects a changed plan before facts, prompts, plan, or waker writes (1341.296125ms)
+✔ prepare --carry-from carries unchanged submitted groups; a failed shard is regenerated (3795.485833ms)
+✔ finds setOnRefreshListener inside a lifecycle method (1.5235ms)
+✔ recognises registration, not the lifecycle entry point (0.333417ms)
+✔ no source file yields no_source, not a throw (0.051292ms)
+✔ caps unique signals per SourceUnit in file:line order (0.432167ms)
+✔ a lifecycle call site does not shadow the real lifecycle body (0.410333ms)
+✔ emits deduplicated bottom-panel hints with stable owners and evidence (0.174291ms)
+✔ deduplicates component hints before applying the per-unit cap (0.096333ms)
+✔ recognises Kotlin bottom-panel declarations, assignments, and anonymous constructions (0.554416ms)
+✔ recognises Kotlin primary-constructor declarations and var assignments (0.359292ms)
+✔ scanLifecycle recognises visibility re-read declarations, not super calls (1.015083ms)
+✔ 每个生命周期 claim_token 都在固定词表内 (0.061583ms)
+✔ scanLifecycle recognises observers, refresh-state channels, and resumed collection (0.116375ms)
+✔ scanLifecycle skips a load-on-enter duplicate but keeps a refresh-state hit on the same line (0.511125ms)
+✔ scanLifecycle recognises Vue onShow as visibility re-read (0.353083ms)
+✔ scanLifecycle recognises Compose effects and lifecycle-aware collection (0.482333ms)
+✔ scanLifecycle rejects third-party callbacks and receiverless hook calls (0.480375ms)
+✔ scanLifecycle separates the refresh-state producer from its consumer (0.528708ms)
+✔ scanLifecycle keeps one candidate per signal per unit, folding hits into evidence_ats (0.090958ms)
+✔ scanLifecycle handles no source and unread source without throwing (0.201083ms)
+✔ classifyNode follows the documented short-circuit order (0.4745ms)
+✔ classification never infers from the id prefix (0.051458ms)
+✔ host-activity counts as a page only with declared_at and page_like !== false (0.052375ms)
+✔ rule 4 needs both flags present, not truthiness of instance_collection (0.051041ms)
+✔ instance_collection merges peers and picks the lexicographically smallest label (0.73625ms)
+✔ page_text.explicit is a flat, deduped string list (0.090125ms)
+✔ Page carries kind:null and declared_at:null rather than dropping the key (0.081667ms)
+✔ transitive fold through the reader: dialog -> dialog -> fragment (0.54425ms)
+✔ folded overlays' edges to the host or to a sibling are dropped from out_edges (0.671916ms)
+✔ a pure fold cycle with no reachable page stays hostless and terminates (0.259958ms)
+✔ an embedded_in cycle between fold nodes terminates (0.11025ms)
+✔ hostless nodes route by kind: overlay kinds -> orphanOverlays, everything else -> unclassified (0.172042ms)
+✔ foldHost requires a Map of nodes (0.228625ms)
+✔ folding preserves host, folded-overlay, and instance-peer source origins (0.302792ms)
+✔ source origins keep the label needed for shared-declaration resolution (0.1185ms)
+✔ page records preserve required_state from the utg node (0.067583ms)
+✔ a state-review gate verdict becomes a required_state axis (0.105375ms)
+✔ page records keep interceptor gates keyed by axis (0.086042ms)
+✔ feature keys never include the filename (0.825417ms)
+✔ route comes from the UTG record, not page-id inference (0.08525ms)
+✔ unavailable keys are null, never a parent fallback (0.069792ms)
+✔ twin candidates are deduplicated from candidates[] (0.49375ms)
+✔ KEY_ORDER is coarse to fine (0.362166ms)
+✔ an unavailable key is not a candidate, and is not a copy of parent (0.151125ms)
+✔ every key unavailable yields no chosen grouping at all (0.100792ms)
+✔ keysFor still yields parent and feature when only the file is known (0.09925ms)
+✔ feature keeps the domain and function segment under ui/screen (0.080334ms)
+✔ a pages marker with no directory beneath it names no feature (0.094583ms)
+✔ module root is null without a src/<sourceSet> layer even when hasGradle (0.068916ms)
+✔ route comes from the UTG record for an app-id page too (0.05425ms)
+✔ an unresolved page has no keys but parent is null rather than invented (0.039833ms)
+✔ an absolute path keeps its root in parent and module (0.03925ms)
+✔ an over-cap key becomes a +SPLIT candidate, not an unavailable one (0.346042ms)
+✔ splitOverCap first subdivides by a finer key that truly divides (0.11125ms)
+✔ splitOverCap is deterministic when a finer key DOES divide (0.150125ms)
+✔ splitOverCap is deterministic when no finer key divides (0.1205ms)
+✔ splitOverCap returns groups and artificial sorted by name (1.328292ms)
+✔ the chosen key is the smallest span, not the fewest groups (0.111125ms)
+✔ fewest groups would pick a different key here, so the proxy is falsified (0.098709ms)
+✔ equal spans go to the coarser key in KEY_ORDER (0.083459ms)
+✔ route loses a span tie to every coarser key (0.05225ms)
+✔ no two candidates share groups/largest/g00/span with different keys (0.347958ms)
+✔ different partitions with equal numbers are also deduplicated (0.05375ms)
+✔ equal group counts with different largest are still a judged pair (0.04725ms)
+✔ equal groups/largest/span but different g00 are NOT twins (0.126834ms)
+✔ equal largest/g00/span but different group counts are NOT twins (0.072333ms)
+✔ the module and route gates are load-bearing, not decorative (0.040125ms)
+✔ a repeated id is folded once, so it cannot inflate largest (0.044958ms)
+✔ a finer key that does not divide the group is skipped, not accepted (0.076458ms)
+✔ the foundation threshold boundary is inclusive-exclusive at `>=` (0.085958ms)
+✔ the foundation filter engages exactly at 10 groups, not at 9 (0.168709ms)
+✔ equal groups/largest/g00 but different span are NOT twins (0.077333ms)
+✔ equal groups/largest/g00 but different span are NOT twins (13 groups) (0.2055ms)
+✔ a SPLIT candidate can be a twin of a bare key and is then deduplicated (0.120959ms)
+✔ computeSpan uses max(1, ceil(pages / 4)) chunks and ceil(total / concurrency) (0.051875ms)
+✔ computeSpan counts g00 buckets as wave1 (0.099291ms)
+✔ wave1 is the largest g00 bucket, not the sum of the buckets (0.12525ms)
+✔ computeSpan drops foundation files from g00 once n_groups >= 10 (0.120959ms)
+✔ g00 reads `.writable`, never `.all`, from a computeFootprint entry (0.137416ms)
+✔ groupsFrom returns a canonical grouping, not input order (0.038625ms)
+✔ groupsFrom puts a page with a null key into its own orphan group (0.041792ms)
+✔ keys may be handed in as a Map (0.058666ms)
+✔ params are validated rather than silently defaulted (0.220958ms)
+✔ the holder records pid, host and nonce while it holds the lock (26.089708ms)
+✔ a lock whose holder was killed inside the critical section is taken over (61.288042ms)
+✔ a dead holder on the same host is stale; a live or foreign holder is not (288.888042ms)
+✔ an ownerless lock is stale only after it has aged (125.95975ms)
+✔ a fresh takeover guard stops a second waiter from removing the lock (163.412833ms)
+✔ empty v2 plan is legal (18.03475ms)
+✔ v2 rejects a legacy plan (20.413875ms)
+✔ v2 rejects a second plan (36.004833ms)
+✔ a torn last line is fatal (11.958ms)
+✔ a corrupt middle line is fatal, never skipped (36.271709ms)
+✔ plan enforces group and spec uniqueness and required fields (127.432208ms)
+✔ shared group may have no pages but still requires specs (13.383125ms)
+✔ event schema rejects unknown events and invalid timestamps (94.621292ms)
+✔ event timestamps reject parseable non-ISO forms and require a timezone (112.934833ms)
+✔ event timestamps reject impossible calendar dates and out-of-range time or offsets (298.820375ms)
+✔ event timestamps accept leap days, toISOString, and valid numeric offsets (99.303208ms)
+✔ attempt, token, confirm, abandon and retry fields are strict (211.141833ms)
+✔ events cannot reference groups absent from the plan (36.120083ms)
+✔ new claim resets prior attempt partial submissions after abandon and retry (90.439375ms)
+✔ submitted is terminal for every abandon reason (170.220291ms)
+✔ split page completes only after every spec (46.7905ms)
+✔ v2 rejects missing submit spec_id (65.275209ms)
+✔ submit rejects a spec owned by another group or no group (44.096666ms)
+✔ stale identity and cross-attempt orphan events are fatal (144.2335ms)
+✔ claim only accepts pending and exactly the next attempt (108.525125ms)
+✔ proof events revive claimed and orphaned groups and update timestamps (249.226917ms)
+✔ submitted ignores late confirm proof without changing state (77.389458ms)
+✔ submitted ignores late start proof without changing state (61.335458ms)
+✔ submitted ignores late beat proof without changing state (80.007625ms)
+✔ failed ignores late confirm proof without changing state (86.741417ms)
+✔ failed ignores late start proof without changing state (70.061208ms)
+✔ failed ignores late beat proof without changing state (91.465125ms)
+✔ proof events from pending or with stale identity are fatal (32.009834ms)
+✔ orphan records only the current live attempt (108.852333ms)
+✔ new claim clears the previous orphan and timing anchors (82.455875ms)
+✔ partial submit revives an orphan without completing its siblings (77.462333ms)
+✔ precheck abandon requires failure_reason (51.696458ms)
+✔ force retry starts a new budget without resetting attempt (86.498875ms)
+✔ retry only accepts the current failed attempt (39.847458ms)
+✔ a transient Windows delete-pending EPERM retries lock acquisition (60.713584ms)
+✔ ledger busy when lock is held (2017.326792ms)
+✔ writeStateAtomic serializes the complete v2 group state (33.752667ms)
+✔ listFilesRecursively returns sorted absolute files and tolerates a missing root (3.843417ms)
+✔ clean file ending in newline folds without corruption (0.871125ms)
+✔ isMainModule matches through a directory link and ignores drive-letter case on win32 (10.599834ms)
+✔ every CLI still runs main() when invoked through a linked install (365.157041ms)
+✔ G4 matches a dictionary-free target and records the exact frozen transition (7.045958ms)
+✔ G4 rejects the wrong planned source, claimed source and source in prose (1.012292ms)
+✔ G4 rejects an extra target claim and a different destination in the steps (1.115625ms)
+✔ G4 refuses a different or intervening trigger, a negated result and a page name alone (1.406625ms)
+✔ parallel edges to one target require the right trigger and the right visible control (0.699291ms)
+✔ a coverage exclusion must identify each distinct trigger it accounts for (0.189083ms)
+✔ coverage checks use the exact one-based scenario index (0.434167ms)
+✔ discovery follows the real constructor and send call rather than the endpoint declaration (10.042709ms)
+✔ external operations never require a discovery review or a draft projection (26.431583ms)
+✔ out-of-feature-scope operations (incremental SUP / CHG page) are skipped like external ones (15.062417ms)
+✔ retained state is unused only when encoder omission is real and the projection omits it (29.911125ms)
+✔ a forged unused explanation at the real constructor fails when the field is visible (20.061792ms)
+✔ used requires send evidence even when value and transform evidence exist (12.55275ms)
+✔ undisposed state reads and missing operation reviews fail closed (6.888958ms)
+✔ wrapper-dropped accepts input present but absent outgoing, and rejects an outgoing field (16.048292ms)
+✔ renamed requires a different outgoing wire name bound to the retained value (16.155083ms)
+✔ constructor-not-selected and branch-inactive require their actual selection evidence (14.054ms)
+✔ scenario projections allow one operation to vary by branch and state version (6.8995ms)
+✔ unknown state requires a next action and becomes delivery unknown instead of a forged pass (6.193042ms)
+✔ pre-audit validates operation shapes and dispositions without requiring drafts (27.288875ms)
+✔ post-audit validates operation links and merges operation unknowns and deferred projections (35.185917ms)
+✔ the default prepare pipeline uses real operation discovery (13.407583ms)
+✔ G2 accepts operation_id as audit-only endpoint metadata (178.30675ms)
+✔ legacy endpoint drafts without discovered operations do not owe operation links (175.149959ms)
+✔ string spans are accepted for source-backed omission checks (11.282666ms)
+✔ used rejects an unrelated transform and an encoder absent from the invoked send path (27.357334ms)
+✔ used binds the reviewed receiver rather than a same-named field on another object (24.733958ms)
+✔ constructor contradictions include shorthand, Kotlin named arguments, and builder append calls (10.272209ms)
+✔ constructor selection and inactive branches fail closed on wrong or unsupported scenario guards (13.815833ms)
+✔ wrapper and rename omissions require the cited outgoing object to be returned on the invoked path (14.19325ms)
+✔ discovery uses fetch options and complete OkHttp execute/enqueue send spans (11.28425ms)
+✔ partial discovery emits an explicit operation unknown instead of a no-operations legacy result (4.557292ms)
+✔ operation candidate containers, legacy probes, and current source references fail closed (20.26125ms)
+✔ foundation only engages at n_groups >= 10 (1.296625ms)
+✔ threshold is 20% of groups, floored at 3 (0.081ms)
+✔ est is the lower bound required by span estimation (0.090208ms)
+✔ est falls back to source-file regex scan when widgets is empty (6.286708ms)
+✔ a high-estimate page stays one SPEC-unit with its original estimate (1.455833ms)
+✔ so-id invariant: spec_units cover pages exactly once (0.185583ms)
+✔ empty g00 produces no shared group and no deps (0.166125ms)
+✔ resolvedFile threads from footprint into estOf for widgets-empty pages (5.771958ms)
+✔ a non-trigger widget is not counted and a trigger is (0.404542ms)
+✔ a comment line is never counted by the SIG fallback (3.560083ms)
+✔ a widgets-empty page with no readable file degrades to 1 + |out_edges| (0.278375ms)
+✔ the SIG fallback does not also add the interaction count (7.367167ms)
+✔ a widgets field that is null takes the fallback path (0.291542ms)
+✔ a single-owner file is neither g00 nor foundation (0.194833ms)
+✔ the foundation threshold is inclusive at exactly threshold owners (0.075459ms)
+✔ overrides win over the g00 and foundation defaults (0.074875ms)
+✔ foundationFilter rejects a non-Map owners and a non-Set value (0.106667ms)
+✔ the span calculation uses the same g00 and foundation cut as the plan (0.1905ms)
+✔ a shared writable file becomes one g00-<role> group holding one contract (7.352292ms)
+✔ deps point from a page group to a bucket only when the group writes it (0.430292ms)
+✔ g00 groups are numbered before page groups and dirs are g<NN>-<slug> (0.62875ms)
+✔ spec_units keep one unit per page in original page order (0.218084ms)
+✔ a 2-owner file survives the foundation filter at exactly 10 groups (0.318417ms)
+✔ est_scenarios is the sum of the group's page estimates (0.156708ms)
+✔ a shared file under two buckets yields one g00 group per bucket (0.183125ms)
+✔ two distinct files with the same stem get distinct spec_ids (0.164917ms)
+✔ unclassified and orphan_overlays pass through from the caller untouched (0.194833ms)
+✔ plan_version is stable for the same plan (0.2685ms)
+✔ same-group pages: pages[] order decides so-id, so it changes plan_version (0.177959ms)
+✔ plan_version covers `units`, independently of `groups` (0.211875ms)
+✔ different-group pages: clustering makes pages[] order irrelevant (0.171125ms)
+✔ spec_units are clustered by group, not left in pages[] order (0.308833ms)
+✔ plan_version tracks deps, which no spec_unit carries (0.368875ms)
+✔ params default to the Global Constraints values (0.135542ms)
+✔ a plan is JSON-serialisable (0.179584ms)
+✔ with no key available at all every page is still a unit (0.07375ms)
+✔ key_context publishes gate detection and degrades to parent (31.016791ms)
+✔ nested UTG routes enable route keys without app-root discovery (0.464083ms)
+✔ a page writing a 1-owner file gets no dep on a group that was never emitted (0.142416ms)
+✔ the foundation threshold uses ceil, not round or floor (0.051667ms)
+✔ est=33 stays one unit without division or rounding (0.092333ms)
+✔ a duplicate page_id is resolved first-wins, as ids already does (0.13225ms)
+✔ a contract unit's est is 1 and a shared group counts its files (0.310208ms)
+✔ foundation_files is carried through for the grouping report (0.528625ms)
+✔ an absent footprint throws instead of silently dropping every contract (0.275416ms)
+✔ a built-in that is not an index is rejected by brand, whatever its prototype (0.254875ms)
+✔ every non-index brand entry is load-bearing when the prototype is spoofed (0.286667ms)
+✔ a Map footprint is read as a Map even if its prototype was rearranged (6.006417ms)
+✔ plan_version changes when behavior evidence changes without grouping changes (0.153666ms)
+✔ plan identity changes when only the Evidence snapshot digest changes (0.054917ms)
+✔ behavior fingerprint follows first-wins page identity (0.1065ms)
+✔ run-level behavior unknowns are sorted, fingerprinted, and kept in the plan (0.537917ms)
+✔ resolvedFile is resolved against sourceProject before it is read (4.970792ms)
+✔ real-source reproduction is opt-in and all other values stay disabled (0.429208ms)
+✔ production status freshness uses the secured transport and preserves logical argv (0.845584ms)
+✔ REAL spawnSync status probe prevents a second command and preserves exact source argv (239.58425ms)
+ℹ REAL status spawn results: [{"command":"homegraph","args":["status","--json","C:\\definitely-not-a-dir&whoami"],"status":0,"stdout":"{\"initialized\":true,\"lastIndexed\":\"2999-01-01T00:00:00.000Z\",\"fileCount\":2,\"nodeCount\":5,\"edgeCount\":1,\"version\":\"1.6.1\",\"index\":{\"builtWithVersion\":\"1.6.1\",\"reindexRecommended\":false},\"pendingChanges\":{}}\n","stderr":""}]
+ℹ REAL status fake argv: [["status","--json","C:\\definitely-not-a-dir&whoami"]]
+✔ REAL spawnSync status probe treats embedded quotes and shell syntax in source as data (188.114042ms)
+ℹ REAL quoted status spawn results: [{"command":"homegraph","args":["status","--json","C:\\definitely-not-a-dir\"&whoami&echo STATUS_SECOND_COMMAND>\"/var/folders/local/temp/T/homegraph-real-transport-aXGpz8/status-second-command-marker\"&rem \""],"status":0,"stdout":"{\"initialized\":true,\"lastIndexed\":\"2999-01-01T00:00:00.000Z\",\"fileCount\":2,\"nodeCount\":5,\"edgeCount\":1,\"version\":\"1.6.1\",\"index\":{\"builtWithVersion\":\"1.6.1\",\"reindexRecommended\":false},\"pendingChanges\":{}}\n","stderr":""}]
+ℹ REAL quoted status fake argv: [["status","--json","C:\\definitely-not-a-dir\"&whoami&echo STATUS_SECOND_COMMAND>\"/var/folders/local/temp/T/homegraph-real-transport-aXGpz8/status-second-command-marker\"&rem \""]]
+ℹ REAL quoted status second-command marker exists: false
+✔ production status freshness normalizes process failures without mutation fallbacks (0.44925ms)
+﹣ Windows status resolver failure rejects without a fallback shell (0.044625ms) # Windows launcher resolution
+✔ malformed status envelopes reject per run before output with independent byte controls (60.148292ms)
+ℹ malformed-envelope hash controls: [{"label":"malformed","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}},{"label":"null","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}},{"label":"array","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}},{"label":"string","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}},{"label":"number","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}}]
+▶ wrong-shaped fresh status envelopes reject before output with independent byte controls
+  ✔ missing initialized (1.04725ms)
+  ℹ schema hash control: {"label":"missing initialized","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}}
+  ✔ string initialized (0.439583ms)
+  ℹ schema hash control: {"label":"string initialized","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}}
+  ✔ missing index (0.407625ms)
+  ℹ schema hash control: {"label":"missing index","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}}
+  ✔ array index (0.377375ms)
+  ℹ schema hash control: {"label":"array index","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}}
+  ✔ numeric failed (0.3965ms)
+  ℹ schema hash control: {"label":"numeric failed","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}}
+  ✔ numeric reindexRecommended (0.366709ms)
+  ℹ schema hash control: {"label":"numeric reindexRecommended","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}}
+  ✔ numeric version fields (0.35925ms)
+  ℹ schema hash control: {"label":"numeric version fields","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}}
+  ✔ null version (0.36525ms)
+  ℹ schema hash control: {"label":"null version","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}}
+  ✔ null builtWithVersion without top-level version (1.257458ms)
+  ℹ schema hash control: {"label":"null builtWithVersion without top-level version","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}}
+  ✔ missing lastIndexed (0.639084ms)
+  ℹ schema hash control: {"label":"missing lastIndexed","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}}
+  ✔ numeric lastIndexed (0.395291ms)
+  ℹ schema hash control: {"label":"numeric lastIndexed","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}}
+  ✔ invalid lastIndexed date (0.369458ms)
+  ℹ schema hash control: {"label":"invalid lastIndexed date","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}}
+  ✔ array pendingChanges (0.372333ms)
+  ℹ schema hash control: {"label":"array pendingChanges","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}}
+  ✔ null pendingChanges (0.352125ms)
+  ℹ schema hash control: {"label":"null pendingChanges","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}}
+  ✔ string pendingChanges (0.362042ms)
+  ℹ schema hash control: {"label":"string pendingChanges","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}}
+  ✔ string pending change count (0.360416ms)
+  ℹ schema hash control: {"label":"string pending change count","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}}
+  ✔ negative pending change count (0.364209ms)
+  ℹ schema hash control: {"label":"negative pending change count","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}}
+  ✔ fractional pending change count (0.354875ms)
+  ℹ schema hash control: {"label":"fractional pending change count","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}}
+✔ wrong-shaped fresh status envelopes reject before output with independent byte controls (28.598292ms)
+✔ a valid fresh envelope is the positive schema control and preserves all bytes (363.753667ms)
+ℹ valid-fresh hash control: {"before":{"source":"22ab252b8fbb96a4c9c487c89c11f79655036f783785ff4972e9aa2983325d23","index":"e1b6cca445b30a00a4ed43fa52543e3e9ba8d33a2a409221a5fb881771dfe7f7"},"after":{"source":"22ab252b8fbb96a4c9c487c89c11f79655036f783785ff4972e9aa2983325d23","index":"e1b6cca445b30a00a4ed43fa52543e3e9ba8d33a2a409221a5fb881771dfe7f7"}}
+✔ rejection never recursively deletes a pre-existing user output directory (88.003625ms)
+✔ async non-none freshness decisions reject before output and preserve source/index bytes (54.519917ms)
+ℹ non-none per-run hash controls: [{"action":"init","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}},{"action":"index","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}},{"action":"sync","before":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"},"after":{"source":"669ef3af7ac4297b9dd790abbb3552bfea279737d4e91730607893bf4209d703","index":"3c4ab687f42a656804071b61967731ab7ddcbefbbb1baccd2bf2fcdd05c5b70e"}}]
+✔ action none runs the deterministic synthetic success control without changing source/index bytes (453.7875ms)
+ℹ successful-run hash control: {"before":{"source":"22ab252b8fbb96a4c9c487c89c11f79655036f783785ff4972e9aa2983325d23","index":"e1b6cca445b30a00a4ed43fa52543e3e9ba8d33a2a409221a5fb881771dfe7f7"},"after":{"source":"22ab252b8fbb96a4c9c487c89c11f79655036f783785ff4972e9aa2983325d23","index":"e1b6cca445b30a00a4ed43fa52543e3e9ba8d33a2a409221a5fb881771dfe7f7"}}
+﹣ opt-in CoolMall reproduction finds HomeScreen.kt:479 with read-only status and stable bytes (0.039625ms) # requires HOMETRANS_REAL_SOURCE=1 plus real source/UTG inputs and a fresh existing index
+✔ no index -> init (2.162333ms)
+✔ reindexRecommended forces a full rebuild (0.087209ms)
+✔ a version mismatch forces a full rebuild (0.050417ms)
+✔ an index older than utg.json is not rebuilt for that alone (0.04575ms)
+✔ pending changes trigger a sync (0.055167ms)
+✔ clean and fresh -> none (0.039917ms)
+✔ non-v2 output remains byte-identical (23.872125ms)
+✔ corrupt output remains byte-identical (24.3125ms)
+✔ runtime files without a ledger remain byte-identical (16.434209ms)
+✔ assertPlanContentVersion accepts a plan whose content produced its version (1.0885ms)
+✔ assertPlanContentVersion rejects behavior drift after planning (0.146042ms)
+✔ assertPlanContentVersion rejects run-level unknown drift after planning (0.138916ms)
+✔ different built plan is rejected before facts or prompts are written (17.348ms)
+✔ same-version v2 output passes both checks without changes (16.189875ms)
+✔ resume rejects a missing plan.json without changing any output bytes (24.704667ms)
+✔ resume rejects a corrupt plan.json without changing any output bytes (19.773625ms)
+✔ resume rejects plan.json and ledger version disagreement without changes (24.38575ms)
+✔ graph evidence binds identities and excludes observation timestamps from its digest (1.470916ms)
+✔ facts failure names every affected operation as partial (0.533083ms)
+✔ endpoint, string, and store scanner failures degrade only their own family (31.71625ms)
+✔ a clean facts rewrite removes stale unknowns from a partial run on disk (167.987333ms)
+✔ behavior is enriched before buildPlan and all writes occur after identity validation (0.806958ms)
+✔ prepare uses the open DB and never spawns a CLI query when the handle is usable (8.342958ms)
+✔ facts serialization failures warn and prepare still writes its plan and prompts (0.602292ms)
+✔ the production prepare default discovers and persists entry candidates without injection (60.551667ms)
+✔ the first line is the start command (0.725167ms)
+✔ the prompt embeds the complete Chinese rules beneath the authoring section (0.811041ms)
+✔ the prompt states the Chinese G6 density floors (0.111834ms)
+✔ the prompt names the attempt-scoped draft path (0.065417ms)
+✔ prompt names real encoded evidence paths (0.327666ms)
+✔ the worker order runs the pre-audit after discovery and before drafting (0.101958ms)
+✔ the prompt walks per-SourceUnit discovery before the pre-audit (0.102ms)
+✔ the prompt interpolates the real group id into attempt-scoped behavior paths (0.056667ms)
+✔ the worker order writes post-review and runs the post-audit before submitting (0.121709ms)
+✔ the prompt assigns implementation contracts to their consuming scenarios (0.099792ms)
+✔ the prompt keeps detailed behavior ahead of request contracts (0.094333ms)
+✔ the prompt requires a final natural merge of facts into the steps (0.054125ms)
+✔ a retry carries the failure reason (0.057792ms)
+✔ the prompt contains the beat command (0.070042ms)
+✔ start, beat, and submit use bounded ledger-busy retries without failing the task (0.083375ms)
+✔ the prompt requires submit immediately after the post-audit (0.051833ms)
+✔ the prompt names the source root when one is known (0.035542ms)
+✔ no source-root line when the caller does not know it (0.04275ms)
+✔ slug generation normalizes mixed-case names (0.091792ms)
+✔ countHan counts only CJK ideographs (1.005166ms)
+✔ countHan stops at the U+4E00 and U+9FFF boundaries (0.057625ms)
+✔ file:line is rejected in body (0.771083ms)
+✔ checkBody has no section awareness: the caller must slice the body itself (0.421791ms)
+✔ framework type names are rejected (0.070791ms)
+✔ units and hex colours are rejected (0.056417ms)
+✔ project symbols from the table are rejected, ordinary words are not (0.125083ms)
+✔ a symbol hit carries the symbol's own match and its exact index (0.063041ms)
+✔ a dotted symbol is matched literally, not as a pattern (0.088625ms)
+✔ the six rules produce six distinct rewrite hints (0.570875ms)
+✔ a query string URL is not treated as an assignment (0.06275ms)
+✔ source-ref reports the whole file:line token and its index (0.051208ms)
+✔ framework matches the frozen names on word boundaries, case-sensitively (0.043083ms)
+✔ framework rules 1 and 2 each match their whole-token names (0.329291ms)
+✔ framework rule 3 catches a prefixed type name, not just the bare ending (0.103542ms)
+✔ framework rule 3 near-misses stay clean (0.37075ms)
+✔ framework also matches the configured extra names that no suffix rule reaches (0.196084ms)
+✔ every entry in the flat name list is matched bare, so the symbol-table exclusion cannot hide one (0.260125ms)
+✔ Repository matches bare and as a suffix, but not as a plural or lowercase word (0.082167ms)
+✔ NavController matches bare through rule 3 (0.036042ms)
+✔ a token that already carries a `?` exempts a later operator, by contract (0.112209ms)
+✔ FRAMEWORK_PATTERNS is a frozen list carrying every configured framework name (0.042291ms)
+✔ unit rejects dp/sp/px/dip with decimals and bare layout units but not bare numbers (0.077584ms)
+✔ hex rejects colour values but not a bare # (0.036417ms)
+✔ assign rejects assignments and comparisons in ASCII identifiers (0.045209ms)
+✔ a URL's `=` is exempt by the scheme even with no query string (0.0225ms)
+✔ a bare query fragment exempts every pair, not just the first (0.029583ms)
+✔ a query fragment exempts its pairs wherever the fragment begins in the token (0.31775ms)
+✔ a URL glued to Han characters is still one URL, not an assignment (0.061791ms)
+✔ an ordered-list marker is not an assignment (0.064208ms)
+✔ ordinary prose yields no hits (0.021208ms)
+✔ checkBody tolerates an absent or non-Set symbols option (0.050541ms)
+✔ an unusable symbol table disables the symbol rule on text that carries the symbol (0.030834ms)
+✔ a null or undefined body scans as empty text (0.042458ms)
+✔ an empty string in the symbol table produces no zero-width hits (0.048917ms)
+✔ every hit is shaped {rule, match, index, hint} (0.079708ms)
+✔ exported regexes keep the pinned source and carry no sticky flags (0.049375ms)
+file:///Volumes/Crucial%20X10/HomeTransPro/skills/a2h-page-specgen/scripts/test/protocol-docs.test.mjs:14
+  throw new Error(`cannot locate docs/superpowers from ${start}`);
+        ^
+
+Error: cannot locate docs/superpowers from /Volumes/Crucial X10/HomeTransPro
+    at findCheckoutRoot (file:///Volumes/Crucial%20X10/HomeTransPro/skills/a2h-page-specgen/scripts/test/protocol-docs.test.mjs:14:9)
+    at file:///Volumes/Crucial%20X10/HomeTransPro/skills/a2h-page-specgen/scripts/test/protocol-docs.test.mjs:16:23
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at async node:internal/modules/esm/loader:643:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.19.0
+✖ skills/a2h-page-specgen/scripts/test/protocol-docs.test.mjs (31.632833ms)
+✔ paths index first-wins on a repeated target (0.339916ms)
+✔ paths index skips malformed entries instead of indexing them (0.302875ms)
+✔ attachReach sets the navigation evidence fields (0.120417ms)
+✔ a page with no click path gets no reach key at all (0.330875ms)
+✔ attachReach is a no-op when the artifact is absent (0.070125ms)
+✔ attachReach keeps the record independent of page order (0.091959ms)
+✔ fresh live draft changes do not complete or mutate recovery state (2737.45925ms)
+✔ real prepare and waker recover a draft-only agent through finalize (2554.326083ms)
+✔ recovery defers a draft-only agent that crashed before its post-audit (2075.756208ms)
+✔ waker drain CLI consumes the complete event and authorizes finalize (2552.550583ms)
+✔ post-ready empty drain still requires the exact complete stop before real finalize (1508.256542ms)
+✔ real submit and watchdog recovery race publishes once and rebuilds state (1363.166209ms)
+✔ eligibility follows fixed-now state and timing anchors (0.909416ms)
+✔ recovery gate failure is deferred without a ledger failure (127.425292ms)
+✔ gate-failing recovery manifest drift conflicts before deferred (301.449875ms)
+✔ recovery outcome precedence handles mixed and terminal results (0.155167ms)
+✔ claimed valid drafts recover before phantom timeout (132.95775ms)
+✔ live valid drafts recover before lease expiration (199.519959ms)
+✔ orphaned valid drafts recover before orphan grace expiration (182.7975ms)
+✔ fresh live drafts never enter recovery or change the attempt (118.260375ms)
+✔ late proof before recovery snapshot cancels gates (118.906834ms)
+✔ late proof between validation and commit cancels publication (97.385458ms)
+✔ mixed owners recover only the orphaned group (208.981875ms)
+✔ healthy same-attempt draft writes do not conflict with orphaned recovery (596.509042ms)
+✔ one completion does not gate or retry other fresh workers (172.246542ms)
+✔ fresh claimed valid drafts never enter recovery (82.472708ms)
+✔ fresh claimed invalid drafts never enter recovery (44.851291ms)
+✔ fresh live complete behavior artifacts never enter recovery (210.408666ms)
+✔ fresh live missing post-review never enters recovery (92.72325ms)
+✔ fresh live malformed post-review never enters recovery (96.728917ms)
+✔ direct recovery of a fresh group conflicts instead of bypassing eligibility (67.869583ms)
+✔ source mutation during recovery still permits independent phantom timeout (128.005875ms)
+✔ source mutation during recovery still permits independent orphan grace expiry (134.127209ms)
+✔ ordinary orphaned gate failure within grace remains orphaned without retry consumption (106.995291ms)
+✔ persistent orphaned gate failure defers before expired-grace retry handling (125.044333ms)
+✔ an already-canonical orphaned repair submits on a later reconciliation (144.771583ms)
+✔ reconcile authenticates initial plan content before scan or timeout events (59.675708ms)
+✔ reconcile authenticates a pending plan without candidates (35.313709ms)
+✔ reconcile authenticates a submitted plan without candidates (66.165875ms)
+✔ reconcile authenticates a failed plan before ordinary retry handling (71.0475ms)
+✔ reconcile authenticates an empty plan (28.352792ms)
+✔ direct recovery authenticates initial plan content even without candidates (49.080083ms)
+✔ terminal state after validation takes precedence over recovery outcome (74.121791ms)
+✔ scan manifest hashes selected, duplicate-ignored, and malformed draft bytes (68.607833ms)
+✔ duplicate-ignored alias mutation fails the commit manifest fence (108.18725ms)
+✔ rejected alias replacement fails before staged canonical installation (120.562833ms)
+✔ add manifest race conflicts at phantom without blocking its timeout (111.543417ms)
+✔ add manifest race conflicts at orphan-expired without blocking its timeout (122.901166ms)
+✔ remove manifest race conflicts at phantom without blocking its timeout (134.005833ms)
+✔ remove manifest race conflicts at orphan-expired without blocking its timeout (167.489375ms)
+✔ replace manifest race conflicts at phantom without blocking its timeout (190.278333ms)
+✔ replace manifest race conflicts at orphan-expired without blocking its timeout (228.429375ms)
+✔ commit manifest read ENOENT is a conflict without canonical or recovery events (128.768833ms)
+✔ commit manifest operational read errors remain fail-fast (136.003833ms)
+✔ initial scan ENOENT returns per-group conflicts before phantom (163.669ms)
+✔ initial scan ENOENT returns per-group conflicts before orphan-expired (219.922ms)
+✔ initial scan operational read errors remain fail-fast (61.91825ms)
+✔ canonical arriving after alias bytes are scanned conflicts at the manifest fence (107.401458ms)
+✔ deferred alias remains repairable through recovery and explicit submit (513.833791ms)
+✔ two staged-alias groups recover in one attempt batch (317.789083ms)
+✔ later phase-1 EEXIST retains earlier canonical without submit or rollback (203.040584ms)
+✔ different hash aliases conflict without submitting (143.921416ms)
+✔ a parseable canonical draft wins over every alias (184.058917ms)
+✔ a bad canonical draft cannot be replaced by a valid alias (163.054459ms)
+✔ a single alias is normalized to the canonical path during recovery (176.017916ms)
+✔ same hash aliases choose the first POSIX path deterministically (104.95325ms)
+✔ bad JSON does not participate in alias hash voting (87.467583ms)
+✔ one attempt scan routes specs to their unique global owners (84.523583ms)
+✔ one shared attempt recovery does not report another group's spec as unknown (252.998209ms)
+✔ an unknown spec produces one issue and no owner (71.844667ms)
+✔ drafts from an old attempt are invisible to recovery (153.863083ms)
+✔ repeated reconcile does not duplicate recovery events (141.533625ms)
+✔ claimed gate-failed drafts defer before independent phantom timeout (101.368791ms)
+✔ live gate-failed drafts defer before independent lease expiration (107.711625ms)
+✔ recoverAttemptDrafts reports a noncurrent attempt without writing events (76.282167ms)
+✔ recovery does not overwrite a canonical created by normal submission after scanning (153.662833ms)
+✔ an alias replaced after scanning conflicts until a fresh recovery scan (146.283583ms)
+✔ a conflicting alias added after scanning waits for fresh arbitration (94.089542ms)
+✔ a real hard-link EEXIST preserves the winning canonical and writes no events (104.341916ms)
+✔ the recovery after a hard-link conflict rescans and submits the winning canonical (143.098792ms)
+✔ alias crash temp debris is ignored and a later recovery completes normally (102.189583ms)
+✔ recovery propagates a busy ledger without converting it to a recovery conflict or timeout events (6213.6105ms)
+✔ reconcile and recovery never fold the ledger without holding its short lock (29.965ms)
+✔ invalid recovery_results expose only the public output-relative schema (24.95525ms)
+✔ recovery cannot bypass the behavior gate for a missing assertion link (49.09ms)
+✔ recovery submits a valid behavior draft through the same gate (49.048042ms)
+✔ stem round-trips ids containing slash and colon (0.615291ms)
+✔ percent itself is encoded so the mapping stays injective (0.073958ms)
+✔ stem round-trips an id carrying # and a shared: id (0.067958ms)
+✔ stem keeps [A-Za-z0-9._-] verbatim and emits uppercase hex (0.109333ms)
+✔ pageIdFromStem throws on a malformed stem instead of returning a mangled id (0.52025ms)
+✔ H1 has exactly one space before SPEC (0.234459ms)
+✔ the assembled document matches the rendering layout byte for byte (0.072459ms)
+✔ scenario headings use Chinese numerals past ten (0.405125ms)
+✔ Chinese numerals compose through the twenties (0.104625ms)
+✔ rendered output is BOM-free, LF-only and ends in exactly one newline (0.113ms)
+✔ a literal ## 场景 inside body text does not add a scenario heading (0.10725ms)
+✔ ##场景 with no space is escaped too — downstream's /^##\s*场景/ accepts it (0.052375ms)
+✔ a summary containing a ## 场景 line does not add a scenario heading (0.044333ms)
+✔ a scenario title opening with # cannot masquerade as the next heading (0.03825ms)
+✔ CRLF and lone CR in a draft become LF, so the file is LF-only whatever wrote the draft (0.051792ms)
+✔ a newline in the title is flattened, so it cannot emit an unescaped line after the H1 (0.046ms)
+✔ an anchor carrying a newline cannot emit a ## 场景 line in the appendix (0.034583ms)
+✔ deeper heading runs are fully neutralised (0.028417ms)
+✔ a ## that is not at a line start is left alone (0.024416ms)
+✔ a draft with no contracts renders no contract section (0.025ms)
+✔ a complete scenario contract never reaches the rendered output (0.037084ms)
+✔ a page-level contracts field is not rendered (0.02775ms)
+✔ contract values cannot forge scenario, contract, or kind headings (0.031375ms)
+✔ an empty scenario contract is not emitted as an empty heading (0.027917ms)
+✔ behavior links and audit metadata never render into the coder-facing SPEC (0.138458ms)
+✔ title collisions get -2 suffix in stable order (0.148667ms)
+✔ a third collision gets -3, and a later distinct title is untouched (0.07575ms)
+✔ collisions are detected after sanitising, not before (0.045417ms)
+✔ filename-unsafe characters become -, runs collapse, edges trim (0.043583ms)
+✔ same-titled pages in different dirs are not renumbered (0.051875ms)
+✔ collisions fold case, because the target filesystem may not (0.0715ms)
+✔ an empty or absent title falls back to the stem of the spec_id (0.03725ms)
+✔ renderAll writes <outDir>/<unit.dir>/<name>.md and mdPaths is ./ + POSIX (52.238958ms)
+✔ a unit whose page is absent from plan.pages still renders (29.952916ms)
+✔ multiple SPEC-units for one page get distinct filenames (56.429917ms)
+✔ draft files are looked up by <stemOf(spec_id)>.json (28.214666ms)
+✔ a missing draft is a fatal naming the spec_id, and the other units still render (46.3085ms)
+✔ an unparseable draft is a fatal for that unit only (27.825208ms)
+✔ mdBySpecId is the file's own bytes, not the in-memory string (36.111541ms)
+✔ a unit that failed to load does not consume a -2 suffix (46.803041ms)
+✔ renderAll is deterministic across runs (51.374833ms)
+✔ 行为链接与审计元数据不会改变中文场景标题 (0.235625ms)
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-cNtsDD/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-TqG9It/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+✔ the report projects per-unit scans and SourceUnit reviews deterministically (317.45225ms)
+✔ source_unit_reviews keep exact per-unit attribution for embedded content (319.5605ms)
+✔ a complete page reports no scan or review blind spots (0.240584ms)
+✔ an unresolved truncation is a blind spot while a resolved one is not (0.269125ms)
+✔ a delivered-complete page reports no blind spot for a closed truncation (0.154416ms)
+✔ a not-audited placeholder page keeps empty scan and review projections (0.159459ms)
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-mkcObF/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+✔ worker prompts use bindable token and attempt placeholders (0.862833ms)
+✔ overlay-opening edges survive folding as behavior assertions without changing out_edges (19.72575ms)
+✔ guard polarity and redirect_when_unmet are preserved in assertion preconditions (12.523083ms)
+✔ post links must include the pre-reviewed scenario and planned steps (19.320459ms)
+✔ a free-form planned out-of-scope rule is a hard failure (5.960625ms)
+✔ different legal planned and linked out-of-scope rules fail waiver-scope (3.982833ms)
+✔ an exact legal planned and linked out-of-scope rule passes (8.70675ms)
+✔ immutable assertion evidence_refs cannot be rewritten in discovery (12.164292ms)
+✔ evidence paths normalize dot segments and platform separators (7.29725ms)
+✔ normalized resolution paths close the same current SourceUnit in full pre/post audits (19.93725ms)
+✔ the common gate recomputes pre-audit instead of trusting edited verdicts (243.376959ms)
+✔ deleting required audit artifacts blocks finalization with a retryable abort, not partial delivery (585.1035ms)
+✔ null resolutions are classified as malformed discovery, not malformed evidence (6.304625ms)
+✔ only HomeGraph references that name a project symbol become composition gaps (76.762416ms)
+✔ pathological traversal breadth is bounded with an explicit unknown, while origins stay in scope (268.940333ms)
+✔ the drafts digest CLI computes the canonical digest without a failed audit (170.210416ms)
+✔ an operational finalize abort has a distinct exit code (2229.801834ms)
+✔ a later group with no audit artifacts aborts finalization without a half-published tree (312.077208ms)
+✔ a failed backup rename preserves the previous delivery instead of deleting it (267.264583ms)
+✔ a failed restore preserves the previous bytes in the backup directory (210.311208ms)
+✔ a backup missing before restore is an aggregated failure and preserves the backup directory (279.288542ms)
+✔ null entries across discovery arrays fail with their shape codes, never malformed-evidence or a throw (62.880792ms)
+✔ scopeIdOf: order- and duplicate-independent, and pinned to the UI lane's digest (0.645167ms)
+✔ readScopeFile accepts the ui-align scope.json shape, a bare list, and {nodes}/{pages} (39.281833ms)
+✔ applyScope keeps scoped pages, resolves overlays and instance peers to their page, reports the rest (0.25275ms)
+✔ applyScope never drops out-of-scope navigation targets from the kept pages' edges (0.446958ms)
+✔ applyScope refuses a scope that selects no page (0.070834ms)
+✔ scopeInventory: null scope is the whole app, unchanged (0.069583ms)
+✔ scopeInventory on a real inventory: overlay selects its host; whole-graph unknowns leave the plan, counted (1.045416ms)
+✔ a v2 feature scope's declared scope_id wins over the page digest (0.084458ms)
+✔ featureScopeByPage: SUP / CHG pages carry their features, gap and change; NEW pages carry nothing (0.159959ms)
+✔ renderFeatureScope: the prompt tells the worker the legal exclusion for everything outside the features (0.341959ms)
+✔ featureScopeByPage: a NEW page carries its feature only when the feature quotes its requirement (0.072ms)
+✔ renderFeatureScope: the requirement is quoted as the boundary, for SUP and for NEW pages (0.185667ms)
+✔ feature anchors: source refs, map refs and CHG change lines (0.307667ms)
+✔ scopeFeatureOperations: an operation outside the page's feature evidence and call chain is out-of-feature-scope (1.265ms)
+✔ scopeFeatureOperations: undecidable pages keep every operation in scope; NEW pages and full runs are untouched (0.773791ms)
+✔ prepare marks out-of-feature-scope operations before the evidence is built, and the prompt lists them (0.472542ms)
+✔ the unmodified complete control passes and every operation/category mutation fails exactly (34.219666ms)
+✔ op-a cannot satisfy op-b's deleted HTTP error branch (16.993666ms)
+✔ entry assertions determine only their evidence-backed categories (0.395625ms)
+✔ post-audit preserves the complete control and fails a semantic mutation in production delivery (50.763041ms)
+✔ post-audit evaluates evidence-backed assertions added by worker discovery (41.887459ms)
+✔ semantic evidence unknowns make production delivery partial instead of complete (32.069875ms)
+✔ real v3 response roles own exact semantic claims without closed-category metadata (0.484ms)
+✔ covering one same-category response branch leaves the other branch missing (0.14ms)
+✔ an unrecognized immutable response role is an explicit production unknown (33.155583ms)
+✔ an unrecognized assertion category is a direct scoped unknown (29.273459ms)
+✔ an unrecognized assertion category makes production delivery partial (33.346292ms)
+✔ an unrecognized explicit response category is a direct scoped unknown (23.263458ms)
+✔ an unrecognized explicit response category makes production delivery partial (23.475416ms)
+✔ production permits distinct response branches sharing one assertion but rejects missing and duplicate links (39.908625ms)
+✔ evidence-backed entry ownership passes pre/post production and extra operations still fail (8.282083ms)
+✔ a valid scoped assertion unknown is partial without a semantic-category contradiction (14.838917ms)
+✔ a legal assertion waiver follows waiver delivery instead of semantic-category failure (29.710667ms)
+✔ an invalid waiver remains a hard production failure (26.592375ms)
+✔ real discovery, evidence, and post-audit require every response branch (848.623875ms)
+✔ /* left open (LF): the next line is still scanned for comments (0.58875ms)
+✔ """ left open (LF): the next line is still scanned for comments (0.0615ms)
+✔ " left open (LF): the next line is still scanned for comments (0.050541ms)
+✔ ' left open (LF): the next line is still scanned for comments (0.045916ms)
+✔ ` left open (LF): the next line is still scanned for comments (0.046542ms)
+✔ \ at end of line left open (LF): the next line is still scanned for comments (0.048625ms)
+✔ ${ left open (LF): the next line is still scanned for comments (0.06475ms)
+✔ /* left open (CRLF): the next line is still scanned for comments (0.038875ms)
+✔ """ left open (CRLF): the next line is still scanned for comments (0.048667ms)
+✔ " left open (CRLF): the next line is still scanned for comments (0.08375ms)
+✔ ' left open (CRLF): the next line is still scanned for comments (0.052958ms)
+✔ ` left open (CRLF): the next line is still scanned for comments (0.041583ms)
+✔ \ at end of line left open (CRLF): the next line is still scanned for comments (0.03125ms)
+✔ ${ left open (CRLF): the next line is still scanned for comments (0.039875ms)
+✔ an unbalanced ${ followed by a stray } on the next line does not resurrect a comment (0.046542ms)
+✔ a newline consumed by a construct INSIDE a template still unwinds it (0.944042ms)
+✔ a legal multi-line template: its text survives and the comment after it is stripped (0.2025ms)
+✔ an owed close keeps a CRLF line ending intact (0.077667ms)
+✔ single-line templates are unchanged by the unwind (0.190625ms)
+✔ a backslash before CRLF does not escape the line ending (0.131708ms)
+✔ random token soups: no throw, newlines preserved, and a comment line after any soup is stripped (36.038417ms)
+✔ submission coordinator APIs reject missing and unknown modes (63.960375ms)
+✔ recovery coordinator calls require a complete fixed timing window (54.953292ms)
+✔ a stale token is rejected before canonical files or events are written (88.400083ms)
+✔ an unparseable draft is rejected without submitting or abandoning (67.385334ms)
+✔ missing and unknown spec_ids are rejected without canonical writes (64.408917ms)
+✔ two normal submissions share the canonical universe (147.176042ms)
+✔ same submit does not append duplicate events (65.359292ms)
+✔ late proof cancels a zero-pending recovery instead of acknowledging it (126.502292ms)
+✔ zero-pending recovery manifest drift conflicts before alreadySubmitted (103.029041ms)
+✔ zero-pending direct recovery commit rejects missing timing before any state result (93.657833ms)
+✔ a different-content retry cannot overwrite a submitted SPEC or append events (137.51425ms)
+✔ a retry cannot rewrite an already-published part of a partial submission (82.905375ms)
+✔ different content cannot write canonical or ledger after precheck failure (74.371167ms)
+✔ split page parts use distinct canonical stems and complete only together (110.775958ms)
+✔ one bad input does not fail a valid partial submission (104.931833ms)
+✔ real content failure abandons precheck instead of blaming a missing sibling (75.896625ms)
+✔ the submit CLI exits nonzero and reports precheck failure without a success message (145.618ms)
+✔ commit rejects a canonical hash change without submit or abandon (63.090959ms)
+✔ commit rejects a published-set change without stale events (49.564542ms)
+✔ commit rejects an identity change before publishing (73.350625ms)
+✔ same token retry after precheck failure is terminal without more events (83.379917ms)
+✔ commit rejects an abandon after validation without stale events (80.881667ms)
+✔ submitDrafts recomputes canonical state and full gates after a conflict (150.139667ms)
+✔ submission snapshot rejects plan.json and ledger version disagreement (86.085708ms)
+✔ recovery submit authenticates plan content before loading or validating drafts (116.334917ms)
+✔ recovery submit converts post-snapshot plan drift to a conflict (122.61375ms)
+✔ a pre-commit explicit publisher loses to fenced recovery without a stale submit (344.062833ms)
+✔ multi-SPEC pre-commit race retains winner bytes without a partial recovery submit (297.495375ms)
+✔ two real processes cannot leave canonical bytes different from the unique submit (240.938042ms)
+✔ normal commit rejects a plan replaced after snapshot (103.019083ms)
+✔ recovery commit rejects a plan replaced after snapshot (131.1135ms)
+✔ a missing assertion link fails precheck and never submits (211.972041ms)
+✔ replacing post-review after validation is a conflict, not a silent submit (363.98275ms)
+✔ a behavior plan replaced under the same version is a conflict (193.067834ms)
+✔ removing plan behavior after validation cannot disable the submission fence (192.286667ms)
+✔ removing plan behavior before the submission snapshot is rejected (199.65625ms)
+✔ a same-version plan change in a behavior-free group is a commit conflict (92.760792ms)
+✔ a post-review replaced between evaluation and digest collection is a retryable conflict (238.482209ms)
+✔ pre-audit state without discovery fails G4 and never submits (184.7085ms)
+✔ a passing partial behavior group submits without abandon and keeps G7/G8 as warnings (244.855959ms)
+✔ the real Vue index drives wrapper and interceptor operation discovery (871.286417ms)
+✔ script setup TypeScript, composables, shared child SFCs, and direct uni.request are discovered (1067.426459ms)
+✔ unresolved dynamic wrappers and unsupported Vue variants stay explicitly partial (1069.33975ms)
+✔ nested UTG pages use footprint-resolved sources through operation discovery and enrichment (986.814333ms)
+✔ reverse-lexical interceptor modules follow entrypoint import evaluation and final mutation order (953.454292ms)
+✔ cross-file interceptors without an entrypoint evaluation path stay partial (815.164041ms)
+✔ one normalized exclusion predicate covers g00, SourceUnits, roots, and candidates (40.13825ms)
+✔ excluded required files are removed before SourceUnit bounding without false omissions (483.317791ms)
+✔ real unmerged nested SOURCE-only UTG beats a conflicting declaration after pages.json is renamed (155.1635ms)
+✔ legacy UTG ignores a source-shaped declaration without reparsing (137.063375ms)
+✔ partial SFC evidence ignores declared_at, source_file, and candidates (125.370333ms)
+✔ root-app partial SOURCE and bundle records survive both real merge orders (121.245291ms)
+✔ page-specgen footprint contains no duplicate UniApp parser or provenance implementation (0.520875ms)
+✔ loadUtg returns nodes and links (0.529833ms)
+✔ loadUtg throws with the absolute path when missing (0.183125ms)
+✔ loadClickPaths returns empty paths when the file is absent (0.3505ms)
+✔ loadUtg passes node fields through untouched, including unknown kinds (0.094208ms)
+✔ loadUtg reports graph-wide fields under meta and leaves absent ones out (5.488625ms)
+✔ loadUtg throws malformed with the absolute path when nodes is not an array (6.12325ms)
+✔ loadUtg throws malformed when the root is not an object (10.55225ms)
+✔ loadClickPaths normalises the target-keyed record into an array (0.577042ms)
+✔ loadClickPaths accepts an already-array paths field (14.8755ms)
+✔ loadClickPaths throws malformed when a present file has no paths field (9.038125ms)
+✔ loadClickPaths throws malformed when a path entry is not an object (19.535208ms)
+✔ event nonces and pending paths use the fixed event ID format (16.259625ms)
+✔ publication persists complete JSON and never overwrites an existing event (44.276333ms)
+✔ publication rejects path-unsafe IDs before creating event paths (9.316417ms)
+✔ publication validates object shape, timestamp, kind, source, plan, and nonce (1.161625ms)
+✔ publication accepts every event kind and nullable plan and owner fields (176.207708ms)
+✔ inspection returns immutable records from pending, claiming, and consuming (60.148667ms)
+✔ inspection ignores hidden temporary files and empty queues stay quiet (40.841916ms)
+✔ quarantining inspection returns resumable evidence IDs and participates in the event fence (11.709792ms)
+✔ a pending filename/content mismatch is invalid and retains original bytes (14.181834ms)
+✔ inspection isolates per-file read failures and preserves valid events (48.647416ms)
+✔ event read failure hard-blocks with evidence instead of producing invalid quarantine bytes (17.142541ms)
+✔ a valid fatal proceeds beside an event read failure and preserves the failed source (58.084042ms)
+✔ pending error preempts pending invalid and invalid remains recoverable after fatal drain (77.775625ms)
+✔ error consuming preempts quarantining and quarantining resumes after fatal drain (53.034041ms)
+✔ event read failure after pending hard-link installation hard-blocks at claiming without empty evidence (43.93875ms)
+✔ claiming and consuming reject unsafe IDs, mismatches, and malformed JSON (30.087167ms)
+✔ the legacy singleton is only marked and its bytes are never rewritten (35.932708ms)
+✔ claim breaks pending timestamp ties by event_id (100.328667ms)
+✔ fatal claim priority is consuming then claiming then pending regardless of at (138.845542ms)
+✔ claim selects fatal evidence first and recovers the same consuming bytes under stop (127.858625ms)
+✔ fatal pending evidence preempts ordinary consuming recovery (94.950375ms)
+✔ claim resumes ordinary claiming without changing its event ID or bytes (69.87025ms)
+✔ an ordinary stop gate freezes pending, claiming, and consuming events (83.965417ms)
+✔ stop still permits recovery of fatal claiming evidence (79.093584ms)
+✔ claim retries selection when another consumer wins the pending atomic installation (122.837875ms)
+✔ sustained pending installation losses return a bounded hard block without deleting the event (19.798833ms)
+✔ claim rescans when an enumerated pending file disappears before it is read (98.048375ms)
+✔ a real malformed event wins over simultaneous persistent ENOENT (29.66975ms)
+✔ persistent inspection ENOENT returns a bounded hard block with error evidence (34.131209ms)
+✔ identical claiming and consuming evidence recovers idempotently (67.8815ms)
+✔ claim rescans when the claiming to consuming link transiently reports ENOENT (68.506208ms)
+✔ a consuming installation loss stays lost even if its destination disappears before verification (54.877959ms)
+✔ claim rescans when duplicate archiving reports ENOENT after a successful rename (60.528083ms)
+✔ conflicting consuming evidence hard-blocks without overwriting either file (48.062625ms)
+✔ claim returns invalid evidence without moving it, including under stop (30.291792ms)
+✔ the legacy singleton hard-blocks claim without being read, moved, or rewritten (36.637916ms)
+✔ three identical copies recover through one consuming and archive both sources (80.15675ms)
+✔ a losing claiming-to-consuming installation cannot return the winner's consuming (27.37425ms)
+✔ lost IDs reset between independent calls so consuming can recover later (32.695917ms)
+✔ pending fixed-claiming byte conflicts hard-block without throwing or deleting evidence (63.348125ms)
+✔ any conflicting member of a three-copy set is preserved in place (190.396417ms)
+✔ replacement after the duplicate target check becomes a fenced conflict, never an unlink (74.587083ms)
+✔ claiming source replacement after its successful link becomes a fenced conflict (55.931291ms)
+✔ pending source replacement after its successful link becomes a fenced conflict (89.114083ms)
+✔ hasErrorCandidates detects structurally valid errors in every queue location before fencing (116.126333ms)
+✔ a matching unverified duplicate is recovered into verified instead of disappearing (51.920667ms)
+✔ unverified fatal replacement cannot bypass conflict fencing after an archive crash (43.855208ms)
+✔ an unverified duplicate with no consuming target is fenced, including during arm checks (29.925875ms)
+✔ finishClaim re-reads an only-consuming record and fences a fatal replacement (42.051375ms)
+✔ duplicate replacement before verified rename is fenced, never ignored (50.036458ms)
+✔ an unreadable verified landing is fenced instead of treated as verified (41.128916ms)
+✔ only verified duplicates are permanently ignored (21.335042ms)
+✔ stale takeover preserves an immutable replacement lock and rejects the old heartbeat (102.374833ms)
+✔ a dead process's interrupted takeover placeholder cannot block stale recovery (145.837292ms)
+✔ a live expired owner is stale hard-blocked and cannot be taken over (161.718041ms)
+✔ a live plan-mismatched owner is not automatically displaced (97.5335ms)
+✔ malformed takeover guards have a bounded initialization grace and become reclaimable (147.999333ms)
+✔ a timed-out takeover guard with a live pid is an explicit error, not silent blockage (133.554167ms)
+✔ a live owner is exclusive and probe reports dead, expired, plan-mismatched, and stopped owners (195.793292ms)
+✔ complete writes a nonce-bearing event and normal exit leaves the lock byte-identical (93.600334ms)
+✔ a changed file reconciles and exits with the observed event; stale recovery also wakes (250.1005ms)
+✔ startup recovery emits drafts immediately without an empty polling round (94.444ms)
+✔ permanent startup conflicts do not repeatedly emit immediate drafts events (245.977542ms)
+✔ healthy empty rounds emit only relay at max(600, 2 * interval) (423.291625ms)
+✔ stop exits through the event protocol, blocks automatic arm, and requires manual rearm (157.377667ms)
+✔ a fatal waker error writes error, then handling always archives and hard-blocks (283.401959ms)
+✔ non-error handling deletes consuming only after reconcile and never rearms a stop (468.272666ms)
+✔ complete fatal race windows use real barriers and finalize-ready drains before finalize (740.363209ms)
+✔ stale owner and plan events are quarantined before reconcile, stop, finalize, or arm (170.026292ms)
+✔ an event invalidated during reconcile cannot stop or arm its successor (87.262875ms)
+✔ a dispossessed waker silently skips post-wait reconcile and event production (67.977334ms)
+✔ a live stale waker cannot be replaced between ownership check and reconcile or emit (153.835791ms)
+✔ a real relay immediately rearmed waits for the old process to close (474.771958ms)
+✔ two real processes racing to take a stale lock produce exactly one owner (1102.803084ms)
+✔ a later process takes over the immutable lock retained by a normally exited process (157.143083ms)
+✔ real waker CLI exits on complete, change, error, and stop in a spaced Chinese path (494.632125ms)
+✔ a real event producer cannot be deleted by an older consuming process (74.457333ms)
+✔ a live creator's malformed lock is hard-blocked during and after initialization grace (56.270916ms)
+✔ empty and structurally invalid locks are never treated as corrupt recovery (81.016708ms)
+✔ dead-PID takeover requires a matching plan and nonce-owned heartbeat (58.658625ms)
+✔ pending, claiming, consuming, quarantining, and legacy artifacts fence acquisition and automatic arm (196.913042ms)
+✔ a consuming event fences real processes until disposition permits dead-PID takeover (163.923ms)
+✔ a failed handoff attempt still takes over when the old process exits before the next probe (147.668958ms)
+✔ a real stale error interleaved during reconcile cannot stop its successor (153.639333ms)
+✔ independent wait events are consumed without impersonating a lock owner (161.969375ms)
+✔ an owner-waker producer cannot forge the independent wait source (14.344916ms)
+✔ a wait event with a stale plan_version is quarantined without reconcile (63.951792ms)
+✔ a missing plan before owner acquisition produces a consumable hard-block error (12.170125ms)
+✔ an acquire throw before ownership produces an error event and persistent stop (27.881417ms)
+✔ a crash before event publication leaves only ignored hidden pending debris (56.56725ms)
+✔ a crash after event publication preserves the pending event for claiming (53.586625ms)
+✔ a crash after the pending hard link resumes duplicate copies into one consuming event (53.256ms)
+✔ a crash after claiming to consuming recovers fatal handling and stop metadata (64.624209ms)
+✔ lock-free queue lifecycle creates no event mutex, reaper, or guard files (34.507ms)
+✔ real concurrent producers preserve every ordinary and fatal event exactly once (222.783583ms)
+✔ two real consumers produce exactly one disposition and one reconcile (84.935666ms)
+✔ real stopped consumers resume fatal claiming and consuming while ordinary evidence stays frozen (191.994875ms)
+✔ real quarantining crashes recover before and after evidence publication (202.085ms)
+✔ writeWakerEvent atomically persists a unique pending event with its nonce id and plan version (91.811292ms)
+✔ claim returns null when no event can be renamed to claiming (37.730375ms)
+✔ claimWakerEvent applies the durable stop gate to ordinary events (72.410208ms)
+✔ claimWakerEvent treats a stop removed before its read as rearmed (95.594708ms)
+✔ claimWakerEvent propagates stop read failures other than ENOENT (83.741125ms)
+✔ probe uses pending and consuming queue records as the automatic-arm fence (94.038458ms)
+✔ claim preserves a real event in its stable consuming file and recovers it after a crash (88.174416ms)
+✔ consuming E1 cannot delete a newer independent E2 pending event (126.167917ms)
+✔ archiveConsumedError atomically archives by event id and prevents re-claim (124.756625ms)
+✔ an independent wait cannot overwrite an unclaimed process error (184.224417ms)
+✔ an error produced after a wait event wins and ordinary events remain independent (206.120333ms)
+✔ observation fingerprints only ledger and recursively discovered drafts JSON (40.045334ms)
+✔ observation ignores hidden alias temporary JSON files (27.797875ms)
+✔ observation skips a draft that disappears between enumeration and stat (42.036042ms)
+✔ first wait seeds a baseline and stays quiet (59.208833ms)
+✔ non-JSON draft changes do not wake the wait (38.621292ms)
+✔ a draft JSON change emits exactly one pending event and advances the baseline (83.041041ms)
+✔ a custom baseline does not redirect the unique production queue (111.97325ms)
+✔ a dispatch or heartbeat append is quiet; a failed group emits a ledger event (N10) (135.908209ms)
+✔ an explicit deadline emits at the deterministic boundary (58.87725ms)
+✔ stop wins over changes and deadline and does not write an event (90.804708ms)
+✔ fatal observation and malformed baseline errors return exit code two (36.275334ms)
+✔ injected clock and sleeper observe a change during the same polling wait (74.742209ms)
+✔ a fixed injected clock performs one bounded observation without sleeping (33.908875ms)
+✔ wait CLI rejects the removed singleton event-file option (76.096583ms)
+✔ wait CLI maps file changes, stop, and fatal input to exit codes 0, 5, and 2 (261.1535ms)
+✔ stopWaker records manual, complete, and error metadata (64.513916ms)
+✔ ordinary ledger, drafts, and relay events arm without publishing complete-stop when reconcile is complete (186.636416ms)
+✔ complete success writes exact stop metadata and returns finalize-ready (57.365958ms)
+✔ complete first stop publication never overwrites a conflicting stop (165.526083ms)
+✔ complete first stop publication accepts only the exact idempotent complete stop (63.629667ms)
+✔ normal complete does not overwrite a concurrent fatal stop (55.545292ms)
+✔ exact complete-stop consuming recovery resumes at the second check without reconcile (24.383667ms)
+✔ complete resume rechecks legacy, error, and invalid stop replacement before unlink (87.038833ms)
+✔ drained fatal leaves an error stop that blocks complete resume unlink and finalize-ready (38.600333ms)
+✔ complete-stop recovery refuses fatal, invalid, legacy, mismatched, and non-complete records (156.51425ms)
+✔ direct forged resumeComplete and stale complete cannot reconcile, unlink, or finalize-ready (62.33775ms)
+✔ complete first check retains consuming for error candidates in every event location (84.72325ms)
+✔ complete first check retains consuming for invalid records in every event location (72.003292ms)
+✔ complete second check drains an invalid record instead of finalizing (28.80525ms)
+✔ finalize-ready orchestration immediately drains an invalid record arriving after the second check (28.332583ms)
+✔ a valid fatal writes reason and event_id before archive (18.894625ms)
+✔ a stale error only moves to waker.stale without stopping (32.572833ms)
+✔ stopped error claiming and consuming recover while ordinary records stay frozen (91.431333ms)
+✔ multiple fatal errors drain under stop and ordinary pending stays frozen until rearm (53.407917ms)
+✔ normal fences both source and newly linked target after pre-link A to B replacement (49.519083ms)
+✔ complete fences both source and newly linked target after pre-link A to B replacement (23.861666ms)
+✔ error fences both source and newly linked target after pre-link A to B replacement (19.7965ms)
+✔ stale fences both source and newly linked target after pre-link A to B replacement (15.94925ms)
+✔ disposition never moves a pre-existing mismatched target (23.668834ms)
+✔ normal disposition fences consuming bytes replaced after the last fence (33.879958ms)
+✔ complete disposition fences consuming bytes replaced after the last fence (26.799584ms)
+✔ error disposition fences consuming bytes replaced after the last fence (19.735166ms)
+✔ stale disposition fences consuming bytes replaced after the last fence (18.815208ms)
+✔ normal final duplicate replacement cannot complete as verified A (29.085167ms)
+✔ complete final duplicate replacement cannot complete as verified A (27.270541ms)
+✔ error final duplicate replacement cannot complete as verified A (19.53775ms)
+✔ stale final duplicate replacement cannot complete as verified A (16.224333ms)
+✔ invalid event quarantine uses location, basename, and exact bytes for deterministic evidence (13.0585ms)
+✔ invalid event recovery resumes after stop and after evidence publication idempotently (21.871625ms)
+✔ invalid event quarantining preserves a replacement active source after the final source read (13.147084ms)
+✔ invalid event quarantining preserves pre-link holding replacement in evidence and fenced conflict (12.925167ms)
+✔ invalid event quarantining holding rename ENOENT recovers from evidence and preserves a new event (18.391042ms)
+✔ invalid event quarantining startup recovery resumes before and after evidence publication (27.565459ms)
+✔ invalid event evidence mismatch preserves stop and prior evidence while fencing holding (16.690333ms)
+✔ invalid event stop failure leaves the source untouched and publishes no evidence (12.341667ms)
+✔ invalid event quarantine records a null plan when the plan is unreadable (4.771583ms)
+✔ invalid event read failure never reuses empty evidence or deletes a nonempty source (8.675333ms)
+✔ invalid event source change after inspection cannot stop, publish, or delete (9.072875ms)
+✔ invalid event source change after stop before publication preserves stop and fences holding (12.86775ms)
+✔ invalid event read failure after stop before publication preserves stop and holding (12.621375ms)
+✔ invalid event active source replacement after evidence link is never unlinked (13.882209ms)
+✔ invalid event active source created before idempotent holding deletion is preserved (12.58925ms)
+✔ a second recoverer removing holding cannot roll back matching evidence (12.935625ms)
+✔ evidence target replacement is preserved and holding becomes a fenced conflict (13.125209ms)
+✔ holding replacement after final evidence verification is moved, never unlinked (13.221417ms)
+✔ successful holding cleanup is archived as a verified duplicate (12.575791ms)
+✔ claimed timeout at the exact deadline abandons, retries, and is immediately claimable (158.66925ms)
+✔ a young claim occupies a slot and exposes its phantom deadline (74.423292ms)
+✔ lease expiration first orphans without redispatch (88.957875ms)
+✔ orphan grace retries only at its exact deadline (194.722541ms)
+✔ third retry-budget exhaustion is terminal without another retry (210.006917ms)
+✔ a revived orphan alongside another live group cannot produce negative slots (141.273583ms)
+✔ a valid empty v2 plan is immediately complete and still writes state (56.844875ms)
+✔ missing and empty ledgers fail fast instead of completing an empty fold (49.713167ms)
+✔ old-output ledgers fail fast rather than being treated as an empty plan (16.21725ms)
+✔ nextDeadline is the earliest future phantom, overdue, lease, or grace checkpoint (201.840042ms)
+✔ partial counts published SPECs for live and orphaned attempts (77.398292ms)
+✔ a live group is not subject to the previous claim TTL (74.415667ms)
+✔ reconcile is idempotent when it writes timeout and retry events (80.980542ms)
+✔ state.json is an atomic fold cache that can be deleted and rebuilt (88.683459ms)
+✔ all submitted groups complete without a future deadline (50.220041ms)
+✔ orphanGraceMs is required (21.93025ms)
+✔ a retry --max-attempts above the default is dispatched, not abandoned again (116.895916ms)
+✔ dispatch slots follow the plan's concurrency, not the fixed default (47.017542ms)
+ℹ tests 1478
+ℹ suites 0
+ℹ pass 1472
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 3
+ℹ todo 0
+ℹ duration_ms 22691.841416
+
+✖ failing tests:
+
+test at skills/a2h-page-specgen/scripts/test/behavior-finalize.test.mjs:319:1
+✖ unchanged input produces byte-identical reports and complete/partial coder inputs (544.245125ms)
+  AssertionError [ERR_ASSERTION]: node:internal/modules/package_json_reader:301
+    throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
+          ^
+  
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'tsx' imported from /Volumes/Crucial X10/HomeTransPro/
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:301:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:859:18)
+      at defaultResolve (node:internal/modules/esm/resolve:992:11)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:701:20)
+      at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:721:38)
+      at ModuleLoader.resolveSync (node:internal/modules/esm/loader:759:56)
+      at #resolve (node:internal/modules/esm/loader:683:17)
+      at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:603:35)
+      at node:internal/modules/esm/loader:632:32 {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+  
+  Node.js v24.19.0
+  
+  
+  1 !== 0
+  
+      at mergedCoderInput (file:///Volumes/Crucial%20X10/HomeTransPro/skills/a2h-page-specgen/scripts/test/behavior-finalize.test.mjs:48:10)
+      at TestContext.<anonymous> (file:///Volumes/Crucial%20X10/HomeTransPro/skills/a2h-page-specgen/scripts/test/behavior-finalize.test.mjs:327:16)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at skills/a2h-page-specgen/scripts/test/behavior-regression.test.mjs:807:1
+✖ 15. downstream isolation: complete and partial runs carry identical coder inputs (790.319959ms)
+  AssertionError [ERR_ASSERTION]: node:internal/modules/package_json_reader:301
+    throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
+          ^
+  
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'tsx' imported from /Volumes/Crucial X10/HomeTransPro/
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:301:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:859:18)
+      at defaultResolve (node:internal/modules/esm/resolve:992:11)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:701:20)
+      at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:721:38)
+      at ModuleLoader.resolveSync (node:internal/modules/esm/loader:759:56)
+      at #resolve (node:internal/modules/esm/loader:683:17)
+      at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:603:35)
+      at node:internal/modules/esm/loader:632:32 {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+  
+  Node.js v24.19.0
+  
+  
+  1 !== 0
+  
+      at mergedCoderInput (file:///Volumes/Crucial%20X10/HomeTransPro/skills/a2h-page-specgen/scripts/test/behavior-regression.test.mjs:802:10)
+      at TestContext.<anonymous> (file:///Volumes/Crucial%20X10/HomeTransPro/skills/a2h-page-specgen/scripts/test/behavior-regression.test.mjs:822:16)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at skills/a2h-page-specgen/scripts/test/protocol-docs.test.mjs:1:1
+✖ skills/a2h-page-specgen/scripts/test/protocol-docs.test.mjs (31.632833ms)
+  'test failed'

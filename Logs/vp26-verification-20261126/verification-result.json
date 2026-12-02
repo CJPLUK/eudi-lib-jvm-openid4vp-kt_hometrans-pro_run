@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-26",
+  "mode": "original HomeTransPro code-reviewer review-only follow-up",
+  "all_runtime_gaps_closed": false,
+  "original_pending": 26,
+  "pass": 2,
+  "partial": 5,
+  "fail": 0,
+  "unverified": 19,
+  "runtime_pass": [
+    "so-1 scenario6",
+    "so-2 scenario20"
+  ],
+  "partial_scenarios": [
+    "so-2 scenario19",
+    "so-2 scenario191",
+    "so-2 scenario193",
+    "so-2 scenario194",
+    "so-2 scenario196"
+  ],
+  "defects": [
+    "D1 invalid URI accepted",
+    "D2 EncryptionParameters.DiffieHellman rejected; observed196, shared source affects191/193/194"
+  ],
+  "other_observation": "O1 initial filtered count and displayed list mismatch retained, root cause unconfirmed",
+  "project_modified": false,
+  "original_reports_spec_state_artifact_unchanged": true,
+  "head": "58f9653ce223ff83b8a093f3adc80ee886eef7b3",
+  "report": "/Volumes/AndroidDev/Logs/vp26-verification-20261126/code-review-report.md",
+  "initial_review_preserved": "/Volumes/AndroidDev/Logs/vp26-verification-20261126/code-review-report.initial.md",
+  "evidence": "/Volumes/AndroidDev/Logs/vp26-verification-20261126/evidence"
+}

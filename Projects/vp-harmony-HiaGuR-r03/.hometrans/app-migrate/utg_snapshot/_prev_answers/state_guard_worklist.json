@@ -1,0 +1,19 @@
+{
+  "project": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r03",
+  "count": 0,
+  "note": "Each item is ONE page. Read its candidate tests and answer the item's `question`. Prefer abstain=true over a guess: a false precondition silently drops a reachable page from the crawl plan, while a missing one only mis-phases it. `evidence` must be copied from one of that item's own `candidates[].at` values.",
+  "guard_kinds": [
+    "build-flavor",
+    "data-state",
+    "device-env",
+    "hardware",
+    "login",
+    "network",
+    "oauth",
+    "pay",
+    "server-config",
+    "system-role",
+    "time-window"
+  ],
+  "items": []
+}

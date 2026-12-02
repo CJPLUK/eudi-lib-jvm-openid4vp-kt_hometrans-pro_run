@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-02T12:12:47.068853+00:00",
+  "run_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab",
+  "node": "logic.spec_pipeline",
+  "host_status": "stopped_for_manual_recovery",
+  "runner_status": "waiting_external",
+  "cause": "Host called dispatch init --new-run without --resume after seeding this campaign; native CLI archived the current pipeline state. Subsequent read failed with ENOENT.",
+  "original_failure": "Error: ENOENT: no such file or directory, open '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/spec_pipeline_state.json'",
+  "archived_current_state": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/spec_pipeline_archive/state-1796213512973.json",
+  "dispatch_run_id": "r-ce84ff",
+  "unit": "chunk:g1c1",
+  "claimGen": "2026-12-02T12:12:06.223Z-0cb9",
+  "agent_started": false,
+  "business_commits": 0,
+  "callback_submitted": false,
+  "manual_state_restore": false
+}

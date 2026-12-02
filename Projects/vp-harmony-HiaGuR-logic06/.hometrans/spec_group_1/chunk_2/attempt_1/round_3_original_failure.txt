@@ -1,0 +1,2 @@
+AssertionError [ERR_ASSERTION]: Missing expected exception. check.mjs:56 expected /registered but/ for convert(Any, {$type:VPConfiguration}).
+原因：测试错误，Android Runtime.kt:82中 Any 返回原JsonElement，不应处理$type。修正测试为期望VPConfiguration类型；未为迁就测试修改实现。

@@ -1,0 +1,20 @@
+{
+  "clientId": "diag246",
+  "legalName": "BenchVerifier",
+  "jarConfig": [
+    "ES256",
+    {
+      "keys": [
+        {
+          "kty": "EC",
+          "crv": "P-256",
+          "x": "zkTLfa_56qNjkw8iFQlEt_4q1gRJi5JIwuUsDH74L1A",
+          "y": "-KmZ6aBGn-UyerOOhsg81061J9IIvsZ6dzu7AY3gsWc",
+          "kid": "diag-246",
+          "use": "sig",
+          "alg": "ES256"
+        }
+      ]
+    }
+  ]
+}

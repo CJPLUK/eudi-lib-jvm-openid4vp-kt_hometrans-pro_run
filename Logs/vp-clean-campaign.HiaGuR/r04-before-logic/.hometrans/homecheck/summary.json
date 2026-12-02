@@ -1,0 +1,23 @@
+{
+  "schema": "homecheck_postloop/v1",
+  "mode": "gate",
+  "runId": "7bfc093a-c962-4bac-93c0-7c52b841b086",
+  "homecheckVersion": "2.0.0-next.0",
+  "ruleSets": [
+    "plugin:@arkui-semantic-correctness/all",
+    "plugin:@correctness/all",
+    "plugin:@hometrans/all"
+  ],
+  "rounds": 1,
+  "errorsBefore": 0,
+  "errorsAfter": 0,
+  "warningsBefore": 0,
+  "warningsAfter": 0,
+  "warningsAccepted": 0,
+  "fixed": 0,
+  "suppressed": 0,
+  "remaining": 0,
+  "remainingWarnings": 0,
+  "build": "SKIPPED",
+  "status": "pass"
+}

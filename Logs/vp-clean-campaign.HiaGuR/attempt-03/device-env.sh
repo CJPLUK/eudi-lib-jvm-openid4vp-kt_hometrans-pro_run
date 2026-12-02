@@ -1,0 +1,12 @@
+export ANDROID_HOME=/Volumes/AndroidDev/SDK
+export ANDROID_SDK_ROOT=/Volumes/AndroidDev/SDK
+export ANDROID_USER_HOME=/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-03/device-user
+export ANDROID_EMULATOR_HOME=/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-03/device-user
+export ANDROID_AVD_HOME=/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-03/device-avds
+export ANDROID_ADB_SERVER_PORT=5099
+export ADB_SERVER_SOCKET=tcp:localhost:5099
+export ADB_LOCAL_TRANSPORT_MAX_PORT=1
+export ANDROID_SERIAL=emulator-5680
+export DEVECO_HOME=/Applications/DevEco-Studio.app/Contents
+export JAVA_HOME=/Volumes/AndroidDev/JDKs/temurin17/Contents/Home
+export PATH=/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-03/device-bin:/Volumes/AndroidDev/SDK/emulator:/Volumes/AndroidDev/SDK/cmdline-tools/latest/bin:/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains:$PATH

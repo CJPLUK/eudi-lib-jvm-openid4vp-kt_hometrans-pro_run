@@ -1,0 +1,21 @@
+{
+  "unitId": "chunk:g1c2",
+  "at": "2026-11-30T14:47:17.855946+00:00",
+  "status": "uncommitted-partial",
+  "files": [
+    {
+      "path": "features/presentation/src/main/ets/query/ClaimPath.ets",
+      "sha256": "c3b6c15f63680a0dd7901824ed4eb85b31d5facce0b8229f7596c768deb6e9de"
+    },
+    {
+      "path": "features/presentation/src/main/ets/query/DCQL.ets",
+      "sha256": "1f6182a77428a9f98dea6372077796c4696d0d8002f5f53c37d60ae7c0295e71"
+    }
+  ],
+  "native_model_check_exit": 0,
+  "model_assertions": 16,
+  "native_hook_exit": 0,
+  "full_scenario_self_check": "failed",
+  "compiled": false,
+  "device_verified": false
+}

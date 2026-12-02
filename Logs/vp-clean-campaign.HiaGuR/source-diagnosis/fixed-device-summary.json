@@ -1,0 +1,29 @@
+{
+  "device": "emulator-5682",
+  "private_adb": 5101,
+  "input_identical": true,
+  "before_result": [
+    "调用失败：java.lang.IllegalArgumentException",
+    "JWKSet cannot be empty"
+  ],
+  "after_result": [
+    "调用完成",
+    "@1 : eu.europa.ec.eudi.openid4vp.PreregisteredClient",
+    "PreregisteredClient(clientId=diag246, legalName=BenchVerifier, jarConfig=(ES256, {\"keys\":[{\"kty\":\"EC\",\"use\":\"sig\",\"crv\":\"P-256\",\"kid\":\"diag-246\",\"x\":\"zkTLfa_56qNjkw8iFQlEt_4q1gRJi5JIwuUsDH74L1A\",\"y\":\"-KmZ6aBGn-UyerOOhsg81061J9IIvsZ6dzu7AY3gsWc\",\"alg\":\"ES256\"}]}))"
+  ],
+  "signed_only": {
+    "signedDcApiButtonsValidateTrustedAndUntrustedSignatures": 0
+  },
+  "full_suite": {
+    "dcqlSerializerButtonRoundTripsNestedQuery": 0,
+    "dcqlSerializerButtonDisplaysReferenceAndSyntaxErrors": 0,
+    "catalogRestoresSearchOnNextLaunch": 0,
+    "signedDcApiButtonsValidateTrustedAndUntrustedSignatures": 0,
+    "runButtonInvokesLibraryConstructor": 0,
+    "everyCatalogEntryAppearsAsButton": 0
+  },
+  "fixed_artifacts": [
+    "c92420d62c29a6746e932a5d18d310b468a5abaf6608f474ba6143fe6d87790c  signed-input-project/vpapp/build/outputs/apk/debug/vpapp-debug.apk",
+    "ce0c4b368495a58b3afbffda632001b86db63d2264e2642a56368b8bf92c07c1  signed-input-project/vpapp/build/outputs/apk/androidTest/debug/vpapp-debug-androidTest.apk"
+  ]
+}

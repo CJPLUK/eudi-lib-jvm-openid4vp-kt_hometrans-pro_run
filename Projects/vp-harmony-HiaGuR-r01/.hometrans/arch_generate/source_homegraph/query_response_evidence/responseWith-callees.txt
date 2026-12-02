@@ -1,0 +1,18 @@
+[1m
+Callees of "responseWith" (5):
+[0m
+[36mmethod      [0m[37mresponsePayload[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt:272[0m
+
+[36mclass       [0m[37mDCApi[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt:248[0m
+
+[36mclass       [0m[37mDCApiJwt[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt:252[0m
+
+[36minterface   [0m[37mResponseMode[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt:222[0m
+
+[36mfunction    [0m[37mresponseWith[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ErrorResponse.kt:39[0m
+

@@ -1,0 +1,59 @@
+{
+  "unitId": "chunk:g1c2",
+  "attempt": 2,
+  "status": "uncommitted-partial-failed",
+  "at": "2026-11-30T15:07:46.011189+00:00",
+  "files": [
+    {
+      "path": "common/platform/src/main/ets/security/SecureRandom.ets",
+      "sha256": "9d4b060bdbaf14d790d3a94351879f7ae422db3d8e0c978f44f4b373cfaab544"
+    },
+    {
+      "path": "common/platform/src/main/ets/security/JwsVerifier.ets",
+      "sha256": "9cbf6e22a37549fb8ba5191ff9d338311154b02f2ce14374247cc85855749500"
+    },
+    {
+      "path": "common/platform/src/main/ets/security/JoseBytes.ets",
+      "sha256": "2c4e71c7b5a0a27aacbe278cc2f06674ebf65461b7f4734aa79798fbe307b43a"
+    },
+    {
+      "path": "common/platform/src/main/ets/transport/HttpTransport.ets",
+      "sha256": "39827894376967a0fa0ceb704e2925538811e17556c66750e5c91bf2f40bebad"
+    },
+    {
+      "path": "features/apiconsole/src/main/ets/invocation/InvocationRuntime.ets",
+      "sha256": "546b74261c6f4e6d920fafac459403486ef3e2b27f313a88f5fb58d9dc1148bc"
+    },
+    {
+      "path": "features/apiconsole/src/main/ets/invocation/QueryBindings.ets",
+      "sha256": "af722b985bb2e73267a1074559b2183aa458530a741984751afb93a7fbf44de3"
+    },
+    {
+      "path": "features/presentation/src/main/ets/query/DCQL.ets",
+      "sha256": "ca45afda83c9e5ee377e001f308fba1ddbacc3360b553f75f611c56133713a70"
+    },
+    {
+      "path": "features/presentation/src/main/ets/query/QuerySerializer.ets",
+      "sha256": "5e682d6af7ca48073b7655c76a02e8170ea15a0822cb721c043b3dc8242f8881"
+    },
+    {
+      "path": "features/presentation/src/main/ets/query/ValueSemantics.ets",
+      "sha256": "e1f9f3a744624a49bca8baf3fa89eed9269c45341830940a7cc25db0e31d7e2b"
+    },
+    {
+      "path": "features/presentation/src/main/ets/query/ClaimPath.ets",
+      "sha256": "7f93cbb0405d2fef94b86a23843afc08116667992a4d8a3a0c9540725435dbd6"
+    }
+  ],
+  "archive": "partial-source.zip",
+  "source_public_calls": 1210,
+  "static_cases_present": 219,
+  "unimplemented_call_ids": 991,
+  "model_assertions": 45,
+  "jose_host_conversion_assertions": 24,
+  "compiled": false,
+  "native_crypto_executed": false,
+  "device_verified": false,
+  "wiring_emitted": false,
+  "full_scenario_self_check": "failed"
+}

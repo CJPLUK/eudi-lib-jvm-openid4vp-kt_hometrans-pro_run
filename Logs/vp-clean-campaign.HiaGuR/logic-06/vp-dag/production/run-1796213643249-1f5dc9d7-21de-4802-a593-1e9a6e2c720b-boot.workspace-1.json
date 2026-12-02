@@ -1,0 +1,46 @@
+{
+  "schema": "a2h-production-attempt/v1",
+  "run_id": "run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b",
+  "node": "boot.workspace",
+  "attempt_id": "run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b:boot.workspace:1",
+  "cursor": 4,
+  "vars": {},
+  "history": [
+    {
+      "action": "ensure_dirs",
+      "index": 0,
+      "output": {
+        "directories": [
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/app-migrate",
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/app-migrate/checkpoints",
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/app-migrate/resume_summaries"
+        ]
+      }
+    },
+    {
+      "action": "init_manifest",
+      "index": 1,
+      "output": {
+        "manifest": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/app-migrate/migrate-manifest.md"
+      }
+    },
+    {
+      "action": "init_ledger",
+      "index": 2,
+      "output": {
+        "runner_owned": true
+      }
+    },
+    {
+      "action": "clear_stale_resume_summaries",
+      "index": 3,
+      "output": {
+        "skipped": true
+      }
+    }
+  ],
+  "wait": null,
+  "phase": "actions",
+  "preflight_passed": false,
+  "updated_at": "2026-12-02T12:14:06.703Z"
+}

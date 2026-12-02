@@ -1,0 +1,10 @@
+{
+  "run_id": "run-1795793256158-4fb9fef5-edac-409a-8e92-c12148968722",
+  "scope": "workflow semantic host and leaf workers",
+  "workflow_model_sessions": 0,
+  "input_tokens": 0,
+  "cached_input_tokens": 0,
+  "output_tokens": 0,
+  "total_tokens": 0,
+  "observations": "Deterministic preflight returned HARD_STOP before the first semantic host request; monitoring conversation excluded."
+}

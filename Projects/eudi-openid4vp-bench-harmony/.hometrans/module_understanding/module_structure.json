@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "hometrans_directory": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans",
+  "modules": [
+    {
+      "path": "common",
+      "module_design_path": "common/module_design.md",
+      "module_structure_tree": "./\n└── platform/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "common/platform",
+      "module_design_path": "common/platform/module_design.md",
+      "module_structure_tree": "./\n├── BuildProfile.ets\n├── Index.ets\n└── src/\n    └── main/\n        └── ets/\n            └── components/",
+      "semantic_source_files": [
+        "./BuildProfile.ets",
+        "./Index.ets"
+      ]
+    },
+    {
+      "path": "common/platform/src",
+      "module_design_path": "common/platform/src/module_design.md",
+      "module_structure_tree": "./\n└── main/\n    └── ets/\n        └── components/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "common/platform/src/main",
+      "module_design_path": "common/platform/src/main/module_design.md",
+      "module_structure_tree": "./\n└── ets/\n    └── components/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "common/platform/src/main/ets",
+      "module_design_path": "common/platform/src/main/ets/module_design.md",
+      "module_structure_tree": "./\n├── components/\n├── cryptography/\n├── encoding/\n└── transport/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "common/platform/src/main/ets/components",
+      "module_design_path": "common/platform/src/main/ets/components/module_design.md",
+      "module_structure_tree": "./\n└── MainPage.ets",
+      "semantic_source_files": [
+        "./MainPage.ets"
+      ]
+    },
+    {
+      "path": "features",
+      "module_design_path": "features/module_design.md",
+      "module_structure_tree": "./\n├── apiworkbench/\n└── presentation/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "features/apiworkbench",
+      "module_design_path": "features/apiworkbench/module_design.md",
+      "module_structure_tree": "./\n├── BuildProfile.ets\n├── Index.ets\n└── src/\n    └── main/\n        └── ets/\n            └── components/",
+      "semantic_source_files": [
+        "./BuildProfile.ets",
+        "./Index.ets"
+      ]
+    },
+    {
+      "path": "features/apiworkbench/src",
+      "module_design_path": "features/apiworkbench/src/module_design.md",
+      "module_structure_tree": "./\n└── main/\n    └── ets/\n        └── components/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "features/apiworkbench/src/main",
+      "module_design_path": "features/apiworkbench/src/main/module_design.md",
+      "module_structure_tree": "./\n└── ets/\n    └── components/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "features/apiworkbench/src/main/ets",
+      "module_design_path": "features/apiworkbench/src/main/ets/module_design.md",
+      "module_structure_tree": "./\n├── catalog/\n├── components/\n├── invocation/\n├── session/\n└── viewmodel/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "features/apiworkbench/src/main/ets/components",
+      "module_design_path": "features/apiworkbench/src/main/ets/components/module_design.md",
+      "module_structure_tree": "./\n└── MainPage.ets",
+      "semantic_source_files": [
+        "./MainPage.ets"
+      ]
+    },
+    {
+      "path": "features/presentation",
+      "module_design_path": "features/presentation/module_design.md",
+      "module_structure_tree": "./\n├── BuildProfile.ets\n├── Index.ets\n└── src/\n    └── main/\n        └── ets/\n            └── components/",
+      "semantic_source_files": [
+        "./BuildProfile.ets",
+        "./Index.ets"
+      ]
+    },
+    {
+      "path": "features/presentation/src",
+      "module_design_path": "features/presentation/src/module_design.md",
+      "module_structure_tree": "./\n└── main/\n    └── ets/\n        └── components/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "features/presentation/src/main",
+      "module_design_path": "features/presentation/src/main/module_design.md",
+      "module_structure_tree": "./\n└── ets/\n    └── components/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "features/presentation/src/main/ets",
+      "module_design_path": "features/presentation/src/main/ets/module_design.md",
+      "module_structure_tree": "./\n├── authorization/\n├── components/\n├── model/\n├── query/\n└── response/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "features/presentation/src/main/ets/components",
+      "module_design_path": "features/presentation/src/main/ets/components/module_design.md",
+      "module_structure_tree": "./\n└── MainPage.ets",
+      "semantic_source_files": [
+        "./MainPage.ets"
+      ]
+    },
+    {
+      "path": "products",
+      "module_design_path": "products/module_design.md",
+      "module_structure_tree": "./\n└── bench/\n    └── src/\n        └── main/\n            └── ets/\n                ├── applicationability/\n                └── pages/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "products/bench",
+      "module_design_path": "products/bench/module_design.md",
+      "module_structure_tree": "./\n└── src/\n    └── main/\n        └── ets/\n            ├── applicationability/\n            └── pages/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "products/bench/src",
+      "module_design_path": "products/bench/src/module_design.md",
+      "module_structure_tree": "./\n└── main/\n    └── ets/\n        ├── applicationability/\n        └── pages/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "products/bench/src/main",
+      "module_design_path": "products/bench/src/main/module_design.md",
+      "module_structure_tree": "./\n└── ets/\n    ├── applicationability/\n    └── pages/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "products/bench/src/main/ets",
+      "module_design_path": "products/bench/src/main/ets/module_design.md",
+      "module_structure_tree": "./\n├── applicationability/\n├── entryability/\n└── pages/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "products/bench/src/main/ets/applicationability",
+      "module_design_path": "products/bench/src/main/ets/applicationability/module_design.md",
+      "module_structure_tree": "./\n└── ApplicationAbility.ets",
+      "semantic_source_files": [
+        "./ApplicationAbility.ets"
+      ]
+    },
+    {
+      "path": "products/bench/src/main/ets/pages",
+      "module_design_path": "products/bench/src/main/ets/pages/module_design.md",
+      "module_structure_tree": "./\n└── Index.ets",
+      "semantic_source_files": [
+        "./Index.ets"
+      ]
+    }
+  ],
+  "content_scan_resolution": {
+    "requires_user_input": false,
+    "target_directory": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony",
+    "build_profile_path": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/build-profile.json5",
+    "content_scan_directories": [
+      "products/bench",
+      "features/apiworkbench",
+      "features/presentation",
+      "common/platform"
+    ],
+    "resolution": "build_profile_modules"
+  },
+  "scope_mode": "project-source",
+  "module_update_plan_path": "module_update_plan.json"
+}

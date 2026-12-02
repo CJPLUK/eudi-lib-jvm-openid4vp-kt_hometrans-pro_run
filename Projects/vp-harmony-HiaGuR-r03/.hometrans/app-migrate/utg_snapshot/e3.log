@@ -1,0 +1,2 @@
+# 1 launch site(s) with class-literal evidence -> 1 edge(s) (1 direct, 0 via 0 wrapper fn / 0 result contract)
+[activity_nav] sites=1 edges=1 dropped=0 result_launch=0 dup_callee_names=0 ambiguous_hops=0

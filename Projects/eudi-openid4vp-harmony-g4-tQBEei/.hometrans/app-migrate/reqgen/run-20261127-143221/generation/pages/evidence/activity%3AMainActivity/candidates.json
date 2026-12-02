@@ -1,0 +1,250 @@
+[
+  {
+    "candidate_id": "cand_8153054eca500fe998f599291f92c3869db1e5cd6b4f36015884056c6847731f",
+    "subject": {
+      "page_id": "activity:MainActivity",
+      "origin_page_id": "activity:MainActivity"
+    },
+    "trigger": {
+      "kind": "entry",
+      "entry_type": "external",
+      "source": null,
+      "producer": "external-host",
+      "callsite": null,
+      "producer_file": null,
+      "producer_line": null,
+      "behavior_variant": {
+        "arguments": null,
+        "guard": null,
+        "defaults": null,
+        "transform": null,
+        "branch": null,
+        "exported": true
+      },
+      "source_origin": {
+        "page_id": "activity:MainActivity",
+        "kind": "activity",
+        "label": "MainActivity",
+        "declared_at": "vpapp/src/main/AndroidManifest.xml",
+        "entry": true,
+        "is_launcher": true,
+        "deep_links": [],
+        "launch_hint": {
+          "is_launcher": true,
+          "exported": true,
+          "actions": [],
+          "deep_links": []
+        },
+        "entry_kind": "launcher",
+        "launch": {
+          "type": "component",
+          "component_fqn": "bench.openid4vp.ui.MainActivity"
+        },
+        "fqn": "bench.openid4vp.ui.MainActivity",
+        "exported": true
+      }
+    },
+    "evidence_refs": [],
+    "source_locators": [
+      "vpapp/src/main/AndroidManifest.xml"
+    ],
+    "review_status": "pending",
+    "provenance": {
+      "method": "structural",
+      "profile": "static-source-v2"
+    }
+  },
+  {
+    "candidate_id": "cand_965e36059d0152c39c1859ad8f56746663cf30eb79ff669303cd92adb853775e",
+    "subject": {
+      "page_id": "activity:MainActivity",
+      "origin_page_id": "activity:MainActivity"
+    },
+    "trigger": {
+      "kind": "entry",
+      "entry_type": "cold-start",
+      "source": null,
+      "producer": "cold-start",
+      "callsite": null,
+      "producer_file": null,
+      "producer_line": null,
+      "behavior_variant": {
+        "arguments": null,
+        "guard": null,
+        "defaults": null,
+        "transform": null,
+        "branch": null,
+        "launch_mode": "cold-start"
+      },
+      "source_origin": {
+        "page_id": "activity:MainActivity",
+        "kind": "activity",
+        "label": "MainActivity",
+        "declared_at": "vpapp/src/main/AndroidManifest.xml",
+        "entry": true,
+        "is_launcher": true,
+        "deep_links": [],
+        "launch_hint": {
+          "is_launcher": true,
+          "exported": true,
+          "actions": [],
+          "deep_links": []
+        },
+        "entry_kind": "launcher",
+        "launch": {
+          "type": "component",
+          "component_fqn": "bench.openid4vp.ui.MainActivity"
+        },
+        "fqn": "bench.openid4vp.ui.MainActivity",
+        "exported": true
+      }
+    },
+    "evidence_refs": [],
+    "source_locators": [
+      "vpapp/src/main/AndroidManifest.xml"
+    ],
+    "review_status": "pending",
+    "provenance": {
+      "method": "structural",
+      "profile": "static-source-v2"
+    }
+  },
+  {
+    "candidate_id": "cand_712dd75b5b158ed4729d27b3cddb2be167cd75a5c96772cdc828f8703f2dc689",
+    "subject": {
+      "page_id": "activity:MainActivity",
+      "origin_page_id": "activity:MainActivity"
+    },
+    "trigger": {
+      "kind": "entry",
+      "entry_type": "launcher",
+      "source": null,
+      "producer": "launcher",
+      "callsite": null,
+      "producer_file": null,
+      "producer_line": null,
+      "behavior_variant": {
+        "arguments": null,
+        "guard": null,
+        "defaults": null,
+        "transform": null,
+        "branch": null
+      },
+      "source_origin": {
+        "page_id": "activity:MainActivity",
+        "kind": "activity",
+        "label": "MainActivity",
+        "declared_at": "vpapp/src/main/AndroidManifest.xml",
+        "entry": true,
+        "is_launcher": true,
+        "deep_links": [],
+        "launch_hint": {
+          "is_launcher": true,
+          "exported": true,
+          "actions": [],
+          "deep_links": []
+        },
+        "entry_kind": "launcher",
+        "launch": {
+          "type": "component",
+          "component_fqn": "bench.openid4vp.ui.MainActivity"
+        },
+        "fqn": "bench.openid4vp.ui.MainActivity",
+        "exported": true
+      }
+    },
+    "evidence_refs": [],
+    "source_locators": [
+      "vpapp/src/main/AndroidManifest.xml"
+    ],
+    "review_status": "pending",
+    "provenance": {
+      "method": "structural",
+      "profile": "static-source-v2"
+    }
+  },
+  {
+    "candidate_id": "cand_bda1b650610b26bead895bb4d2e8294f56625c95224b9947c573c0af427ecc5f",
+    "subject": {
+      "page_id": "activity:MainActivity"
+    },
+    "trigger": {
+      "kind": "interaction-signal",
+      "signal": "listener",
+      "registration": "addTextChangedListener",
+      "claim_token": "输入搜索",
+      "gesture_param": null,
+      "at": "vpapp/src/main/kotlin/Activities.kt:55"
+    },
+    "evidence_refs": [
+      {
+        "uri": "vpapp/src/main/kotlin/Activities.kt",
+        "span": {
+          "start": 55,
+          "end": 55
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2"
+      }
+    ],
+    "review_status": "pending",
+    "provenance": {
+      "method": "structural",
+      "profile": "static-source-v2"
+    }
+  },
+  {
+    "candidate_id": "cand_b9bd4d8a2ebd0ce878e354665858de0561b4564d31583225448fd4c6c8e4a83f",
+    "subject": {
+      "page_id": "activity:MainActivity",
+      "origin_page_id": "activity:MainActivity"
+    },
+    "trigger": {
+      "kind": "entry",
+      "entry_type": "external-unknown",
+      "source": null,
+      "producer": "external-unknown",
+      "callsite": null,
+      "producer_file": null,
+      "producer_line": null,
+      "behavior_variant": {
+        "arguments": null,
+        "guard": null,
+        "defaults": null,
+        "transform": null,
+        "branch": null
+      },
+      "source_origin": {
+        "page_id": "activity:MainActivity",
+        "kind": "activity",
+        "label": "MainActivity",
+        "declared_at": "vpapp/src/main/AndroidManifest.xml",
+        "entry": true,
+        "is_launcher": true,
+        "deep_links": [],
+        "launch_hint": {
+          "is_launcher": true,
+          "exported": true,
+          "actions": [],
+          "deep_links": []
+        },
+        "entry_kind": "launcher",
+        "launch": {
+          "type": "component",
+          "component_fqn": "bench.openid4vp.ui.MainActivity"
+        },
+        "fqn": "bench.openid4vp.ui.MainActivity",
+        "exported": true
+      }
+    },
+    "evidence_refs": [],
+    "source_locators": [
+      "vpapp/src/main/AndroidManifest.xml"
+    ],
+    "review_status": "pending",
+    "provenance": {
+      "method": "structural",
+      "profile": "static-source-v2"
+    }
+  }
+]

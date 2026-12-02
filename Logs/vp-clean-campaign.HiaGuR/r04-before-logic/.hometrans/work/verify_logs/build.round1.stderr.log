@@ -1,0 +1,41 @@
+Ensure the project source is trustworthy before proceeding.
+> hvigor [33mWARN: Warning: 'app_name' conflict, first declared.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/AppScope/resources/base/element/string.json
+but declared again.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/products/apitest/src/main/resources/base/element/string.json
+Warning: 'page_text_font_size' conflict, first declared.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/products/apitest/src/main/resources/base/element/float.json
+but declared again.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/features/apiconsole/src/main/resources/base/element/float.json
+Warning: 'page_text_font_size' conflict, first declared.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/products/apitest/src/main/resources/base/element/float.json
+but declared again.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/features/presentation/src/main/resources/base/element/float.json
+Warning: 'page_show' conflict, first declared.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/features/apiconsole/src/main/resources/base/element/string.json
+but declared again.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/features/presentation/src/main/resources/base/element/string.json
+Warning: 'page_text_font_size' conflict, first declared.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/products/apitest/src/main/resources/base/element/float.json
+but declared again.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/common/platform/src/main/resources/base/element/float.json
+Warning: 'page_show' conflict, first declared.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/features/apiconsole/src/main/resources/base/element/string.json
+but declared again.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/common/platform/src/main/resources/base/element/string.json
+[39m
+> hvigor [33mWARN: [33mWARN: [33m[33mArkTS:WARN File: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/features/apiconsole/src/main/ets/pages/MainPage.ets:10:12
+ 'pushUrl' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/features/apiconsole/src/main/ets/pages/ApiPage.ets:9:53
+ 'back' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/products/apitest/src/main/ets/pages/ApiPage.ets:16:31
+ 'getParams' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/products/apitest/src/main/ets/pages/ApiPage.ets:30:39
+ 'back' has been deprecated.
+[39m[39m
+[39m
+> hvigor [33mWARN: Will skip sign 'hos_hap'. No signingConfigs profile is configured in current project.
+             If needed, configure the signingConfigs in /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/build-profile.json5.[39m

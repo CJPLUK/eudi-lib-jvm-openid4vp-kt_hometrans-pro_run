@@ -1,0 +1,17 @@
+UTC 2026-11-30T15:17:01.815823+00:00
+DAG completed_with_failures
+run_cycle exited; exit record {"started_at":1796044702.284,"exit_code":0,"ended_at":1796044806.817}; worker processes no longer active.
+fixture_server stopped; exit record {"started_at":1796044683.288,"exit_code":143,"ended_at":1796044822.118}; worker processes no longer active.
+COMMAND     PID    USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+adb       42878 local-user   10u  IPv4 0xb9a1ab7e6de8bffe      0t0  TCP 127.0.0.1:5099 (LISTEN)
+adb       42878 local-user   12u  IPv4 0x3ccd68643b0b873e      0t0  TCP 127.0.0.1:51980->127.0.0.1:5681 (ESTABLISHED)
+qemu-syst 43525 local-user   38u  IPv4  0x362b3e004b6950a      0t0  TCP 127.0.0.1:5681 (LISTEN)
+qemu-syst 43525 local-user   39u  IPv6 0xd0212fbe75190bad      0t0  TCP [::1]:5681 (LISTEN)
+qemu-syst 43525 local-user   42u  IPv4 0x4f4fe98daa9b26ad      0t0  TCP 127.0.0.1:5680 (LISTEN)
+qemu-syst 43525 local-user   43u  IPv6 0xe0ca5ba17f9bee77      0t0  TCP [::1]:5680 (LISTEN)
+qemu-syst 43525 local-user   67u  IPv4 0x51bf4f20ef0f8d49      0t0  TCP 127.0.0.1:5681->127.0.0.1:51980 (ESTABLISHED)
+
+OK: killing emulator, bye bye
+OK
+
+VP_HiaGuR_r04 exited and private ports 5099, 5680, 5681 were released. AVD files and logs preserved.

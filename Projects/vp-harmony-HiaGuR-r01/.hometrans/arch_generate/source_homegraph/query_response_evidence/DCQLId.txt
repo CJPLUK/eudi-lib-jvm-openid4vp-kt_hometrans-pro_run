@@ -1,0 +1,45 @@
+HomeGraph project root: `/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01`
+Paths below are repo-relative to that root. Pass them to Read/Grep as-is, or join as `<root>/<relative>` (use `/`). Do not invent experiment/result directory prefixes.
+
+**Exploration: DCQLId**
+
+> **Partial locator** — definition anchors below, no call/use trail in the graph. ONE tighter explore on a callee/caller name, or ONE narrow Grep for registration — not a repo-wide storm.
+
+Local-symbol focus: **1** seed(s) — compact explore (definition + edge trail, no related-file dump).
+
+**Text usage sites** (no call-edge indexed for these names — scanned in-repo)
+
+- `DCQLId` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:184  `DCQLId.ensureValid(value)`
+- `DCQLId` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:442  `DCQLId.ensureValid(value)`
+
+> These lines are the in-repo use sites. Answer from them + Source; Avoid duplicate reads of unchanged ranges;
+
+**Source digests**
+
+> The displayed source ranges are available as evidence. Inspect omitted ranges or changed files when needed; avoid repeating unchanged ranges.
+
+**`openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt`** — DCQLId(class)
+```kotlin
+
+570	}
+571	
+572	internal object DCQLId {
+573	    const val REGEX: String = "^[a-zA-Z0-9_-]+$"
+574	
+575	    fun ensureValid(value: String): String {
+576	        require(value.isNotEmpty()) { "Value cannot be be empty" }
+577	        require(REGEX.toRegex().matches(value)) {
+578	            "The value must be a non-empty string consisting of alphanumeric, underscore (_) or hyphen (-) characters"
+579	        }
+580	        return value
+581	    }
+582	}
+583	
+```
+
+---
+
+
+> This survey is a **Partial locator**: the sections above are anchors, not a closed answer. Inspect missing source with a focused lookup, continue the requested edits, and verify the resulting code.
+
+HomeGraph status=full — complete and up to date.

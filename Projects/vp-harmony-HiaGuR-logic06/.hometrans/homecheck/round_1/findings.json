@@ -1,0 +1,22 @@
+{
+  "schema": "homecheck_findings/v1",
+  "homecheckVersion": "2.0.0-next.0",
+  "ruleSets": [
+    "plugin:@arkui-semantic-correctness/all",
+    "plugin:@correctness/all",
+    "plugin:@hometrans/all"
+  ],
+  "scan": {
+    "outcome": "success",
+    "filesChecked": 4,
+    "durationMs": 3299
+  },
+  "totals": {
+    "error": 0,
+    "warn": 4,
+    "suggestion": 0
+  },
+  "errors": [],
+  "warnings": [],
+  "byRule": {}
+}

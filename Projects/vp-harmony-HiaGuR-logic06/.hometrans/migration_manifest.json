@@ -1,0 +1,96 @@
+{
+ "schema": "migration_manifest/v1",
+ "updated_at": "2026-12-02T13:59:13.177Z",
+ "pages": {
+  "activity:MainActivity": {
+   "ui": {
+    "status": "done",
+    "outputs": [
+     [
+      "features/apiconsole/src/main/ets/model/ApiCall.ets",
+      "features/apiconsole/src/main/ets/model/Catalog.ets",
+      "features/apiconsole/src/main/ets/model/Catalog0.ets",
+      "features/apiconsole/src/main/ets/model/Catalog1.ets",
+      "features/apiconsole/src/main/ets/model/Catalog10.ets",
+      "features/apiconsole/src/main/ets/model/Catalog11.ets",
+      "features/apiconsole/src/main/ets/model/Catalog2.ets",
+      "features/apiconsole/src/main/ets/model/Catalog3.ets",
+      "features/apiconsole/src/main/ets/model/Catalog4.ets",
+      "features/apiconsole/src/main/ets/model/Catalog5.ets",
+      "features/apiconsole/src/main/ets/model/Catalog6.ets",
+      "features/apiconsole/src/main/ets/model/Catalog7.ets",
+      "features/apiconsole/src/main/ets/model/Catalog8.ets",
+      "features/apiconsole/src/main/ets/model/Catalog9.ets",
+      "features/apiconsole/src/main/ets/pages/MainPage.ets",
+      "features/apiconsole/src/main/ets/viewmodel/MainViewModel.ets",
+      "products/apitest/src/main/ets/applicationability/ApplicationAbility.ets",
+      "products/apitest/src/main/ets/pages/Index.ets"
+     ]
+    ],
+    "source_fp": "ad87825fe17595742881034f7186cb7533281ec0329c7baa9afc41ea24ef8f4f",
+    "run": "2026-12-02T12:14:06.705Z",
+    "at": "2026-12-02T13:59:13.177Z",
+    "scope_id": null
+   },
+   "logic": {
+    "status": "failed",
+    "content_sha256": "6a1dd290de22251b2365461089426f680dba225b0e402a0f555eed447e45bd29",
+    "source_fp": "ad87825fe17595742881034f7186cb7533281ec0329c7baa9afc41ea24ef8f4f",
+    "run": "2026-12-02T12:14:06.705Z",
+    "at": "2026-12-02T13:59:13.177Z",
+    "scope_id": null
+   }
+  },
+  "activity:ApiActivity": {
+   "ui": {
+    "status": "done",
+    "outputs": [
+     [
+      "features/apiconsole/src/main/ets/pages/ApiPage.ets",
+      "features/apiconsole/src/main/ets/viewmodel/ApiViewModel.ets"
+     ]
+    ],
+    "source_fp": "ad87825fe17595742881034f7186cb7533281ec0329c7baa9afc41ea24ef8f4f",
+    "run": "2026-12-02T12:14:06.705Z",
+    "at": "2026-12-02T13:59:13.177Z",
+    "scope_id": null
+   },
+   "logic": {
+    "status": "failed",
+    "content_sha256": "e9129b4ddedbfb519461973a7c32cb268dde99b608bfddc67a6958c210f6160b",
+    "source_fp": "ad87825fe17595742881034f7186cb7533281ec0329c7baa9afc41ea24ef8f4f",
+    "run": "2026-12-02T12:14:06.705Z",
+    "at": "2026-12-02T13:59:13.177Z",
+    "scope_id": null
+   }
+  }
+ },
+ "shared": {},
+ "features": {},
+ "known_pages": [
+  "activity:ApiActivity",
+  "activity:MainActivity"
+ ],
+ "runs": [
+  {
+   "run": "2026-11-30T13:12:28.872Z",
+   "at": "2026-11-30T15:15:18.424Z",
+   "profile": "full",
+   "scope_id": null,
+   "ui_pages": 2,
+   "logic_specs": 2,
+   "skipped": [],
+   "features": 0
+  },
+  {
+   "run": "2026-12-02T12:14:06.705Z",
+   "at": "2026-12-02T13:59:13.177Z",
+   "profile": "full",
+   "scope_id": null,
+   "ui_pages": 2,
+   "logic_specs": 2,
+   "skipped": [],
+   "features": 0
+  }
+ ]
+}

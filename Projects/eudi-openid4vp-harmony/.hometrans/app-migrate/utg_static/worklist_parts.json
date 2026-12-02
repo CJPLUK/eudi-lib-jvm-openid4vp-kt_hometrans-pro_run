@@ -1,0 +1,11 @@
+{
+ "size": 40,
+ "parts": [
+  {
+   "stage": "nl_hints",
+   "worklist": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/.hometrans/app-migrate/utg_static/nl_hints_worklist.part0.json",
+   "answers": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/.hometrans/app-migrate/utg_static/nl_hints_answers.part0.json",
+   "items": 1
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "a2h-production-attempt/v1",
+  "run_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab",
+  "node": "discover.utg_snapshot",
+  "attempt_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab:discover.utg_snapshot:1",
+  "cursor": 1,
+  "vars": {},
+  "history": [
+    {
+      "action": "precondition",
+      "output": {
+        "script": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-app-migrate/scripts/human_review_gate.mjs",
+        "args": [
+          "--gate",
+          "arch",
+          "--hmos",
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04",
+          "--checkpoint",
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/checkpoints/arch-reviewed.ok",
+          "--assert-ready"
+        ],
+        "exit_code": 0,
+        "stdout": "[OK] Gate satisfied: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/checkpoints/arch-reviewed.ok (confirmed_by=auto, confirmed_at=2026-12-02T12:09:41Z)\n",
+        "stderr": "",
+        "json": null
+      }
+    },
+    {
+      "action": "ensure_utg_snapshot",
+      "index": 0,
+      "output": {
+        "skipped": true
+      }
+    }
+  ],
+  "wait": null,
+  "phase": "actions",
+  "preflight_passed": false,
+  "updated_at": "2026-12-02T12:09:41.564Z",
+  "precondition_done": true
+}

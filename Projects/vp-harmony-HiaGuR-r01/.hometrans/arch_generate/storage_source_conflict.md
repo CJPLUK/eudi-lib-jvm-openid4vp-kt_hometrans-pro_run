@@ -1,0 +1,1 @@
+inspection.json storage_presence.preferences=false / preference_stores=[]，但有效应用源码 vpapp/src/main/kotlin/Activities.kt:29 定义 SEARCH_QUERY="search_query"；:38 打开 catalog；:39 读取搜索词；:41 首次写入空串；:70 更新搜索词。正式文档按实际源码记录；保持 inspection 原样，不修改工具或校验口径。

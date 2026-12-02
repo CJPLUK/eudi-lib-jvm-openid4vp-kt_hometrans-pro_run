@@ -1,0 +1,32 @@
+[
+  {
+    "candidate_id": "cand_6747c4163c0c7a5ece4885c5f51a971ee23df5e747f7ee3317888d8234da1c60",
+    "subject": {
+      "page_id": "activity:ApiActivity"
+    },
+    "trigger": {
+      "kind": "interaction-signal",
+      "signal": "listener",
+      "registration": "addTextChangedListener",
+      "claim_token": "输入搜索",
+      "gesture_param": null,
+      "at": "vpapp/src/main/kotlin/Activities.kt:55"
+    },
+    "evidence_refs": [
+      {
+        "uri": "vpapp/src/main/kotlin/Activities.kt",
+        "span": {
+          "start": 55,
+          "end": 55
+        },
+        "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+        "profile_id": "static-source-v2"
+      }
+    ],
+    "review_status": "pending",
+    "provenance": {
+      "method": "structural",
+      "profile": "static-source-v2"
+    }
+  }
+]

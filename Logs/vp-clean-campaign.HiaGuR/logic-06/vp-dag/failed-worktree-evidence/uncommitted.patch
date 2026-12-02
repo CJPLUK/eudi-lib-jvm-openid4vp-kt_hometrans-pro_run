@@ -1,0 +1,65 @@
+diff --git a/features/apiconsole/src/main/ets/model/ApiCall.ets b/features/apiconsole/src/main/ets/model/ApiCall.ets
+index cc79e35..5bf7405 100644
+--- a/features/apiconsole/src/main/ets/model/ApiCall.ets
++++ b/features/apiconsole/src/main/ets/model/ApiCall.ets
+@@ -1,4 +1,5 @@
+-// Runtime.kt:25: UI metadata is independent of the deferred protocol executor.
++import { PublicRuntime } from '../invocation/PublicRuntime';
++// Runtime.kt:25: catalog metadata and native invocation share the selected public id.
+ export interface ApiParameter { name: string; type: string; }
+ export class ApiCall {
+   id: string;
+@@ -17,13 +18,11 @@ export interface ApiExecutor {
+   // Activities.kt:78,115: the protocol implementation must abort its current task.
+   cancel(): void;
+ }
++// Kept as an export-compatible name for the existing HAP composition.
+ export class DeferredApiExecutor implements ApiExecutor {
++  private runtime: PublicRuntime = new PublicRuntime();
+   async execute(api: ApiCall, input: string): Promise<string> {
+-    // TODO(logic): inject the migrated public-API implementation at the native logic phase.
+-    throw new Error(`deferred:logic — ${api.id} 的真实公开 API 实现尚未接入`);
+-  }
+-  cancel(): void {
+-    // No underlying task exists: this executor rejects before starting any protocol call.
+-    // The native logic phase supplies an executor whose cancel() aborts real work.
++    return this.runtime.execute(api.id, api.title, api.parameterTypes, input);
+   }
++  cancel(): void { this.runtime.cancel(); }
+ }
+diff --git a/features/apiconsole/src/main/ets/viewmodel/ApiViewModel.ets b/features/apiconsole/src/main/ets/viewmodel/ApiViewModel.ets
+index 614a3c3..fba29f1 100644
+--- a/features/apiconsole/src/main/ets/viewmodel/ApiViewModel.ets
++++ b/features/apiconsole/src/main/ets/viewmodel/ApiViewModel.ets
+@@ -1,5 +1,7 @@
++interface ErrorWithCause extends Error { cause?: Error; }
+ import { ApiCall, ApiExecutor, DeferredApiExecutor } from '../model/ApiCall';
+ import { Catalog } from '../model/Catalog';
++import { PublicCancellationError } from '../invocation/PublicRuntime';
+ 
+ export class ApiExecutionTimeoutError extends Error {
+   constructor() {
+@@ -75,9 +77,9 @@ export class ApiViewModel {
+       const result = await Promise.race([this.executor.execute(api, this.input), timeout]);
+       if (generation === this.generation) { this.output = `调用完成\n${result}`; }
+     } catch (error) {
+-      if (generation === this.generation) {
++      if (generation === this.generation && !(error instanceof PublicCancellationError)) {
+         const failure = error as Error;
+-        this.output = `调用失败：${failure.name}\n${failure.message}\n${(failure.stack ?? '').split('\n').slice(0, 8).join('\n')}`;
++        this.output = `调用失败：${failure.name}\n${this.failureMessage(failure)}\n${(failure.stack ?? '').split('\n').slice(0, 8).join('\n')}`;
+       }
+     } finally {
+       if (generation === this.generation) {
+@@ -87,6 +89,11 @@ export class ApiViewModel {
+     }
+   }
+ 
++  private failureMessage(failure: Error): string {
++    const withCause = failure as ErrorWithCause;
++    return withCause.cause?.message ?? failure.message;
++  }
++
+   private clearTimeout(): void {
+     if (this.timeoutId !== -1) { clearTimeout(this.timeoutId); this.timeoutId = -1; }
+   }

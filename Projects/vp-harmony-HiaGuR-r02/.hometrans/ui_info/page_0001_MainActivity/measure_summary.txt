@@ -1,0 +1,37 @@
+measure_pack —— page_0001_MainActivity
+  view tree : /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/view.xml
+  screenshot: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/screenshot.png
+  image     : 1080x2400
+  density   : 2.625  (source=device, confident=true — trustworthy)
+  app bounds: [0,0][1080,2400] = 411.43x914.29 vp
+  坐标系    : immersive (EdgeToEdge), root starts at the top of the screen; status bar 128px = 48.76vp (device_info.status_bar_px)
+      conversion: y inside the safe area (vp) = (screen y px - status bar px) / density, i.e. each region's safeTopVp; HarmonyOS content lives inside the safe area, so offsets use it, not the screen y
+  edge color: top=(250,250,250)  bottom=(250,250,250)  left=(250,250,250)  right=(250,250,250)  center=(214,215,215)
+  registration: unverified (0 anchors) — no solid block to anchor on; registration not verified (not a pass)
+  regions   : 17 / all nodes 22
+  文本取色  : (foreground = mode of the pixels farthest from the background, background = most frequent pixel; M3 on* roles differ by only a few dozen gray levels, do not judge by eye)
+      node   4  #000000 on #FAFAFA  TextView  "EUDI OpenID4VP API 测试"
+      node   6  #646464 on #FAFAFA  EditText  "搜索类型、方法或 API 编号"
+      node   7  #737373 on #FAFAFA  TextView  "公开可调用项：1210；当前显示：1210"
+      node  10  #1C1C1C on #FAFAFA  Button  "Client.Preregistered()&#10;ope"
+      node  11  #1C1C1C on #FAFAFA  Button  "Client.Preregistered.clientId&"
+      node  12  #1C1C1C on #FAFAFA  Button  "Client.Preregistered.legalName"
+      node  13  #1C1C1C on #FAFAFA  Button  "Client.Preregistered.copy()&#1"
+      node  14  #1C1C1C on #FAFAFA  Button  "Client.Preregistered.component"
+      node  15  #1C1C1C on #FAFAFA  Button  "Client.Preregistered.component"
+      node  16  #1C1C1C on #F9F9F9  Button  "Client.RedirectUri()&#10;openi"
+      node  17  #1C1C1C on #F9F9F9  Button  "Client.RedirectUri.clientId&#1"
+      node  18  #1C1C1C on #F9F9F9  Button  "Client.RedirectUri.copy()&#10;"
+      node  19  #1C1C1C on #F9F9F9  Button  "Client.RedirectUri.component1("
+      node  20  #1C1C1C on #F9F9F9  Button  "Client.DecentralizedIdentifier"
+      ... 1 more, see inkColor/bgColor in measure_pack.json
+  文本左缘  : (TextView box to the app content left edge; same group = same indent, compared group by group in Phase 5 「水平内缩证据」)
+         9.14vp: "EUDI OpenID4VP API 测试", "搜索类型、方法或 API 编号", "公开可调用项：1210；当前显示：1210"
+        18.29vp: "Client.Preregistered()&#", "Client.Preregistered.cli", "Client.Preregistered.leg", "Client.Preregistered.cop", "Client.Preregistered.com", "Client.Preregistered.com" … 12 in total
+  文本右缘  : (TextView box to the app content right edge; only boxes at least half as wide are listed)
+         9.14vp: "EUDI OpenID4VP API 测试", "搜索类型、方法或 API 编号", "公开可调用项：1210；当前显示：1210"
+        18.29vp: "Client.Preregistered()&#", "Client.Preregistered.cli", "Client.Preregistered.leg", "Client.Preregistered.cop", "Client.Preregistered.com", "Client.Preregistered.com" … 12 in total
+  written   : /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity/measure_pack.json
+
+Note: this pack gives **measured values** only. Whether the page is immersive, whether an anchor is 固定偏移 or 由父尺寸推导,
+and the icon L1/L2/L3 tier must all be decided by re-reading the Android source (Phase 4.2 / 4.3); they are outside this pack.

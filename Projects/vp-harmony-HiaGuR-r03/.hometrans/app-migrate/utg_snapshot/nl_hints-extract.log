@@ -1,0 +1,3 @@
+nl_hints extract: 1 code-name steps -> /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/app-migrate/utg_static/nl_hints_worklist.json
+  hint_language=en — Write every nl_hint in English — this app's own UI language. The explorer (a2h-utg-explorer compile_tasks) taps the quoted text of each hint on the live screen, which is in English, so text in another language matches nothing. Quote on-screen text exactly as the UI renders it. Every item also carries `write_in_language`.
+Fill each item's `nl_hint`, save as nl_hints_answers.json, then run apply.

@@ -1,0 +1,19 @@
+{
+ "resources": {
+  "kind": "skill-agent",
+  "answers": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/work/resources.report.md",
+  "bound_at": 1795789712.284
+ },
+ "view_interactions_part0": {
+  "kind": "reviewer",
+  "answers": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/utg_static/view_interactions_answers.part0.json",
+  "bound_at": 1795789753.406,
+  "session": "/root/utg_interactions_review"
+ },
+ "nl_hints_part0": {
+  "kind": "reviewer",
+  "answers": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/utg_static/nl_hints_answers.part0.json",
+  "bound_at": 1795789753.468,
+  "session": "/root/utg_hints_review"
+ }
+}

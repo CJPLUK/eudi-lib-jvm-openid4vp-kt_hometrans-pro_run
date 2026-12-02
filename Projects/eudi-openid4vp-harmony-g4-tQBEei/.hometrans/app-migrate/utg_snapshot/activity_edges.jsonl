@@ -1,0 +1,1 @@
+{"source": "activity:MainActivity", "target": "activity:ApiActivity", "mechanism": "startActivity-explicit", "trigger": "onClick@vpapp/src/main/kotlin/Activities.kt:50", "guard": null, "args": {"source_resolved_by": "graph-node-class"}, "provenance": "static:homegraph", "confidence": 1.0}

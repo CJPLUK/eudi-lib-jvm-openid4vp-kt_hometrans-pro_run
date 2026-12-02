@@ -1,0 +1,427 @@
+[
+  {
+    "id": "unk_565d068d43480b38bff70de8ebbb733b4adcda8fb890582e9df27198438fe4fd",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_6f16b1df6f526055f5c6cb831648463e08130004d80d46118bd6ff3be01e24ff",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_0219f330a007d5037b82cc87e374b1ac03fef0e2c63879a7db716663d995bab4",
+    "scope": "composition",
+    "referring_file": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+    "locator": "eu.europa.ec.eudi.openid4vp.SupportedClientIdPrefix.X509SanDns",
+    "reason": "unresolved-source-unit",
+    "relevance_review": {
+      "status": "reviewed",
+      "conclusion": "blocks-composition"
+    },
+    "next_action": "Resolve the recorded static reference and inspect its target"
+  },
+  {
+    "id": "unk_4303919df6f46877de366f037b9d2de19a344b30e7229b73fa2d7be847ae299c",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_3a635a59ecd88fc9f721893f3e1ac84e24ac21664e763b9743e78f00e5b049e8",
+    "scope": "composition",
+    "page_id": "activity:MainActivity",
+    "reason": "external-entry-unresolved",
+    "cause": "zero-inbound",
+    "candidate_ids": [
+      "cand_b9bd4d8a2ebd0ce878e354665858de0561b4564d31583225448fd4c6c8e4a83f"
+    ],
+    "referring_file": "vpapp/src/main/AndroidManifest.xml",
+    "locator": "vpapp/src/main/AndroidManifest.xml",
+    "relevance_review": {
+      "status": "reviewed",
+      "conclusion": "blocks-composition"
+    },
+    "candidate_id": "cand_b9bd4d8a2ebd0ce878e354665858de0561b4564d31583225448fd4c6c8e4a83f",
+    "next_action": "Identify external, restored, route-table, or shared-state inputs for the zero-inbound page",
+    "evidence_refs": []
+  },
+  {
+    "id": "unk_c8c8e5c60b53a7eec23a623f97f8a30f16888cad9000eb5c422b50ca1781c51e",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Util.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_3b9bc412512356989a5afd0b5c0d9a0d5a96b3902eaf1831849f5354f5c89030",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_7e6959510a322c6c1bea57fa4621d2278e577d361dc67a251f0f342b37db765a",
+    "scope": "source-unit",
+    "locator": "vpapp/src/test/kotlin/bench/ClaimBindingTests.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_d309eae8ee549161e6050bf6e84af3633efb8aaffe5847f58968a524a76ef77e",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_c7b646b7d46c964857a8272fb52af3e64cb719f783e13effd3fe30485d54e361",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Json.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_ea57d49e8172780344bc878285dc2e6bea42d751f1d69c274e326b3922af7abf",
+    "scope": "source-unit",
+    "locator": "openid4vp/build.gradle.kts",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_059b6bc79029702dd89fd298456e839881cb714ae732c57201a21519a3446626",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_25c24fb58deee049ad4416934097bdb9ef8b0aa17d7f16497ec4a50a88bd11a6",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_4eb906748b3a2342dddce85e3989ecb3cc486c7b7bb4b5f2b2a69e1a7a61fe7a",
+    "scope": "source-unit",
+    "locator": "vpapp/src/main/kotlin/BenchBindings0.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_a9a6fdb35790ce75501f28f02f7f47bc0b2f6d74c52a478fcf0b4adca67aa5c8",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/AuthorizationRequest.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_6969397f6d9271576e3a66b571a5b93789b87131b87fb63d0d80d9d5d22c327c",
+    "scope": "source-unit",
+    "locator": "vpapp/src/test/kotlin/bench/PublicApiTest.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_c0a96eff73e1211a187dd28d3353080560b93491bdce42d1d767297a50125fca",
+    "scope": "source-unit",
+    "locator": "vpapp/src/main/kotlin/TypeCatalog.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_6ac67dd2226a95f521850d926b310f3ca69d0c9e52d2690a90ba9dcc13e6fa2f",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_4effd3f6f421aff6b43929d3ca26c5dafee862fe280e45ef7f64d8467d56b90f",
+    "scope": "source-unit",
+    "locator": "vpapp/src/test/kotlin/bench/P1PresentationProtocolTest.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_99ec7744a07effd21e37b80a105bbc124106c58bc5fe01846b99282702793bdf",
+    "scope": "composition",
+    "referring_file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+    "locator": "eu.europa.ec.eudi.openid4vp.internal.request.UnvalidatedRequest.JwtSecured.PassByReference",
+    "reason": "unresolved-source-unit",
+    "relevance_review": {
+      "status": "reviewed",
+      "conclusion": "blocks-composition"
+    },
+    "next_action": "Resolve the recorded static reference and inspect its target"
+  },
+  {
+    "id": "unk_be45cece0c6d1667ad8b2e53ae4d6cb4f629610290a610cbd6557604d25a8c80",
+    "scope": "composition",
+    "referring_file": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+    "locator": "Base64",
+    "reason": "unresolved-source-unit",
+    "relevance_review": {
+      "status": "reviewed",
+      "conclusion": "blocks-composition"
+    },
+    "next_action": "Resolve the recorded static reference and inspect its target"
+  },
+  {
+    "id": "unk_525e593b9b72c2f16c874ee31463be0f701e1a2cd3cdca363f207e7bf8ecebc8",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_c76fde795f01fd452d4da213daf8750ed581f4018d425b95c9229bebf726ab8f",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/ResultOps.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_e85a5f41c3c3a67ca6eb38fe18030351f89801ae1877b39f37f6f4e06b035085",
+    "scope": "source-unit",
+    "locator": "vpapp/src/main/kotlin/BenchBindings8.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_27d59daba4c2a01edec67c7c469bb546fe1b48b21f6fb57be9c1439dcfb01719",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_be9ae1afc2af6d8e02e4553cb62346cc11891ad1d5d968c022b29eed584105f9",
+    "scope": "composition",
+    "page_id": "activity:MainActivity",
+    "reason": "external-entry-input-unresolved",
+    "cause": "runtime-input-not-static",
+    "candidate_ids": [
+      "cand_8153054eca500fe998f599291f92c3869db1e5cd6b4f36015884056c6847731f"
+    ],
+    "referring_file": "vpapp/src/main/AndroidManifest.xml",
+    "locator": "vpapp/src/main/AndroidManifest.xml",
+    "relevance_review": {
+      "status": "reviewed",
+      "conclusion": "blocks-composition"
+    },
+    "candidate_id": "cand_8153054eca500fe998f599291f92c3869db1e5cd6b4f36015884056c6847731f",
+    "next_action": "Inspect inputs supplied by external native hosts",
+    "evidence_refs": []
+  },
+  {
+    "id": "unk_085d3c077afa0c280d685225d1a4d32df7ee692ff88c06df01fe3377dd86d350",
+    "scope": "composition",
+    "referring_file": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+    "locator": "Base64",
+    "reason": "unresolved-source-unit",
+    "relevance_review": {
+      "status": "reviewed",
+      "conclusion": "blocks-composition"
+    },
+    "next_action": "Resolve the recorded static reference and inspect its target"
+  },
+  {
+    "id": "unk_695bb2547f72d5529604a6148b2e2c955cef2e5332e2c57eaec1029362cef0db",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/HttpClient.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_707f8bf8b7dc6193c7e3f2fab76e558edc486aedac2abb598eb4811c618fa997",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_fdfce18e8b4d2d641b8b232c254804accc89f62fd1e4a8866c9a70626dfa625e",
+    "scope": "composition",
+    "referring_file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+    "locator": "eu.europa.ec.eudi.openid4vp.internal.request.UnvalidatedRequest.JwtSecured.PassByValue",
+    "reason": "unresolved-source-unit",
+    "relevance_review": {
+      "status": "reviewed",
+      "conclusion": "blocks-composition"
+    },
+    "next_action": "Resolve the recorded static reference and inspect its target"
+  },
+  {
+    "id": "unk_226128381bb2a6e5aeb23671f1cd9696f9fac5d36ffa4d6ccfc4fc7348b9cc4f",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_817563a953a80bbdb1158c03f36c414287ca8f18b77d7124043890d3417dc220",
+    "scope": "source-unit",
+    "locator": "vpapp/src/main/kotlin/Catalog.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_605e4e1ce09edbfc3c23bf68e8538d0b299eff3288abc78728669e97b7ddd120",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_8bf1a0372b0e32aa422be9b7353b7643c8f869ab66eb5f5d5e8009b5435dc342",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_c978f84b25e0824fe031b7a6961c74aa48dc5bbf54fc911f59300064608ae3d6",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_7dbbb418aeeefb5f411cab3a554d1ed2c7f44fd25ab282193394db025b1e08fb",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/ClientTest.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_4c113904df1637969f902fb7c1217a8e3155ef9258550dd4c7791cfc63196c81",
+    "scope": "composition",
+    "referring_file": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+    "locator": "eu.europa.ec.eudi.openid4vp.SupportedClientIdPrefix.X509Hash",
+    "reason": "unresolved-source-unit",
+    "relevance_review": {
+      "status": "reviewed",
+      "conclusion": "blocks-composition"
+    },
+    "next_action": "Resolve the recorded static reference and inspect its target"
+  },
+  {
+    "id": "unk_cfa1743951a1d624bdf5b720b3c9e6ce4029639ed98f1e525cec73b40bc06199",
+    "scope": "composition",
+    "page_id": "activity:MainActivity",
+    "reason": "cold-start-input-unresolved",
+    "cause": "runtime-input-not-static",
+    "candidate_ids": [
+      "cand_965e36059d0152c39c1859ad8f56746663cf30eb79ff669303cd92adb853775e"
+    ],
+    "referring_file": "vpapp/src/main/AndroidManifest.xml",
+    "locator": "vpapp/src/main/AndroidManifest.xml",
+    "relevance_review": {
+      "status": "reviewed",
+      "conclusion": "blocks-composition"
+    },
+    "candidate_id": "cand_965e36059d0152c39c1859ad8f56746663cf30eb79ff669303cd92adb853775e",
+    "next_action": "Inspect cold-start query and saved inputs at the recorded entry source",
+    "evidence_refs": []
+  },
+  {
+    "id": "unk_7408388f482dd36d6a0d69ecf9bc08f9bcb8fefa69c0a50f9f87e7270f4047b2",
+    "scope": "composition",
+    "page_id": "activity:MainActivity",
+    "reason": "outbound-unresolved",
+    "cause": "outbound-target-unresolved",
+    "candidate_ids": [],
+    "referring_file": "vpapp/src/main/AndroidManifest.xml",
+    "locator": "onClick@vpapp/src/main/kotlin/Activities.kt:50",
+    "relevance_review": {
+      "status": "reviewed",
+      "conclusion": "blocks-composition"
+    },
+    "next_action": "Resolve the recorded outbound call or dynamic dispatch and revalidate the target",
+    "evidence_refs": []
+  },
+  {
+    "id": "unk_e045ce5b42b175f6fe96dce39d9d220347489701da0aaf0eddf8e36d2626b7e9",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_e0e23f926d01d821d3ade837a0a0a06d8fd3f7b970be22b89dca2d1863e08180",
+    "scope": "source-unit",
+    "locator": "vpapp/src/main/kotlin/Activities.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_0096e57627fb229a77db8ed775d9d462ba057bfd0b0ca7115bb4ba850f6f10f9",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_bb37b9e87e9505532e56d3bd9601b5effd42fbcbacd5125c3613274d6bdcf84e",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcherTest.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_7bb0866c750fd14e5f8ecfe54636d0f285b3eae03947071081f5b13017dd4242",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/UriSupport.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_79a0287529ddb17640543a76aeee9ba4234d8acc60817724a88cc6d365fdf7fd",
+    "scope": "source-unit",
+    "locator": "vpapp/src/main/kotlin/Runtime.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_8c70b934fedbeb0ca64bc9943c2ef6e45aa39843aa08a102dd29e0bfd7ceb9e0",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_5974422134ab21554f4746749449d1858495c0eed27e67ecbea6c43426c74c76",
+    "scope": "source-unit",
+    "locator": "vpapp/src/main/AndroidManifest.xml",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_bed974f768500e6dd3c6612baa572eb35f31338fd08b51680de0b591be714aa8",
+    "scope": "source-unit",
+    "locator": "vpapp/src/test/kotlin/bench/P1PresentationContractsTest.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_8a51157d8e12c117b328a4697c89f558b2b6f7c87ebada768ef164a8a5404cf3",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  },
+  {
+    "id": "unk_0a8ba79fd6f5a97d9a8f9ebf0e6d9fb0e0ffaeedb1c54f9c349008fc7fc9ecf0",
+    "scope": "source-unit",
+    "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/JWSAlgorithmSerializer.kt",
+    "reason": "review-required",
+    "next_action": "Review the source unit for user-visible behavior"
+  }
+]

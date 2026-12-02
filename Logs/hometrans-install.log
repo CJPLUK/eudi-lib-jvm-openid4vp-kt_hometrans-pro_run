@@ -1,0 +1,25 @@
+
+> @buaa_smat/hometrans@26.0.0 prepare
+> node scripts/build.js
+
+[build] compiling TypeScript…
+[build] chmod +x dist/cli/index.js
+[build] copied src/cli/editors.json -> dist/cli/editors.json
+[build] done.
+
+added 42 packages, and audited 43 packages in 3s
+
+3 packages are looking for funding
+  run `npm fund` for details
+
+2 vulnerabilities (1 low, 1 high)
+
+To address all issues, run:
+  npm audit fix
+
+Run `npm audit` for details.
+npm warn allow-scripts 2 packages have install scripts not yet covered by allowScripts:
+npm warn allow-scripts   esbuild@0.28.0 (postinstall: node install.js)
+npm warn allow-scripts   fsevents@2.3.3 (install: (install scripts present))
+npm warn allow-scripts
+npm warn allow-scripts Run `npm approve-scripts --allow-scripts-pending` to review, or `npm approve-scripts <pkg>` to allow.

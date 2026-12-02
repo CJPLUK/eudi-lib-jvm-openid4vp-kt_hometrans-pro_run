@@ -1,0 +1,4 @@
+Screenshot saved to /Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/acceptance/device-r04/dcql-reference/observed.png
+
+New cli version 1.3.13-alpha available, run `devecocli update` to update
+New docs version 1.3.13-alpha available, run `devecocli docs update` to upgrade

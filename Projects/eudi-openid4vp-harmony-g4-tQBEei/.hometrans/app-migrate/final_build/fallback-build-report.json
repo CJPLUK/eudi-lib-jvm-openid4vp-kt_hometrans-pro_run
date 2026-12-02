@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "build": "SUCCESS",
+  "harmony_project_dir": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei",
+  "command": [
+    "devecocli",
+    "build"
+  ],
+  "iterations": 1,
+  "total_errors_fixed": 0,
+  "build_mode_detected": "unsigned — app.signingConfigs is empty",
+  "build_type": "Unsigned HAP",
+  "hap_paths": [
+    "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/products/bench/build/default/outputs/default/bench-default-unsigned.hap"
+  ],
+  "signing_config_used": null,
+  "build_profile": "untouched",
+  "build_profile_sha256": "3632981deda1613728beb09bfb6a59e9eddf2578b68d212916f164f752953608",
+  "changes": [],
+  "commit": null,
+  "note": "Build succeeded on first attempt; no compilation fixes required. No source changes or commit. This compilation gate does not change migration group failures.",
+  "completed_at": "2026-11-27T15:10:45.152574+00:00"
+}

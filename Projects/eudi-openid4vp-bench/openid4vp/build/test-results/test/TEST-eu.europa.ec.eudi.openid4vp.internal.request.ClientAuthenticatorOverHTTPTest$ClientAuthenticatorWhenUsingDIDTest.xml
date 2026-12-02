@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="when handling a request with `decentralized_identifier` prefix" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-30T12:36:07.410Z" hostname="local-user" time="0.016">
+  <properties/>
+  <testcase name="if resolution fails, authentication fails()" classname="eu.europa.ec.eudi.openid4vp.internal.request.ClientAuthenticatorOverHTTPTest$ClientAuthenticatorWhenUsingDIDTest" time="0.002"/>
+  <testcase name="if kid JOSE HEADER is missing, authentication fails()" classname="eu.europa.ec.eudi.openid4vp.internal.request.ClientAuthenticatorOverHTTPTest$ClientAuthenticatorWhenUsingDIDTest" time="0.001"/>
+  <testcase name="if kid JOSE HEADER is DID URL but not a sub-resource of client_id, authentication fails()" classname="eu.europa.ec.eudi.openid4vp.internal.request.ClientAuthenticatorOverHTTPTest$ClientAuthenticatorWhenUsingDIDTest" time="0.001"/>
+  <testcase name="if resolution succeeds, authentication succeeds()" classname="eu.europa.ec.eudi.openid4vp.internal.request.ClientAuthenticatorOverHTTPTest$ClientAuthenticatorWhenUsingDIDTest" time="0.002"/>
+  <testcase name="if kid extends victim DID identifier, authentication fails()" classname="eu.europa.ec.eudi.openid4vp.internal.request.ClientAuthenticatorOverHTTPTest$ClientAuthenticatorWhenUsingDIDTest" time="0.002"/>
+  <testcase name="if kid uses registrable name extension of victim DID, authentication fails()" classname="eu.europa.ec.eudi.openid4vp.internal.request.ClientAuthenticatorOverHTTPTest$ClientAuthenticatorWhenUsingDIDTest" time="0.002"/>
+  <testcase name="if kid JOSE HEADER is not a DID URL, authentication fails()" classname="eu.europa.ec.eudi.openid4vp.internal.request.ClientAuthenticatorOverHTTPTest$ClientAuthenticatorWhenUsingDIDTest" time="0.002"/>
+  <testcase name="if request is not signed, authentication fails()" classname="eu.europa.ec.eudi.openid4vp.internal.request.ClientAuthenticatorOverHTTPTest$ClientAuthenticatorWhenUsingDIDTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="bench.tests.ButtonInstrumentedTest" tests="4" failures="0" errors="0" skipped="0" time="7.718" timestamp="2026-11-26T17:58:33" hostname="localhost">
+  <properties>
+    <property name="device" value="EUDI_API_35(AVD) - 15" />
+    <property name="flavor" value="" />
+    <property name="project" value=":vpapp" />
+  </properties>
+  <testcase name="dcqlSerializerButtonRoundTripsNestedQuery" classname="bench.tests.ButtonInstrumentedTest" time="2.072" />
+  <testcase name="dcqlSerializerButtonDisplaysReferenceAndSyntaxErrors" classname="bench.tests.ButtonInstrumentedTest" time="1.57" />
+  <testcase name="runButtonInvokesLibraryConstructor" classname="bench.tests.ButtonInstrumentedTest" time="0.361" />
+  <testcase name="everyCatalogEntryAppearsAsButton" classname="bench.tests.ButtonInstrumentedTest" time="0.482" />
+</testsuite>

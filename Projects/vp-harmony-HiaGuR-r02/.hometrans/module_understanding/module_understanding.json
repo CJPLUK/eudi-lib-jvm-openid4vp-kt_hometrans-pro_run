@@ -1,0 +1,342 @@
+{
+  "target_directory": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02",
+  "target_directory_name": "vp-harmony-HiaGuR-r02",
+  "hometrans_directory": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans",
+  "module_understanding_directory": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/module_understanding",
+  "content_scan_directories": [
+    "products/vpworkbench",
+    "features/apiworkbench",
+    "features/presentationprotocol",
+    "common/runtimeservices"
+  ],
+  "content_scan_resolution": {
+    "requires_user_input": false,
+    "target_directory": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02",
+    "build_profile_path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/build-profile.json5",
+    "content_scan_directories": [
+      "products/vpworkbench",
+      "features/apiworkbench",
+      "features/presentationprotocol",
+      "common/runtimeservices"
+    ],
+    "resolution": "build_profile_modules"
+  },
+  "scope_mode": "project-source",
+  "module_types": {
+    "products/vpworkbench": "HAP",
+    "features/apiworkbench": "HAR",
+    "features/presentationprotocol": "HAR",
+    "common/runtimeservices": "HAR"
+  },
+  "module_update_plan_path": "module_update_plan.json",
+  "incremental_state_path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/module_understanding/.module_semantic_docs_state.json",
+  "project_structure_tree": "common/\n└── runtimeservices/  # HAR\n    └── src/\n        └── main/\n            └── ets/\n                ├── components/\n                ├── cryptography/\n                ├── preferences/\n                └── transport/\nfeatures/\n├── apiworkbench/  # HAR\n│   └── src/\n│       └── main/\n│           └── ets/\n│               ├── components/\n│               ├── execution/\n│               ├── model/\n│               ├── pages/\n│               └── viewmodel/\n└── presentationprotocol/  # HAR\n    └── src/\n        └── main/\n            └── ets/\n                ├── components/\n                ├── queries/\n                ├── requests/\n                └── responses/\nproducts/\n└── vpworkbench/  # HAP\n    └── src/\n        └── main/\n            └── ets/\n                ├── applicationability/\n                ├── entryability/\n                └── pages/",
+  "module_dirs": [
+    {
+      "path": "common",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "runtimeservices"
+      ],
+      "direct_module_structure_tree": "./\n└── runtimeservices/",
+      "module_design_structure_tree": "./\n└── runtimeservices/",
+      "module_design_path": "common/module_design.md"
+    },
+    {
+      "path": "common/runtimeservices",
+      "direct_source_files": [
+        "BuildProfile.ets",
+        "Index.ets"
+      ],
+      "direct_child_dirs": [
+        "src"
+      ],
+      "direct_module_structure_tree": "./\n├── BuildProfile.ets\n├── Index.ets\n└── src/",
+      "module_design_structure_tree": "./\n├── BuildProfile.ets\n├── Index.ets\n└── src/",
+      "module_design_path": "common/runtimeservices/module_design.md"
+    },
+    {
+      "path": "features",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "apiworkbench",
+        "presentationprotocol"
+      ],
+      "direct_module_structure_tree": "./\n├── apiworkbench/\n└── presentationprotocol/",
+      "module_design_structure_tree": "./\n├── apiworkbench/\n└── presentationprotocol/",
+      "module_design_path": "features/module_design.md"
+    },
+    {
+      "path": "features/apiworkbench",
+      "direct_source_files": [
+        "BuildProfile.ets",
+        "Index.ets"
+      ],
+      "direct_child_dirs": [
+        "src"
+      ],
+      "direct_module_structure_tree": "./\n├── BuildProfile.ets\n├── Index.ets\n└── src/",
+      "module_design_structure_tree": "./\n├── BuildProfile.ets\n├── Index.ets\n└── src/\n    └── main/\n        └── ets/\n            ├── model/\n            ├── pages/\n            └── viewmodel/",
+      "module_design_path": "features/apiworkbench/module_design.md"
+    },
+    {
+      "path": "features/apiworkbench/src",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "main"
+      ],
+      "direct_module_structure_tree": "./\n└── main/",
+      "module_design_structure_tree": "./\n└── main/\n    └── ets/\n        ├── model/\n        ├── pages/\n        └── viewmodel/",
+      "module_design_path": "features/apiworkbench/src/module_design.md"
+    },
+    {
+      "path": "features/apiworkbench/src/main",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "ets"
+      ],
+      "direct_module_structure_tree": "./\n└── ets/",
+      "module_design_structure_tree": "./\n└── ets/\n    ├── model/\n    ├── pages/\n    └── viewmodel/",
+      "module_design_path": "features/apiworkbench/src/main/module_design.md"
+    },
+    {
+      "path": "features/apiworkbench/src/main/ets",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "components",
+        "execution",
+        "model",
+        "pages",
+        "viewmodel"
+      ],
+      "direct_module_structure_tree": "./\n├── components/\n├── execution/\n├── model/\n├── pages/\n└── viewmodel/",
+      "module_design_structure_tree": "./\n├── components/\n├── execution/\n├── model/\n├── pages/\n└── viewmodel/",
+      "module_design_path": "features/apiworkbench/src/main/ets/module_design.md"
+    },
+    {
+      "path": "features/apiworkbench/src/main/ets/model",
+      "direct_source_files": [
+        "ApiCatalogModel.ets"
+      ],
+      "direct_child_dirs": [],
+      "direct_module_structure_tree": "./\n└── ApiCatalogModel.ets",
+      "module_design_structure_tree": "./\n└── ApiCatalogModel.ets",
+      "module_design_path": "features/apiworkbench/src/main/ets/model/module_design.md"
+    },
+    {
+      "path": "features/apiworkbench/src/main/ets/pages",
+      "direct_source_files": [
+        "ApiPage.ets",
+        "MainPage.ets"
+      ],
+      "direct_child_dirs": [],
+      "direct_module_structure_tree": "./\n├── ApiPage.ets\n└── MainPage.ets",
+      "module_design_structure_tree": "./\n├── ApiPage.ets\n└── MainPage.ets",
+      "module_design_path": "features/apiworkbench/src/main/ets/pages/module_design.md"
+    },
+    {
+      "path": "features/apiworkbench/src/main/ets/viewmodel",
+      "direct_source_files": [
+        "ApiViewModel.ets",
+        "MainViewModel.ets"
+      ],
+      "direct_child_dirs": [],
+      "direct_module_structure_tree": "./\n├── ApiViewModel.ets\n└── MainViewModel.ets",
+      "module_design_structure_tree": "./\n├── ApiViewModel.ets\n└── MainViewModel.ets",
+      "module_design_path": "features/apiworkbench/src/main/ets/viewmodel/module_design.md"
+    },
+    {
+      "path": "features/presentationprotocol",
+      "direct_source_files": [
+        "BuildProfile.ets",
+        "Index.ets"
+      ],
+      "direct_child_dirs": [
+        "src"
+      ],
+      "direct_module_structure_tree": "./\n├── BuildProfile.ets\n├── Index.ets\n└── src/",
+      "module_design_structure_tree": "./\n├── BuildProfile.ets\n├── Index.ets\n└── src/",
+      "module_design_path": "features/presentationprotocol/module_design.md"
+    },
+    {
+      "path": "products",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "vpworkbench"
+      ],
+      "direct_module_structure_tree": "./\n└── vpworkbench/",
+      "module_design_structure_tree": "./\n└── vpworkbench/\n    └── src/\n        └── main/\n            └── ets/\n                ├── applicationability/\n                └── pages/",
+      "module_design_path": "products/module_design.md"
+    },
+    {
+      "path": "products/vpworkbench",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "src"
+      ],
+      "direct_module_structure_tree": "./\n└── src/",
+      "module_design_structure_tree": "./\n└── src/\n    └── main/\n        └── ets/\n            ├── applicationability/\n            └── pages/",
+      "module_design_path": "products/vpworkbench/module_design.md"
+    },
+    {
+      "path": "products/vpworkbench/src",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "main"
+      ],
+      "direct_module_structure_tree": "./\n└── main/",
+      "module_design_structure_tree": "./\n└── main/\n    └── ets/\n        ├── applicationability/\n        └── pages/",
+      "module_design_path": "products/vpworkbench/src/module_design.md"
+    },
+    {
+      "path": "products/vpworkbench/src/main",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "ets"
+      ],
+      "direct_module_structure_tree": "./\n└── ets/",
+      "module_design_structure_tree": "./\n└── ets/\n    ├── applicationability/\n    └── pages/",
+      "module_design_path": "products/vpworkbench/src/main/module_design.md"
+    },
+    {
+      "path": "products/vpworkbench/src/main/ets",
+      "direct_source_files": [],
+      "direct_child_dirs": [
+        "applicationability",
+        "entryability",
+        "pages"
+      ],
+      "direct_module_structure_tree": "./\n├── applicationability/\n├── entryability/\n└── pages/",
+      "module_design_structure_tree": "./\n├── applicationability/\n├── entryability/\n└── pages/",
+      "module_design_path": "products/vpworkbench/src/main/ets/module_design.md"
+    },
+    {
+      "path": "products/vpworkbench/src/main/ets/applicationability",
+      "direct_source_files": [
+        "ApplicationAbility.ets"
+      ],
+      "direct_child_dirs": [],
+      "direct_module_structure_tree": "./\n└── ApplicationAbility.ets",
+      "module_design_structure_tree": "./\n└── ApplicationAbility.ets",
+      "module_design_path": "products/vpworkbench/src/main/ets/applicationability/module_design.md"
+    },
+    {
+      "path": "products/vpworkbench/src/main/ets/pages",
+      "direct_source_files": [
+        "ApiPage.ets",
+        "MainPage.ets"
+      ],
+      "direct_child_dirs": [],
+      "direct_module_structure_tree": "./\n├── ApiPage.ets\n└── MainPage.ets",
+      "module_design_structure_tree": "./\n├── ApiPage.ets\n└── MainPage.ets",
+      "module_design_path": "products/vpworkbench/src/main/ets/pages/module_design.md"
+    }
+  ],
+  "structural_dirs": [
+    ".",
+    "common",
+    "common/runtimeservices/src",
+    "common/runtimeservices/src/main",
+    "common/runtimeservices/src/main/ets",
+    "common/runtimeservices/src/main/ets/components",
+    "common/runtimeservices/src/main/ets/cryptography",
+    "common/runtimeservices/src/main/ets/preferences",
+    "common/runtimeservices/src/main/ets/transport",
+    "features",
+    "features/apiworkbench/src",
+    "features/apiworkbench/src/main",
+    "features/apiworkbench/src/main/ets",
+    "features/apiworkbench/src/main/ets/components",
+    "features/apiworkbench/src/main/ets/execution",
+    "features/presentationprotocol/src",
+    "features/presentationprotocol/src/main",
+    "features/presentationprotocol/src/main/ets",
+    "features/presentationprotocol/src/main/ets/components",
+    "features/presentationprotocol/src/main/ets/queries",
+    "features/presentationprotocol/src/main/ets/requests",
+    "features/presentationprotocol/src/main/ets/responses",
+    "products",
+    "products/vpworkbench",
+    "products/vpworkbench/src",
+    "products/vpworkbench/src/main",
+    "products/vpworkbench/src/main/ets",
+    "products/vpworkbench/src/main/ets/entryability"
+  ],
+  "transitive_structural_dirs": [
+    ".",
+    "common",
+    "features",
+    "features/apiworkbench/src",
+    "features/apiworkbench/src/main",
+    "features/apiworkbench/src/main/ets",
+    "products",
+    "products/vpworkbench",
+    "products/vpworkbench/src",
+    "products/vpworkbench/src/main",
+    "products/vpworkbench/src/main/ets"
+  ],
+  "plain_structural_dirs": [
+    "common/runtimeservices/src",
+    "common/runtimeservices/src/main",
+    "common/runtimeservices/src/main/ets",
+    "common/runtimeservices/src/main/ets/components",
+    "common/runtimeservices/src/main/ets/cryptography",
+    "common/runtimeservices/src/main/ets/preferences",
+    "common/runtimeservices/src/main/ets/transport",
+    "features/apiworkbench/src/main/ets/components",
+    "features/apiworkbench/src/main/ets/execution",
+    "features/presentationprotocol/src",
+    "features/presentationprotocol/src/main",
+    "features/presentationprotocol/src/main/ets",
+    "features/presentationprotocol/src/main/ets/components",
+    "features/presentationprotocol/src/main/ets/queries",
+    "features/presentationprotocol/src/main/ets/requests",
+    "features/presentationprotocol/src/main/ets/responses",
+    "products/vpworkbench/src/main/ets/entryability"
+  ],
+  "excluded_dirs": [
+    "common/runtimeservices/build",
+    "common/runtimeservices/src/main/resources",
+    "common/runtimeservices/src/ohosTest",
+    "common/runtimeservices/src/test",
+    "features/apiworkbench/build",
+    "features/apiworkbench/oh_modules",
+    "features/apiworkbench/src/main/resources",
+    "features/apiworkbench/src/ohosTest",
+    "features/apiworkbench/src/test",
+    "features/presentationprotocol/build",
+    "features/presentationprotocol/oh_modules",
+    "features/presentationprotocol/src/main/resources",
+    "features/presentationprotocol/src/ohosTest",
+    "features/presentationprotocol/src/test",
+    "products/vpworkbench/build",
+    "products/vpworkbench/oh_modules",
+    "products/vpworkbench/src/main/resources",
+    "products/vpworkbench/src/mock",
+    "products/vpworkbench/src/ohosTest",
+    "products/vpworkbench/src/test"
+  ],
+  "existing_generated_docs": [
+    {
+      "path": "project_design.md",
+      "associated_directory": ".",
+      "type": "project_design"
+    }
+  ],
+  "scanner_outputs": {
+    "module_understanding": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/module_understanding/module_understanding.json",
+    "project_directory_structure": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/module_understanding/project_directory_structure.json",
+    "module_structure": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/module_understanding/module_structure.json",
+    "module_update_plan": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/module_understanding/module_update_plan.json",
+    "incremental_state": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/module_understanding/.module_semantic_docs_state.json"
+  },
+  "counts": {
+    "effective_dirs": 36,
+    "module_dirs": 18,
+    "direct_source_module_dirs": 8,
+    "structural_dirs": 28,
+    "transitive_structural_dirs": 11,
+    "plain_structural_dirs": 17,
+    "excluded_dirs": 20
+  }
+}

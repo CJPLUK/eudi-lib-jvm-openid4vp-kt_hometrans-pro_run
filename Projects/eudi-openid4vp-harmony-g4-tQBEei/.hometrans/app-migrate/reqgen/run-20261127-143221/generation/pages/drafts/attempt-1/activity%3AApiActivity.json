@@ -1,0 +1,372 @@
+{
+  "page_id": "activity:ApiActivity",
+  "title": "公开调用参数与结果",
+  "summary": "调用页面承接目录中选定的公开项目，展示该项目的调用信息和参数类型，并生成可编辑的 JSON 样本。用户可以运行真实调用、复用当前会话产生的对象引用，或在序列化器项目中提供样本查看编码与往返结果。页面明确显示进行中状态、成功输出和动态失败详情，调用结束后恢复运行操作。",
+  "discovery_digest": "9040dc6ffca9fe70885312b2c198cf5dc230e16173159adcbfb1875caa4db26f",
+  "scenarios": [
+    {
+      "title": "从目录打开有效调用项目",
+      "steps": [
+        "用户在目录中选择一个公开调用项目，携带所选编号进入调用页面。",
+        "页面根据编号读取目录中的标题、签名、源码位置及参数定义，展示标题、签名、源码来源文本和逐行参数名称与类型。",
+        "输入区按参数顺序生成格式化 JSON：_receiver 与 _extension 使用包含 $ref 且内容为 @1 的对象；去除首尾空白后以问号结尾的类型使用 null；String 开头使用空字符串，Boolean 开头使用 false，Int 或 Long 开头使用 1，List、Set、Collection 开头使用空数组，其余使用空对象；显示“运行 ”加项目标题的按钮，结果区域初始为空。"
+      ],
+      "contracts": {
+        "rules": [
+          {
+            "name": "参数样本生成",
+            "statement": "引用参数使用 $ref 指向 @1；可空类型取 null；文本取空字符串；布尔取 false；整数取 1；列表和集合取空数组；其余取空对象。"
+          }
+        ]
+      }
+    },
+    {
+      "title": "缺少所选编号时关闭调用页面",
+      "steps": [
+        "进入调用页面时没有携带所选项目编号，页面直接关闭。"
+      ]
+    },
+    {
+      "title": "点击运行进入正在调用状态",
+      "steps": [
+        "用户编辑当前 JSON 参数后点击运行按钮，按钮立即禁用，结果区域替换为“运行中…”。",
+        "系统将输入解析为 JSON 对象，执行当前项目对应的真实公开调用，单次执行限时为 30 秒，进行中无法再次点击运行按钮。"
+      ]
+    },
+    {
+      "title": "普通调用成功后显示可复用结果",
+      "steps": [
+        "用户提交合法 JSON 对象并运行当前项目，调用得到非空普通结果。",
+        "系统先解开调用结果包装；为成功值分配会话内递增的 @编号，保存编号与对象的对应关系，并将实际类型全名与对象文本组成结果；对象文本转换失败时使用实际类型全名。",
+        "结果区域显示“调用完成”及换行后的引用编号、实际类型和结果文本，运行按钮恢复可用。"
+      ]
+    },
+    {
+      "title": "调用得到空值时展示空值文本",
+      "steps": [
+        "用户提交合法 JSON 对象并运行当前项目，调用得到空值。",
+        "结果区域显示“调用完成”及换行后的 null，不为该空值分配引用编号，运行按钮恢复可用。"
+      ]
+    },
+    {
+      "title": "调用得到列表时展开限定数量子项",
+      "steps": [
+        "用户提交合法 JSON 对象并运行当前项目，调用得到列表结果。",
+        "结果区域显示“调用完成”及列表自身引用、实际类型和文本，随后按原顺序显示最多前 20 个元素；每个元素显示从 0 开始的索引及递归生成的引用、类型与文本，空元素显示 null，运行按钮恢复可用。"
+      ]
+    },
+    {
+      "title": "调用得到二元结果时展开子项",
+      "steps": [
+        "用户提交合法 JSON 对象并运行当前项目，调用得到二元结果。",
+        "结果区域显示“调用完成”及结果自身引用、实际类型和文本，随后依次显示 first 与 second 的递归结果；非空子项各自保存新引用，空子项显示 null，运行按钮恢复可用。"
+      ]
+    },
+    {
+      "title": "提供序列化样本后查看编码往返结果",
+      "steps": [
+        "用户进入序列化器获取项目，页面显示提供 json 样本可查看编码与往返结果以及空对象可获取引用的操作说明。",
+        "用户在 JSON 对象的 json 字段填入样本并点击运行，系统使用该项目取得的序列化器解码样本，再编码并再次解码编码结果。",
+        "结果区域显示“调用完成”与格式化 JSON，encoded 字段为首次编码结果，roundTrip 字段为再次解码后重新编码的结果，运行按钮恢复可用。"
+      ],
+      "contracts": {
+        "rules": [
+          {
+            "name": "序列化往返",
+            "statement": "读取 json 样本，依次解码、编码、再次解码；encoded 记录编码值，roundTrip 记录往返值，输出格式化 JSON。"
+          }
+        ]
+      }
+    },
+    {
+      "title": "省略序列化样本后获取对象引用",
+      "steps": [
+        "用户进入序列化器获取项目，将输入填写为不含 json 字段的 JSON 对象后点击运行。",
+        "结果区域显示“调用完成”及序列化器对象的递增引用编号、实际类型与文本，该引用可供后续调用使用，运行按钮恢复可用。"
+      ]
+    },
+    {
+      "title": "输入不是合法对象时显示解析失败",
+      "steps": [
+        "用户在参数输入区填写语法无效的 JSON、空文本或非对象 JSON 后点击运行。",
+        "结果区域显示“调用失败：”加实际错误类型全名，换行显示优先取底层原因的消息、没有底层原因时取当前错误消息，再换行显示最多前 8 条调用轨迹。",
+        "运行按钮恢复可用，用户输入保留在编辑区域，可修改后重新运行。"
+      ]
+    },
+    {
+      "title": "调用或样本转换失败时显示错误详情",
+      "steps": [
+        "用户提交可解析的参数后点击运行，所选调用或样本解码、编码、往返转换未成功完成。",
+        "结果区域显示“调用失败：”加实际错误类型全名，换行显示优先取底层原因的消息、没有底层原因时取当前错误消息，再换行显示最多前 8 条调用轨迹。",
+        "运行按钮恢复可用，用户输入保留在编辑区域，可修改后重新运行。"
+      ]
+    },
+    {
+      "title": "调用超过执行时限时显示超时详情",
+      "steps": [
+        "用户提交参数并点击运行，当前执行超过 30 秒的限制。",
+        "系统终止本次执行，结果区域显示“调用失败：”加实际超时错误类型全名，换行显示底层原因消息或当前消息，再换行显示最多前 8 条调用轨迹。",
+        "运行按钮恢复可用，用户输入保留在编辑区域，可再次运行。"
+      ],
+      "contracts": {
+        "rules": [
+          {
+            "name": "单次执行时限",
+            "statement": "单次执行限时 30 秒，超时展示动态失败详情后恢复运行按钮。"
+          }
+        ]
+      }
+    },
+    {
+      "title": "使用前次生成的引用执行调用",
+      "steps": [
+        "用户把前次调用得到的会话对象编号填入参数对象的 $ref 字段后点击运行。",
+        "系统优先解析 $ref，读取相同编号对应的现有对象，并检查该对象符合当前参数所要求的类型。",
+        "引用有效且类型兼容时，使用该对象执行所选调用，结果区域显示“调用完成”与本次结果，运行按钮恢复可用。"
+      ]
+    },
+    {
+      "title": "引用丢失或类型不兼容时显示失败",
+      "steps": [
+        "用户把不存在的会话编号或类型不兼容的对象编号填入参数对象的 $ref 字段后点击运行。",
+        "系统在读取引用及检查参数类型时终止本次调用，结果区域显示“调用失败：”加实际错误类型、底层原因消息或当前消息以及最多前 8 条调用轨迹。",
+        "运行按钮恢复可用，用户输入保留在编辑区域，可修改引用后重新运行。"
+      ]
+    },
+    {
+      "title": "使用复杂对象字段与可选默认值调用",
+      "steps": [
+        "用户在参数中填写复杂对象字段后点击运行；页面说明复杂参数支持构造字段、$type 指定具体类型或已有对象引用，省略的可选构造参数使用库默认值。",
+        "系统递归解释字段：可空类型的缺省或 null 使用空值；字符串缺省为空，字符缺省为 a，布尔缺省为 false，整数及小数缺省为 1；URI 与 URL 缺省为 https://issuer.example，时长缺省为 PT5M，时刻缺省为当前时刻，时钟缺省为当前 UTC 时钟，字节数组缺省为空；签名算法缺省为 ES256，加密算法缺省为 ECDH-ES，加密方式缺省为 A256GCM。",
+        "列表与集合按元素类型递归转换，集合去重；映射分别转换键和值，二元输入使用含两个元素的数组；枚举按名称精确匹配，未命中取首项；$type 指定已登记且兼容的具体类型后转换其余字段，单例直接使用已有实例；普通复杂对象选必需参数数量最少的公开构造方式，省略的可选字段使用库默认值；嵌套深度必须小于 16，成功后显示“调用完成”及结果。"
+      ]
+    },
+    {
+      "title": "销毁调用页面时取消进行中工作",
+      "steps": [
+        "用户在调用尚未完成时退出并销毁当前调用页面。",
+        "系统取消当前页面的执行任务，取消过程不在已经关闭的页面显示调用失败详情。"
+      ]
+    },
+    {
+      "title": "配置模拟响应后按完整网址匹配",
+      "steps": [
+        "用户为 HTTP 客户端参数填写包含 responses 的对象后点击运行所选项目。",
+        "本次调用需要请求时，使用请求完整网址作为 responses 的键取对应对象；读取文本 body 作为响应正文，缺省正文为 {}；读取整数 status 作为状态，缺省状态为 200；响应内容类型为 application/json。",
+        "调用依据模拟响应继续执行，完成后结果区域显示“调用完成”及本次结果，运行按钮恢复可用。"
+      ],
+      "contracts": {
+        "rules": [
+          {
+            "name": "模拟响应规则",
+            "statement": "responses 按完整请求网址精确匹配；body 缺省为 {}，status 缺省为 200，内容类型为 application/json。"
+          }
+        ]
+      }
+    },
+    {
+      "title": "不配置模拟响应时使用真实网络",
+      "steps": [
+        "用户为 HTTP 客户端参数省略 responses 后点击运行需要网络的项目。",
+        "本次调用使用真实网络客户端，JSON 解码忽略未知字段；只有所选项目实际执行请求时才联网，完成后显示“调用完成”及本次结果，运行按钮恢复可用。"
+      ]
+    }
+  ],
+  "coverage": {
+    "edges": [],
+    "widgets": [],
+    "interactions": [],
+    "excluded": [
+      {
+        "item": "vpapp/src/main/kotlin/Activities.kt:55",
+        "reason": "out-of-scope",
+        "scope_rule": "external-surface"
+      }
+    ],
+    "behaviors": [
+      {
+        "assertion_id": "ba_eb697a2338ddd732a067d2cace7f21beaad46746636abf7db5771d01fd98172f",
+        "status": "specified",
+        "scenario": 1,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_1df56c9c72eebb0fcfac2884f5e8cf397fa477c0307f77cd64d408c007192d2f",
+        "status": "specified",
+        "scenario": 2,
+        "steps": [
+          1
+        ]
+      },
+      {
+        "assertion_id": "ba_0731e3d05f7fede12cadf5d2dd3455d09f42c2f9cc1ee52e0c2ce2bd35d8fade",
+        "status": "specified",
+        "scenario": 3,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_3c6b7c7fd0e616b478a5e7d975d56c8240d7fd6608c790bfbeb7a7a032555484",
+        "status": "specified",
+        "scenario": 4,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_3547e69e4bfb47cb82dab82cfd58da17663bc1c066a2316aa6dc7f0df239290d",
+        "status": "specified",
+        "scenario": 5,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_9ae722a7b0ef93a02d7359725e924d58bdb54283a6018b87ae873073580c46e2",
+        "status": "specified",
+        "scenario": 6,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_82fee18ae4cf9eb14275ce0a44ed9bd30cc243bda04c3763f2a96e6bc6202f77",
+        "status": "specified",
+        "scenario": 7,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_85567246fde444c7f6426965d7ec114bfba2c981549ad886422fb2199e26f09a",
+        "status": "specified",
+        "scenario": 8,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_e7ab04554560a848f350363005f1484f243f47a71fa79ed834c3df73849ae879",
+        "status": "specified",
+        "scenario": 9,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_1968fe68d3daabb0ee738f3b77e3e93907b67d51794afd26065c36a9cba687be",
+        "status": "specified",
+        "scenario": 10,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_24723b42eb3714ce500411f4d21f4080a3b959ed878e82ccf192c535bf14858e",
+        "status": "specified",
+        "scenario": 11,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_0acd498625577c6bf65a2b49f4d21dfa06c700648a945fb6cf309588b9827568",
+        "status": "specified",
+        "scenario": 12,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_fb2e53ae5a5ee1c9d38ed139c6cb382d255102ee25f3b918bfbdf19ba9a4ab09",
+        "status": "specified",
+        "scenario": 13,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_b4cd27c2c2fe68835d26a51d28bfa62403bfa59b99f062413bc288f52687c5b6",
+        "status": "specified",
+        "scenario": 14,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_83cb4e94e41c4682bbd6e5480b4716318b59ad7705f362721607df0492c133cf",
+        "status": "specified",
+        "scenario": 15,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_87b422063fd7301c1ff8b7811212ec1a045d0ec46cc93f19183a80b3a063b288",
+        "status": "specified",
+        "scenario": 16,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_218bf1fbae4447acd59e8cb3bb07d4988d34ba0b73db194cd2bd3ba56ab5787c",
+        "status": "specified",
+        "scenario": 17,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_2b9596e93cd3ee65a5429e330da9ee5a1665d856859b78fa9e8b87e446a560e9",
+        "status": "specified",
+        "scenario": 18,
+        "steps": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "anchors": [
+    "vpapp/src/main/kotlin/Activities.kt:59",
+    "vpapp/src/main/kotlin/Activities.kt:65",
+    "vpapp/src/main/kotlin/Activities.kt:95",
+    "vpapp/src/main/kotlin/Activities.kt:119",
+    "vpapp/src/main/kotlin/Runtime.kt:28",
+    "vpapp/src/main/kotlin/Runtime.kt:56",
+    "vpapp/src/main/kotlin/Runtime.kt:88",
+    "vpapp/src/main/kotlin/Runtime.kt:136",
+    "vpapp/src/main/kotlin/Catalog.kt:2"
+  ],
+  "spec_id": "activity:ApiActivity"
+}

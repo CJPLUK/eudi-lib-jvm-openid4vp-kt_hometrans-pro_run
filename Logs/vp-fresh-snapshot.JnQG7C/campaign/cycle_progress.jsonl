@@ -1,0 +1,18 @@
+{"at": 1795800618.373606, "event": "call-start", "round": 1}
+{"at": 1795800618.3911204, "event": "stage-start", "stage": "d_prereqs.mjs initial", "round": 1}
+{"at": 1795800628.2213063, "event": "stage-end", "stage": "d_prereqs.mjs initial", "ok": true}
+{"at": 1795800628.2430224, "event": "phase-start", "scope": "", "phase": "p0-fresh"}
+{"at": 1795800628.2599063, "event": "stage-start", "stage": "device_health.mjs ensure", "round": 1}
+{"at": 1795800628.3131878, "event": "stage-end", "stage": "device_health.mjs ensure", "ok": true}
+{"at": 1795800628.3337204, "event": "stage-start", "stage": "run_device.mjs /Volumes/AndroidDev/Logs/vp-fresh-snapshot.JnQG7C/campaign", "round": 1}
+{"at": 1795800690.4222832, "event": "stage-end", "stage": "run_device.mjs /Volumes/AndroidDev/Logs/vp-fresh-snapshot.JnQG7C/campaign", "ok": true}
+{"at": 1795800690.4290316, "event": "phase-end", "scope": "", "phase": "p0-fresh", "result": "ok"}
+{"at": 1795800690.44599, "event": "stage-start", "stage": "report.mjs /Volumes/AndroidDev/Logs/vp-fresh-snapshot.JnQG7C/campaign", "round": 1}
+{"at": 1795800690.7107177, "event": "stage-end", "stage": "report.mjs /Volumes/AndroidDev/Logs/vp-fresh-snapshot.JnQG7C/campaign", "ok": true}
+{"at": 1795800690.7341805, "event": "stage-start", "stage": "d_prereqs.mjs snapshot", "round": 1}
+{"at": 1795800708.1006348, "event": "stage-end", "stage": "d_prereqs.mjs snapshot", "ok": true}
+{"at": 1795800708.128813, "event": "stage-start", "stage": "d_prereqs.mjs restore-initial", "round": 1}
+{"at": 1795800708.572072, "event": "stage-end", "stage": "d_prereqs.mjs restore-initial", "ok": false}
+{"at": 1795800708.5721827, "event": "call-failed", "error": "stage failed: d_prereqs.mjs restore-initial --config /Volumes/AndroidDev/Logs/vp-fresh-snapshot.JnQG7C/campaign/config.json\nei/tool/skills/a2h-utg-explorer/scripts/utg_explorer/adapters.mjs:1487\n        throw new AdapterError('restore_app_data failed before any app data was removed: '\n              …ans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/d_prereqs.mjs:802:97\n    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)\n    at async node:internal/modules/esm/loader:643:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.19.0\n"}
+{"at": 1795800708.5908563, "event": "stage-start", "stage": "d_prereqs.mjs restore-initial", "round": 1}
+{"at": 1795800708.8587692, "event": "stage-end", "stage": "d_prereqs.mjs restore-initial", "ok": false}

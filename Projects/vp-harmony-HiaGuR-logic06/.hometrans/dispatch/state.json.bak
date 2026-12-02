@@ -1,0 +1,138 @@
+{
+  "runId": "r-ae2245",
+  "concurrency": 10,
+  "plan": {
+    "wave": 1,
+    "concurrency": 10,
+    "groups": [
+      "1"
+    ],
+    "units": [
+      "chunk:g1c1",
+      "chunk:g1c2"
+    ]
+  },
+  "units": {
+    "resolver:g1": {
+      "unitId": "resolver:g1",
+      "group": "1",
+      "phase": "resolver",
+      "chunkIndex": null,
+      "planned": false,
+      "state": "closed",
+      "attempt": 0,
+      "claimGen": null,
+      "token": null,
+      "wtGen": 0,
+      "intent": false,
+      "session": null,
+      "claimedAt": null,
+      "lastBeat": null,
+      "lastProgress": null,
+      "submittedAt": null,
+      "lastOrphan": null,
+      "lastEventAt": "2026-12-02T13:51:56.581Z",
+      "contentAttempts": 0,
+      "dispatchAttempts": 0,
+      "baseHead": null,
+      "baseDirty": [],
+      "hasArtifact": false,
+      "lastArtifact": null,
+      "lateEvents": [],
+      "runId": null,
+      "closeReason": "group-failed",
+      "lastSubmitKey": null
+    },
+    "chunk:g1c1": {
+      "unitId": "chunk:g1c1",
+      "group": "1",
+      "phase": "chunk",
+      "chunkIndex": 1,
+      "planned": true,
+      "state": "done",
+      "attempt": 1,
+      "claimGen": "2026-12-02T12:17:10.124Z-7bc1",
+      "token": "771503",
+      "wtGen": 0,
+      "intent": true,
+      "session": "/root/chunk_g1c1",
+      "claimedAt": "2026-12-02T12:17:10.124Z",
+      "lastBeat": "2026-12-02T12:21:50.783Z",
+      "lastProgress": "2026-12-02T12:22:09.208Z",
+      "submittedAt": "2026-12-02T12:22:09.208Z",
+      "lastOrphan": null,
+      "lastEventAt": "2026-12-02T12:22:09.318Z",
+      "contentAttempts": 0,
+      "dispatchAttempts": 0,
+      "baseHead": "12e0fc05bcfeebb7680a100e09f7b0dcde2f8849",
+      "baseDirty": [],
+      "hasArtifact": true,
+      "lastArtifact": "2026-12-02T12:22:09.086Z",
+      "lateEvents": [],
+      "runId": "r-ae2245",
+      "closeReason": null,
+      "lastSubmitKey": "1|2026-12-02T12:17:10.124Z-7bc1|771503|completed"
+    },
+    "chunk:g1c2": {
+      "unitId": "chunk:g1c2",
+      "group": "1",
+      "phase": "chunk",
+      "chunkIndex": 2,
+      "planned": true,
+      "state": "closed",
+      "attempt": 2,
+      "claimGen": "2026-12-02T12:36:39.839Z-7c14",
+      "token": "bca15a",
+      "wtGen": 0,
+      "intent": true,
+      "session": "/root/chunk_g1c2_retry",
+      "claimedAt": "2026-12-02T12:36:39.839Z",
+      "lastBeat": "2026-12-02T12:40:14.484Z",
+      "lastProgress": "2026-12-02T13:51:56.355Z",
+      "submittedAt": null,
+      "lastOrphan": "2026-12-02T13:32:37.933Z",
+      "lastEventAt": "2026-12-02T13:51:56.466Z",
+      "contentAttempts": 2,
+      "dispatchAttempts": 1,
+      "baseHead": "3504bfd5076b5f1222cd9b20068cecb81277e3fb",
+      "baseDirty": [
+        "features/apiconsole/src/main/ets/model/ApiCall.ets",
+        "features/apiconsole/src/main/ets/viewmodel/ApiViewModel.ets",
+        "features/apiconsole/src/main/ets/invocation/PublicCodec.ets",
+        "features/apiconsole/src/main/ets/invocation/PublicRuntime.ets",
+        "features/apiconsole/src/main/ets/invocation/PublicSchemas.ets",
+        "features/apiconsole/src/main/ets/invocation/PublicTypeNames.ets",
+        "features/apiconsole/src/main/ets/invocation/PublicTypes.ets",
+        "features/apiconsole/src/main/ets/invocation/PublicValues.ets"
+      ],
+      "hasArtifact": false,
+      "lastArtifact": null,
+      "lateEvents": [],
+      "runId": "r-ae2245",
+      "closeReason": "content-exhausted",
+      "lastSubmitKey": "2|2026-12-02T12:36:39.839Z-7c14|bca15a|failed"
+    }
+  },
+  "groups": {
+    "1": {
+      "id": "1",
+      "wtGen": 0,
+      "status": "failed",
+      "mergeQueued": false,
+      "landed": null,
+      "noop": false,
+      "provisioned": true,
+      "base": "12e0fc05bcfeebb7680a100e09f7b0dcde2f8849",
+      "worktree": "/Volumes/AndroidDev/Projects/wt/vp-harmony-HiaGuR-logic06/g1r0",
+      "branch": "specpipe/g1r0",
+      "history": [
+        {
+          "wtGen": 0,
+          "base": "12e0fc05bcfeebb7680a100e09f7b0dcde2f8849",
+          "worktree": "/Volumes/AndroidDev/Projects/wt/vp-harmony-HiaGuR-logic06/g1r0",
+          "branch": "specpipe/g1r0"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "path": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/openid4vp/src/test/resources/example/sd-jwt-vc-pid-key.json",
+    "sha256": "a8b2e96bf2b531deb226fcbe3cf86c7b70b2be0f74fea682987affa6df582bba"
+  },
+  {
+    "path": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/openid4vp/src/test/resources/certificates/certificates.jks",
+    "sha256": "5136d27378c930f0bbadab31988061e162a3ab1dcce339c29063e4198310ee4d"
+  },
+  {
+    "path": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/ClientTest.kt",
+    "sha256": "3de61e1098ff698271c65b46f76f284a3578d05283c128124aca3db72446b046"
+  },
+  {
+    "path": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt",
+    "sha256": "5a7e83e9a72c09c16d0f6c6c57443820d85f59a0f12f244762d083a84af95b85"
+  }
+]

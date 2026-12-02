@@ -1,0 +1,11 @@
+{
+  "harmony_project_dir": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei",
+  "deveco_studio_path": "/Applications/DevEco-Studio.app/Contents",
+  "signed": false,
+  "build_profile_sha256_before": "3632981deda1613728beb09bfb6a59e9eddf2578b68d212916f164f752953608",
+  "started_at": "2026-11-27T15:10:28.361580+00:00",
+  "command": [
+    "devecocli",
+    "build"
+  ]
+}

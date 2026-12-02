@@ -1,0 +1,12 @@
+{
+  "schema": "spec_shared_candidates/v1",
+  "wave": 1,
+  "skip": true,
+  "skip_reason": "members<2",
+  "members": [
+    1
+  ],
+  "candidates": [],
+  "skipped": [],
+  "notes": []
+}

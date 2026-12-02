@@ -1,0 +1,143 @@
+{
+ "counts": {
+  "valuesEntries": 2,
+  "mediaCopied": 0,
+  "ninePatchRenamed": 0,
+  "rawCopied": 0,
+  "fontCopied": 0,
+  "profileCopied": 0,
+  "unmappable": 0,
+  "skippedQualifierDirs": 0,
+  "failed": 0,
+  "svgConverted": 1,
+  "layeredImages": 1,
+  "solidLayersGenerated": 1,
+  "safeZoneLayers": 1,
+  "uncroppedBitmapIcons": 0,
+  "systemColorsResolved": 0,
+  "referencesResolved": 0,
+  "systemReferencesResolved": 0,
+  "fallbacksApplied": 0,
+  "unresolvedPaint": 0,
+  "mediaTargetCollisions": 0
+ },
+ "qualifierUse": [
+  {
+   "android": "values",
+   "harmony": "base/element"
+  },
+  {
+   "android": "values",
+   "harmony": "base/element"
+  },
+  {
+   "android": "drawable",
+   "harmony": "base/media"
+  },
+  {
+   "android": "drawable",
+   "harmony": "base/media"
+  }
+ ],
+ "warnings": [],
+ "conflicts": [],
+ "resolutions": [],
+ "inventory": [
+  {
+   "function": "color value resource",
+   "screens": "Common",
+   "sourceCategory": "应用自身资源",
+   "typeCategory": "values",
+   "status": "converted",
+   "notes": "",
+   "androidResourcePath": "res/values/colors.xml#color/bench_launcher_background",
+   "androidResourceName": "bench_launcher_background"
+  },
+  {
+   "function": "string value resource",
+   "screens": "Common",
+   "sourceCategory": "应用自身资源",
+   "typeCategory": "values",
+   "status": "converted",
+   "notes": "",
+   "androidResourcePath": "res/values/strings.xml#string/app_name",
+   "androidResourceName": "app_name"
+  },
+  {
+   "function": "vector drawable",
+   "screens": "Common",
+   "sourceCategory": "应用自身资源",
+   "typeCategory": "drawable",
+   "status": "converted",
+   "notes": "",
+   "androidResourcePath": "res/drawable/ic_bench_foreground.xml",
+   "androidResourceName": "ic_bench_foreground"
+  },
+  {
+   "function": "Adaptive launcher icon",
+   "screens": "Launcher",
+   "sourceCategory": "应用自身资源",
+   "typeCategory": "mipmap",
+   "status": "converted",
+   "notes": "",
+   "androidResourcePath": "res/drawable/ic_bench_launcher.xml",
+   "androidResourceName": "ic_bench_launcher"
+  }
+ ],
+ "mappings": [
+  {
+   "androidScreens": "Common",
+   "androidSourceCategory": "应用自身资源",
+   "androidTypeCategory": "values",
+   "harmonyTarget": "resources/base/element/color.json#bench_launcher_background",
+   "mappingKind": "merged into json",
+   "notes": "",
+   "androidResourcePath": "res/values/colors.xml#color/bench_launcher_background"
+  },
+  {
+   "androidScreens": "Common",
+   "androidSourceCategory": "应用自身资源",
+   "androidTypeCategory": "values",
+   "harmonyTarget": "resources/base/element/string.json#app_name",
+   "mappingKind": "merged into json",
+   "notes": "",
+   "androidResourcePath": "res/values/strings.xml#string/app_name"
+  },
+  {
+   "androidScreens": "Common",
+   "androidSourceCategory": "应用自身资源",
+   "androidTypeCategory": "drawable",
+   "harmonyTarget": "resources/base/media/ic_bench_foreground.svg",
+   "mappingKind": "svg conversion",
+   "notes": "",
+   "androidResourcePath": "res/drawable/ic_bench_foreground.xml"
+  },
+  {
+   "androidScreens": "Launcher",
+   "androidSourceCategory": "应用自身资源",
+   "androidTypeCategory": "mipmap",
+   "harmonyTarget": "resources/base/media/ic_bench_launcher_layered_image.json",
+   "mappingKind": "layered-image conversion",
+   "notes": "",
+   "androidResourcePath": "res/drawable/ic_bench_launcher.xml"
+  },
+  {
+   "androidScreens": "Launcher",
+   "androidSourceCategory": "应用自身资源",
+   "androidTypeCategory": "mipmap",
+   "harmonyTarget": "resources/base/media/bench_launcher_background_bg.svg",
+   "mappingKind": "generated media",
+   "notes": "solid-color layer generated (SVG 108x108, matches the other layer) because layered-image accepts only $media references",
+   "androidResourcePath": "res/drawable/ic_bench_launcher.xml"
+  },
+  {
+   "androidScreens": "Launcher",
+   "androidSourceCategory": "应用自身资源",
+   "androidTypeCategory": "mipmap",
+   "harmonyTarget": "resources/base/media/ic_bench_launcher_foreground_layer.svg",
+   "mappingKind": "svg conversion",
+   "notes": "layer vector @drawable/ic_bench_foreground cropped to Android adaptive-icon 72/108 safe zone (HarmonyOS layered-image shows the full layer)",
+   "androidResourcePath": "res/drawable/ic_bench_launcher.xml"
+  }
+ ]
+}

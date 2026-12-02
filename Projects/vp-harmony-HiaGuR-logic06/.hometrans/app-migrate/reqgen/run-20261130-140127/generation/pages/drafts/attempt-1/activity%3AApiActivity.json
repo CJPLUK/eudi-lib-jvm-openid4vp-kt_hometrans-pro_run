@@ -1,0 +1,2380 @@
+{
+  "spec_id": "activity:ApiActivity",
+  "page_id": "activity:ApiActivity",
+  "title": "公开调用执行与真实凭证协议",
+  "summary": "调用页面承接目录中所选的公开调用，展示真实标题、签名、源码位置、参数类型与可编辑输入样本。用户执行后可以观察进行中状态、真实返回对象、连续引用、真实失败原因与序列化往返内容，并能继续使用对象串联构造、请求解析、签名验证、凭证查询、真实网络、响应派发及加密处理。页面销毁时取消自身任务，公开能力必须保持实际实现语义。",
+  "discovery_digest": "6a071297b6f9493339b9b7c42e3cb8605a40173d35e8a819870ee8f7c00c4237",
+  "scenarios": [
+    {
+      "title": "进入调用页面展示选中目录元数据",
+      "steps": [
+        "用户在目录页面点击一条公开调用按钮，进入调用页面时携带该条目的 api_id 文本。",
+        "调用页面从完整 1210 项真实目录中唯一选出该编号，展示实际标题、完整签名、源码位置以及参数与类型，运行按钮使用“运行”加实际标题。",
+        "输入区按参数顺序生成美化 JSON；_receiver 与 _extension 首先生成 $ref 为 @1 的对象，可空参数生成 null，文本生成空字符串，布尔生成 false，整数生成 1，列表、集合及集合类参数生成空数组，其余参数生成空对象。",
+        "页面显示复杂参数的具体类型、已有对象引用、可选构造参数默认值和真实网络及 responses 模拟响应说明；普通调用的结果区初始为空。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "api_id",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "_receiver",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "_extension",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "$ref",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "responses",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "运行期间禁止重复提交",
+      "steps": [
+        "用户在调用页面编辑 JSON 后点击运行按钮。",
+        "运行按钮立即禁用，结果区替换为“运行中…”，先将当前输入解析为 JSON 对象，再执行该编号绑定的真实公开调用；期间不能重复点击提交。"
+      ]
+    },
+    {
+      "title": "成功结果保存为连续对象引用",
+      "steps": [
+        "用户点击运行按钮且所选真实公开调用正常完成并产生非空普通对象。",
+        "保存实际对象并按进程内连续顺序分配 @编号，结果区先显示“调用完成”，再展示该引用、实际对象类型和对象文本；文本转换失败时展示实际类型名称。",
+        "后续调用输入 $ref 指向该编号时取得同一个实际对象；对象引用保存在当前进程内，不因离开调用页面被清空。",
+        "本次处理结束后恢复运行按钮，后续编号继续递增，不复用之前编号。"
+      ]
+    },
+    {
+      "title": "空结果展示且不分配引用",
+      "steps": [
+        "用户点击运行按钮且所选真实公开调用正常完成，实际结果为空。",
+        "结果区显示“调用完成”后换行展示 null，本次空结果不分配对象引用，也不增加引用编号。",
+        "处理结束后恢复运行按钮，用户可以继续编辑并执行下一次调用。"
+      ]
+    },
+    {
+      "title": "复合结果展开子对象引用",
+      "steps": [
+        "用户点击运行按钮且所选真实公开调用正常完成，实际结果为配对或列表。",
+        "配对在主体引用后依次展示 first 与 second，每个子值按真实对象保存规则递归处理；列表只对前 20 项从 0 开始编号展示，每个非空子对象分配独立引用，后续元素仍保留在实际列表对象中。",
+        "结果区显示“调用完成”及主体类型、文本和子对象结果，处理结束后恢复运行按钮。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "first",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "second",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "失败展示真实原因并恢复运行",
+      "steps": [
+        "用户点击运行按钮后，输入解析、参数转换或真实公开调用出现普通失败。",
+        "结果区显示“调用失败：”加实际错误类型，然后显示优先采用的原因消息；没有原因消息时采用本次错误自身消息，并逐行展示实际堆栈的前 8 项。",
+        "失败结束后恢复运行按钮，输入文本保留供用户修改并再次执行。"
+      ]
+    },
+    {
+      "title": "三十秒超时结束本次调用",
+      "steps": [
+        "用户点击运行按钮后，真实执行在 30 秒限制内没有完成。",
+        "结束本次超时执行，结果区按照真实超时错误展示“调用失败：”、类型、优先原因消息和前 8 条堆栈，恢复运行按钮。"
+      ]
+    },
+    {
+      "title": "页面销毁取消未完成任务",
+      "steps": [
+        "用户在真实调用尚未结束时退出并销毁调用页面。",
+        "取消本页面未完成任务，普通取消继续终止任务，不将其写为调用失败提示；离开页面后不等待该页面产生成功显示。",
+        "重新从目录进入同一调用时，重新生成参数样本和空结果区。"
+      ]
+    },
+    {
+      "title": "序列化样本真实编码往返",
+      "steps": [
+        "用户选择标题以序列化器工厂后缀结束的条目，在 json 字段内填写合法样本并点击运行。",
+        "使用本次真实工厂得到的序列化器，对 json 先解码、编码、再次解码和再次编码；页面显示“调用完成”以及美化 JSON，其中 encoded 是第一次编码内容，roundTrip 是再次编码内容。",
+        "编码采用公开类型真实字段名、必填约束和默认字段省略语义，不能用输入原样回显代替真实往返。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "json",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "encoded",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "roundTrip",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "序列化空输入取得对象引用",
+      "steps": [
+        "用户进入序列化器工厂调用页面，将输入保留为不含 json 字段的空对象并点击运行。",
+        "执行真实工厂并保存实际序列化器，页面显示“调用完成”以及可供后续 $ref 使用的实际引用、类型和文本。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "json",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "$ref",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "有效引用恢复真实对象",
+      "steps": [
+        "用户在所选参数中填写 $ref，指向当前进程之前调用生成且与参数类型兼容的引用，再点击运行。",
+        "优先查找并恢复同一实际对象作为所选公开调用的真实参数，不把引用描述转成字符串或替代对象；结果区显示该真实调用完成后的实际结果。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "$ref",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "无效引用按实际错误失败",
+      "steps": [
+        "用户填写一个当前进程中不存在的 $ref 对象引用并点击运行。",
+        "在查找引用处结束本次转换，结果区按真实错误展示未知对象引用与所用编号的原因，运行按钮恢复。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "$ref",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "引用类型不符终止参数转换",
+      "steps": [
+        "用户填写存在但与所需参数类型不兼容的 $ref 引用并点击运行。",
+        "在类型校验处结束本次转换，结果区保留实际对象类型和预期参数类型对应的真实错误原因，运行按钮恢复。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "$ref",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "具体类型构造保留库默认值",
+      "steps": [
+        "用户为复杂参数提供已登记且兼容的 $type 文本与实际构造字段后点击运行。",
+        "先按公开具体类型登记表查找类型并检查兼容关系，再选取必填字段最少的公开构造入口；只传必填字段和输入中确实出现的可选字段，省略的可选字段沿用真实库默认值，构造出的实际对象参与公开调用。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "$type",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "未登记具体类型转换失败",
+      "steps": [
+        "用户为复杂参数提供没有登记的 $type 文本并点击运行。",
+        "查找具体公开类型时停止转换，结果区展示未知公开类型的实际原因，不生成替代对象，运行按钮恢复。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "$type",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "输入嵌套达到上限失败",
+      "steps": [
+        "用户点击运行按钮，复杂参数的递归转换深度达到 16。",
+        "在递归深度检查处结束转换，页面展示实际嵌套位置及使用之前对象引用的真实错误原因，运行按钮恢复。"
+      ]
+    },
+    {
+      "title": "基础参数按类型转换和回退",
+      "steps": [
+        "用户点击运行按钮，输入使用没有 $ref 的基础值或容器参数。",
+        "可空类型在字段缺失或 JSON null 时保留空值；文本缺省为空，字符缺省为 a，布尔缺省为 false，整数及浮点数缺省为 1，普通 JSON 缺省为 null，对象与数组缺省分别为空对象和空数组。",
+        "地址缺省为 https://issuer.example，时间点缺省采用当前时间，时长缺省为 PT5M，时钟缺省采用当前 UTC 时钟而指定时间文本产生固定 UTC 时钟，随机能力使用真实安全随机数；字节数组缺省为空，有文本时按 无填充 URL 安全 Base64 解码。",
+        "签名算法缺省为 ES256，加密算法缺省为 ECDH-ES，加密方法缺省为 A256GCM，密钥与密钥集合按真实 JSON 内容解析；列表逐项递归转换，集合去重，映射递归转换键和值，配对按数组第一与第二项转换；枚举匹配输入名称，未匹配时采用声明中的首项。"
+      ]
+    },
+    {
+      "title": "接口回调按配置产生真实结果",
+      "steps": [
+        "用户在接口参数中提供 $return 或引用之前保存的真实回调，再点击运行。",
+        "接口回调每次真实触发时，将 $return 按该次调用所需结果类型转换；使用 $ref 时恢复实际可调用对象，没有回调引用时保留绑定提供的真实默认回调。",
+        "需要可调用对象的参数使用真实可调用对象引用；回调与真实公开逻辑按实际发生的顺序交互，页面显示本次调用实际结果。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "$return",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "$ref",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "$type",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "真实网络客户端在运行时使用",
+      "steps": [
+        "用户为网络相关公开调用提供客户端参数，且没有提供 responses 对象，然后点击运行。",
+        "建立真实网络客户端，JSON 解析忽略未知字段，普通状态响应不因状态码自动判为成功；由本次所选真实公开调用决定请求地址、方法、载荷与实际结果，页面显示真实调用结果。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "responses",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "显式模拟响应按完整地址匹配",
+      "steps": [
+        "用户在网络相关调用的客户端参数中提供 responses 对象，实际请求完整地址已有配置，再点击运行。",
+        "使用实际请求完整地址精确查找配置，读取 body 字符串与 status 整数，未提供时分别使用 {} 与 200；模拟响应使用 application/json 内容类型，随后仍执行所选公开逻辑的真实解析与校验并显示实际结果。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "responses",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "body",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "status",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "未配置模拟地址导致真实失败",
+      "steps": [
+        "用户为网络相关调用提供 responses 对象，但没有配置本次真实请求的完整地址，然后点击运行。",
+        "在模拟响应查找处终止本次请求，结果区展示缺少该完整地址模拟响应的真实错误原因，运行按钮恢复。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "responses",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "链接内普通请求解析成功",
+      "steps": [
+        "用户调用链接请求解析能力，提供有效的普通请求链接及与其兼容的配置。",
+        "读取同名查询参数的第一个值，解析 response_type、dcql_query、scope、nonce、response_mode、client_metadata、client_id、response_uri、redirect_uri、state、transaction_data、verifier_info；依次完成真实客户端认证和请求字段校验，显示含真实请求对象的成功解析结果。",
+        "查询中的 JSON 对象与数组按实际结构解析，交易数据数组必须非空且成员为文本，证明信息数组必须非空且成员为对象；这些信息不会在用户点击运行之前发起网络操作。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "response_type",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "dcql_query",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "scope",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "nonce",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "response_mode",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "client_metadata",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "client_id",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "response_uri",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "redirect_uri",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "state",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "transaction_data",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "verifier_info",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "链接内签名请求真实验证成功",
+      "steps": [
+        "用户调用链接请求解析能力，request 内提供有效的紧凑签名令牌，并提供真实兼容配置。",
+        "解析签名对象，核对配置支持的算法和外层 client_id；启用受众检查时 aud 必须只包含一个预期值，内联请求预期受众为 https://self-issued.me/v2；使用真实认证公钥完成签名与时间检查后，显示真实成功请求对象。",
+        "签名请求和 request_uri 不能同时出现，内联请求不能带 request_uri_method；请求字段继续经过真实验证顺序。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "request",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "client_id",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "aud",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "request_uri",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "request_uri_method",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "远程请求对象通过读取获取",
+      "steps": [
+        "用户提供有效 HTTPS request_uri 链接，request_uri_method 为 get 或没有该字段，配置支持 GET 后点击运行。",
+        "向完整 request_uri 发起真实 GET，Accept 为 application/oauth-authz-req+jwt；读取实际响应文本为签名请求，核对算法、client_id、aud，完成真实认证与请求校验后显示成功对象。",
+        "没有指定请求方法时仍使用 GET；指定 post 但配置没有 POST 能力时回退到 GET，再检查 GET 能力。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "request_uri",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "request_uri_method",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "client_id",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "aud",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "远程请求对象通过表单获取",
+      "steps": [
+        "用户提供有效 HTTPS request_uri 链接，request_uri_method 为 post 且配置支持 POST，然后点击运行。",
+        "向完整 request_uri 发起真实 POST 表单，Accept 为 application/oauth-authz-req+jwt；启用随机数时 wallet_nonce 为实际安全随机生成字节的无填充 无填充 URL 安全 Base64，默认至少 32 字节，关闭时该字段不发送；启用元数据时 wallet_metadata 为实际配置 JSON 文本，关闭时不发送。",
+        "wallet_metadata 包含 issuer、vp_formats_supported、client_id_prefixes_supported、response_types_supported 的 vp_token，以及 response_modes_supported 的 direct_post 和 direct_post.jwt；仅允许签名请求的客户端加入 request_object_signing_alg_values_supported。",
+        "要求请求加密且实际有临时密钥时才加入 jwks、request_object_encryption_alg_values_supported、request_object_encryption_enc_values_supported；支持响应加密时才加入 authorization_encryption_alg_values_supported 与 authorization_encryption_enc_values_supported，字段内容取真实配置。",
+        "要求请求加密时实际生成配置曲线的临时密钥，检查收到加密对象的 JWT 内容类型、算法和方法后真实解密；核对 wallet_nonce，aud 采用已发送元数据的 issuer 或默认 https://self-issued.me/v2，完成真实签名与请求校验后显示成功对象。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "request_uri",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "request_uri_method",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "wallet_nonce",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "wallet_metadata",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "issuer",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "vp_formats_supported",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "client_id_prefixes_supported",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "response_types_supported",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "response_modes_supported",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "request_object_signing_alg_values_supported",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "jwks",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "request_object_encryption_alg_values_supported",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "request_object_encryption_enc_values_supported",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "authorization_encryption_alg_values_supported",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "authorization_encryption_enc_values_supported",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "aud",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "签名无效产生无效请求对象",
+      "steps": [
+        "用户运行签名请求解析，提供无法由已认证客户端公钥验证的真实签名。",
+        "真实签名检查拒绝该请求，调用本身正常完成并显示含实际签名失败原因的无效解析对象；HTTP 是否带派发详情依照真实策略与可验证目标地址，数字凭证通道的派发详情为空。"
+      ]
+    },
+    {
+      "title": "数字凭证未签名通道解析成功",
+      "steps": [
+        "用户运行数字凭证请求解析，protocol 为 openid4vp-v1-unsigned，origin 和 requestData 承载有效普通请求。",
+        "将 origin 作为客户端身份，不要求外部签名，按真实顺序校验 response_type、nonce、查询、response_mode、客户端元数据、交易和证明信息，显示成功解析对象；该对象 state 为空，不发送 HTTP 请求。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "protocol",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "origin",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "requestData",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "response_type",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "nonce",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "response_mode",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "state",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "数字凭证签名通道解析成功",
+      "steps": [
+        "用户运行数字凭证请求解析，protocol 为 openid4vp-v1-signed，requestData 中 request 文本承载有效紧凑签名。",
+        "认证真实客户端并验证签名与时间，再校验请求和 expected_origins 对当前 origin 的包含关系，显示真实成功对象；请求中的 state 不进入数字凭证解析结果。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "protocol",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "requestData",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "request",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "expected_origins",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "origin",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "state",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "数字凭证未知协议被拒绝",
+      "steps": [
+        "用户运行数字凭证请求解析，protocol 文本不属于 openid4vp-v1-unsigned、openid4vp-v1-signed、openid4vp-v1-multisigned。",
+        "调用正常完成，结果区显示不支持交换协议的无效解析对象，派发详情为空。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "protocol",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "数字凭证协议与载荷不匹配",
+      "steps": [
+        "用户运行数字凭证请求解析，支持的 protocol 与 requestData 的实际签名形态不一致。",
+        "普通请求、request 文本中的紧凑签名、request 对象中的通用多重签名必须分别与对应协议一致；本次形态不匹配时显示实际不匹配原因的无效解析对象，派发详情为空。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "protocol",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "requestData",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "request",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "数字凭证多重签名选择成功",
+      "steps": [
+        "用户运行数字凭证请求解析，protocol 为 openid4vp-v1-multisigned，配置允许预期前缀且存在有效匹配签名。",
+        "读取 request 对象内的 payload 与 signatures，逐条读取受保护头中的 client_id，按配置选择第一条具有预期且受支持前缀的签名；使用该客户端真实公钥验证签名和时间，再校验请求与 expected_origins，显示实际成功对象。",
+        "多重签名中的 verifier_info 按实际受保护头扩展规则覆盖请求证明信息，保留真实结构校验结果。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "protocol",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "request",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "payload",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "signatures",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "client_id",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "expected_origins",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "verifier_info",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "数字凭证来源不符合预期",
+      "steps": [
+        "用户运行有效签名形态的数字凭证请求，expected_origins 存在但不包含本次 origin。",
+        "在来源包含关系检查处拒绝请求，结果区显示来源不符合预期的无效解析对象，派发详情为空。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "expected_origins",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "origin",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "公开查询对象与字段构造成功",
+      "steps": [
+        "用户运行凭证查询构造或字段读取调用，提供满足所选公开类型约束的真实字段。",
+        "生成并保存实际查询对象，credentials 保持非空且 id 唯一；每条凭证保留 id、format、meta、multiple、trusted_authorities、require_cryptographic_holder_binding、claims、claim_sets，未指定 multiple 时业务默认 false，未指定 require_cryptographic_holder_binding 时业务默认 true。",
+        "credential_sets 的 options 保留每组选项内查询编号顺序，required 未指定时业务默认 true；声明保留 id、path、values、intent_to_retain；dc+sd-jwt 元数据使用 vct_values，mso_mdoc 元数据使用 doctype_value；后续读取使用实际对象字段。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "credentials",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "id",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "format",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "meta",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "multiple",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "trusted_authorities",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "require_cryptographic_holder_binding",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "claims",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "claim_sets",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "credential_sets",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "options",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "required",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "path",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "values",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "intent_to_retain",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "vct_values",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "doctype_value",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "无效查询标识被真实校验拒绝",
+      "steps": [
+        "用户运行查询或声明编号构造，提供空编号或包含非字母数字、下划线、连字符的编号。",
+        "真实编号约束拒绝本次构造，页面显示对应输入的实际校验原因并恢复运行按钮。"
+      ]
+    },
+    {
+      "title": "重复凭证查询编号被拒绝",
+      "steps": [
+        "用户运行凭证查询列表构造，提供两条 id 相同的凭证查询。",
+        "真实构造检查拒绝重复查询编号，页面显示实际重复编号原因并恢复运行按钮。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "id",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "未知查询引用被真实校验拒绝",
+      "steps": [
+        "用户运行带 credential_sets 的查询构造，其中 options 引用的编号不在 credentials 中。",
+        "真实检查逐个集合与选项，页面显示包含集合位置、选项位置和未知查询编号的实际原因，运行按钮恢复。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "credential_sets",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "options",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "credentials",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "声明路径操作保留真实包含关系",
+      "steps": [
+        "用户运行声明路径公开操作，提供非空路径和非负数组下标。",
+        "按所选真实操作拼接路径、读取首元素或余下路径，通配数组元素包含具体数组下标，名称和具体下标按照实际相等关系比较；路径包含关系还要求模式路径长度不大于被比较路径，并逐个位置匹配。",
+        "单元素路径读取父路径或尾路径时得到空结果，页面显示调用完成与 null；其他操作结果按真实对象规则保存，路径中的声明名与下标保持原顺序。"
+      ]
+    },
+    {
+      "title": "声明路径样本真实序列化",
+      "steps": [
+        "用户运行声明路径序列化器工厂，在 json 中提供合法路径数组。",
+        "真实序列化往返将字符串保留为声明名、非负整数保留为数组下标、null 保留为全部数组元素标记，结果区显示“调用完成”以及 encoded 和 roundTrip 的实际 JSON 数组。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "json",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "encoded",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "roundTrip",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "真实响应表单发送成功",
+      "steps": [
+        "用户运行响应派发调用，request 采用 direct_post，consensus 提供实际正向同意及呈现内容。",
+        "向已解析请求实际 response_uri 发起 POST，内容类型为 application/x-www-form-urlencoded；vp_token 为查询编号映射到呈现数组的 JSON 文本，每个呈现保持实际字符串或 JSON 对象，state 非空时才加入表单。",
+        "实际服务响应为成功状态时，先解析非空响应 JSON 中可空的 redirect_uri，再显示接受对象及该真实地址；空响应或没有该字段时地址为空，处理后恢复运行按钮。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "request",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "consensus",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "response_uri",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "vp_token",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "state",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "redirect_uri",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "真实响应表单拒绝结果保留",
+      "steps": [
+        "用户运行真实响应表单派发，服务响应状态不是成功状态且响应内容合法。",
+        "先解析可空 redirect_uri，再显示真实拒绝对象及该地址；空响应或缺少字段时地址为空，拒绝状态不能被替换为固定成功。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "redirect_uri",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "拒绝同意发送访问拒绝",
+      "steps": [
+        "用户运行响应派发或组装，提供实际负向同意及与调用匹配的请求响应方式。",
+        "普通响应生成 error 为 access_denied 的载荷，state 非空时才携带该字段，不能加入 vp_token 或 error_description；加密方式对同一真实载荷执行真实加密，结果区显示实际派发或组装结果。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "error",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "state",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "vp_token",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "error_description",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "重定向编码保留真实响应方式",
+      "steps": [
+        "用户运行重定向响应编码，提供正向同意以及与所选查询或片段响应方式兼容的真实请求与参数。",
+        "保留目标地址的实际组成；query 和 query.jwt 向查询区域追加编码参数，fragment 和 fragment.jwt 替换片段；普通方式携带 vp_token 和非空 state，加密方式对同一真实载荷加密后仅携带 response，页面显示实际编码得到的完整重定向地址。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "普通查询响应字段",
+            "fields": [
+              {
+                "name": "vp_token",
+                "type": "文本或按查询编号组织的呈现 JSON",
+                "nullable": true
+              },
+              {
+                "name": "state",
+                "type": "文本或按查询编号组织的呈现 JSON",
+                "nullable": true
+              },
+              {
+                "name": "response",
+                "type": "真实加密令牌文本",
+                "nullable": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "数字凭证响应生成真实结构",
+      "steps": [
+        "用户运行数字凭证响应组装，request 采用 dc_api，consensus 为真实正向同意。",
+        "返回实际 JSON 对象中的 vp_token，每个查询编号保持为实际呈现数组，字符串呈现与对象呈现保留原始 JSON 类型；数字凭证解析请求的 state 为空时不添加该字段，页面展示真实组装结果。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "request",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "consensus",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "vp_token",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "state",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "密钥协商加密产生真实令牌",
+      "steps": [
+        "用户运行加密响应派发或组装，提供真实兼容接收者公钥、所选算法及所需加密参数。",
+        "使用真实密码运算生成紧凑加密令牌；ECDH 家族使用真实 EC 公钥，接收者 kid 写入加密头，apu 来自调用参数，apv 为请求 nonce 的无填充 URL 安全 Base64。",
+        "加密载荷只包含实际 vp_token 或对应失败载荷，以及非空 state；表单、重定向或 dc_api.jwt 组装结果仅携带 response 令牌，页面显示真实结果。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "kid",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "apu",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "apv",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "nonce",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "vp_token",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "state",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "response",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "授权错误按实际通道形成响应",
+      "steps": [
+        "用户运行错误响应派发或错误组装，提供实际授权请求错误和该调用所需派发详情。",
+        "数字凭证错误组装仅生成 error；HTTP 普通错误响应包含映射 error、实际错误文本 error_description 和非空 state，配置加密规范时真实加密同一载荷，页面显示实际派发或组装结果。",
+        "未知作用域映射 invalid_scope，客户端编号无效或前缀不受支持映射 invalid_client，请求方法文本无效映射 invalid_request_uri_method，远程请求获取失败映射 invalid_request_uri，签名请求无效映射 invalid_request_object，去中心密钥解析失败映射 processing_error，交易数据无效映射 invalid_transaction_data，格式无法协商映射 vp_formats_not_supported，其余实际已定义请求与授权策略错误映射 invalid_request。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "error",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "error_description",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "state",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "真实客户端身份按照前缀认证",
+      "steps": [
+        "用户运行请求解析，提供受支持且证明有效的真实客户端身份与兼容配置。",
+        "预登记客户端使用真实登记记录，签名请求还要求登记签名算法与公开密钥集；重定向客户端要求未签名 HTTPS 地址；证书客户端验证实际信任关系及 DNS 名称或叶证书编码的 SHA-256 无填充 URL 安全 Base64 摘要，再完成真实请求签名检查。",
+        "去中心客户端使用属于同一标识的真实密钥子资源与解析所得公钥；验证者证明核对真实签名、时间和主体，cnf 中 jwk 必须为公开非对称密钥，再继续真实请求校验并显示实际结果。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "实际证明密钥字段",
+            "fields": [
+              {
+                "name": "cnf",
+                "type": "对象",
+                "nullable": false
+              },
+              {
+                "name": "jwk",
+                "type": "公开非对称密钥",
+                "nullable": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "请求查询与响应方式按顺序验证",
+      "steps": [
+        "用户运行请求解析，提供字段合法且查询格式受支持的真实请求。",
+        "HTTP 按 response_type、scope、state、nonce、response_mode、查询、transaction_data、verifier_info、client_metadata 的真实次序处理，最终成功请求对象保留实际字段内容。数字凭证通道按 response_type、nonce、查询、response_mode、client_metadata、transaction_data、verifier_info、签名请求来源的顺序处理。",
+        "response_type 裁剪后必须为 vp_token，nonce 必须存在；去除 openid 后的 scope 与非空 dcql_query 只能选择一个来源，scope 按顺序使用首个已知查询，查询请求格式必须受配置支持。",
+        "普通 HTTP 响应模式支持 direct_post、direct_post.jwt、query、query.jwt、fragment、fragment.jwt，缺省为 fragment；表单方式不得带 redirect_uri，查询与片段方式不得带 response_uri，目标必须为 HTTPS 并符合认证身份允许地址；数字凭证模式仅接受 dc_api 或 dc_api.jwt。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "response_type",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "scope",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "state",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "nonce",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "response_mode",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "transaction_data",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "verifier_info",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "client_metadata",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "dcql_query",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "redirect_uri",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "response_uri",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "客户端元数据协商真实交集",
+      "steps": [
+        "用户运行含 client_metadata 的请求解析，提供兼容钱包配置的真实密钥与格式信息。",
+        "校验 jwks 非空且每个 kid 唯一，候选加密键必须同时有非空 kid 与算法；需要加密时按钱包优先顺序选择共有方法和首个具有可用真实密钥的算法，encrypted_response_enc_values_supported 缺省时使用 A128GCM。",
+        "不需加密时不允许声明 encrypted_response_enc_values_supported；元数据的 vp_formats_supported 必须覆盖查询格式，sd-jwt_alg_values、kb-jwt_alg_values、issuerauth_alg_values、deviceauth_alg_values 在双方均有限制时取非空交集，一方未限制时保留另一方限制，结果保存实际协商内容。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "client_metadata",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "jwks",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "kid",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "encrypted_response_enc_values_supported",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "vp_formats_supported",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "sd-jwt_alg_values",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "kb-jwt_alg_values",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "issuerauth_alg_values",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "deviceauth_alg_values",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "交易数据与证明信息真实解析",
+      "steps": [
+        "用户运行带 transaction_data 或 verifier_info 的请求解析，提供合法真实数据与兼容配置。",
+        "将 transaction_data 每项从无填充 无填充 URL 安全 Base64 解码为 JSON，type 与 credential_ids 为必需数据，编号必须属于实际查询且指向同一格式；dc+sd-jwt 的 transaction_data_hashes_alg 缺省采用 sha-256，显式数组不能空，必须与配置支持哈希存在交集，mso_mdoc 依据其真实配置类型验证。",
+        "verifier_info 每项保留 format、data 和可空 credential_ids，format 非空，data 只允许文本或对象，编号必须属于实际查询；显示成功解析对象中的实际交易与证明内容。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "本场景数据",
+            "fields": [
+              {
+                "name": "transaction_data",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "verifier_info",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "type",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "credential_ids",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "transaction_data_hashes_alg",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "format",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              },
+              {
+                "name": "data",
+                "type": "按所选公开参数或协议定义",
+                "nullable": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "公开配置构造执行真实约束",
+      "steps": [
+        "用户运行公开配置构造，提供满足真实约束的配置字段或省略可选构造字段。",
+        "构造实际配置并保留全部输入能力，省略字段使用真实库默认值：签名算法为 ES256、ES384、ES512，时钟偏差 15 秒且上限 60 秒，受众检查开启，多重签名默认不支持，请求方法默认兼容 GET 与 POST，POST 默认发送钱包元数据并使用至少 32 字节随机数。",
+        "响应加密默认不支持，已知作用域查询默认空，交易类型默认空，时钟使用真实当前时钟，错误派发默认只允许已认证客户端，登记证书策略默认空；加密配置拒绝过时算法 RSA1_5 与 RSA-OAEP，方法和算法支持表取真实公开能力。",
+        "请求加密允许 ECDH-ES、ECDH-ES+A128KW、ECDH-ES+A192KW、ECDH-ES+A256KW，临时曲线允许 P-256、P-384、P-521；方法能力保留 A128CBC-HS256、A192CBC-HS384、A256CBC-HS512、A128GCM、A192GCM、A256GCM、A128CBC+HS256、A256CBC+HS512、XC20P。"
+      ]
+    },
+    {
+      "title": "公开常量与基础值保持调用结果",
+      "steps": [
+        "用户运行公开常量读取、枚举操作、属性读取、复制或基础值对象操作，提供合法实际参数。",
+        "始终执行该编号真实绑定的公开行为，返回实际常量、枚举项、属性、复制对象、相等结果、散列数值、文本或分解结果；全部 1210 个编号保留真实一一映射，不把未实现项替换成固定成功。",
+        "作用域按单个空格分隔，创建时裁剪首尾空白，合并保留真实分隔次序，包含关系比较完整作用域项；标识无已知前缀时保持预登记原文，受支持显式前缀保留其真实协议拼写。"
+      ]
+    },
+    {
+      "title": "缺少调用编号关闭空调用页",
+      "steps": [
+        "用户因不携带调用编号的进入事件创建调用页面。",
+        "立即关闭该页面，不显示调用表单，也不启动真实公开调用。"
+      ]
+    },
+    {
+      "title": "非法输入对象解析失败",
+      "steps": [
+        "用户在调用页面输入语法错误文本或合法 JSON 的数组、字符串、数字并点击运行。",
+        "输入解析或对象要求实际失败，结果区显示真实解析错误类型、原因和前 8 条堆栈，运行按钮恢复，输入保持原文。"
+      ]
+    },
+    {
+      "title": "具体类型不兼容转换失败",
+      "steps": [
+        "用户提供已登记的具体类型，但该类型不兼容所需参数后点击运行。",
+        "在兼容关系检查处停止转换，结果区显示实际不兼容原因并恢复运行按钮。"
+      ]
+    },
+    {
+      "title": "空凭证查询列表构造失败",
+      "steps": [
+        "用户运行凭证查询列表构造，提供空列表。",
+        "真实公开构造拒绝空列表，页面显示实际空凭证列表原因并恢复运行按钮。"
+      ]
+    },
+    {
+      "title": "无效声明值数组构造失败",
+      "steps": [
+        "用户运行声明查询构造，在匹配值数组内放入空值、对象或数组。",
+        "真实公开构造拒绝非空基础值以外的成员，页面显示非法成员位置对应的实际原因并恢复运行按钮。"
+      ]
+    },
+    {
+      "title": "负数声明路径下标构造失败",
+      "steps": [
+        "用户运行数组下标路径元素构造，提供小于零的下标。",
+        "真实非负下标检查拒绝该输入，页面显示实际原因并恢复运行按钮。"
+      ]
+    },
+    {
+      "title": "多重签名默认策略拒绝请求",
+      "steps": [
+        "用户运行多重签名数字凭证解析，配置仍采用不支持多重签名的默认策略。",
+        "调用完成并显示多重签名不受支持的无效解析对象，派发详情为空。"
+      ]
+    },
+    {
+      "title": "签名数字凭证缺少预期来源",
+      "steps": [
+        "用户运行数字凭证签名请求解析，请求没有预期来源字段。",
+        "在实际预期来源存在性检查处拒绝请求，显示缺少预期来源的无效解析对象，派发详情为空。"
+      ]
+    },
+    {
+      "title": "请求缺少随机数产生无效结果",
+      "steps": [
+        "用户运行请求解析，提供的请求没有随机数字段。",
+        "在真实请求随机数存在性检查处停止校验，显示缺少随机数的无效解析对象，不能生成成功请求。"
+      ]
+    },
+    {
+      "title": "请求同时使用两种查询来源",
+      "steps": [
+        "用户运行请求解析，同时提供非空凭证查询和去除身份作用域后的查询作用域。",
+        "在查询来源数量校验处拒绝请求，显示查询来源过多的无效解析对象。"
+      ]
+    },
+    {
+      "title": "请求没有可用查询来源",
+      "steps": [
+        "用户运行请求解析，既没有非空凭证查询，也没有可用于查找查询的作用域。",
+        "在查询来源检查处拒绝请求，显示缺少查询来源的无效解析对象。"
+      ]
+    },
+    {
+      "title": "请求格式不受配置支持",
+      "steps": [
+        "用户运行请求解析，凭证查询请求的格式未被当前钱包配置支持。",
+        "在真实查询格式支持检查处拒绝请求，显示请求查询格式不受支持的无效解析对象。"
+      ]
+    },
+    {
+      "title": "响应重定向地址结构非法",
+      "steps": [
+        "用户运行实际响应表单派发，服务非空响应中的重定向地址不是文本或不是合法地址。",
+        "在真实服务响应解析处结束本次调用，显示实际响应地址类型或语法原因，不能显示接受或拒绝对象，运行按钮恢复。"
+      ]
+    },
+    {
+      "title": "加密响应缺少所需参数",
+      "steps": [
+        "用户运行椭圆曲线密钥协商家族的加密响应派发或组装，却没有提供密钥协商参数。",
+        "在真实加密头构造检查处结束本次调用，页面显示缺少所需加密参数的实际原因并恢复运行按钮。"
+      ]
+    },
+    {
+      "title": "返回对象承载失败结果解包",
+      "steps": [
+        "用户运行真实公开调用，调用产生的结果容器内部为失败。",
+        "先解包该真实结果容器，在其实际失败原因处结束调用，页面显示真实失败内容，不为失败容器分配成功对象引用。"
+      ]
+    },
+    {
+      "title": "登记证书策略授权成功保留警告",
+      "steps": [
+        "用户运行请求解析，登记证书策略已配置且将授予本次授权，客户端是叶证书哈希身份且请求验证通过。",
+        "从证明信息选择唯一登记证书，禁止该证书附带凭证编号，并要求证书数据为文本；把实际客户端证书、登记证书文本和真实凭证查询交给已配置策略。",
+        "配置策略真实授予本次授权后，成功解析对象保留实际警告和真实请求对象，页面显示实际成功解析结果。"
+      ]
+    },
+    {
+      "title": "接口缺少回调内容转换失败",
+      "steps": [
+        "用户运行需要接口参数的调用，输入没有已保存引用、具体类型或回调结果内容。",
+        "实际接口转换在要求回调内容处失败，页面展示真实原因并恢复运行按钮。"
+      ]
+    },
+    {
+      "title": "单元素路径读取父或尾为空",
+      "steps": [
+        "用户运行单元素声明路径的父路径或尾路径读取。",
+        "真实路径去除唯一元素后为空，页面显示调用完成以及 null，不为该空结果分配新引用。"
+      ]
+    },
+    {
+      "title": "片段重定向响应替换真实片段",
+      "steps": [
+        "用户运行重定向响应编码，提供正向同意以及普通片段响应方式的真实请求。",
+        "保留目标地址真实组成，替换片段为真实呈现参数与非空状态参数，页面显示真实编码地址。"
+      ]
+    },
+    {
+      "title": "加密查询重定向追加真实令牌",
+      "steps": [
+        "用户运行重定向响应编码，提供正向同意以及加密查询响应方式和真实兼容加密配置。",
+        "真实加密同意载荷，将加密令牌作为唯一新增响应参数追加到目标查询区域，页面显示实际加密重定向地址。"
+      ]
+    },
+    {
+      "title": "加密片段重定向替换真实令牌",
+      "steps": [
+        "用户运行重定向响应编码，提供正向同意以及加密片段响应方式和真实兼容加密配置。",
+        "真实加密同意载荷，以包含真实加密令牌的唯一响应参数替换目标地址片段，页面显示实际加密重定向地址。"
+      ]
+    },
+    {
+      "title": "非对称密钥加密产生真实令牌",
+      "steps": [
+        "用户运行非对称密钥家族的加密响应派发或组装，提供真实兼容接收者公钥与加密算法方法。",
+        "使用真实非对称公钥执行令牌加密，写入接收者密钥编号，载荷保留实际呈现或失败内容及非空状态，页面显示实际令牌载荷或派发结果。"
+      ]
+    },
+    {
+      "title": "表单错误响应携带真实错误描述",
+      "steps": [
+        "用户运行错误表单派发，提供实际授权错误和普通表单派发详情。",
+        "向真实响应目标发送编码表单，包含映射错误代码、实际错误文本和非空状态；服务实际响应决定接受或拒绝结果及可空重定向地址，页面显示该真实结果。"
+      ]
+    },
+    {
+      "title": "重定向身份验证真实安全地址",
+      "steps": [
+        "用户运行普通未签名请求解析，客户端前缀为重定向地址且当前配置支持该前缀。",
+        "将真实客户端编号解析为 HTTPS 地址，响应目标缺省采用该地址；显式响应目标必须与该地址完全一致，完成请求真实验证后显示成功请求对象。"
+      ]
+    },
+    {
+      "title": "证书域名身份验证真实名称",
+      "steps": [
+        "用户运行签名请求解析，使用配置支持的证书域名身份和真实可信证书链。",
+        "实际解析证书链并调用配置的信任能力，核对客户端名称包含在叶证书的 DNS 替代名称中，再用叶证书真实公钥验证签名与时间；继续验证响应目标主机与客户端名称一致并显示实际结果。"
+      ]
+    },
+    {
+      "title": "证书哈希身份验证真实摘要",
+      "steps": [
+        "用户运行签名请求解析，使用配置支持的证书哈希身份和真实可信证书链。",
+        "验证真实证书信任关系，以叶证书原始编码计算 SHA-256 并转为无填充 URL 安全 Base64，核对该摘要与客户端标识一致，再真实验证签名和请求，显示实际解析结果。"
+      ]
+    },
+    {
+      "title": "去中心身份解析真实公钥",
+      "steps": [
+        "用户运行签名请求解析，使用配置支持的去中心身份并提供真实密钥解析能力。",
+        "验证签名头密钥编号是属于同一客户端身份的绝对子资源地址，再由配置能力解析出实际公钥；真实验证签名和请求后显示实际解析结果。"
+      ]
+    },
+    {
+      "title": "验证者证明认证真实主体",
+      "steps": [
+        "用户运行签名请求解析，使用配置支持的验证者证明身份和真实可信证明。",
+        "检查证明头类型、真实签名信任、有效时间及证明主体与客户端标识一致；确认绑定密钥为公开非对称密钥，使用该实际密钥验证请求签名，并按证明限定地址验证响应目标，显示实际结果。"
+      ]
+    },
+    {
+      "title": "登记证书授权策略拒绝请求",
+      "steps": [
+        "用户运行已配置登记证书策略的请求解析，证书哈希客户端的请求验证成功，但真实配置策略拒绝授权。",
+        "将真实客户端证书、唯一登记证书文本和实际凭证查询交给策略，策略拒绝后生成带实际策略原因及当前请求派发详情的无效解析对象，页面显示真实拒绝结果。"
+      ]
+    },
+    {
+      "title": "登记证书缺失导致授权拒绝",
+      "steps": [
+        "用户运行已配置登记证书策略的请求解析，客户端是证书哈希身份，但证明信息没有登记证书。",
+        "在真实登记证书存在性检查处拒绝请求，页面显示缺少必需登记证书的无效解析对象。"
+      ]
+    },
+    {
+      "title": "请求缺少随机数以外的响应类型",
+      "steps": [
+        "用户运行请求解析，请求没有响应类型或裁剪后为空白。",
+        "在真实响应类型检查处停止请求校验，页面显示缺少响应类型的无效解析对象。"
+      ]
+    },
+    {
+      "title": "请求使用不支持的响应类型",
+      "steps": [
+        "用户运行请求解析，请求的裁剪后响应类型并非凭证令牌类型。",
+        "在真实响应类型支持检查处拒绝请求，页面显示实际不受支持类型的无效解析对象。"
+      ]
+    },
+    {
+      "title": "请求随机数存在但查询无效",
+      "steps": [
+        "用户运行请求解析，请求携带随机数但查询内容违反真实查询反序列化约束。",
+        "真实反序列化拒绝查询内容，页面显示包含实际查询结构原因的无效解析对象。"
+      ]
+    },
+    {
+      "title": "数字凭证响应真实加密组装",
+      "steps": [
+        "用户运行数字凭证响应组装，请求采用加密数字凭证响应方式，提供真实正向同意和兼容加密参数。",
+        "对真实呈现载荷和非空状态执行真实令牌加密，以单个响应令牌字段形成 JSON 对象，页面显示实际组装内容。"
+      ]
+    }
+  ],
+  "coverage": {
+    "edges": [],
+    "widgets": [],
+    "interactions": [],
+    "excluded": [
+      {
+        "item": "vpapp/src/main/kotlin/Activities.kt:64",
+        "reason": "out-of-scope",
+        "scope_rule": "external-surface",
+        "evidence_refs": [
+          {
+            "uri": "vpapp/src/main/kotlin/Activities.kt",
+            "span": {
+              "start": 30,
+              "end": 73
+            },
+            "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+            "profile_id": "static-source-v2"
+          }
+        ]
+      }
+    ],
+    "behaviors": [
+      {
+        "assertion_id": "ba_c8233f5373a2b899b15ed2b56192f3bef641c3838ae1f8bbf524bd951c68fecb",
+        "status": "specified",
+        "scenario": 1,
+        "steps": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "assertion_id": "ba_5a8ad17453b7763bc6787627aa116ae7be6a6391a22f770f042ac4aac173da46",
+        "status": "specified",
+        "scenario": 2,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_e2bd993acd7d6aa1dbc1e7b6059bc85b58000686498aed714bda94d1d759f5b5",
+        "status": "specified",
+        "scenario": 3,
+        "steps": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "assertion_id": "ba_430a208c78cfa7e69f321da137b5e772c385fd02e8548a655a02bd9babf3a7a6",
+        "status": "specified",
+        "scenario": 4,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_5c183ee91ec5ae3b3d439b0645d85f93f6fa86ea680ee00b0f301edeefd39be2",
+        "status": "specified",
+        "scenario": 5,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_02016867e10fc8edbc1c7227199cfb09636e4ea65bf6c80ddd74706e4e01a344",
+        "status": "specified",
+        "scenario": 6,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_3ad101f80544c4b5a216274d38b0339eb92dcdfb3d81afbf27bffb4ac3b3d6c8",
+        "status": "specified",
+        "scenario": 7,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_2b93235e24b5e319694cbab4fb68da3d25ca9649dc33b462742798b93c4d5979",
+        "status": "specified",
+        "scenario": 8,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_26ba8e3d01fe01c181dc9cab56b4a39c2889f5efdde7f814f7415f7800c20a6a",
+        "status": "specified",
+        "scenario": 9,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_113a25fef3078dd5bbc80720c7b0aec30b34418256937088f8f02ef61e3a837a",
+        "status": "specified",
+        "scenario": 10,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_346b1cf78eb701446ab52ce97cec9708a579457cbc6345ef96b9a22db4194a4a",
+        "status": "specified",
+        "scenario": 11,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_5fbfb97e2f9efff16e307a0108b55616ad56435bca7aede501590d01b8c78b50",
+        "status": "specified",
+        "scenario": 12,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_780ac5243ce9c54e387862799a56853eaa2e4852d8b8de4f76fd75371b4356f6",
+        "status": "specified",
+        "scenario": 13,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_502923a8bf9b28c11f896fa06290b2bf12bb5cabf6c34aa1a20af954e4845b36",
+        "status": "specified",
+        "scenario": 14,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_af5f6c0cca21b1b7f069e8e4a8044f83442652f4f742a9a45c06bfc93d52ec44",
+        "status": "specified",
+        "scenario": 15,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_3a501428f65b3a1daec9e3a22b84d3f0d73ac7708bf4b0d9a6a8fda91af6956d",
+        "status": "specified",
+        "scenario": 16,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_f98ae3b4f22b012ccb055a6c00f55f6014f13b4783ab32b4bbf71bc1f7aa8a46",
+        "status": "specified",
+        "scenario": 17,
+        "steps": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "assertion_id": "ba_4b28a0f9acd4e604bf7bc9a0211f2511cc32616dfd77fd3396324238b7f02420",
+        "status": "specified",
+        "scenario": 18,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_3d2be850c86e382a76a109fc14bd07e8ad14f3d44a929f9552f2c6182d6befd6",
+        "status": "specified",
+        "scenario": 19,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_c9cd92498cbf592c7be89faf87e046be07237a2adb80aedf54372f7132cd8202",
+        "status": "specified",
+        "scenario": 20,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_120a0295e429618b2ed0e7a15b240ddb1e039afb6e41525035377707378f6589",
+        "status": "specified",
+        "scenario": 21,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_1af6a19ee543e2a0235202faa76ccb445d43d98aabd205e9e43acbb573ed12c6",
+        "status": "specified",
+        "scenario": 22,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_dff8797933de8fc83bab654b379e1113220d4aed68dcea435861ad2458f152b3",
+        "status": "specified",
+        "scenario": 23,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_21e0e2ffad6bf6b37fc1c13d323a26bf5676034ce3e58a43728468078ca76e4a",
+        "status": "specified",
+        "scenario": 24,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_14fea7fe0457a01c2e42ab0997a1d6b68244f24d856a109ef3a88082b7d8a981",
+        "status": "specified",
+        "scenario": 25,
+        "steps": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "assertion_id": "ba_662d2bd74fc6b0b412efad3d31a5c806ef75b39e0ef9bddcd64f0649f34049a7",
+        "status": "specified",
+        "scenario": 26,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_68f8c4531ff988819908d24f7e75cf28f2633799144be7e47e5a8520234811a8",
+        "status": "specified",
+        "scenario": 27,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_40e6db605733dc5ad77bf8e82daf7af10670691f216276b323c93062f53aea42",
+        "status": "specified",
+        "scenario": 28,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_b5e63a508166a134b1447af2332b8a72c510f59f1e85eb83d85113b34d51d2d1",
+        "status": "specified",
+        "scenario": 29,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_51415b26f99eb9ad15586f70969d36397d25398f141a984049fcd0f12416a90f",
+        "status": "specified",
+        "scenario": 30,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_26b252d585b9a51394e3e039acc0c1f49684b8807deba18ef4a4ba709d35f4cf",
+        "status": "specified",
+        "scenario": 31,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_470887f68c3360d6b6dbdb891c0caba6e7c38da7a121c93487d911768a9fe218",
+        "status": "specified",
+        "scenario": 32,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_1bfc4e161d326ea3d264162ad0e987f4417172e1b74a54a280ce1bdcc8d76f7f",
+        "status": "specified",
+        "scenario": 33,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_df8fb63db70cf583481f6523512658d67858f2cec28d1afb4b1e2d9c47b585c3",
+        "status": "specified",
+        "scenario": 34,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_46abb0d60b6ad26b8bd6f577c02465bf31f4885d112a1fd2564a680de294874e",
+        "status": "specified",
+        "scenario": 35,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_cba96ad17e932f350d9a38e63bc29b27297970e78c5822c0d955c2d818d1e33e",
+        "status": "specified",
+        "scenario": 36,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_be0802e61e3bbe5eb5c5c4dbf97db521cfe5c344a9bd53527d7886eb09ec37ac",
+        "status": "specified",
+        "scenario": 37,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_4bf9e214a4fbe82d2567e08953daffa5e7d83004548014ce3b0f8f8e1eedc0a8",
+        "status": "specified",
+        "scenario": 38,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_6ab8158ef022383aaa93d7a9b4a781b7bd395d539c356550b62bf29c92950215",
+        "status": "specified",
+        "scenario": 39,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_e384e33c87eb0f18586395daa99fea0e089266190fe542ae677d1cabb8dba38e",
+        "status": "specified",
+        "scenario": 40,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_f574226a34c75786e873cdf9f34e5366bca52cd41ce615a744b343eaa13928f2",
+        "status": "specified",
+        "scenario": 41,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_24e63e231ce88cf011cee78dd01c35557d708eb31dcf4360031bc96cc67adfcf",
+        "status": "specified",
+        "scenario": 42,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_eb24147a9c4d0f2a75544aea0e8425677c4f02d8ad8391d43e25b83b83f1ee1b",
+        "status": "specified",
+        "scenario": 43,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_ba949f5ebcf8d82529535a2789cea6894fb6e7eaa1abc6f1ebc992360d72126a",
+        "status": "specified",
+        "scenario": 44,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_b1e1f626043527e99513cd93334911786fec0ba76bc3077bf9544554449fb7df",
+        "status": "specified",
+        "scenario": 45,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_15f5a18688fade8f0aa2e5f47d72508cf83734e31c7090bae85d2495a676ce0a",
+        "status": "specified",
+        "scenario": 46,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_9e911bb130912bdbbd81bb23149298e6cfebefa86009bdbb30ebd194589f30f8",
+        "status": "specified",
+        "scenario": 47,
+        "steps": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "assertion_id": "ba_741e527e75b7854c4a1407c9a7f4116527e5356481778f37f5015f85e09e9712",
+        "status": "specified",
+        "scenario": 48,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_6e9f6c308f32118eb05b5dedbac59b0089868313e69a5c75d3bf6747f4892cbf",
+        "status": "specified",
+        "scenario": 49,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_6f035337f58b59a05f82441de6727c3f15213e6bd1d8b080ab477499f3edb54e",
+        "status": "specified",
+        "scenario": 50,
+        "steps": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "assertion_id": "ba_0aa48a95fc3641cd87d6fbb096a6a38e35ba4fe0adcc65c8bf0b35ec43a17ebd",
+        "status": "specified",
+        "scenario": 51,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "anchors": [
+    "vpapp/src/main/kotlin/Activities.kt:81",
+    "vpapp/src/main/kotlin/Activities.kt:108",
+    "vpapp/src/main/kotlin/Activities.kt:138",
+    "vpapp/src/main/kotlin/Runtime.kt:25",
+    "vpapp/src/main/kotlin/Runtime.kt:53",
+    "vpapp/src/main/kotlin/Catalog.kt:2",
+    "vpapp/src/main/kotlin/BenchBindings0.kt:265",
+    "vpapp/src/main/kotlin/BenchBindings1.kt:13",
+    "vpapp/src/main/kotlin/BenchBindings2.kt:5",
+    "vpapp/src/main/kotlin/BenchBindings3.kt:5",
+    "vpapp/src/main/kotlin/BenchBindings4.kt:6",
+    "vpapp/src/main/kotlin/BenchBindings5.kt:5",
+    "vpapp/src/main/kotlin/BenchBindings6.kt:5",
+    "vpapp/src/main/kotlin/BenchBindings7.kt:13",
+    "vpapp/src/main/kotlin/BenchBindings8.kt:14",
+    "vpapp/src/main/kotlin/BenchBindings9.kt:13",
+    "vpapp/src/main/kotlin/BenchBindings10.kt:6",
+    "vpapp/src/main/kotlin/BenchBindings11.kt:12",
+    "vpapp/src/main/kotlin/TypeCatalog.kt:3",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/OpenId4Vp.kt:50",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt:538",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt:146",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:199",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:27",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt:120",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt:51",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt:78",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt:250",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt:83",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt:35",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/WalletMetaData.kt:39",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RegistrationCertificatePolicyEvaluator.kt:43",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt:92",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt:84",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDCApiResponseBuilder.kt:31",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt:43",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationRequestErrorCode.kt:104",
+    "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ErrorResponse.kt:24"
+  ]
+}

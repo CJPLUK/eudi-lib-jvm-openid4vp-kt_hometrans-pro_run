@@ -1,0 +1,6 @@
+[1m
+Callees of "ClaimsQuery" (1):
+[0m
+[36mmethod      [0m[37mensureContainsOnlyPrimitives[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:497[0m
+

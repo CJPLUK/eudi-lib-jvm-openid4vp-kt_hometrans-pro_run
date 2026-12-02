@@ -1,0 +1,10 @@
+{
+  "schema": "resume_summary/v1",
+  "node": "ui.batch",
+  "node_status": "failed",
+  "run_at": "2026-11-27T14:25:44.086Z",
+  "at": "2026-11-27T14:32:21.477Z",
+  "source": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/batch_progress.json",
+  "ok": false,
+  "reason": "batch_progress.json has no pages records"
+}

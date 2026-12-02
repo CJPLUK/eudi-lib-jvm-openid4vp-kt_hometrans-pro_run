@@ -1,0 +1,12 @@
+{
+  "schema": "spec_shared_manifest/v1",
+  "campaign_id": "22c4397d-6090-4fc8-aee1-e32f197d3d48",
+  "wave": 1,
+  "status": "skipped",
+  "reason": "members<2",
+  "commit": null,
+  "base": "f27d335125e00325aa867f7e954e322947a3f394",
+  "modules": [],
+  "candidates": [],
+  "notes": ""
+}

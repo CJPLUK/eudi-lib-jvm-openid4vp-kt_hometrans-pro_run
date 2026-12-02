@@ -1,0 +1,6 @@
+VP direct library call (default callback) -> Bench Test Verifier
+VP button openid4vp_37 (same logical input, callback omitted) -> java.lang.IllegalArgumentException: legalName is interface (java.security.cert.X509Certificate) -> kotlin.String?. Supply an existing {"$ref":"@1"}, a concrete $type, or {"$return":...} for a callback.
+VCI button openid4vci_1125 (Signer.javaAlgorithm, string return) -> java.lang.ClassCastException: class kotlinx.serialization.json.JsonLiteral cannot be cast to class java.lang.String (kotlinx.serialization.json.JsonLiteral is in unnamed module of loader 'app'; java.lang.String is in module java.base of loader 'bootstrap')
+VCI button openid4vci_1126 (Signer.acquire, string return) -> java.lang.IllegalArgumentException: _receiver.function is interface eu.europa.ec.eudi.openid4vci.SignFunction. Supply an existing {"$ref":"@1"}, a concrete $type, or {"$return":...} for a callback.
+VCI button openid4vci_1125 (Signer.javaAlgorithm, object return) -> java.lang.ClassCastException: class kotlinx.serialization.json.JsonObject cannot be cast to class java.lang.String (kotlinx.serialization.json.JsonObject is in unnamed module of loader 'app'; java.lang.String is in module java.base of loader 'bootstrap')
+VCI button openid4vci_1126 (Signer.acquire, object return) -> java.lang.IllegalStateException: Unresolved generic type PUB

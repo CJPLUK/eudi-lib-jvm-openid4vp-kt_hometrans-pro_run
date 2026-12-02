@@ -1,0 +1,14 @@
+{"t":"2026-11-27T14:44:31.798Z","runId":"r-4bbefe","ev":"plan","planVersion":"p-r-4bbefe","wave":1,"concurrency":10,"groupIds":["1"],"units":["chunk:g1c1"],"host":"opencode"}
+{"t":"2026-11-27T14:45:03.076Z","runId":"r-4bbefe","ev":"group-worktree","group":"1","wtGen":0,"base":"f27d335125e00325aa867f7e954e322947a3f394","worktree":"/Volumes/AndroidDev/Projects/wt/eudi-openid4vp-harmony-g4-tQBEei/g1r0","branch":"specpipe/g1r0"}
+{"t":"2026-11-27T14:45:03.304Z","runId":"r-4bbefe","ev":"claim","unit":"chunk:g1c1","group":"1","phase":"chunk","attempt":1,"claimGen":"2026-11-27T14:45:03.304Z-6abf","token":"dcef2b","wtGen":0,"worktree":"/Volumes/AndroidDev/Projects/wt/eudi-openid4vp-harmony-g4-tQBEei/g1r0","branch":"specpipe/g1r0","baseHead":"f27d335125e00325aa867f7e954e322947a3f394","baseDirty":[]}
+{"t":"2026-11-27T14:45:32.909Z","runId":"r-4bbefe","unit":"chunk:g1c1","ev":"intent","claimGen":"2026-11-27T14:45:03.304Z-6abf","token":"dcef2b"}
+{"t":"2026-11-27T14:45:46.089Z","runId":"r-4bbefe","unit":"chunk:g1c1","ev":"confirm","claimGen":"2026-11-27T14:45:03.304Z-6abf","token":"dcef2b","session":"/root/vp_logic_chunk"}
+{"t":"2026-11-27T15:01:07.969Z","runId":"r-4bbefe","unit":"chunk:g1c1","ev":"submit","claimGen":"2026-11-27T14:45:03.304Z-6abf","token":"dcef2b","kind":"failed"}
+{"t":"2026-11-27T15:01:20.011Z","runId":"r-4bbefe","unit":"chunk:g1c1","ev":"retry","force":false}
+{"t":"2026-11-27T15:01:20.143Z","runId":"r-4bbefe","ev":"claim","unit":"chunk:g1c1","group":"1","phase":"chunk","attempt":2,"claimGen":"2026-11-27T15:01:20.143Z-d327","token":"6df3c2","wtGen":0,"worktree":"/Volumes/AndroidDev/Projects/wt/eudi-openid4vp-harmony-g4-tQBEei/g1r0","branch":"specpipe/g1r0","baseHead":"f27d335125e00325aa867f7e954e322947a3f394","baseDirty":["features/apiexercise/src/main/ets/catalog/ApiCatalog.ets","features/apiexercise/src/main/ets/viewmodel/CatalogViewModel.ets"]}
+{"t":"2026-11-27T15:01:33.421Z","runId":"r-4bbefe","unit":"chunk:g1c1","ev":"intent","claimGen":"2026-11-27T15:01:20.143Z-d327","token":"6df3c2"}
+{"t":"2026-11-27T15:01:47.521Z","runId":"r-4bbefe","unit":"chunk:g1c1","ev":"confirm","claimGen":"2026-11-27T15:01:20.143Z-d327","token":"6df3c2","session":"/root/vp_logic_content_retry"}
+{"t":"2026-11-27T15:05:15.980Z","runId":"r-4bbefe","unit":"chunk:g1c1","ev":"beat","claimGen":"2026-11-27T15:01:20.143Z-d327","token":"6df3c2"}
+{"t":"2026-11-27T15:05:16.125Z","runId":"r-4bbefe","unit":"chunk:g1c1","ev":"submit","claimGen":"2026-11-27T15:01:20.143Z-d327","token":"6df3c2","kind":"failed"}
+{"t":"2026-11-27T15:05:25.680Z","runId":"r-4bbefe","unit":"chunk:g1c1","ev":"close","claimGen":"2026-11-27T15:01:20.143Z-d327","token":"6df3c2","reason":"content-exhausted"}
+{"t":"2026-11-27T15:05:25.811Z","runId":"r-4bbefe","ev":"group-fail","group":"1"}

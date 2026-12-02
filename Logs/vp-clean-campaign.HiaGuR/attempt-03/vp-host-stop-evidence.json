@@ -1,0 +1,29 @@
+{
+  "node": "ui.batch",
+  "attempt_id": "run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b:ui.batch:1",
+  "host_stopped": true,
+  "runner_completion_submitted": false,
+  "initial_prerequisite_check": {
+    "exit_code": 1,
+    "error": "config.fixture_server_url names no port: serve has not written it yet"
+  },
+  "later_prerequisite_check": {
+    "exit_code": 0,
+    "port": 65000
+  },
+  "cleanup": {
+    "run_cycle": "stopped",
+    "fixture_server": "stopped",
+    "release": {
+      "port": 65000,
+      "reverse": false
+    },
+    "restore_initial": {
+      "restored": true,
+      "empty": true
+    }
+  },
+  "g4": "not_reached",
+  "ui_acceptance": "not_run",
+  "protocol_acceptance": "not_run"
+}

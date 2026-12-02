@@ -1,0 +1,124 @@
+{
+  "schema": "spec_pipeline_state/v2",
+  "config": {
+    "specs_json": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/reqgen/run-20261127-143221/generation/pages/specs.json",
+    "specs_json_sha256": "6fbc5aa4452d6f27ac83b8dbfdfc4e97373cd37799beda598e8d81b5c40f6322",
+    "android": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench",
+    "hmos": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei",
+    "design_dir": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/spec_design",
+    "engine": "homegraph",
+    "engine_mode": "auto",
+    "mvvm_mode": true,
+    "max_rounds_review": 2,
+    "grouping": "dir",
+    "wave_width": 10,
+    "design_granularity": "chunk",
+    "max_scenarios_per_chunk": 32,
+    "evidence_version": 1,
+    "wiring_files": [],
+    "wiring_compact": "- Categorical rules (any matching file): Index.ets, module.json5, oh-package*.json5, main_pages.json, route_map.json, resources/**/element/*.json (all locale variants)\n- Discrete entries: (none)\n- lock files: oh-package-lock.json5 — never edited, no wiring rows (the build regenerates them)",
+    "state_docs_mode": "available",
+    "api_docs_mode": "available",
+    "shared_layer": "auto",
+    "source_kind": "android",
+    "deveco_home": "/Applications/DevEco-Studio.app/Contents",
+    "campaign_id": "22c4397d-6090-4fc8-aee1-e32f197d3d48"
+  },
+  "groups": [
+    {
+      "G": 1,
+      "group_id": "g01-vpapp",
+      "merged_spec": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/spec_group_1/merged_spec.md",
+      "chunks": [
+        {
+          "spec_ids": [
+            1,
+            2
+          ],
+          "scenario_count": 24,
+          "oversized": false,
+          "spec_file": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/spec_group_1/chunk_1_spec.md",
+          "design_file": "SPEC_DESIGN_G1_c1.md",
+          "ui_sequence": "",
+          "status": "failed"
+        }
+      ],
+      "status": "failed",
+      "wave": 1,
+      "commit": null,
+      "coding_base": "f27d335125e00325aa867f7e954e322947a3f394"
+    }
+  ],
+  "specs": [
+    {
+      "so-id": 1,
+      "index": 1,
+      "spec_file": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/reqgen/run-20261127-143221/generation/pages/g01-vpapp/公开调用目录与搜索-SPEC.md",
+      "spec_stem": "公开调用目录与搜索-SPEC",
+      "ui_sequence": "",
+      "group": 1,
+      "status": "failed",
+      "stage": null,
+      "design_file": null,
+      "commit": null,
+      "start_ts": null,
+      "end_ts": "2026-11-27T15:05:41.144717+00:00",
+      "note": "content-exhausted: attempt_2/issues.md; all 24 scenarios incomplete; no commits"
+    },
+    {
+      "so-id": 2,
+      "index": 2,
+      "spec_file": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/reqgen/run-20261127-143221/generation/pages/g01-vpapp/公开调用参数与结果-SPEC.md",
+      "spec_stem": "公开调用参数与结果-SPEC",
+      "ui_sequence": "",
+      "group": 1,
+      "status": "failed",
+      "stage": null,
+      "design_file": null,
+      "commit": null,
+      "start_ts": null,
+      "end_ts": "2026-11-27T15:05:41.144816+00:00",
+      "note": "content-exhausted: attempt_2/issues.md; all 24 scenarios incomplete; no commits"
+    }
+  ],
+  "engine": {
+    "android": {
+      "path": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench",
+      "initialized": true,
+      "lastIndexed": "2026-11-26T18:25:19.765Z",
+      "fileCount": 98,
+      "degraded": false,
+      "reason": null
+    },
+    "hmos": {
+      "path": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei",
+      "initialized": true,
+      "lastIndexed": "2026-11-27T14:41:21.583Z",
+      "fileCount": 47,
+      "degraded": false,
+      "reason": null
+    },
+    "lastSyncAt": {
+      "trigger": "b4-step0",
+      "at": "2026-11-27T15:06:58.527227+00:00",
+      "action": "sync",
+      "durationMs": 1225
+    }
+  },
+  "post_homecheck": {
+    "status": "skipped",
+    "note": "I2: homecheck package not resolved at npm global root; no DEVECO_SDK_HOME/DEVECO_HOME/OHOS_SDK_PATH/HMS_SDK_PATH in OS environment.",
+    "at": "2026-11-27T14:44:00.000Z"
+  },
+  "post_smoke": {
+    "verdict": "PASS",
+    "at": "2026-11-27T15:08:15.540958+00:00"
+  },
+  "finalization": {
+    "done": true,
+    "final_build": "SUCCESS",
+    "homecheck": "skipped",
+    "smoke": "PASS",
+    "at": "2026-11-27T15:09:37.255917+00:00"
+  }
+}

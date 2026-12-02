@@ -1,0 +1,89 @@
+diff --git a/features/apiconsole/src/main/ets/pages/MainPage.ets b/features/apiconsole/src/main/ets/pages/MainPage.ets
+index e48e067..c09b9c4 100644
+--- a/features/apiconsole/src/main/ets/pages/MainPage.ets
++++ b/features/apiconsole/src/main/ets/pages/MainPage.ets
+@@ -1,11 +1,11 @@
+ import { router } from '@kit.ArkUI';
+ import { common } from '@kit.AbilityKit';
+-import { ApiCall } from '../model/ApiCall';
+-import { MainViewModel } from '../viewmodel/MainViewModel';
++import { ApiCall, MainViewModel } from '../viewmodel/MainViewModel';
+ 
+ @ComponentV2
+ export struct MainPage {
+   @Local vm: MainViewModel = new MainViewModel();
++  private searchController: TextInputController = new TextInputController();
+   @Event onOpenApi: (id: string) => void = (id: string): void => {
+     router.pushUrl({ url: 'pages/ApiPage', params: { api_id: id } });
+   };
+@@ -41,13 +41,14 @@ export struct MainPage {
+         .width('100%').fontSize(16).fontColor('#737373')
+         .textAlign(TextAlign.Start).lineHeight(23.24)
+         .padding({ top: 3.81, bottom: 3.81 }).copyOption(CopyOptions.InApp)
+-      TextInput({ text: this.vm.query, placeholder: $r('app.string.vp_catalog_search_hint') })
++      TextInput({ text: this.vm.query, placeholder: $r('app.string.vp_catalog_search_hint'), controller: this.searchController })
+         .id('catalog_search').width('100%').height(47.24)
+         .fontSize(18).fontColor('#000000').placeholderColor('#646464')
+         .padding({ left: 4, right: 4, top: 8, bottom: 8 })
+         .backgroundColor('#FAFAFA').borderRadius(0)
+         .showUnderline(true).underlineColor('#777777')
+         .cancelButton({ style: CancelButtonStyle.INVISIBLE })
++        .onAppear(() => { this.searchController.caretPosition(this.vm.query.length); })
+         .onChange((query: string) => { this.vm.updateQuery(query); })
+       Text(this.vm.countLabel)
+         .id('catalog_count').width('100%').fontSize(16).fontColor('#737373')
+diff --git a/features/apiconsole/src/main/ets/viewmodel/MainViewModel.ets b/features/apiconsole/src/main/ets/viewmodel/MainViewModel.ets
+index b0c11f8..fb446c7 100644
+--- a/features/apiconsole/src/main/ets/viewmodel/MainViewModel.ets
++++ b/features/apiconsole/src/main/ets/viewmodel/MainViewModel.ets
+@@ -3,22 +3,30 @@ import { common } from '@kit.AbilityKit';
+ import { ApiCall } from '../model/ApiCall';
+ import { Catalog } from '../model/Catalog';
+ 
++// View-facing metadata type keeps the page dependent on its ViewModel boundary.
++export { ApiCall } from '../model/ApiCall';
++
+ @ObservedV2
+ export class MainViewModel {
+   @Trace query: string = '';
+   @Trace entries: ApiCall[] = Catalog.all;
+   @Trace persistenceError: string = '';
+   private store: preferences.Preferences | undefined = undefined;
++  private initialized: boolean = false;
+ 
+   // Activities.kt:36-44,65-68; preferences_design.md catalog/search_query.
+   initialize(context: common.Context): void {
++    // A surviving directory retains its current state when the detail route returns.
++    if (this.initialized) { return; }
++    this.initialized = true;
+     try {
+       this.store = preferences.getPreferencesSync(context, { name: 'catalog' });
+       if (!this.store.hasSync('search_query')) {
+         this.store.putSync('search_query', '');
+-        this.store.flush();
++        this.store.flushSync();
+       }
+-      this.filter(this.store.getSync('search_query', '') as string);
++      const saved = this.store.getSync('search_query', '');
++      this.filter(typeof saved === 'string' ? saved : '');
+     } catch (error) {
+       this.persistenceError = String(error);
+       console.error(`catalog preferences: ${this.persistenceError}`);
+@@ -26,14 +34,15 @@ export class MainViewModel {
+   }
+ 
+   updateQuery(query: string): void {
+-    this.filter(query);
+     try {
+       this.store?.putSync('search_query', query);
+-      this.store?.flush();
++      this.store?.flushSync();
+     } catch (error) {
+       this.persistenceError = String(error);
+       console.error(`catalog preferences: ${this.persistenceError}`);
+     }
++    // Keep the original text, including spaces; filtering never invokes an API.
++    this.filter(query);
+   }
+ 
+   private filter(query: string): void {

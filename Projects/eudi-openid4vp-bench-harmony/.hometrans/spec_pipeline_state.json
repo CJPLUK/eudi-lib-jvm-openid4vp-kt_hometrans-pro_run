@@ -1,0 +1,123 @@
+{
+  "schema": "spec_pipeline_state/v2",
+  "config": {
+    "specs_json": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/reqgen/run-20261126-182504/generation/pages/specs.json",
+    "specs_json_sha256": "d860b7c4de0866f470d775cc35d5bc7987464b941a4a530bb0913e6825f823d8",
+    "android": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench",
+    "hmos": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony",
+    "design_dir": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/spec_design",
+    "engine": "homegraph",
+    "engine_mode": "auto",
+    "docs_mode": "skill",
+    "mvvm_mode": true,
+    "max_rounds_review": 2,
+    "grouping": "dir",
+    "wave_width": 10,
+    "design_granularity": "chunk",
+    "max_scenarios_per_chunk": 32,
+    "wiring_files": [],
+    "wiring_compact": "- Categorical rules (any matching file): Index.ets, module.json5, oh-package*.json5, main_pages.json, route_map.json, resources/**/element/*.json (all locale variants)\n- Discrete entries: (none)\n- lock files: oh-package-lock.json5 — never edited, no wiring rows (the build regenerates them)",
+    "state_docs_mode": "available",
+    "api_docs_mode": "available",
+    "shared_layer": "auto",
+    "source_kind": "android",
+    "campaign_id": "579817ba-c9b3-47d3-8d28-4d083c39c789"
+  },
+  "groups": [
+    {
+      "G": 1,
+      "group_id": "g01-vpapp",
+      "merged_spec": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/spec_group_1/merged_spec.md",
+      "chunks": [
+        {
+          "spec_ids": [
+            1
+          ],
+          "scenario_count": 5,
+          "oversized": false,
+          "spec_file": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/spec_group_1/chunk_1_spec.md",
+          "design_file": "SPEC_DESIGN_G1_c1.md",
+          "ui_sequence": "",
+          "status": "failed"
+        },
+        {
+          "spec_ids": [
+            2
+          ],
+          "scenario_count": 52,
+          "oversized": true,
+          "spec_file": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/spec_group_1/chunk_2_spec.md",
+          "design_file": "SPEC_DESIGN_G1_c2.md",
+          "ui_sequence": "",
+          "status": "failed"
+        }
+      ],
+      "status": "failed",
+      "wave": 1,
+      "commit": null,
+      "coding_base": "b9d24f3a688e9d9d5898764cff3929f860b80cc7",
+      "note": "chunk:g1c1 missing_proof after content retry: UI catalog/search/count/detail anchors absent; native logic scope excludes ArkUI layouts",
+      "audit": {
+        "base": "b9d24f3a688e9d9d5898764cff3929f860b80cc7",
+        "tip": "b9d24f3a688e9d9d5898764cff3929f860b80cc7"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "so-id": 1,
+      "index": 1,
+      "spec_file": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/reqgen/run-20261126-182504/generation/pages/g01-vpapp/公开调用目录与实时搜索-SPEC.md",
+      "spec_stem": "公开调用目录与实时搜索-SPEC",
+      "ui_sequence": "",
+      "group": 1,
+      "status": "failed",
+      "stage": "A",
+      "design_file": "SPEC_DESIGN_G1_c1.md",
+      "commit": null,
+      "start_ts": "2026-11-26T18:45:18.750Z",
+      "end_ts": "2026-11-26T18:49:22.429Z",
+      "note": "chunk:g1c1 missing_proof after content retry: UI catalog/search/count/detail anchors absent; native logic scope excludes ArkUI layouts"
+    },
+    {
+      "so-id": 2,
+      "index": 2,
+      "spec_file": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/reqgen/run-20261126-182504/generation/pages/g01-vpapp/公开调用参数执行与真实结果-SPEC.md",
+      "spec_stem": "公开调用参数执行与真实结果-SPEC",
+      "ui_sequence": "",
+      "group": 1,
+      "status": "failed",
+      "stage": null,
+      "design_file": null,
+      "commit": null,
+      "start_ts": null,
+      "end_ts": "2026-11-26T18:49:22.434Z",
+      "note": "chunk:g1c1 missing_proof after content retry: UI catalog/search/count/detail anchors absent; native logic scope excludes ArkUI layouts"
+    }
+  ],
+  "post_homecheck": {
+    "status": "pass",
+    "errorsBefore": 0,
+    "errorsAfter": 0,
+    "warningsBefore": 0,
+    "warningsAfter": 0,
+    "rounds": 1,
+    "build": "SUCCESS",
+    "fixed": 0,
+    "suppressed": 0,
+    "remaining": 0,
+    "warningsAccepted": 0,
+    "at": "2026-11-26T18:53:20.891Z"
+  },
+  "post_smoke": {
+    "verdict": "PASS",
+    "at": "2026-11-26T18:53:39.824Z"
+  },
+  "finalization": {
+    "done": true,
+    "final_build": "SUCCESS",
+    "homecheck": "pass",
+    "smoke": "PASS",
+    "at": "2026-11-26T18:56:07.465Z"
+  }
+}

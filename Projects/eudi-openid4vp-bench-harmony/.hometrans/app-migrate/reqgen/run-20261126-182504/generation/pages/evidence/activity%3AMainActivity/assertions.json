@@ -1,0 +1,40 @@
+[
+  {
+    "subject": {
+      "page_id": "activity:MainActivity",
+      "region_id": null
+    },
+    "trigger": {
+      "verb": "startactivity-explicit",
+      "target": "activity:ApiActivity"
+    },
+    "preconditions": [],
+    "source_branch": "unconditional",
+    "outcomes": [
+      {
+        "kind": "navigation",
+        "description": "Navigate to activity:ApiActivity",
+        "target": "activity:ApiActivity"
+      }
+    ],
+    "side_effects": [],
+    "evidence_refs": [
+      {
+        "uri": "vpapp/src/main/kotlin/Activities.kt",
+        "span": {
+          "start": 50,
+          "end": 50
+        },
+        "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+        "profile_id": "static-source-v2"
+      }
+    ],
+    "provenance": {
+      "method": "structural",
+      "profile": "static-source-v2"
+    },
+    "candidate_ids": [],
+    "behavior_key": "bk_83523d3626b2fe9634dd6c86f4dc8d4aa0409044f3e694249e0fb7867ef444d2",
+    "id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a"
+  }
+]

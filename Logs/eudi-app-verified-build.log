@@ -1,0 +1,144 @@
+
+> Configure project :api-tools
+w: ⚠️ Deprecated Gradle Version
+The used Gradle version (Gradle 8.14.3) is deprecated and will not be supported in future Kotlin Gradle Plugin releases.
+The minimum supported Gradle version will become Gradle 8.14.4 in Kotlin 2.5.0.
+
+This warning can be suppressed in 'gradle.properties':
+    kotlin.suppressGradlePluginWarnings=DeprecatedGradleVersionWarning
+Solution: Please update the Gradle version to at least Gradle 8.14.4.
+
+
+> Task :vpapp:preBuild UP-TO-DATE
+> Task :vpapp:preDebugBuild UP-TO-DATE
+> Task :vpapp:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :openid4vp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :openid4vp:compileKotlin UP-TO-DATE
+> Task :openid4vp:compileJava NO-SOURCE
+> Task :openid4vp:processResources NO-SOURCE
+> Task :openid4vp:classes UP-TO-DATE
+> Task :openid4vp:jar UP-TO-DATE
+> Task :vpapp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :vpapp:checkDebugAarMetadata UP-TO-DATE
+> Task :vpapp:generateDebugResValues UP-TO-DATE
+> Task :vpapp:mapDebugSourceSetPaths UP-TO-DATE
+> Task :vpapp:generateDebugResources UP-TO-DATE
+> Task :vpapp:mergeDebugResources UP-TO-DATE
+> Task :vpapp:packageDebugResources UP-TO-DATE
+> Task :vpapp:parseDebugLocalResources UP-TO-DATE
+> Task :vpapp:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :vpapp:extractDeepLinksDebug UP-TO-DATE
+> Task :vpapp:processDebugMainManifest UP-TO-DATE
+> Task :vpapp:processDebugManifest UP-TO-DATE
+> Task :vpapp:processDebugManifestForPackage UP-TO-DATE
+> Task :vpapp:processDebugResources UP-TO-DATE
+> Task :vpapp:javaPreCompileDebug UP-TO-DATE
+> Task :vpapp:mergeDebugShaders UP-TO-DATE
+> Task :vpapp:compileDebugShaders NO-SOURCE
+> Task :vpapp:generateDebugAssets UP-TO-DATE
+> Task :vpapp:mergeDebugAssets
+> Task :vpapp:l8DexDesugarLibDebug UP-TO-DATE
+> Task :vpapp:desugarDebugFileDependencies UP-TO-DATE
+> Task :vpapp:compressDebugAssets
+> Task :vpapp:checkDebugDuplicateClasses UP-TO-DATE
+> Task :vpapp:mergeExtDexDebug UP-TO-DATE
+> Task :vpapp:mergeDebugJniLibFolders UP-TO-DATE
+> Task :vpapp:mergeDebugNativeLibs NO-SOURCE
+> Task :vpapp:stripDebugDebugSymbols NO-SOURCE
+> Task :vpapp:validateSigningDebug UP-TO-DATE
+> Task :vpapp:writeDebugAppMetadata UP-TO-DATE
+> Task :vpapp:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :vciapp:preBuild UP-TO-DATE
+> Task :vciapp:preDebugBuild UP-TO-DATE
+> Task :vciapp:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :openid4vci:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :openid4vci:compileKotlin UP-TO-DATE
+> Task :openid4vci:compileJava NO-SOURCE
+> Task :openid4vci:processResources NO-SOURCE
+> Task :openid4vci:classes UP-TO-DATE
+> Task :openid4vci:jar UP-TO-DATE
+> Task :vciapp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :vciapp:checkDebugAarMetadata UP-TO-DATE
+> Task :vciapp:generateDebugResValues UP-TO-DATE
+> Task :vciapp:mapDebugSourceSetPaths UP-TO-DATE
+> Task :vciapp:generateDebugResources UP-TO-DATE
+> Task :vciapp:mergeDebugResources UP-TO-DATE
+> Task :vciapp:packageDebugResources UP-TO-DATE
+> Task :vciapp:parseDebugLocalResources UP-TO-DATE
+> Task :vciapp:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :vciapp:extractDeepLinksDebug UP-TO-DATE
+> Task :vciapp:processDebugMainManifest UP-TO-DATE
+> Task :vciapp:processDebugManifest UP-TO-DATE
+> Task :vciapp:processDebugManifestForPackage UP-TO-DATE
+> Task :vciapp:processDebugResources UP-TO-DATE
+> Task :vciapp:compileDebugKotlin UP-TO-DATE
+> Task :vciapp:javaPreCompileDebug UP-TO-DATE
+> Task :vciapp:compileDebugJavaWithJavac NO-SOURCE
+> Task :vciapp:mergeDebugShaders UP-TO-DATE
+> Task :vciapp:compileDebugShaders NO-SOURCE
+> Task :vciapp:generateDebugAssets UP-TO-DATE
+> Task :vciapp:mergeDebugAssets UP-TO-DATE
+> Task :vciapp:compressDebugAssets UP-TO-DATE
+> Task :vciapp:l8DexDesugarLibDebug UP-TO-DATE
+> Task :vciapp:desugarDebugFileDependencies UP-TO-DATE
+> Task :vciapp:dexBuilderDebug UP-TO-DATE
+> Task :vciapp:mergeDebugGlobalSynthetics UP-TO-DATE
+> Task :vciapp:processDebugJavaRes UP-TO-DATE
+> Task :vciapp:mergeDebugJavaResource UP-TO-DATE
+> Task :vciapp:checkDebugDuplicateClasses UP-TO-DATE
+> Task :vciapp:mergeExtDexDebug UP-TO-DATE
+> Task :vciapp:mergeLibDexDebug UP-TO-DATE
+> Task :vciapp:mergeProjectDexDebug UP-TO-DATE
+> Task :vciapp:mergeDebugJniLibFolders UP-TO-DATE
+> Task :vciapp:mergeDebugNativeLibs NO-SOURCE
+> Task :vciapp:stripDebugDebugSymbols NO-SOURCE
+> Task :vciapp:validateSigningDebug UP-TO-DATE
+> Task :vciapp:writeDebugAppMetadata UP-TO-DATE
+> Task :vciapp:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :vciapp:packageDebug UP-TO-DATE
+> Task :vciapp:createDebugApkListingFileRedirect UP-TO-DATE
+> Task :vciapp:assembleDebug UP-TO-DATE
+> Task :vpapp:preDebugUnitTestBuild UP-TO-DATE
+> Task :vpapp:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :vciapp:bundleDebugClassesToRuntimeJar UP-TO-DATE
+> Task :vciapp:bundleDebugClassesToCompileJar UP-TO-DATE
+> Task :vciapp:compileDebugUnitTestKotlin UP-TO-DATE
+> Task :vciapp:preDebugUnitTestBuild UP-TO-DATE
+> Task :vciapp:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :vciapp:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :vciapp:processDebugUnitTestJavaRes UP-TO-DATE
+> Task :vciapp:testDebugUnitTest UP-TO-DATE
+> Task :vpapp:mergeLibDexDebug
+
+> Task :vpapp:compileDebugKotlin
+w: file:///Volumes/AndroidDev/Projects/eudi-bench/vpapp/src/main/kotlin/Activities.kt:71:52 Redundant creation of Json format. Creating instances for each use can be slow.
+w: file:///Volumes/AndroidDev/Projects/eudi-bench/vpapp/src/main/kotlin/Runtime.kt:112:38 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Array<(out) CapturedType(*)!>?'.
+w: file:///Volumes/AndroidDev/Projects/eudi-bench/vpapp/src/main/kotlin/Runtime.kt:112:107 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Array<(out) CapturedType(*)!>?'.
+w: file:///Volumes/AndroidDev/Projects/eudi-bench/vpapp/src/main/kotlin/TypeCatalog.kt:62:78 'data class VPConfiguration : Any' is deprecated. Merged to top level OpenId4VPConfig.
+
+> Task :vpapp:compileDebugJavaWithJavac NO-SOURCE
+> Task :vpapp:dexBuilderDebug
+> Task :vpapp:processDebugJavaRes
+> Task :vpapp:mergeDebugGlobalSynthetics
+> Task :vpapp:bundleDebugClassesToRuntimeJar
+> Task :vpapp:mergeProjectDexDebug
+> Task :vpapp:bundleDebugClassesToCompileJar
+> Task :vpapp:mergeDebugJavaResource
+> Task :vpapp:compileDebugUnitTestKotlin
+> Task :vpapp:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :vpapp:processDebugUnitTestJavaRes
+> Task :vpapp:testDebugUnitTest
+> Task :vpapp:packageDebug
+> Task :vpapp:createDebugApkListingFileRedirect
+> Task :vpapp:assembleDebug
+
+[Incubating] Problems report is available at: file:///Volumes/AndroidDev/Projects/eudi-bench/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 3s
+84 actionable tasks: 16 executed, 68 up-to-date

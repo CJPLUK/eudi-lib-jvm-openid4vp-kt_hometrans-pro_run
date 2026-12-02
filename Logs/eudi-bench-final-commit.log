@@ -1,0 +1,5 @@
+[master 4e8e644] Verify complete Android API catalogs and polished device layouts
+ 9 files changed, 63 insertions(+), 10 deletions(-)
+ create mode 100644 scripts/verify_release.py
+ create mode 100644 validation/openid4vci-home.xml
+ create mode 100644 validation/openid4vp-home.xml

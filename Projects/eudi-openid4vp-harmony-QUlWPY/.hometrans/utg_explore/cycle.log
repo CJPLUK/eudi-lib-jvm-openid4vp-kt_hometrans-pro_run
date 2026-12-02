@@ -1,0 +1,28 @@
+
+=== d_prereqs.mjs initial --config (9s, exit 0)
+{"state": "initial", "created": true, "restorable": true, "empty": true, "why": "the app had no data yet: restore-initial clears it"}
+
+=== report.mjs /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/utg_explore (0s, exit 0)
+{"static_nodes": 2, "static_edges": 1, "mapped_static_nodes": 2, "verified_static_edges": 1, "out_of_scope_nodes": {}, "all_static_nodes": 2, "all_static_edges": 1, "mapped_by_relation": {}, "attested_static_nodes": 0, "attested": {}, "mapped_via_direct_launch": [], "observations": 25, "atomic_actions": 24, "unique_tasks_attempted": 1, "task_outcomes": {"confirmed": 1}, "failure_reasons": {}, "invalid_mapping_events": [], "missing_artifacts": [], "phases": [{"id": "p0-fresh", "requires": [], "status": "completed", "reason": "1/1 tasks confirmed; 0 skipped (target already covered or out of scope); 0 node obligations missing; 0 routes failed; discovery=disabled; coverage=nodes"}]}
+
+=== d_prereqs.mjs snapshot --config (7s, exit 1)
+file:///Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/utg_explorer/adapters.mjs:1424
+      if (!dirs.length) { throw new AdapterError(`snapshot_app_data failed: ${pkg} has ${Array.isArray(given) ? 'none of ' + wanted.join(', ') : 'no app data'}`); }
+                                ^
+
+AdapterError: snapshot_app_data failed: eu.eudi.bench.openid4vp has no app data
+    at DeviceAdapter.act (file:///Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/utg_explorer/adapters.mjs:1424:33)
+    at takeSnapshot (file:///Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/d_prereqs.mjs:174:10)
+    at file:///Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/d_prereqs.mjs:140:20
+    at deviceLock (file:///Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/utg_explorer/task_runner.mjs:157:16)
+    at snapshot (file:///Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/d_prereqs.mjs:135:12)
+    at main (file:///Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/d_prereqs.mjs:788:50)
+    at runMain (file:///Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/utg_explorer/_py.mjs:2036:9)
+    at file:///Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/d_prereqs.mjs:802:97
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at async node:internal/modules/esm/loader:643:26
+
+Node.js v24.19.0
+
+=== d_prereqs.mjs restore-initial --config (1s, exit 0)
+{"restored": true, "empty": true}

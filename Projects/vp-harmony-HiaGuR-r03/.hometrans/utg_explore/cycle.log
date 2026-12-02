@@ -1,0 +1,93 @@
+
+=== d_prereqs.mjs initial --config (10s, exit 0)
+{"state": "initial", "created": true, "restorable": true, "empty": true, "why": "the app had no data yet: restore-initial clears it"}
+
+=== report.mjs /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"static_nodes": 2, "static_edges": 1, "mapped_static_nodes": 2, "verified_static_edges": 1, "out_of_scope_nodes": {}, "all_static_nodes": 2, "all_static_edges": 1, "mapped_by_relation": {}, "attested_static_nodes": 0, "attested": {}, "mapped_via_direct_launch": [], "observations": 25, "atomic_actions": 24, "unique_tasks_attempted": 1, "task_outcomes": {"confirmed": 1}, "failure_reasons": {}, "invalid_mapping_events": [], "missing_artifacts": [], "phases": [{"id": "p0-fresh", "requires": [], "status": "completed", "reason": "1/1 tasks confirmed; 0 skipped (target already covered or out of scope); 0 node obligations missing; 0 routes failed; discovery=disabled; coverage=nodes"}]}
+
+=== d_prereqs.mjs snapshot --config (17s, exit 0)
+{"snapshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore/snapshots/fresh.tar", "created": true, "mode": "tar", "bytes": 2560}
+
+=== d_prereqs.mjs restore-initial --config (2s, exit 0)
+{"restored": true, "empty": true}
+
+=== predicates.mjs extract /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"items": 0}
+
+=== recover.mjs extract /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"items": 0, "examples": 0}
+
+=== recover_b.mjs extract /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"items": 0, "tasks": 0}
+
+=== recover_b.mjs extract /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"items": 0, "tasks": 0}
+
+=== recover_d.mjs extract /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"items": 0, "requirements": 0, "blocked_phases": 0}
+
+=== direct_launch.mjs extract /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"items": 0, "entries": 1}
+
+=== schedule_states.mjs /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore --config (0s, exit 0)
+{"phases": [], "scheduled": 0, "unsatisfied": 0}
+
+=== report.mjs /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"static_nodes": 2, "static_edges": 1, "mapped_static_nodes": 2, "verified_static_edges": 1, "out_of_scope_nodes": {}, "all_static_nodes": 2, "all_static_edges": 1, "mapped_by_relation": {}, "attested_static_nodes": 0, "attested": {}, "mapped_via_direct_launch": [], "observations": 25, "atomic_actions": 24, "unique_tasks_attempted": 1, "task_outcomes": {"confirmed": 1}, "failure_reasons": {}, "invalid_mapping_events": [], "missing_artifacts": [], "phases": [{"id": "p0-fresh", "requires": [], "status": "completed", "reason": "1/1 tasks confirmed; 0 skipped (target already covered or out of scope); 0 node obligations missing; 0 routes failed; discovery=disabled; coverage=nodes"}]}
+
+=== recover.mjs extract /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"items": 0, "examples": 0}
+
+=== report.mjs /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"static_nodes": 2, "static_edges": 1, "mapped_static_nodes": 2, "verified_static_edges": 1, "out_of_scope_nodes": {}, "all_static_nodes": 2, "all_static_edges": 1, "mapped_by_relation": {}, "attested_static_nodes": 0, "attested": {}, "mapped_via_direct_launch": [], "observations": 25, "atomic_actions": 24, "unique_tasks_attempted": 1, "task_outcomes": {"confirmed": 1}, "failure_reasons": {}, "invalid_mapping_events": [], "missing_artifacts": [], "phases": [{"id": "p0-fresh", "requires": [], "status": "completed", "reason": "1/1 tasks confirmed; 0 skipped (target already covered or out of scope); 0 node obligations missing; 0 routes failed; discovery=disabled; coverage=nodes"}]}
+
+=== recover_b.mjs extract /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"items": 0, "tasks": 0}
+
+=== recover_b.mjs extract /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"items": 0, "tasks": 0}
+
+=== recover_b.mjs adopt /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"adopted": 0, "learned_task_steps": 0}
+
+=== report.mjs /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"static_nodes": 2, "static_edges": 1, "mapped_static_nodes": 2, "verified_static_edges": 1, "out_of_scope_nodes": {}, "all_static_nodes": 2, "all_static_edges": 1, "mapped_by_relation": {}, "attested_static_nodes": 0, "attested": {}, "mapped_via_direct_launch": [], "observations": 25, "atomic_actions": 24, "unique_tasks_attempted": 1, "task_outcomes": {"confirmed": 1}, "failure_reasons": {}, "invalid_mapping_events": [], "missing_artifacts": [], "phases": [{"id": "p0-fresh", "requires": [], "status": "completed", "reason": "1/1 tasks confirmed; 0 skipped (target already covered or out of scope); 0 node obligations missing; 0 routes failed; discovery=disabled; coverage=nodes"}]}
+
+=== recover_d.mjs extract /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"items": 0, "requirements": 0, "blocked_phases": 0}
+
+=== report.mjs /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"static_nodes": 2, "static_edges": 1, "mapped_static_nodes": 2, "verified_static_edges": 1, "out_of_scope_nodes": {}, "all_static_nodes": 2, "all_static_edges": 1, "mapped_by_relation": {}, "attested_static_nodes": 0, "attested": {}, "mapped_via_direct_launch": [], "observations": 25, "atomic_actions": 24, "unique_tasks_attempted": 1, "task_outcomes": {"confirmed": 1}, "failure_reasons": {}, "invalid_mapping_events": [], "missing_artifacts": [], "phases": [{"id": "p0-fresh", "requires": [], "status": "completed", "reason": "1/1 tasks confirmed; 0 skipped (target already covered or out of scope); 0 node obligations missing; 0 routes failed; discovery=disabled; coverage=nodes"}]}
+
+=== direct_launch.mjs extract /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"items": 0, "entries": 1}
+
+=== report.mjs /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"static_nodes": 2, "static_edges": 1, "mapped_static_nodes": 2, "verified_static_edges": 1, "out_of_scope_nodes": {}, "all_static_nodes": 2, "all_static_edges": 1, "mapped_by_relation": {}, "attested_static_nodes": 0, "attested": {}, "mapped_via_direct_launch": [], "observations": 25, "atomic_actions": 24, "unique_tasks_attempted": 1, "task_outcomes": {"confirmed": 1}, "failure_reasons": {}, "invalid_mapping_events": [], "missing_artifacts": [], "phases": [{"id": "p0-fresh", "requires": [], "status": "completed", "reason": "1/1 tasks confirmed; 0 skipped (target already covered or out of scope); 0 node obligations missing; 0 routes failed; discovery=disabled; coverage=nodes"}]}
+
+=== predicates.mjs extract /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"items": 0}
+
+=== direct_launch.mjs extract /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"items": 0, "entries": 1}
+
+=== schedule_states.mjs /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore --config (0s, exit 0)
+{"phases": [], "scheduled": 0, "unsatisfied": 0}
+
+=== report.mjs /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"static_nodes": 2, "static_edges": 1, "mapped_static_nodes": 2, "verified_static_edges": 1, "out_of_scope_nodes": {}, "all_static_nodes": 2, "all_static_edges": 1, "mapped_by_relation": {}, "attested_static_nodes": 0, "attested": {}, "mapped_via_direct_launch": [], "observations": 25, "atomic_actions": 24, "unique_tasks_attempted": 1, "task_outcomes": {"confirmed": 1}, "failure_reasons": {}, "invalid_mapping_events": [], "missing_artifacts": [], "phases": [{"id": "p0-fresh", "requires": [], "status": "completed", "reason": "1/1 tasks confirmed; 0 skipped (target already covered or out of scope); 0 node obligations missing; 0 routes failed; discovery=disabled; coverage=nodes"}]}
+
+=== direct_launch.mjs extract /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"items": 0, "entries": 1}
+
+=== report.mjs /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"static_nodes": 2, "static_edges": 1, "mapped_static_nodes": 2, "verified_static_edges": 1, "out_of_scope_nodes": {}, "all_static_nodes": 2, "all_static_edges": 1, "mapped_by_relation": {}, "attested_static_nodes": 0, "attested": {}, "mapped_via_direct_launch": [], "observations": 25, "atomic_actions": 24, "unique_tasks_attempted": 1, "task_outcomes": {"confirmed": 1}, "failure_reasons": {}, "invalid_mapping_events": [], "missing_artifacts": [], "phases": [{"id": "p0-fresh", "requires": [], "status": "completed", "reason": "1/1 tasks confirmed; 0 skipped (target already covered or out of scope); 0 node obligations missing; 0 routes failed; discovery=disabled; coverage=nodes"}]}
+
+=== close_phases.mjs /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore --config (0s, exit 0)
+{"blocked": 0}
+
+=== report.mjs /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore (0s, exit 0)
+{"static_nodes": 2, "static_edges": 1, "mapped_static_nodes": 2, "verified_static_edges": 1, "out_of_scope_nodes": {}, "all_static_nodes": 2, "all_static_edges": 1, "mapped_by_relation": {}, "attested_static_nodes": 0, "attested": {}, "mapped_via_direct_launch": [], "observations": 25, "atomic_actions": 24, "unique_tasks_attempted": 1, "task_outcomes": {"confirmed": 1}, "failure_reasons": {}, "invalid_mapping_events": [], "missing_artifacts": [], "phases": [{"id": "p0-fresh", "requires": [], "status": "completed", "reason": "1/1 tasks confirmed; 0 skipped (target already covered or out of scope); 0 node obligations missing; 0 routes failed; discovery=disabled; coverage=nodes"}]}
+
+=== d_prereqs.mjs restore-initial --config (2s, exit 0)
+{"restored": true, "empty": true}

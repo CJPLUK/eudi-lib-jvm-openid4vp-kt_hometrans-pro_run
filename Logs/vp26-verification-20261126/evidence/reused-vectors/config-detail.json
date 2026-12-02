@@ -1,0 +1,66 @@
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "Scroll",
+        "bounds": [
+          0,
+          137,
+          1280,
+          2734
+        ],
+        "scrollable": true,
+        "children": [
+          {
+            "type": "Text",
+            "text": "/**\n * Wallet configuration options for OpenId4VP protocol.\n *\n * At minimum, a wallet configuration should define at least a [supportedClientIdPrefixes]\n *\n * @param issuer an optional id for the wallet. If not provided defaults to [SelfIssued].\n * @param signedRequestConfiguration options related to JWT Secure authorization requests.\n * If not provided, it will default to [SignedRequestConfiguration.Default]\n * @param responseEncryptionConfiguration whether wallet supports authorization response encryption. If not specified, it takes the default value\n * [ResponseEncryptionConfiguration.NotSupported].\n * @param knownDCQLQueriesPerScope a set of DCQL queries that a verifier may request via a pre-agreed scope\n * @param vpFormatsSupported The formats the wallet supports\n * @param supportedTransactionDataTypes the types of Transaction Data that are supported by the wallet\n * @param clock the system Clock. If not provided system's default clock will be used.\n * @param supportedClientIdPrefixes the client id prefixes that are supported/trusted by the wallet\n * @param errorDispatchPolicy wallet's policy regarding error dispatching. Defaults to [ErrorDispatchPolicy.OnlyAuthenticatedClients].\n * @param registrationCertificatePolicy wallet's policy regarding Wallet Relying Party Registration Certificates processing\n */\ndata class OpenId4VPConfig(\n    @Deprecated(\"Unused property. Use SupportedRequestUriMethods.Post.issuer instead.\") val issuer: Issuer?",
+            "bounds": [
+              32,
+              137,
+              1248,
+              1339
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Text",
+            "text": "源码：openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt:538",
+            "bounds": [
+              32,
+              1339,
+              1248,
+              1497
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Text",
+            "text": "参数与类型：\nissuer: Issuer? (optional in library)\nsignedRequestConfiguration: SignedRequestConfiguration (optional in library)\nresponseEncryptionConfiguration: ResponseEncryptionConfiguration (optional in library)\nknownDCQLQueriesPerScope: Map<String, DCQL> (optional in library)\nvpFormatsSupported: VpFormatsSupported\nsupportedTransactionDataTypes: List<SupportedTransactionDataType> (optional in library)\nclock: Clock (optional in library)\nsupportedClientIdPrefixes: List<SupportedClientIdPrefix>\nerrorDispatchPolicy: ErrorDispatchPolicy (optional in library)\nregistrationCertificatePolicy: RegistrationCertificatePolicy? (optional in library)",
+            "bounds": [
+              32,
+              1497,
+              1248,
+              2734
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+]
+
+New cli version 1.3.13-alpha available, run `devecocli update` to update
+New docs version 1.3.13-alpha available, run `devecocli docs update` to upgrade

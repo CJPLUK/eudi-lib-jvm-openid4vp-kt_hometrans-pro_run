@@ -1,0 +1,31 @@
+{
+  "attempt_id": "run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b:bootstrap:1",
+  "set_vars": {
+    "INTERACTIVE_GATES": "",
+    "REUSE_DISCOVER_UTG": false,
+    "REUSE_DISCOVER_ARCH": false,
+    "REUSE_SPEC_GENERATE": false,
+    "REUSE_UI_BATCH": false,
+    "REUSE_MODULE_DOCS": false,
+    "REUSE_LOGIC_PIPELINE": false,
+    "HMOS_MODE": "scaffold_new",
+    "SERIALIZE_DISCOVER": true,
+    "APP_MODULE": ":vpapp",
+    "DEVECO_HOME": "/Applications/DevEco-Studio.app/Contents",
+    "ADB_SERIAL": "emulator-5680",
+    "ADB_PATH": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-03/device-bin/adb",
+    "ENGINE_MODE": "auto",
+    "WAVE_WIDTH": 10,
+    "MAX_SCENARIOS_PER_CHUNK": 32,
+    "SPEC_CONCURRENCY": 8,
+    "SPEC_ENGINE": "page-specgen",
+    "INTERACTION_MODE": "auto",
+    "ENV_PREFLIGHT_PASSED": true,
+    "IMAGE_READ": true
+  },
+  "status": "done",
+  "evidence": {
+    "actions": 15,
+    "preflight_passed": true
+  }
+}

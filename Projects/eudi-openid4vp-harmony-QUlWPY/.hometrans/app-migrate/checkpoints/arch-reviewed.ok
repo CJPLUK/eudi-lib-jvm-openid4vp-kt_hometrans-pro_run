@@ -1,0 +1,13 @@
+{
+  "gate": "arch",
+  "hmos": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY",
+  "artifacts": [
+    "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/project_design.md",
+    "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/database_design.md",
+    "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/preferences_design.md"
+  ],
+  "artifact_digest": "2cded7178882595cae9ae5f1799d5acb328eb3f3c0d5100360e5c82d81b5e107",
+  "digest_scheme": 2,
+  "confirmed_by": "auto",
+  "confirmed_at": "2026-11-27T17:17:47Z"
+}

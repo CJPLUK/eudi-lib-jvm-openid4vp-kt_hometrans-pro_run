@@ -1,0 +1,6 @@
+2026-12-02T14:01:38.157878+00:00 Confirmed VP_HiaGuR_logic05 PID 77552 on ports 5680/5681, sole device on private ADB 5099 PID 77550
+2026-12-02T14:01:38.171215+00:00 OK: killing emulator, bye bye
+OK
+2026-12-02T14:02:03.688214+00:00 Initial empty-transport check did not pass immediately after emulator shutdown, rechecking prior to shutdown of the private daemon.
+2026-12-02T14:02:03.728861+00:00 Current devices []
+2026-12-02T14:02:03.829698+00:00 Verified both processes exited and ports 5680, 5681, 5099 have no listeners.

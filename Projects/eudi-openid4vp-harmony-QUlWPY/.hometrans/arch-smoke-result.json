@@ -1,0 +1,7 @@
+{
+  "ok": true,
+  "verdict": "PASS",
+  "rounds": 1,
+  "evidence": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/arch-smoke.log",
+  "fix_commits": []
+}

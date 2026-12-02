@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "project_design": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/.hometrans/project_design.md",
+  "modules": 4,
+  "capabilities": 15,
+  "architecture_validation": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "data_validation": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "homegraph_validation": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "semantic_review": "passed",
+  "source_evidence_degraded_modules": [
+    "BenchPresentation",
+    "BenchInvocation",
+    "RequestResolution",
+    "ResponseDispatch",
+    "CredentialQuery",
+    "ProtocolConfiguration"
+  ],
+  "smoke": {
+    "verdict": "PASS",
+    "rounds": 1,
+    "fix_commits": []
+  },
+  "cleanup_notes": "Arch analysis intermediates removed after PASS per G11; re-validation and incremental architecture regeneration based on the removed inspection artifacts are not possible on this cleaned target."
+}
+

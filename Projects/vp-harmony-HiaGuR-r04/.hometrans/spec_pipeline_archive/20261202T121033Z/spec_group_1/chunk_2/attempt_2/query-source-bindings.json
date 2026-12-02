@@ -1,0 +1,1328 @@
+[
+  {
+    "id": 412,
+    "title": "Format()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt:22",
+    "expr": "eu.europa.ec.eudi.openid4vp.Format(i.value<String>(\"value\"))"
+  },
+  {
+    "id": 413,
+    "title": "Format.value",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt:23",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.Format> (\"_receiver\").`value`"
+  },
+  {
+    "id": 414,
+    "title": "Format.toString()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt:29",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.Format> (\"_receiver\").`toString`()"
+  },
+  {
+    "id": 415,
+    "title": "Format.Companion",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt:31",
+    "expr": "eu.europa.ec.eudi.openid4vp.Format.`Companion`"
+  },
+  {
+    "id": 416,
+    "title": "Format.Companion.MsoMdoc",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt:32",
+    "expr": "eu.europa.ec.eudi.openid4vp.Format.Companion.`MsoMdoc`"
+  },
+  {
+    "id": 417,
+    "title": "Format.Companion.SdJwtVc",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt:33",
+    "expr": "eu.europa.ec.eudi.openid4vp.Format.Companion.`SdJwtVc`"
+  },
+  {
+    "id": 418,
+    "title": "Format.Companion.W3CJwtVcJson",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt:34",
+    "expr": "eu.europa.ec.eudi.openid4vp.Format.Companion.`W3CJwtVcJson`"
+  },
+  {
+    "id": 630,
+    "title": "ClaimPath()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:42",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimPath(i.value<List<eu.europa.ec.eudi.openid4vp.dcql.ClaimPathElement>>(\"value\"))"
+  },
+  {
+    "id": 631,
+    "title": "ClaimPath.value",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:43",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath> (\"_receiver\").`value`"
+  },
+  {
+    "id": 632,
+    "title": "ClaimPath.toString()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:49",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath> (\"_receiver\").`toString`()"
+  },
+  {
+    "id": 633,
+    "title": "ClaimPath.plus()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:51",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath> (\"_receiver\").`plus`(i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPathElement>(\"other\"))"
+  },
+  {
+    "id": 634,
+    "title": "ClaimPath.plus()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:53",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath> (\"_receiver\").`plus`(i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath>(\"other\"))"
+  },
+  {
+    "id": 635,
+    "title": "ClaimPath.contains()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:55",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath> (\"_receiver\").`contains`(i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath>(\"that\"))"
+  },
+  {
+    "id": 636,
+    "title": "ClaimPath.allArrayElements()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:64",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath> (\"_receiver\").`allArrayElements`()"
+  },
+  {
+    "id": 637,
+    "title": "ClaimPath.arrayElement()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:69",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath> (\"_receiver\").`arrayElement`(i.value<Int>(\"i\"))"
+  },
+  {
+    "id": 638,
+    "title": "ClaimPath.claim()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:74",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath> (\"_receiver\").`claim`(i.value<String>(\"name\"))"
+  },
+  {
+    "id": 639,
+    "title": "ClaimPath.parent()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:79",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath> (\"_receiver\").`parent`()"
+  },
+  {
+    "id": 640,
+    "title": "ClaimPath.head()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:85",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath> (\"_receiver\").`head`()"
+  },
+  {
+    "id": 641,
+    "title": "ClaimPath.tail()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:87",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath> (\"_receiver\").`tail`()"
+  },
+  {
+    "id": 642,
+    "title": "ClaimPath.component1()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:98",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath> (\"_receiver\").`component1`()"
+  },
+  {
+    "id": 643,
+    "title": "ClaimPath.component2()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:103",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath> (\"_receiver\").`component2`()"
+  },
+  {
+    "id": 644,
+    "title": "ClaimPath.Companion",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:105",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimPath.`Companion`"
+  },
+  {
+    "id": 645,
+    "title": "ClaimPath.Companion.claim()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:106",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimPath.Companion.`claim`(i.value<String>(\"name\"))"
+  },
+  {
+    "id": 646,
+    "title": "ClaimPathElement.AllArrayElements",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:121",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimPathElement.`AllArrayElements`"
+  },
+  {
+    "id": 647,
+    "title": "ClaimPathElement.AllArrayElements.toString()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:122",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimPathElement.AllArrayElements.`toString`()"
+  },
+  {
+    "id": 648,
+    "title": "ClaimPathElement.ArrayElement()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:131",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimPathElement.ArrayElement(i.value<Int>(\"index\"))"
+  },
+  {
+    "id": 649,
+    "title": "ClaimPathElement.ArrayElement.index",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:132",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPathElement.ArrayElement> (\"_receiver\").`index`"
+  },
+  {
+    "id": 650,
+    "title": "ClaimPathElement.ArrayElement.toString()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:138",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPathElement.ArrayElement> (\"_receiver\").`toString`()"
+  },
+  {
+    "id": 651,
+    "title": "ClaimPathElement.Claim()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:147",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimPathElement.Claim(i.value<String>(\"name\"))"
+  },
+  {
+    "id": 652,
+    "title": "ClaimPathElement.Claim.name",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:148",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPathElement.Claim> (\"_receiver\").`name`"
+  },
+  {
+    "id": 653,
+    "title": "ClaimPathElement.Claim.toString()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:150",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPathElement.Claim> (\"_receiver\").`toString`()"
+  },
+  {
+    "id": 654,
+    "title": "ClaimPathElement.contains()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:160",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPathElement> (\"_receiver\").`contains`(i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPathElement>(\"that\"))"
+  },
+  {
+    "id": 655,
+    "title": "fold()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:180",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPathElement> (\"_extension\").`fold`<String>(i.callbackOr(\"ifAllArrayElements\") { i.callback<String>(\"ifAllArrayElements\") }, i.callbackOr(\"ifArrayElement\") { _: Int -> i.callback<String>(\"ifArrayElement\") }, i.callbackOr(\"ifClaim\") { _: String -> i.callback<String>(\"ifClaim\") })"
+  },
+  {
+    "id": 656,
+    "title": "ClaimPathSerializer",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:200",
+    "expr": "`ClaimPathSerializer`"
+  },
+  {
+    "id": 657,
+    "title": "ClaimPathSerializer.descriptor",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:229",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimPathSerializer.`descriptor`"
+  },
+  {
+    "id": 658,
+    "title": "ClaimPathSerializer.serialize()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:231",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimPathSerializer.`serialize`(i.value<Encoder>(\"encoder\"), i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath>(\"value\"))"
+  },
+  {
+    "id": 659,
+    "title": "ClaimPathSerializer.deserialize()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:239",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimPathSerializer.`deserialize`(i.value<Decoder>(\"decoder\"))"
+  },
+  {
+    "id": 660,
+    "title": "DCQL()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:28",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.DCQL(i.value<eu.europa.ec.eudi.openid4vp.dcql.Credentials>(\"credentials\"), i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialSets?>(\"credentialSets\"))"
+  },
+  {
+    "id": 661,
+    "title": "DCQL.credentials",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:32",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQL> (\"_receiver\").`credentials`"
+  },
+  {
+    "id": 662,
+    "title": "DCQL.credentialSets",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:37",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQL> (\"_receiver\").`credentialSets`"
+  },
+  {
+    "id": 663,
+    "title": "DCQL.copy()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:28",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQL> (\"_receiver\").`copy`(i.value<eu.europa.ec.eudi.openid4vp.dcql.Credentials>(\"credentials\"), i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialSets?>(\"credentialSets\"))"
+  },
+  {
+    "id": 664,
+    "title": "DCQL.component1()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:32",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQL> (\"_receiver\").`component1`()"
+  },
+  {
+    "id": 665,
+    "title": "DCQL.component2()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:37",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQL> (\"_receiver\").`component2`()"
+  },
+  {
+    "id": 666,
+    "title": "Credentials()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:50",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.Credentials(i.value<List<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery>>(\"value\"))"
+  },
+  {
+    "id": 667,
+    "title": "Credentials.value",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:51",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.Credentials> (\"_receiver\").`value`"
+  },
+  {
+    "id": 668,
+    "title": "Credentials.ids",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:58",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.Credentials> (\"_receiver\").`ids`"
+  },
+  {
+    "id": 669,
+    "title": "Credentials.toString()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:60",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.Credentials> (\"_receiver\").`toString`()"
+  },
+  {
+    "id": 670,
+    "title": "Credentials.Companion",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:62",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.Credentials.`Companion`"
+  },
+  {
+    "id": 671,
+    "title": "Credentials.Companion.invoke()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:65",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.Credentials.Companion.`invoke`(*i.values<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery>(\"value\").toTypedArray())"
+  },
+  {
+    "id": 672,
+    "title": "CredentialSets()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:81",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.CredentialSets(i.value<List<eu.europa.ec.eudi.openid4vp.dcql.CredentialSetQuery>>(\"value\"))"
+  },
+  {
+    "id": 673,
+    "title": "CredentialSets.value",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:82",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialSets> (\"_receiver\").`value`"
+  },
+  {
+    "id": 674,
+    "title": "CredentialSets.ensureKnownIds()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:96",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialSets> (\"_receiver\").`ensureKnownIds`(i.value<eu.europa.ec.eudi.openid4vp.dcql.Credentials>(\"credentials\"))"
+  },
+  {
+    "id": 675,
+    "title": "CredentialSets.toString()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:125",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialSets> (\"_receiver\").`toString`()"
+  },
+  {
+    "id": 676,
+    "title": "CredentialSets.Companion",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:127",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.CredentialSets.`Companion`"
+  },
+  {
+    "id": 677,
+    "title": "CredentialSets.Companion.invoke()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:130",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.CredentialSets.Companion.`invoke`(*i.values<eu.europa.ec.eudi.openid4vp.dcql.CredentialSetQuery>(\"value\").toTypedArray())"
+  },
+  {
+    "id": 678,
+    "title": "TrustedAuthorityType()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:136",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthorityType(i.value<String>(\"value\"))"
+  },
+  {
+    "id": 679,
+    "title": "TrustedAuthorityType.value",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:137",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthorityType> (\"_receiver\").`value`"
+  },
+  {
+    "id": 680,
+    "title": "TrustedAuthorityType.toString()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:143",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthorityType> (\"_receiver\").`toString`()"
+  },
+  {
+    "id": 681,
+    "title": "TrustedAuthorityType.Companion",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:145",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthorityType.`Companion`"
+  },
+  {
+    "id": 682,
+    "title": "TrustedAuthorityType.Companion.AuthorityKeyIdentifier",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:146",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthorityType.Companion.`AuthorityKeyIdentifier`"
+  },
+  {
+    "id": 683,
+    "title": "TrustedAuthorityType.Companion.TrustedList",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:147",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthorityType.Companion.`TrustedList`"
+  },
+  {
+    "id": 684,
+    "title": "TrustedAuthorityType.Companion.OpenIdFederation",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:148",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthorityType.Companion.`OpenIdFederation`"
+  },
+  {
+    "id": 685,
+    "title": "TrustedAuthority()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:153",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthority(i.value<eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthorityType>(\"type\"), i.value<List<String>>(\"values\"))"
+  },
+  {
+    "id": 686,
+    "title": "TrustedAuthority.type",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:154",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthority> (\"_receiver\").`type`"
+  },
+  {
+    "id": 687,
+    "title": "TrustedAuthority.values",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:155",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthority> (\"_receiver\").`values`"
+  },
+  {
+    "id": 688,
+    "title": "TrustedAuthority.copy()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:153",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthority> (\"_receiver\").`copy`(i.value<eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthorityType>(\"type\"), i.value<List<String>>(\"values\"))"
+  },
+  {
+    "id": 689,
+    "title": "TrustedAuthority.component1()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:154",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthority> (\"_receiver\").`component1`()"
+  },
+  {
+    "id": 690,
+    "title": "TrustedAuthority.component2()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:155",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthority> (\"_receiver\").`component2`()"
+  },
+  {
+    "id": 691,
+    "title": "TrustedAuthority.Companion",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:163",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthority.`Companion`"
+  },
+  {
+    "id": 692,
+    "title": "TrustedAuthority.Companion.authorityKeyIdentifiers()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:164",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthority.Companion.`authorityKeyIdentifiers`(i.value<List<String>>(\"values\"))"
+  },
+  {
+    "id": 693,
+    "title": "TrustedAuthority.Companion.trustedLists()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:167",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthority.Companion.`trustedLists`(i.value<List<URL>>(\"values\"))"
+  },
+  {
+    "id": 694,
+    "title": "TrustedAuthority.Companion.federatedEntities()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:170",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthority.Companion.`federatedEntities`(i.value<List<URL>>(\"values\"))"
+  },
+  {
+    "id": 695,
+    "title": "QueryId()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:180",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.QueryId(i.value<String>(\"value\"))"
+  },
+  {
+    "id": 696,
+    "title": "QueryId.value",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:181",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.QueryId> (\"_receiver\").`value`"
+  },
+  {
+    "id": 697,
+    "title": "QueryId.toString()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:187",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.QueryId> (\"_receiver\").`toString`()"
+  },
+  {
+    "id": 698,
+    "title": "CredentialQuery()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:194",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery(i.value<eu.europa.ec.eudi.openid4vp.dcql.QueryId>(\"id\"), i.value<Format>(\"format\"), i.value<JsonObject>(\"meta\"), i.value<Boolean?>(\"multiple\"), i.value<List<eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthority>?>(\"trustedAuthorities\"), i.value<Boolean?>(\"requireCryptographicHolderBinding\"), i.value<List<eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery>?>(\"claims\"), i.value<List<eu.europa.ec.eudi.openid4vp.dcql.ClaimSet>?>(\"claimSets\"))"
+  },
+  {
+    "id": 699,
+    "title": "CredentialQuery.id",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:198",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`id`"
+  },
+  {
+    "id": 700,
+    "title": "CredentialQuery.format",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:199",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`format`"
+  },
+  {
+    "id": 701,
+    "title": "CredentialQuery.meta",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:207",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`meta`"
+  },
+  {
+    "id": 702,
+    "title": "CredentialQuery.multiple",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:211",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`multiple`"
+  },
+  {
+    "id": 703,
+    "title": "CredentialQuery.trustedAuthorities",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:212",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`trustedAuthorities`"
+  },
+  {
+    "id": 704,
+    "title": "CredentialQuery.requireCryptographicHolderBinding",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:218",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`requireCryptographicHolderBinding`"
+  },
+  {
+    "id": 705,
+    "title": "CredentialQuery.claims",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:222",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`claims`"
+  },
+  {
+    "id": 706,
+    "title": "CredentialQuery.claimSets",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:227",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`claimSets`"
+  },
+  {
+    "id": 707,
+    "title": "CredentialQuery.copy()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:194",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`copy`(i.value<eu.europa.ec.eudi.openid4vp.dcql.QueryId>(\"id\"), i.value<Format>(\"format\"), i.value<JsonObject>(\"meta\"), i.value<Boolean?>(\"multiple\"), i.value<List<eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthority>?>(\"trustedAuthorities\"), i.value<Boolean?>(\"requireCryptographicHolderBinding\"), i.value<List<eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery>?>(\"claims\"), i.value<List<eu.europa.ec.eudi.openid4vp.dcql.ClaimSet>?>(\"claimSets\"))"
+  },
+  {
+    "id": 708,
+    "title": "CredentialQuery.component1()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:198",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`component1`()"
+  },
+  {
+    "id": 709,
+    "title": "CredentialQuery.component2()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:199",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`component2`()"
+  },
+  {
+    "id": 710,
+    "title": "CredentialQuery.component3()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:207",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`component3`()"
+  },
+  {
+    "id": 711,
+    "title": "CredentialQuery.component4()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:211",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`component4`()"
+  },
+  {
+    "id": 712,
+    "title": "CredentialQuery.component5()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:212",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`component5`()"
+  },
+  {
+    "id": 713,
+    "title": "CredentialQuery.component6()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:218",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`component6`()"
+  },
+  {
+    "id": 714,
+    "title": "CredentialQuery.component7()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:222",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`component7`()"
+  },
+  {
+    "id": 715,
+    "title": "CredentialQuery.component8()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:227",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`component8`()"
+  },
+  {
+    "id": 716,
+    "title": "CredentialQuery.multipleOrDefault",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:246",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`multipleOrDefault`"
+  },
+  {
+    "id": 717,
+    "title": "CredentialQuery.requireCryptographicHolderBindingOrDefault",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:250",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`requireCryptographicHolderBindingOrDefault`"
+  },
+  {
+    "id": 718,
+    "title": "CredentialQuery.Companion",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:253",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery.`Companion`"
+  },
+  {
+    "id": 719,
+    "title": "CredentialQuery.Companion.sdJwtVc()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:257",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery.Companion.`sdJwtVc`(i.value<eu.europa.ec.eudi.openid4vp.dcql.QueryId>(\"id\"), i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQLMetaSdJwtVcExtensions>(\"sdJwtVcMeta\"), i.value<Boolean?>(\"multiple\"), i.value<List<eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthority>?>(\"trustedAuthorities\"), i.value<Boolean?>(\"requireCryptographicHolderBinding\"), i.value<List<eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery>?>(\"claims\"), i.value<List<eu.europa.ec.eudi.openid4vp.dcql.ClaimSet>?>(\"claimSets\"))"
+  },
+  {
+    "id": 720,
+    "title": "CredentialQuery.Companion.mdoc()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:279",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery.Companion.`mdoc`(i.value<eu.europa.ec.eudi.openid4vp.dcql.QueryId>(\"id\"), i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQLMetaMsoMdocExtensions>(\"msoMdocMeta\"), i.value<Boolean?>(\"multiple\"), i.value<List<eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthority>?>(\"trustedAuthorities\"), i.value<Boolean?>(\"requireCryptographicHolderBinding\"), i.value<List<eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery>?>(\"claims\"), i.value<List<eu.europa.ec.eudi.openid4vp.dcql.ClaimSet>?>(\"claimSets\"))"
+  },
+  {
+    "id": 721,
+    "title": "ClaimSet()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:333",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimSet(i.value<List<eu.europa.ec.eudi.openid4vp.dcql.ClaimId>>(\"value\"))"
+  },
+  {
+    "id": 722,
+    "title": "ClaimSet.value",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:334",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimSet> (\"_receiver\").`value`"
+  },
+  {
+    "id": 723,
+    "title": "ClaimSet.ensureKnownClaimIds()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:340",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimSet> (\"_receiver\").`ensureKnownClaimIds`(i.value<List<eu.europa.ec.eudi.openid4vp.dcql.ClaimId>>(\"claimIds\"))"
+  },
+  {
+    "id": 724,
+    "title": "ClaimSet.toString()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:344",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimSet> (\"_receiver\").`toString`()"
+  },
+  {
+    "id": 725,
+    "title": "ClaimSet.Companion",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:346",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimSet.`Companion`"
+  },
+  {
+    "id": 726,
+    "title": "metaMsoMdoc",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:367",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_extension\").`metaMsoMdoc`"
+  },
+  {
+    "id": 727,
+    "title": "metaSdJwtVc",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:368",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_extension\").`metaSdJwtVc`"
+  },
+  {
+    "id": 728,
+    "title": "CredentialSetQuery()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:373",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.CredentialSetQuery(i.value<List<eu.europa.ec.eudi.openid4vp.dcql.CredentialQueryIds>>(\"options\"), i.value<Boolean?>(\"required\"))"
+  },
+  {
+    "id": 729,
+    "title": "CredentialSetQuery.options",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:374",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialSetQuery> (\"_receiver\").`options`"
+  },
+  {
+    "id": 730,
+    "title": "CredentialSetQuery.required",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:381",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialSetQuery> (\"_receiver\").`required`"
+  },
+  {
+    "id": 731,
+    "title": "CredentialSetQuery.copy()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:373",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialSetQuery> (\"_receiver\").`copy`(i.value<List<eu.europa.ec.eudi.openid4vp.dcql.CredentialQueryIds>>(\"options\"), i.value<Boolean?>(\"required\"))"
+  },
+  {
+    "id": 732,
+    "title": "CredentialSetQuery.component1()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:374",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialSetQuery> (\"_receiver\").`component1`()"
+  },
+  {
+    "id": 733,
+    "title": "CredentialSetQuery.component2()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:381",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialSetQuery> (\"_receiver\").`component2`()"
+  },
+  {
+    "id": 734,
+    "title": "CredentialSetQuery.requiredOrDefault",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:393",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialSetQuery> (\"_receiver\").`requiredOrDefault`"
+  },
+  {
+    "id": 735,
+    "title": "CredentialSetQuery.Companion",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:396",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.CredentialSetQuery.`Companion`"
+  },
+  {
+    "id": 736,
+    "title": "CredentialQueryIds()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:406",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.CredentialQueryIds(i.value<List<eu.europa.ec.eudi.openid4vp.dcql.QueryId>>(\"value\"))"
+  },
+  {
+    "id": 737,
+    "title": "CredentialQueryIds.value",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:407",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQueryIds> (\"_receiver\").`value`"
+  },
+  {
+    "id": 738,
+    "title": "CredentialQueryIds.unknownIds()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:413",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQueryIds> (\"_receiver\").`unknownIds`(i.value<eu.europa.ec.eudi.openid4vp.dcql.Credentials>(\"credentials\"))"
+  },
+  {
+    "id": 739,
+    "title": "CredentialQueryIds.toString()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:415",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQueryIds> (\"_receiver\").`toString`()"
+  },
+  {
+    "id": 740,
+    "title": "CredentialQueryIds.Companion",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:417",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.CredentialQueryIds.`Companion`"
+  },
+  {
+    "id": 741,
+    "title": "CredentialQueryIds.Companion.ensureValid()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:418",
+    "expr": "with(eu.europa.ec.eudi.openid4vp.dcql.CredentialQueryIds.Companion) { i.value<List<eu.europa.ec.eudi.openid4vp.dcql.QueryId>> (\"_extension\").`ensureValid`() }"
+  },
+  {
+    "id": 742,
+    "title": "ClaimId()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:438",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimId(i.value<String>(\"value\"))"
+  },
+  {
+    "id": 743,
+    "title": "ClaimId.value",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:439",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimId> (\"_receiver\").`value`"
+  },
+  {
+    "id": 744,
+    "title": "ClaimId.toString()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:445",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimId> (\"_receiver\").`toString`()"
+  },
+  {
+    "id": 745,
+    "title": "ClaimsQuery()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:449",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery(i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimId?>(\"id\"), i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath>(\"path\"), i.value<JsonArray?>(\"values\"), i.value<Boolean?>(\"intentToRetain\"))"
+  },
+  {
+    "id": 746,
+    "title": "ClaimsQuery.id",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:450",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery> (\"_receiver\").`id`"
+  },
+  {
+    "id": 747,
+    "title": "ClaimsQuery.path",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:451",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery> (\"_receiver\").`path`"
+  },
+  {
+    "id": 748,
+    "title": "ClaimsQuery.values",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:452",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery> (\"_receiver\").`values`"
+  },
+  {
+    "id": 749,
+    "title": "ClaimsQuery.intentToRetain",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:453",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery> (\"_receiver\").`intentToRetain`"
+  },
+  {
+    "id": 750,
+    "title": "ClaimsQuery.copy()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:449",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery> (\"_receiver\").`copy`(i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimId?>(\"id\"), i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath>(\"path\"), i.value<JsonArray?>(\"values\"), i.value<Boolean?>(\"intentToRetain\"))"
+  },
+  {
+    "id": 751,
+    "title": "ClaimsQuery.component1()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:450",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery> (\"_receiver\").`component1`()"
+  },
+  {
+    "id": 752,
+    "title": "ClaimsQuery.component2()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:451",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery> (\"_receiver\").`component2`()"
+  },
+  {
+    "id": 753,
+    "title": "ClaimsQuery.component3()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:452",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery> (\"_receiver\").`component3`()"
+  },
+  {
+    "id": 754,
+    "title": "ClaimsQuery.component4()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:453",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery> (\"_receiver\").`component4`()"
+  },
+  {
+    "id": 755,
+    "title": "ClaimsQuery.Companion",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:460",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery.`Companion`"
+  },
+  {
+    "id": 756,
+    "title": "ClaimsQuery.Companion.sdJwtVc()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:461",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery.Companion.`sdJwtVc`(i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimId?>(\"id\"), i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath>(\"path\"), i.value<JsonArray?>(\"values\"))"
+  },
+  {
+    "id": 757,
+    "title": "ClaimsQuery.Companion.mdoc()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:467",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery.Companion.`mdoc`(i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimId?>(\"id\"), i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath>(\"path\"), i.value<JsonArray?>(\"values\"), i.value<Boolean?>(\"intentToRetain\"))"
+  },
+  {
+    "id": 758,
+    "title": "ClaimsQuery.Companion.mdoc()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:474",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery.Companion.`mdoc`(i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimId?>(\"id\"), i.value<String>(\"namespace\"), i.value<String>(\"claimName\"), i.value<JsonArray?>(\"values\"), i.value<Boolean?>(\"intentToRetain\"))"
+  },
+  {
+    "id": 759,
+    "title": "ClaimsQuery.Companion.ensureMsoMdoc()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:482",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery.Companion.`ensureMsoMdoc`(i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery>(\"claimsQuery\"))"
+  },
+  {
+    "id": 760,
+    "title": "ClaimsQuery.Companion.ensureNotMsoMdoc()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:491",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery.Companion.`ensureNotMsoMdoc`(i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery>(\"claimsQuery\"))"
+  },
+  {
+    "id": 761,
+    "title": "ClaimsQuery.Companion.ensureContainsOnlyPrimitives()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:497",
+    "expr": "with(eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery.Companion) { i.value<JsonArray> (\"_extension\").`ensureContainsOnlyPrimitives`() }"
+  },
+  {
+    "id": 762,
+    "title": "DCQLMetaSdJwtVcExtensions()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:518",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.DCQLMetaSdJwtVcExtensions(i.value<List<String>>(\"vctValues\"))"
+  },
+  {
+    "id": 763,
+    "title": "DCQLMetaSdJwtVcExtensions.vctValues",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:524",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQLMetaSdJwtVcExtensions> (\"_receiver\").`vctValues`"
+  },
+  {
+    "id": 764,
+    "title": "DCQLMetaSdJwtVcExtensions.copy()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:518",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQLMetaSdJwtVcExtensions> (\"_receiver\").`copy`(i.value<List<String>>(\"vctValues\"))"
+  },
+  {
+    "id": 765,
+    "title": "DCQLMetaSdJwtVcExtensions.component1()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:524",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQLMetaSdJwtVcExtensions> (\"_receiver\").`component1`()"
+  },
+  {
+    "id": 766,
+    "title": "MsoMdocDocType()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:539",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.MsoMdocDocType(i.value<String>(\"value\"))"
+  },
+  {
+    "id": 767,
+    "title": "MsoMdocDocType.value",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:540",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.MsoMdocDocType> (\"_receiver\").`value`"
+  },
+  {
+    "id": 768,
+    "title": "MsoMdocDocType.toString()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:546",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.MsoMdocDocType> (\"_receiver\").`toString`()"
+  },
+  {
+    "id": 769,
+    "title": "DCQLMetaMsoMdocExtensions()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:553",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.DCQLMetaMsoMdocExtensions(i.value<eu.europa.ec.eudi.openid4vp.dcql.MsoMdocDocType>(\"doctypeValue\"))"
+  },
+  {
+    "id": 770,
+    "title": "DCQLMetaMsoMdocExtensions.doctypeValue",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:558",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQLMetaMsoMdocExtensions> (\"_receiver\").`doctypeValue`"
+  },
+  {
+    "id": 771,
+    "title": "DCQLMetaMsoMdocExtensions.copy()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:553",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQLMetaMsoMdocExtensions> (\"_receiver\").`copy`(i.value<eu.europa.ec.eudi.openid4vp.dcql.MsoMdocDocType>(\"doctypeValue\"))"
+  },
+  {
+    "id": 772,
+    "title": "DCQLMetaMsoMdocExtensions.component1()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:558",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQLMetaMsoMdocExtensions> (\"_receiver\").`component1`()"
+  },
+  {
+    "id": 773,
+    "title": "MsoMdocClaimsQueryExtension.intentToRetain",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:569",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.MsoMdocClaimsQueryExtension> (\"_receiver\").`intentToRetain`"
+  },
+  {
+    "id": 810,
+    "title": "Format.equals()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt:22",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.Format> (\"_receiver\").`equals`(i.value<kotlin.Any?>(\"other\"))"
+  },
+  {
+    "id": 811,
+    "title": "Format.hashCode()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt:22",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.Format> (\"_receiver\").`hashCode`()"
+  },
+  {
+    "id": 867,
+    "title": "Format.Companion.serializer()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt:31",
+    "expr": "eu.europa.ec.eudi.openid4vp.Format.Companion.`serializer`()"
+  },
+  {
+    "id": 902,
+    "title": "QueryId.Companion",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:180",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.QueryId.`Companion`"
+  },
+  {
+    "id": 903,
+    "title": "QueryId.Companion.serializer()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:180",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.QueryId.Companion.`serializer`()"
+  },
+  {
+    "id": 904,
+    "title": "ClaimPath.equals()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:42",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath> (\"_receiver\").`equals`(i.value<kotlin.Any?>(\"other\"))"
+  },
+  {
+    "id": 905,
+    "title": "ClaimPath.hashCode()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:42",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath> (\"_receiver\").`hashCode`()"
+  },
+  {
+    "id": 906,
+    "title": "TrustedAuthorityType.Companion.serializer()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:145",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthorityType.Companion.`serializer`()"
+  },
+  {
+    "id": 907,
+    "title": "DCQL.equals()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:28",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQL> (\"_receiver\").`equals`(i.value<kotlin.Any?>(\"other\"))"
+  },
+  {
+    "id": 908,
+    "title": "DCQL.hashCode()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:28",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQL> (\"_receiver\").`hashCode`()"
+  },
+  {
+    "id": 909,
+    "title": "DCQL.toString()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:28",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQL> (\"_receiver\").`toString`()"
+  },
+  {
+    "id": 910,
+    "title": "TrustedAuthority.Companion.serializer()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:163",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthority.Companion.`serializer`()"
+  },
+  {
+    "id": 911,
+    "title": "CredentialQuery.Companion.serializer()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:253",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery.Companion.`serializer`()"
+  },
+  {
+    "id": 912,
+    "title": "CredentialSets.equals()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:81",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialSets> (\"_receiver\").`equals`(i.value<kotlin.Any?>(\"other\"))"
+  },
+  {
+    "id": 913,
+    "title": "CredentialSets.hashCode()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:81",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialSets> (\"_receiver\").`hashCode`()"
+  },
+  {
+    "id": 914,
+    "title": "ClaimId.equals()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:438",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimId> (\"_receiver\").`equals`(i.value<kotlin.Any?>(\"other\"))"
+  },
+  {
+    "id": 915,
+    "title": "ClaimId.hashCode()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:438",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimId> (\"_receiver\").`hashCode`()"
+  },
+  {
+    "id": 916,
+    "title": "CredentialSetQuery.equals()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:373",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialSetQuery> (\"_receiver\").`equals`(i.value<kotlin.Any?>(\"other\"))"
+  },
+  {
+    "id": 917,
+    "title": "CredentialSetQuery.hashCode()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:373",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialSetQuery> (\"_receiver\").`hashCode`()"
+  },
+  {
+    "id": 918,
+    "title": "CredentialSetQuery.toString()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:373",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialSetQuery> (\"_receiver\").`toString`()"
+  },
+  {
+    "id": 919,
+    "title": "ClaimPathElement.Claim.equals()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:147",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPathElement.Claim> (\"_receiver\").`equals`(i.value<kotlin.Any?>(\"other\"))"
+  },
+  {
+    "id": 920,
+    "title": "ClaimPathElement.Claim.hashCode()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:147",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPathElement.Claim> (\"_receiver\").`hashCode`()"
+  },
+  {
+    "id": 921,
+    "title": "MsoMdocDocType.equals()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:539",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.MsoMdocDocType> (\"_receiver\").`equals`(i.value<kotlin.Any?>(\"other\"))"
+  },
+  {
+    "id": 922,
+    "title": "MsoMdocDocType.hashCode()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:539",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.MsoMdocDocType> (\"_receiver\").`hashCode`()"
+  },
+  {
+    "id": 923,
+    "title": "DCQLMetaMsoMdocExtensions.Companion",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:553",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.DCQLMetaMsoMdocExtensions.`Companion`"
+  },
+  {
+    "id": 924,
+    "title": "DCQLMetaMsoMdocExtensions.Companion.serializer()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:553",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.DCQLMetaMsoMdocExtensions.Companion.`serializer`()"
+  },
+  {
+    "id": 925,
+    "title": "Credentials.Companion.serializer()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:62",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.Credentials.Companion.`serializer`()"
+  },
+  {
+    "id": 926,
+    "title": "CredentialSetQuery.Companion.serializer()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:396",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.CredentialSetQuery.Companion.`serializer`()"
+  },
+  {
+    "id": 927,
+    "title": "ClaimsQuery.equals()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:449",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery> (\"_receiver\").`equals`(i.value<kotlin.Any?>(\"other\"))"
+  },
+  {
+    "id": 928,
+    "title": "ClaimsQuery.hashCode()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:449",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery> (\"_receiver\").`hashCode`()"
+  },
+  {
+    "id": 929,
+    "title": "ClaimsQuery.toString()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:449",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery> (\"_receiver\").`toString`()"
+  },
+  {
+    "id": 930,
+    "title": "ClaimSet.Companion.serializer()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:346",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimSet.Companion.`serializer`()"
+  },
+  {
+    "id": 931,
+    "title": "CredentialQueryIds.equals()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:406",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQueryIds> (\"_receiver\").`equals`(i.value<kotlin.Any?>(\"other\"))"
+  },
+  {
+    "id": 932,
+    "title": "CredentialQueryIds.hashCode()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:406",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQueryIds> (\"_receiver\").`hashCode`()"
+  },
+  {
+    "id": 933,
+    "title": "TrustedAuthority.equals()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:153",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthority> (\"_receiver\").`equals`(i.value<kotlin.Any?>(\"other\"))"
+  },
+  {
+    "id": 934,
+    "title": "TrustedAuthority.hashCode()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:153",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthority> (\"_receiver\").`hashCode`()"
+  },
+  {
+    "id": 935,
+    "title": "TrustedAuthority.toString()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:153",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthority> (\"_receiver\").`toString`()"
+  },
+  {
+    "id": 936,
+    "title": "ClaimPathElement.AllArrayElements.equals()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:121",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimPathElement.AllArrayElements.`equals`(i.value<kotlin.Any?>(\"other\"))"
+  },
+  {
+    "id": 937,
+    "title": "ClaimPathElement.AllArrayElements.hashCode()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:121",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimPathElement.AllArrayElements.`hashCode`()"
+  },
+  {
+    "id": 938,
+    "title": "ClaimId.Companion",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:438",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimId.`Companion`"
+  },
+  {
+    "id": 939,
+    "title": "ClaimId.Companion.serializer()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:438",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimId.Companion.`serializer`()"
+  },
+  {
+    "id": 940,
+    "title": "ClaimPathElement.ArrayElement.equals()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:131",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPathElement.ArrayElement> (\"_receiver\").`equals`(i.value<kotlin.Any?>(\"other\"))"
+  },
+  {
+    "id": 941,
+    "title": "ClaimPathElement.ArrayElement.hashCode()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:131",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPathElement.ArrayElement> (\"_receiver\").`hashCode`()"
+  },
+  {
+    "id": 942,
+    "title": "ClaimsQuery.Companion.serializer()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:460",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimsQuery.Companion.`serializer`()"
+  },
+  {
+    "id": 943,
+    "title": "DCQLMetaSdJwtVcExtensions.Companion",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:518",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.DCQLMetaSdJwtVcExtensions.`Companion`"
+  },
+  {
+    "id": 944,
+    "title": "DCQLMetaSdJwtVcExtensions.Companion.serializer()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:518",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.DCQLMetaSdJwtVcExtensions.Companion.`serializer`()"
+  },
+  {
+    "id": 945,
+    "title": "ClaimPath.Companion.serializer()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:105",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimPath.Companion.`serializer`()"
+  },
+  {
+    "id": 946,
+    "title": "DCQL.Companion",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:28",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.DCQL.`Companion`"
+  },
+  {
+    "id": 947,
+    "title": "DCQL.Companion.serializer()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:28",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.DCQL.Companion.`serializer`()"
+  },
+  {
+    "id": 948,
+    "title": "ClaimSet.equals()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:333",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimSet> (\"_receiver\").`equals`(i.value<kotlin.Any?>(\"other\"))"
+  },
+  {
+    "id": 949,
+    "title": "ClaimSet.hashCode()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:333",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimSet> (\"_receiver\").`hashCode`()"
+  },
+  {
+    "id": 950,
+    "title": "DCQLMetaSdJwtVcExtensions.equals()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:518",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQLMetaSdJwtVcExtensions> (\"_receiver\").`equals`(i.value<kotlin.Any?>(\"other\"))"
+  },
+  {
+    "id": 951,
+    "title": "DCQLMetaSdJwtVcExtensions.hashCode()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:518",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQLMetaSdJwtVcExtensions> (\"_receiver\").`hashCode`()"
+  },
+  {
+    "id": 952,
+    "title": "DCQLMetaSdJwtVcExtensions.toString()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:518",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQLMetaSdJwtVcExtensions> (\"_receiver\").`toString`()"
+  },
+  {
+    "id": 953,
+    "title": "DCQLMetaMsoMdocExtensions.equals()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:553",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQLMetaMsoMdocExtensions> (\"_receiver\").`equals`(i.value<kotlin.Any?>(\"other\"))"
+  },
+  {
+    "id": 954,
+    "title": "DCQLMetaMsoMdocExtensions.hashCode()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:553",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQLMetaMsoMdocExtensions> (\"_receiver\").`hashCode`()"
+  },
+  {
+    "id": 955,
+    "title": "DCQLMetaMsoMdocExtensions.toString()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:553",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.DCQLMetaMsoMdocExtensions> (\"_receiver\").`toString`()"
+  },
+  {
+    "id": 956,
+    "title": "QueryId.equals()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:180",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.QueryId> (\"_receiver\").`equals`(i.value<kotlin.Any?>(\"other\"))"
+  },
+  {
+    "id": 957,
+    "title": "QueryId.hashCode()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:180",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.QueryId> (\"_receiver\").`hashCode`()"
+  },
+  {
+    "id": 958,
+    "title": "TrustedAuthorityType.equals()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:136",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthorityType> (\"_receiver\").`equals`(i.value<kotlin.Any?>(\"other\"))"
+  },
+  {
+    "id": 959,
+    "title": "TrustedAuthorityType.hashCode()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:136",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.TrustedAuthorityType> (\"_receiver\").`hashCode`()"
+  },
+  {
+    "id": 960,
+    "title": "MsoMdocDocType.Companion",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:539",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.MsoMdocDocType.`Companion`"
+  },
+  {
+    "id": 961,
+    "title": "MsoMdocDocType.Companion.serializer()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:539",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.MsoMdocDocType.Companion.`serializer`()"
+  },
+  {
+    "id": 962,
+    "title": "CredentialSets.Companion.serializer()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:127",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.CredentialSets.Companion.`serializer`()"
+  },
+  {
+    "id": 963,
+    "title": "CredentialQueryIds.Companion.serializer()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:417",
+    "expr": "eu.europa.ec.eudi.openid4vp.dcql.CredentialQueryIds.Companion.`serializer`()"
+  },
+  {
+    "id": 964,
+    "title": "CredentialQuery.equals()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:194",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`equals`(i.value<kotlin.Any?>(\"other\"))"
+  },
+  {
+    "id": 965,
+    "title": "CredentialQuery.hashCode()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:194",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`hashCode`()"
+  },
+  {
+    "id": 966,
+    "title": "CredentialQuery.toString()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:194",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery> (\"_receiver\").`toString`()"
+  },
+  {
+    "id": 967,
+    "title": "Credentials.equals()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:50",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.Credentials> (\"_receiver\").`equals`(i.value<kotlin.Any?>(\"other\"))"
+  },
+  {
+    "id": 968,
+    "title": "Credentials.hashCode()",
+    "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:50",
+    "expr": "i.value<eu.europa.ec.eudi.openid4vp.dcql.Credentials> (\"_receiver\").`hashCode`()"
+  }
+]

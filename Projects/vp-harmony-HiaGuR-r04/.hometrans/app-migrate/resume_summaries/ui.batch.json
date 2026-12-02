@@ -1,0 +1,27 @@
+{
+  "schema": "resume_summary/v1",
+  "node": "ui.batch",
+  "node_status": "reused",
+  "run_at": "2026-12-02T12:09:41.434Z",
+  "at": "2026-12-02T12:09:41.597Z",
+  "source": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/batch_progress.json",
+  "ok": true,
+  "mode": "full",
+  "stages": {
+    "resources": {
+      "done": true,
+      "at": "2026-11-30T13:19:44.770Z",
+      "scope_id": null
+    },
+    "capture": {
+      "done": true,
+      "at": "2026-11-30T13:20:47.341Z",
+      "scope_id": null
+    }
+  },
+  "pages_total": 2,
+  "pages_done": 2,
+  "pages_failed": 0,
+  "pages_pending": 0,
+  "pending_ids": []
+}

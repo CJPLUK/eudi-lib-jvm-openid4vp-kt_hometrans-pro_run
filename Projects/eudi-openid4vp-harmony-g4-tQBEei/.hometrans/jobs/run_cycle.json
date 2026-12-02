@@ -1,0 +1,26 @@
+{
+ "name": "run_cycle",
+ "argv": [
+  "node",
+  "run_cycle.mjs",
+  "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/utg_explore",
+  "--config",
+  "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/utg_explore/config.json",
+  "--static",
+  "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/utg_static/utg.json",
+  "--project",
+  "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench",
+  "--package",
+  "eu.eudi.bench.openid4vp",
+  "--follow-min",
+  "60"
+ ],
+ "cwd": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts",
+ "log": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/jobs/run_cycle.log",
+ "started_at": 1795789819.709,
+ "pid": 62815,
+ "state": "exited",
+ "exit_code": 1,
+ "ended_at": 1795789904.807,
+ "child_pid": 62822
+}

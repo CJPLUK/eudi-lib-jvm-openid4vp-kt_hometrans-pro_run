@@ -1,0 +1,4 @@
+nodes=2 edges=1  llm_inferred=0
+  by kind: {'activity': 2}
+  by mechanism: {'startActivity-explicit': 1}
+  written to /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/utg_static/utg.json, utg.mermaid, utg.graphml

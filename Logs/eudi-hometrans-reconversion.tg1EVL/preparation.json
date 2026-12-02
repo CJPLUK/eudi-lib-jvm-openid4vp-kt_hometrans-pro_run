@@ -1,0 +1,28 @@
+{
+  "workflow_started": false,
+  "workflow_token_usage": null,
+  "tool_checkout": "/Volumes/Crucial X10/HomeTransPro",
+  "tool_revision": "3c5f12b905b3eb63e0c1dbbe02b50e370a4f4c00",
+  "scope_status": "awaiting clarification of VCI JUnit cases versus both Android apps",
+  "previous_outputs_action": "pending scope and cleanup selection",
+  "applications": {
+    "vp": {
+      "source_project": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench",
+      "apk": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/build/outputs/apk/debug/vpapp-debug.apk",
+      "apk_sha256": "776f06dea46e5cac47b886cb6f7a64f3fb1d578dd5eb3f62a8857f41841f5dfe",
+      "contains_vci_concurrency_junit_class": false,
+      "existing_harmony_output": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony",
+      "existing_harmony_revision": "58f9653ce223ff83b8a093f3adc80ee886eef7b3",
+      "environment_probe_exit": 0
+    },
+    "vci": {
+      "source_project": "/Volumes/AndroidDev/Projects/eudi-openid4vci-bench",
+      "apk": "/Volumes/AndroidDev/Projects/eudi-openid4vci-bench/vciapp/build/outputs/apk/debug/vciapp-debug.apk",
+      "apk_sha256": "d37871108af06936db4d8da0791656ed7db9c31a7a85951ff0cc9c3d037ac05c",
+      "contains_vci_concurrency_junit_class": false,
+      "existing_harmony_output": "/Volumes/AndroidDev/Projects/eudi-openid4vci-bench-harmony",
+      "existing_harmony_revision": "d0e12233fad28a9a879734854e01215bb7d166a4",
+      "environment_probe_exit": 0
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "time": "2026-12-02T14:01:13.833072+00:00",
+  "run_id": "run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b",
+  "runner_status": "completed_with_failures",
+  "root": "01a236ad-4382-7e21-8f7c-c3b1ebb3b67c",
+  "scope": "Workflow root thread and its recursively related workers; cumulative totals counted once per thread. Cached input is included in input.",
+  "session_count": 10,
+  "usage": {
+    "input_tokens": 81523627,
+    "cached_input_tokens": 80694656,
+    "output_tokens": 156216,
+    "reasoning_output_tokens": 32030,
+    "cache_write_input_tokens": 0,
+    "total_tokens": 81679843,
+    "uncached_input_tokens": 828971
+  },
+  "input_tokens": 81523627,
+  "cached_input_tokens": 80694656,
+  "output_tokens": 156216,
+  "reasoning_output_tokens": 32030,
+  "cache_write_input_tokens": 0,
+  "total_tokens": 81679843,
+  "uncached_input_tokens": 828971,
+  "per_session": {
+    "01a236ad-4382-7e21-8f7c-c3b1ebb3b67c": {
+      "input_tokens": 23651468,
+      "cached_input_tokens": 23269248,
+      "output_tokens": 36126,
+      "reasoning_output_tokens": 2855,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 23687594,
+      "uncached_input_tokens": 382220
+    },
+    "01a236b0-597a-7441-8245-c0120a3a2c1a": {
+      "input_tokens": 3665432,
+      "cached_input_tokens": 3592704,
+      "output_tokens": 9509,
+      "reasoning_output_tokens": 1102,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 3674941,
+      "uncached_input_tokens": 72728
+    },
+    "01a236b0-8f23-70b0-b142-8b5ee0e2fac5": {
+      "input_tokens": 16149785,
+      "cached_input_tokens": 16118144,
+      "output_tokens": 4500,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 16154285,
+      "uncached_input_tokens": 31641
+    },
+    "01a236b4-f17e-7221-9356-ea62202442e6": {
+      "input_tokens": 9994110,
+      "cached_input_tokens": 9895168,
+      "output_tokens": 32681,
+      "reasoning_output_tokens": 7754,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 10026791,
+      "uncached_input_tokens": 98942
+    },
+    "01a236c2-5227-7183-bbd5-a45955986dc4": {
+      "input_tokens": 21263921,
+      "cached_input_tokens": 21103488,
+      "output_tokens": 66895,
+      "reasoning_output_tokens": 19797,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 21330816,
+      "uncached_input_tokens": 160433
+    },
+    "01a23707-4bb6-7540-9f79-8ccdf3809501": {
+      "input_tokens": 1038005,
+      "cached_input_tokens": 1022848,
+      "output_tokens": 1392,
+      "reasoning_output_tokens": 49,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 1039397,
+      "uncached_input_tokens": 15157
+    },
+    "01a23708-554c-7d33-9754-1a7ae9fb1e26": {
+      "input_tokens": 1296857,
+      "cached_input_tokens": 1272192,
+      "output_tokens": 876,
+      "reasoning_output_tokens": 86,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 1297733,
+      "uncached_input_tokens": 24665
+    },
+    "01a23709-50dc-7b70-aa84-25de0103fb82": {
+      "input_tokens": 1912683,
+      "cached_input_tokens": 1901440,
+      "output_tokens": 1666,
+      "reasoning_output_tokens": 313,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 1914349,
+      "uncached_input_tokens": 11243
+    },
+    "01a2370b-39c6-7871-b64a-44dbbafdac1f": {
+      "input_tokens": 1364724,
+      "cached_input_tokens": 1348096,
+      "output_tokens": 1384,
+      "reasoning_output_tokens": 54,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 1366108,
+      "uncached_input_tokens": 16628
+    },
+    "01a2370d-169c-7400-ba6b-918cd26a978c": {
+      "input_tokens": 1186642,
+      "cached_input_tokens": 1171328,
+      "output_tokens": 1187,
+      "reasoning_output_tokens": 20,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 1187829,
+      "uncached_input_tokens": 15314
+    }
+  },
+  "event_source_differences": [],
+  "unlinked_host_threads": [],
+  "host_stopped": true,
+  "host_last_message": {
+    "time": "2026-12-02T14:00:58.021170+00:00",
+    "stop": "completed_with_failures"
+  }
+}

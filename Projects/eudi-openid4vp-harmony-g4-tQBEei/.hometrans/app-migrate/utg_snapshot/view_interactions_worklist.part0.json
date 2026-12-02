@@ -1,0 +1,297 @@
+{
+ "version": 1,
+ "project": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench",
+ "source_digest": "4d19dd13b910c76c4bf2de733520c73ce1b1da2323353704c042d514c58a2e71",
+ "count": 2,
+ "items": [
+  {
+   "key": "bd6b4b09c806018367c7",
+   "binding": "setOnClickListener",
+   "trigger_at": "vpapp/src/main/kotlin/Activities.kt:49",
+   "host_candidates": [
+    "activity:MainActivity"
+   ],
+   "widget": {
+    "view_id": ""
+   },
+   "code_window": [
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:46",
+     "text": "                list.addView(Button(this).also { button ->"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:47",
+     "text": "                    button.text=\"${api.title}\\n${api.id}\""
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:48",
+     "text": "                    button.isAllCaps=false"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:49",
+     "text": "                    button.setOnClickListener {"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:50",
+     "text": "                        startActivity(Intent(this, ApiActivity::class.java).putExtra(\"api_id\",api.id))"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:51",
+     "text": "                    }"
+    }
+   ],
+   "context_truncated": false,
+   "resolution": "review-required",
+   "covered_by": [
+    {
+     "source": "activity:MainActivity",
+     "target": "activity:ApiActivity",
+     "trigger": "onClick@vpapp/src/main/kotlin/Activities.kt:50",
+     "provenance": "static:homegraph"
+    }
+   ]
+  },
+  {
+   "key": "cec319be65c5b9f58d32",
+   "binding": "setOnClickListener",
+   "trigger_at": "vpapp/src/main/kotlin/Activities.kt:92",
+   "host_candidates": [
+    "activity:ApiActivity"
+   ],
+   "widget": {
+    "view_id": ""
+   },
+   "code_window": [
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:89",
+     "text": "        root.addView(label(\"复杂参数可填构造器字段；接口可填 {\\\"\\$type\\\":\\\"完整具体类型名\\\", ...字段} 或现有对象引用。省略的可选构造参数使用库默认值。HTTP 客户端默认使用真实网络；填写 responses 可指定可复现的模拟响应。\"))"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:90",
+     "text": "        val run=Button(this).also { it.text=\"运行 ${api.title}\";it.isAllCaps=false };root.addView(run)"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:91",
+     "text": "        val output=label(\"\");root.addView(output)"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:92",
+     "text": "        run.setOnClickListener {"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:93",
+     "text": "            run.isEnabled=false;output.text=\"运行中…\""
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:94",
+     "text": "            scope.launch {"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:95",
+     "text": "                try {"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:96",
+     "text": "                    val args=Json.parseToJsonElement(input.text.toString()).jsonObject"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:97",
+     "text": "                    val result = withContext(Dispatchers.IO) {"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:98",
+     "text": "                        withTimeout(30000) {"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:99",
+     "text": "                            val value = api.run(Inputs(args))"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:100",
+     "text": "                            val sample = if (serializerFactory) args[\"json\"] else null"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:101",
+     "text": "                            if (sample != null && value is KSerializer<*>) {"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:102",
+     "text": "                                renderSerializerRoundTrip(value, sample)"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:103",
+     "text": "                            } else {"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:104",
+     "text": "                                Values.store(value)"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:105",
+     "text": "                            }"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:106",
+     "text": "                        }"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:107",
+     "text": "                    }"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:108",
+     "text": "                    output.text=\"调用完成\\n$result\""
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:109",
+     "text": "                } catch(e:Throwable) {"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:110",
+     "text": "                    if(e is CancellationException && e !is TimeoutCancellationException) throw e"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:111",
+     "text": "                    output.text=\"调用失败：${e.javaClass.name}\\n${e.cause?.message ?: e.message}\\n${e.stackTrace.take(8).joinToString(\"\\n\")}\""
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:112",
+     "text": "                } finally { run.isEnabled=true }"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:113",
+     "text": "            }"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:114",
+     "text": "        }"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:117",
+     "text": ""
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:118",
+     "text": "    @Suppress(\"UNCHECKED_CAST\")"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:119",
+     "text": "    private fun renderSerializerRoundTrip(serializer: KSerializer<*>, sample: JsonElement): String {"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:120",
+     "text": "        val codec = serializer as KSerializer<Any?>"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:121",
+     "text": "        val decoded = Json.decodeFromJsonElement(codec, sample)"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:122",
+     "text": "        val encoded = Json.encodeToJsonElement(codec, decoded)"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:123",
+     "text": "        val roundTripped = Json.decodeFromJsonElement(codec, encoded)"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:124",
+     "text": "        val result = buildJsonObject {"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:125",
+     "text": "            put(\"encoded\", encoded)"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:126",
+     "text": "            put(\"roundTrip\", Json.encodeToJsonElement(codec, roundTripped))"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:127",
+     "text": "        }"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:128",
+     "text": "        return prettyJson.encodeToString(JsonObject.serializer(), result)"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Activities.kt:129",
+     "text": "    }"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Runtime.kt:27",
+     "text": "    private val next = AtomicInteger()"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Runtime.kt:28",
+     "text": "    val objects = ConcurrentHashMap<String, Any>()"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Runtime.kt:29",
+     "text": "    fun store(value: Any?): String {"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Runtime.kt:30",
+     "text": "        if (value == null) return \"null\""
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Runtime.kt:31",
+     "text": "        if (value is Result<*>) return store(value.getOrThrow())"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Runtime.kt:32",
+     "text": "        val id = \"@${next.incrementAndGet()}\""
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Runtime.kt:33",
+     "text": "        objects[id] = value"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Runtime.kt:34",
+     "text": "        val text = runCatching { value.toString() }.getOrDefault(value.javaClass.name)"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Runtime.kt:35",
+     "text": "        val children = when(value) {"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Runtime.kt:36",
+     "text": "            is Pair<*,*> -> \"\\nfirst = ${store(value.first)}\\nsecond = ${store(value.second)}\""
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Runtime.kt:37",
+     "text": "            is List<*> -> value.take(20).mapIndexed { n,v -> \"[$n] = ${store(v)}\" }.joinToString(\"\\n\",prefix=\"\\n\")"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Runtime.kt:38",
+     "text": "            else -> \"\""
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Runtime.kt:39",
+     "text": "        }"
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Runtime.kt:40",
+     "text": "        return \"$id : ${value.javaClass.name}\\n$text$children\""
+    },
+    {
+     "at": "vpapp/src/main/kotlin/Runtime.kt:41",
+     "text": "    }"
+    }
+   ],
+   "context_truncated": false,
+   "resolution": "review-required"
+  }
+ ],
+ "prescreened": [],
+ "limitations": [
+  "Inventory covers XML onClick and setOnClickListener, not every event API.",
+  "Bounded source windows are evidence candidates, not a call-graph proof.",
+  "Resolve includes, binding expressions, inherited handlers and shared factories manually when ambiguous."
+ ],
+ "question": "Classify EVERY interaction as navigation/panel/state/action/unresolved. Trace the actual callback and UI effect; names are not evidence. Read references/view-interactions.md. Record unresolved when ownership, guards, mounting or state identity cannot be proved. Use context to request additional local evidence with --evidence before answering. An item with covered_by already has those edges: answer navigation with no transitions to confirm them, and add transitions only for an effect they do not express. Prescreened items are not offered and need no answer. call_sites lists who calls the private builder holding the binding; live:false call sites are dead code — model only the behaviour reachable through live ones (a parameter branch taken only by a dead caller is not a transition). nested_registrations are listeners registered INSIDE this callback (menu items, dialog buttons): what they open is reached FROM the surface this callback opens, so their transitions take that surface as source, never the page. A factory-callback item is one call site of a shared builder: judge that call site's lambda, not the builder.",
+ "part": {
+  "index": 0,
+  "of": 1
+ }
+}

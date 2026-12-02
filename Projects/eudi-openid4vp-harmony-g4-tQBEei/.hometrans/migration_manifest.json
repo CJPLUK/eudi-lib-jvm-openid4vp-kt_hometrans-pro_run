@@ -1,0 +1,44 @@
+{
+ "schema": "migration_manifest/v1",
+ "updated_at": "2026-11-27T15:10:33.043Z",
+ "pages": {
+  "activity:MainActivity": {
+   "logic": {
+    "status": "failed",
+    "content_sha256": "df8ad95a108201ba49743269d8c9d30c4261517a1bd91a37275f532e95276567",
+    "source_fp": "ad87825fe17595742881034f7186cb7533281ec0329c7baa9afc41ea24ef8f4f",
+    "run": "2026-11-27T14:25:44.086Z",
+    "at": "2026-11-27T15:10:33.043Z",
+    "scope_id": null
+   }
+  },
+  "activity:ApiActivity": {
+   "logic": {
+    "status": "failed",
+    "content_sha256": "cf68b15bc9148f5345e6e297e6e352ade86a6a0113177e3a8a867ab245f6c450",
+    "source_fp": "ad87825fe17595742881034f7186cb7533281ec0329c7baa9afc41ea24ef8f4f",
+    "run": "2026-11-27T14:25:44.086Z",
+    "at": "2026-11-27T15:10:33.043Z",
+    "scope_id": null
+   }
+  }
+ },
+ "shared": {},
+ "features": {},
+ "known_pages": [
+  "activity:ApiActivity",
+  "activity:MainActivity"
+ ],
+ "runs": [
+  {
+   "run": "2026-11-27T14:25:44.086Z",
+   "at": "2026-11-27T15:10:33.043Z",
+   "profile": "full",
+   "scope_id": null,
+   "ui_pages": 0,
+   "logic_specs": 2,
+   "skipped": [],
+   "features": 0
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+  "summary": {
+    "static_nodes": 2,
+    "pages_captured": 2,
+    "pages_tree_only": 0,
+    "pages_capture_rejected": 0,
+    "pages_capture_unverified": 0,
+    "pages_scroll_gap": 0,
+    "pages_scroll_degraded": 1,
+    "pages_source_only": 0,
+    "attached": 0,
+    "skipped": 0,
+    "page_dirs_total": 2,
+    "stale_source_only_removed": 0,
+    "placement": "complete",
+    "groups": 2,
+    "entry_node": "activity:MainActivity",
+    "groups_by_class": {
+      "host-chain": 1,
+      "serial": 0,
+      "self-contained": 1
+    },
+    "groups_by_stage": {
+      "0": 1,
+      "1": 1,
+      "2": 0
+    },
+    "group_warnings": 0
+  },
+  "nodes": [
+    {
+      "node": "activity:ApiActivity",
+      "kind": "activity",
+      "role": "page",
+      "tier": "captured",
+      "page_dirs": [
+        "page_0002_ApiActivity"
+      ],
+      "scroll": {
+        "frames": 0,
+        "completeness": "no-container",
+        "scrollers": 0,
+        "gap": false,
+        "verdict": "ok"
+      }
+    },
+    {
+      "node": "activity:MainActivity",
+      "kind": "activity",
+      "role": "page",
+      "tier": "captured",
+      "page_dirs": [
+        "page_0001_MainActivity"
+      ],
+      "scroll": {
+        "frames": 20,
+        "completeness": "truncated",
+        "scrollers": 1,
+        "gap": false,
+        "verdict": "degraded",
+        "code": "scroll_truncated"
+      },
+      "scroll_degraded": true
+    }
+  ],
+  "plan": {
+    "entry_node": "activity:MainActivity",
+    "entry_chosen_by": "--entry",
+    "launcher_host": null,
+    "groups": [
+      {
+        "anchor": "activity:MainActivity",
+        "members": [
+          {
+            "node": "activity:MainActivity",
+            "tier": "captured",
+            "relation": "anchor"
+          }
+        ],
+        "page_dirs": [
+          "page_0001_MainActivity"
+        ],
+        "tier": "captured",
+        "mixed_tier": false,
+        "module": "features/apiconsole",
+        "predicted_writes": [
+          "ENTRY_PAGE",
+          "features/apiconsole/src/main/ets/pages/MainPage.ets",
+          "features/apiconsole/src/main/ets/viewmodel/MainViewModel.ets"
+        ],
+        "stage": 0,
+        "id": "G001",
+        "verify_only": false,
+        "class": "host-chain",
+        "lane": "entry",
+        "reuse_from": [],
+        "after": [],
+        "scroll_degraded": [
+          "page_0001_MainActivity"
+        ],
+        "template_groups": []
+      },
+      {
+        "anchor": "activity:ApiActivity",
+        "members": [
+          {
+            "node": "activity:ApiActivity",
+            "tier": "captured",
+            "relation": "anchor"
+          }
+        ],
+        "page_dirs": [
+          "page_0002_ApiActivity"
+        ],
+        "tier": "captured",
+        "mixed_tier": false,
+        "module": "features/apiconsole",
+        "predicted_writes": [
+          "features/apiconsole/src/main/ets/pages/ApiPage.ets",
+          "features/apiconsole/src/main/ets/viewmodel/ApiViewModel.ets"
+        ],
+        "stage": 1,
+        "id": "G002",
+        "verify_only": false,
+        "class": "self-contained",
+        "lane": null,
+        "reuse_from": [],
+        "after": [],
+        "template_groups": []
+      }
+    ],
+    "placement": {
+      "file": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/module_placement.json",
+      "ui_module": "products/apitest",
+      "unplaced": []
+    },
+    "exploring": false,
+    "capture_digest": "2:fc870d12f1f76ece",
+    "built_from": {
+      "static_ws": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/utg_static",
+      "entry": "activity:MainActivity"
+    }
+  }
+}

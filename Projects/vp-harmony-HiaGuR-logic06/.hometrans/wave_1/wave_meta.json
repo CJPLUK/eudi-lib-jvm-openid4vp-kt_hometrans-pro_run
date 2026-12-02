@@ -1,0 +1,31 @@
+{
+  "wave": 1,
+  "wave_base": "12e0fc05bcfeebb7680a100e09f7b0dcde2f8849",
+  "groups": [
+    1
+  ],
+  "engine": {
+    "android": {
+      "path": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r04",
+      "initialized": true,
+      "lastIndexed": "2026-11-30T13:06:32.079Z",
+      "fileCount": 98,
+      "degraded": false,
+      "reason": null,
+      "action": "sync",
+      "ok": true,
+      "durationMs": 1398
+    },
+    "hmos": {
+      "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06",
+      "initialized": true,
+      "lastIndexed": "2026-11-30T14:29:10.176Z",
+      "fileCount": 66,
+      "degraded": false,
+      "reason": null,
+      "action": "sync",
+      "ok": true,
+      "durationMs": 1379
+    }
+  }
+}

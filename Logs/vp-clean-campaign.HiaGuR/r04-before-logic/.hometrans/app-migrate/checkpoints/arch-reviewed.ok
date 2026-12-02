@@ -1,0 +1,13 @@
+{
+  "gate": "arch",
+  "hmos": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04",
+  "artifacts": [
+    "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/project_design.md",
+    "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/database_design.md",
+    "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/preferences_design.md"
+  ],
+  "artifact_digest": "9b2e286bfc2f27202aaec838b6546bf69cb1cdcbf8c2e6ea788aca5c8c5196a6",
+  "digest_scheme": 2,
+  "confirmed_by": "auto",
+  "confirmed_at": "2026-11-30T13:14:44Z"
+}

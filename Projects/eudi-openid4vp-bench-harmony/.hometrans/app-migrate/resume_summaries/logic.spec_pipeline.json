@@ -1,0 +1,20 @@
+{
+  "schema": "resume_summary/v1",
+  "node": "logic.spec_pipeline",
+  "node_status": "failed",
+  "run_at": "2026-11-26T18:22:20.322Z",
+  "at": "2026-11-26T18:56:20.562Z",
+  "source": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/spec_pipeline_state.json",
+  "ok": true,
+  "groups_total": 1,
+  "groups_done": 0,
+  "groups_failed": 1,
+  "open_chunks": 0,
+  "finalized": true,
+  "unfinished": [],
+  "waves_seen": [
+    1
+  ],
+  "final_build": "SUCCESS",
+  "reason": "all 1 groups failed; no code landed"
+}

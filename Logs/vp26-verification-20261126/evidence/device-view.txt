@@ -1,0 +1,7 @@
+  Serial:      127.0.0.1:5555
+  Device Name: Mate 80 Pro
+  Device Type: phone
+  OS Version:  API 24 (Release)
+
+New cli version 1.3.13-alpha available, run `devecocli update` to update
+New docs version 1.3.13-alpha available, run `devecocli docs update` to upgrade

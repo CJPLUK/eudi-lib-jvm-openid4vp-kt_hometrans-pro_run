@@ -1,0 +1,35 @@
+{
+  "attempt_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8:discover.utg_static:1",
+  "file_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8-discover.utg_static-1",
+  "node": "discover.utg_static",
+  "index": 1,
+  "generation": 0,
+  "status": "done",
+  "started_at": "2026-11-27T17:15:59.507Z",
+  "request_path": "/Volumes/AndroidDev/Logs/eudi-vp-resident.QUlWPY/vp-dag/attempts/run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8-discover.utg_static-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/eudi-vp-resident.QUlWPY/vp-dag/attempts/run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8-discover.utg_static-1.result.json",
+  "attempt_path": "/Volumes/AndroidDev/Logs/eudi-vp-resident.QUlWPY/vp-dag/attempts/run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8-discover.utg_static-1.attempt.json",
+  "updated_at": "2026-11-27T17:17:47.090Z",
+  "stdout": "",
+  "stderr": "",
+  "result": {
+    "attempt_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8:discover.utg_static:1",
+    "status": "done",
+    "evidence": {
+      "host": {
+        "attempt_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8:discover.utg_static:1",
+        "ok": true,
+        "set_vars": {},
+        "utg_workspace": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/app-migrate/utg_static",
+        "nodes": 2,
+        "edges": 1,
+        "view_interactions_answered": 2,
+        "nl_hints_answered": 1,
+        "state_guard_answered": 0,
+        "state_guard_abstained": 0,
+        "note": "Phase B check done=true; sanity=[]. audit: 2 activity nodes, 1 startActivity-explicit edge; non-entry orphans=0; structural edge lacks screen label but reviewed executable first-row nl_hint applied, hints_bad=0. Interaction review navigation=1 action=1 unresolved=0. Inventory limited to XML onClick/setOnClickListener and bounded windows, not complete event call graph; runtime-only widgets not verified."
+      }
+    }
+  },
+  "outbox_path": "/Volumes/AndroidDev/Logs/eudi-vp-resident.QUlWPY/vp-dag/outbox/run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8-discover.utg_static-1.json"
+}

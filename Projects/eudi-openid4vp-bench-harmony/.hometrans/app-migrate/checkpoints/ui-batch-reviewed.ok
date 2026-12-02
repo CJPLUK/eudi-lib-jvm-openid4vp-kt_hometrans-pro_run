@@ -1,0 +1,10 @@
+{
+  "gate": "ui_batch",
+  "hmos": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony",
+  "ui_status": "failed",
+  "reason": "state_doc.mjs check exit 1: resolved=26; mix-migration / mix-usage / mix-usage-pre19 unresolved under 状态管理V1-V2迁移指导/ (docs were reorganised or retitled; update DOCS in state_doc.mjs). 原流程要求人工确认是否无官方文档转换；auto 模式无此安全默认，按 policy.leaf_questions 返回 ok:false；未修改技能映射、未绕过门禁。",
+  "artifact_digest": "7dc8d2f25145e1aae42082f26f0fd67f8ed451336569574774fb17d40b58d659",
+  "digest_scheme": 2,
+  "confirmed_by": "auto",
+  "confirmed_at": "2026-11-26T18:25:04Z"
+}

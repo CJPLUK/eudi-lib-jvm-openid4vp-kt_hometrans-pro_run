@@ -1,0 +1,42 @@
+{
+  "dcql-valid": {
+    "status": "FAIL",
+    "api": 947,
+    "reason": "DCQL run did not complete"
+  },
+  "dcql-reference": {
+    "status": "FAIL",
+    "api": 947,
+    "reason": "missing expected error: Unknown credential query ids: [unknown-document]"
+  },
+  "dcql-syntax": {
+    "status": "FAIL",
+    "api": 947,
+    "reason": "missing expected error: Unexpected JSON token"
+  },
+  "registered-client": {
+    "status": "FAIL",
+    "api": 246,
+    "reason": "a completed result with the displayed object reference was required"
+  },
+  "client-prefix": {
+    "status": "BLOCKED",
+    "missing_predecessor": "registered-client"
+  },
+  "wallet-config": {
+    "status": "BLOCKED",
+    "missing_predecessor": "client-prefix"
+  },
+  "wallet": {
+    "status": "BLOCKED",
+    "missing_predecessor": "wallet-config"
+  },
+  "signed-valid": {
+    "status": "BLOCKED",
+    "missing_predecessor": "wallet"
+  },
+  "signed-invalid": {
+    "status": "BLOCKED",
+    "missing_predecessor": "wallet"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "gate": "ui_batch",
+  "hmos": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02",
+  "ui_info_root": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info",
+  "artifacts": [
+    "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/pages.json",
+    "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/batch_report.md",
+    "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/batch_progress.json"
+  ],
+  "ui_status": "ok",
+  "pages_total": 2,
+  "pages_done": 2,
+  "pages_failed": 0,
+  "failed_pages": [],
+  "manual_follow_ups": 5,
+  "artifact_digest": "cffd8cce83e3a94bfabea9580fa3a4c0ae960ad2f968219871f1e2ca9eaaad3d",
+  "digest_scheme": 2,
+  "confirmed_by": "auto",
+  "confirmed_at": "2026-11-30T11:49:39Z"
+}

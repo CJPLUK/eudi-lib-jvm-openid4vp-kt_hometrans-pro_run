@@ -1,0 +1,195 @@
+{
+  "time": "2026-11-30T12:46:40.354760+00:00",
+  "run_id": "run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d",
+  "runner_status": "waiting_external",
+  "root": "01a22c2b-84a3-7860-8aa0-f54737a84a5b",
+  "scope": "Workflow root thread and its recursively related workers; cumulative totals counted once per thread. Cached input is included in input.",
+  "session_count": 18,
+  "usage": {
+    "input_tokens": 159228332,
+    "cached_input_tokens": 157254144,
+    "output_tokens": 242784,
+    "reasoning_output_tokens": 45579,
+    "cache_write_input_tokens": 0,
+    "total_tokens": 159471116,
+    "uncached_input_tokens": 1974188
+  },
+  "input_tokens": 159228332,
+  "cached_input_tokens": 157254144,
+  "output_tokens": 242784,
+  "reasoning_output_tokens": 45579,
+  "cache_write_input_tokens": 0,
+  "total_tokens": 159471116,
+  "uncached_input_tokens": 1974188,
+  "per_session": {
+    "01a22c2b-84a3-7860-8aa0-f54737a84a5b": {
+      "input_tokens": 74077494,
+      "cached_input_tokens": 73480704,
+      "output_tokens": 78364,
+      "reasoning_output_tokens": 15035,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 74155858,
+      "uncached_input_tokens": 596790
+    },
+    "01a22c2b-ebeb-7770-93ed-60e87a9a6bbe": {
+      "input_tokens": 41010,
+      "cached_input_tokens": 27008,
+      "output_tokens": 60,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 41070,
+      "uncached_input_tokens": 14002
+    },
+    "01a22c2d-6b5e-7982-8d92-e0bf20797547": {
+      "input_tokens": 2142019,
+      "cached_input_tokens": 2084096,
+      "output_tokens": 7077,
+      "reasoning_output_tokens": 552,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 2149096,
+      "uncached_input_tokens": 57923
+    },
+    "01a22c2d-889e-7141-ae6f-ce57ca15d118": {
+      "input_tokens": 1558352,
+      "cached_input_tokens": 1518080,
+      "output_tokens": 4483,
+      "reasoning_output_tokens": 497,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 1562835,
+      "uncached_input_tokens": 40272
+    },
+    "01a22c2d-a139-7fc2-8dc0-d6edc588c338": {
+      "input_tokens": 1571037,
+      "cached_input_tokens": 1539840,
+      "output_tokens": 3395,
+      "reasoning_output_tokens": 329,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 1574432,
+      "uncached_input_tokens": 31197
+    },
+    "01a22c31-d3ca-75f2-8f19-65377de2dbfc": {
+      "input_tokens": 1394823,
+      "cached_input_tokens": 1372928,
+      "output_tokens": 1597,
+      "reasoning_output_tokens": 37,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 1396420,
+      "uncached_input_tokens": 21895
+    },
+    "01a22c32-017a-7a31-8a75-9180c2ab0495": {
+      "input_tokens": 1367527,
+      "cached_input_tokens": 1345920,
+      "output_tokens": 1295,
+      "reasoning_output_tokens": 28,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 1368822,
+      "uncached_input_tokens": 21607
+    },
+    "01a22c33-3b0d-7fd1-8fc8-07757e9a7500": {
+      "input_tokens": 41014,
+      "cached_input_tokens": 20224,
+      "output_tokens": 60,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 41074,
+      "uncached_input_tokens": 20790
+    },
+    "01a22c33-be4a-7a73-bdb2-225d6b33032b": {
+      "input_tokens": 4968764,
+      "cached_input_tokens": 4891136,
+      "output_tokens": 5779,
+      "reasoning_output_tokens": 888,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 4974543,
+      "uncached_input_tokens": 77628
+    },
+    "01a22c38-8d81-7810-ae46-e4cc6a6cea81": {
+      "input_tokens": 10837078,
+      "cached_input_tokens": 10475776,
+      "output_tokens": 14555,
+      "reasoning_output_tokens": 2561,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 10851633,
+      "uncached_input_tokens": 361302
+    },
+    "01a22c38-9a27-7c92-8a24-f899e0859c06": {
+      "input_tokens": 9175879,
+      "cached_input_tokens": 9071616,
+      "output_tokens": 17224,
+      "reasoning_output_tokens": 2859,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 9193103,
+      "uncached_input_tokens": 104263
+    },
+    "01a22c40-95d7-7af1-903e-c8e34cc8d97a": {
+      "input_tokens": 6069189,
+      "cached_input_tokens": 6035072,
+      "output_tokens": 8378,
+      "reasoning_output_tokens": 2048,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 6077567,
+      "uncached_input_tokens": 34117
+    },
+    "01a22c43-f1dc-77a0-a70e-08d8398ec05f": {
+      "input_tokens": 13319538,
+      "cached_input_tokens": 13271936,
+      "output_tokens": 8598,
+      "reasoning_output_tokens": 1024,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 13328136,
+      "uncached_input_tokens": 47602
+    },
+    "01a22c4b-00b5-77a1-b525-9566a9e115c1": {
+      "input_tokens": 11582999,
+      "cached_input_tokens": 11341696,
+      "output_tokens": 39482,
+      "reasoning_output_tokens": 8913,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 11622481,
+      "uncached_input_tokens": 241303
+    },
+    "01a22c66-be4e-7712-a7a4-dbab6e4f475c": {
+      "input_tokens": 3877411,
+      "cached_input_tokens": 3809536,
+      "output_tokens": 11111,
+      "reasoning_output_tokens": 1687,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 3888522,
+      "uncached_input_tokens": 67875
+    },
+    "01a22c66-f334-7eb2-aa24-08088a6ef33f": {
+      "input_tokens": 6681206,
+      "cached_input_tokens": 6666624,
+      "output_tokens": 2088,
+      "reasoning_output_tokens": 35,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 6683294,
+      "uncached_input_tokens": 14582
+    },
+    "01a22c6b-b149-7a80-971b-c982ef3c5962": {
+      "input_tokens": 4378432,
+      "cached_input_tokens": 4279808,
+      "output_tokens": 14775,
+      "reasoning_output_tokens": 3641,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 4393207,
+      "uncached_input_tokens": 98624
+    },
+    "01a22c71-cd55-7a91-acb4-4c27f4ab5f55": {
+      "input_tokens": 6144560,
+      "cached_input_tokens": 6022144,
+      "output_tokens": 24463,
+      "reasoning_output_tokens": 5445,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 6169023,
+      "uncached_input_tokens": 122416
+    }
+  },
+  "event_source_differences": [],
+  "unlinked_host_threads": [],
+  "host_stopped": true,
+  "host_last_message": {
+    "time": "2026-11-30T12:46:40.068731+00:00",
+    "end": "app-server closed stdout"
+  }
+}

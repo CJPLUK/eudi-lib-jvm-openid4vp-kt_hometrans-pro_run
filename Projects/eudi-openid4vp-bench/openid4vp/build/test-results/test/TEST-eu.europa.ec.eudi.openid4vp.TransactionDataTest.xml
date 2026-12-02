@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="when using transaction_data" tests="19" skipped="0" failures="0" errors="0" timestamp="2026-11-30T12:36:06.041Z" hostname="local-user" time="0.259">
+  <properties/>
+  <testcase name="if transaction_data contains credential_ids that don't match inputdescriptor ids, resolution fails()" classname="eu.europa.ec.eudi.openid4vp.TransactionDataTest" time="0.144"/>
+  <testcase name="if transaction_data contains non base64url encoded values, resolution fails()" classname="eu.europa.ec.eudi.openid4vp.TransactionDataTest" time="0.009"/>
+  <testcase name="if transaction_data contains credential_ids that don't match query ids, resolution fails()" classname="eu.europa.ec.eudi.openid4vp.TransactionDataTest" time="0.009"/>
+  <testcase name="if mso-mdoc transaction_data type is not supported, resolution fails()" classname="eu.europa.ec.eudi.openid4vp.TransactionDataTest" time="0.01"/>
+  <testcase name="if transaction_data contains no credential_ids, resolution fails()" classname="eu.europa.ec.eudi.openid4vp.TransactionDataTest" time="0.008"/>
+  <testcase name="if transaction_data contains unsupported transaction_data_hashes_alg, resolution fails()" classname="eu.europa.ec.eudi.openid4vp.TransactionDataTest" time="0.008"/>
+  <testcase name="if transaction_data is valid, resolution succeeds()" classname="eu.europa.ec.eudi.openid4vp.TransactionDataTest" time="0.008"/>
+  <testcase name="if transaction_data is valid, when using dcql, resolution succeeds()" classname="eu.europa.ec.eudi.openid4vp.TransactionDataTest" time="0.006"/>
+  <testcase name="if transaction_data contains non-string type, resolution fails()" classname="eu.europa.ec.eudi.openid4vp.TransactionDataTest" time="0.005"/>
+  <testcase name="if transaction_data is valid, and contains no transaction_data_hashes_alg, resolution succeeds()" classname="eu.europa.ec.eudi.openid4vp.TransactionDataTest" time="0.005"/>
+  <testcase name="if transaction_data contains no type, resolution fails()" classname="eu.europa.ec.eudi.openid4vp.TransactionDataTest" time="0.005"/>
+  <testcase name="if transaction_data contains unsupported type, resolution fails()" classname="eu.europa.ec.eudi.openid4vp.TransactionDataTest" time="0.005"/>
+  <testcase name="if transaction_data contains credential_ids that have different format, resolution fails()" classname="eu.europa.ec.eudi.openid4vp.TransactionDataTest" time="0.006"/>
+  <testcase name="if transaction_data contains non JsonObject values, resolution fails()" classname="eu.europa.ec.eudi.openid4vp.TransactionDataTest" time="0.005"/>
+  <testcase name="if sd-jwt-vc transaction_data type is not supported, resolution fails()" classname="eu.europa.ec.eudi.openid4vp.TransactionDataTest" time="0.006"/>
+  <testcase name="if transaction_data contains non-string transaction_data_hashes_alg, resolution fails()" classname="eu.europa.ec.eudi.openid4vp.TransactionDataTest" time="0.005"/>
+  <testcase name="if transaction_data contains non-list transaction_data_hashes_alg, resolution fails()" classname="eu.europa.ec.eudi.openid4vp.TransactionDataTest" time="0.005"/>
+  <testcase name="if transaction_data contains non-string credential_ids, resolution fails()" classname="eu.europa.ec.eudi.openid4vp.TransactionDataTest" time="0.005"/>
+  <testcase name="if transaction_data is valid, and contains transaction_data_hashes_alg without sha-256, resolution succeeds()" classname="eu.europa.ec.eudi.openid4vp.TransactionDataTest" time="0.004"/>
+  <system-out><![CDATA[12:36:05.755 [Test worker] WARN HttpClient -- Multiple engines found: OkHttp, Apache5
+	Using the first: OkHttp
+
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

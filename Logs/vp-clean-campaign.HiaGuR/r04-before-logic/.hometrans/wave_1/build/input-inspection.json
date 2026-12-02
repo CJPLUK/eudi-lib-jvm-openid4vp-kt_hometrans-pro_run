@@ -1,0 +1,31 @@
+{
+  "modules": [
+    {
+      "name": "apitest",
+      "srcPath": "./products/apitest",
+      "type": "entry",
+      "src_exists": true
+    },
+    {
+      "name": "apiconsole",
+      "srcPath": "./features/apiconsole",
+      "type": "har",
+      "src_exists": true
+    },
+    {
+      "name": "presentation",
+      "srcPath": "./features/presentation",
+      "type": "har",
+      "src_exists": true
+    },
+    {
+      "name": "platform",
+      "srcPath": "./common/platform",
+      "type": "har",
+      "src_exists": true
+    }
+  ],
+  "profile_sha256": "f28980bb819f8ae9864962051ac9df56dee160a289d5ee19087881d738319403",
+  "mode": "unsigned",
+  "reason": "app.signingConfigs empty"
+}

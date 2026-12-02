@@ -1,0 +1,409 @@
+{
+  "directed": true,
+  "multigraph": true,
+  "nodes": [
+    {
+      "id": "runtime:05d25580c34c294bf0d4",
+      "kind": "runtime",
+      "label": "MainActivity",
+      "environment": "default",
+      "state": {},
+      "status": "confirmed",
+      "observations": [
+        "ba0c1b539bcd45b494885213e1d43316",
+        "5e942d56af404b5d9ea84843e4e3922b",
+        "cb18009f84234a80bdf6c6c934f2d168",
+        "a2cd7f05bf744a2d87af9df2ebe2cb95",
+        "debe5bd2437d46d1944b6a2ac3d3e855",
+        "463174ed77fd454492c0b7cbccc5cdc7",
+        "2bd0bc37af044f4e91b14fb56dd28622",
+        "f026f4ad9bb64d0bb7a56359495b27af",
+        "d6e857968c3f44c4a1779e1d2e8f3bac",
+        "a8cd54f7d9a64eebae19a83ca2e06da4",
+        "491ebccb3a9e4d43bf579f5c887dedd8",
+        "337e1f7dc0684cf2812af26898ab9853",
+        "88cf0dff7284406f9a4cef7ece625513",
+        "f3410c494e114b18a681393c074bc0c3",
+        "b38652730ba040fb9e2caa46eaccefc9",
+        "257eb23fd13d47c390bf672003df4d2c",
+        "aa13756ae8a74f34bd2843cec610d05b",
+        "98eb24c12d394d6eb9501a81f4511ac2",
+        "5224f3c1290c4d39a126301a93bf223e",
+        "550b940e6da742389e94bbcbd08cea8f",
+        "f491cf5adae445ccb434774e113176f1",
+        "8b4cd0e47d2a418497cd311d45e44250",
+        "4b4987e5c51e4067b21a2834f4725976"
+      ],
+      "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/utg_explore/artifacts/ba0c1b539bcd45b494885213e1d43316/screen.png",
+      "static_id": "activity:MainActivity"
+    },
+    {
+      "id": "runtime:5a1c60d58d746b92a6bb",
+      "kind": "runtime",
+      "label": "com.google.android.apps.nexuslauncher.NexusLauncherActivity",
+      "environment": "default",
+      "state": {},
+      "status": "dynamic-only",
+      "observations": [
+        "a707dcf9d97945889e46c2ca09325d65"
+      ],
+      "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/utg_explore/artifacts/a707dcf9d97945889e46c2ca09325d65/screen.png"
+    },
+    {
+      "id": "runtime:f90532c651f9e3eeef7d",
+      "kind": "runtime",
+      "label": "ApiActivity",
+      "environment": "default",
+      "state": {},
+      "status": "confirmed",
+      "observations": [
+        "76ecbef6524241c3b3bf1eb3ae005386"
+      ],
+      "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/utg_explore/artifacts/76ecbef6524241c3b3bf1eb3ae005386/screen.png",
+      "static_id": "activity:ApiActivity"
+    }
+  ],
+  "links": [
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:5a1c60d58d746b92a6bb",
+      "action": {
+        "type": "clear_app_data"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "24026c4a-d557-4bcd-a219-a8f71e0837cd"
+    },
+    {
+      "source": "runtime:5a1c60d58d746b92a6bb",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "launch",
+        "component_fqn": "bench.openid4vp.ui.MainActivity",
+        "restart": true,
+        "launcher": true
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "72ae1671-ca59-4ce7-af54-bd5df24a3bdd"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "scroll",
+        "selector": {
+          "class": "android.widget.ScrollView"
+        },
+        "direction": "down"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "95724c0b-02b8-4077-aa4f-29e5d9bcd23b"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "scroll",
+        "selector": {
+          "class": "android.widget.ScrollView"
+        },
+        "direction": "down"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "9bd509ef-7b5e-473e-9cc1-4e766d6f060a"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "scroll",
+        "selector": {
+          "class": "android.widget.ScrollView"
+        },
+        "direction": "down"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "167e506a-9c89-44b7-9751-bedafcdd090d"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "scroll",
+        "selector": {
+          "class": "android.widget.ScrollView"
+        },
+        "direction": "down"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "a49372a4-de98-49c7-8a28-2f0cef5e6eaf"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "scroll",
+        "selector": {
+          "class": "android.widget.ScrollView"
+        },
+        "direction": "down"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "5675e643-c2dd-4836-9d2b-b06873891122"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "scroll",
+        "selector": {
+          "class": "android.widget.ScrollView"
+        },
+        "direction": "down"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "e1b535a5-852c-4a4f-8e09-b347c3e18ed1"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "scroll",
+        "selector": {
+          "class": "android.widget.ScrollView"
+        },
+        "direction": "down"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "bc9980f4-5f8d-4a9a-91c4-3b0e821d3e59"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "scroll",
+        "selector": {
+          "class": "android.widget.ScrollView"
+        },
+        "direction": "down"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "fcc4a817-b4a3-4329-bbde-ce77d0cd0de1"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "scroll",
+        "selector": {
+          "class": "android.widget.ScrollView"
+        },
+        "direction": "down"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "ada621ea-90ec-4c63-9983-580ed0bbc4b1"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "scroll",
+        "selector": {
+          "class": "android.widget.ScrollView"
+        },
+        "direction": "down"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "e036dd90-21a4-4c00-b916-eca3edab5141"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "scroll",
+        "selector": {
+          "class": "android.widget.ScrollView"
+        },
+        "direction": "down"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "871858ae-09cc-4b14-b482-ab778946a7d3"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "scroll",
+        "selector": {
+          "class": "android.widget.ScrollView"
+        },
+        "direction": "down"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "1a9abe02-a6f3-4759-9b2a-ec43df00d68b"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "scroll",
+        "selector": {
+          "class": "android.widget.ScrollView"
+        },
+        "direction": "down"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "93449d70-5d7a-4783-8742-a66bf30147bd"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "scroll",
+        "selector": {
+          "class": "android.widget.ScrollView"
+        },
+        "direction": "down"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "69d5cef5-dd8f-4c70-bc18-78567edb6750"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "scroll",
+        "selector": {
+          "class": "android.widget.ScrollView"
+        },
+        "direction": "down"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "bf4ab258-5751-459e-879c-e692719f472b"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "scroll",
+        "selector": {
+          "class": "android.widget.ScrollView"
+        },
+        "direction": "down"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "f93fccd3-7726-4eb4-a3d3-2790baa14537"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "scroll",
+        "selector": {
+          "class": "android.widget.ScrollView"
+        },
+        "direction": "down"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "0a799d8b-9b0a-4dd7-b296-65f42300dc20"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "scroll",
+        "selector": {
+          "class": "android.widget.ScrollView"
+        },
+        "direction": "down"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "0feb1054-f17c-46ae-96a5-7716fa28b2aa"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "scroll",
+        "selector": {
+          "class": "android.widget.ScrollView"
+        },
+        "direction": "down"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "0ab3cab4-2ff5-4abd-bf22-3fa67b363f5b"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "scroll",
+        "selector": {
+          "class": "android.widget.ScrollView"
+        },
+        "direction": "down"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "ad7eab56-d9a3-4758-83c7-da9094f8ebc2"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:05d25580c34c294bf0d4",
+      "action": {
+        "type": "scroll",
+        "selector": {
+          "class": "android.widget.ScrollView"
+        },
+        "direction": "down"
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "b41bf292-3b55-46e0-8311-cf23540793f4"
+    },
+    {
+      "source": "runtime:05d25580c34c294bf0d4",
+      "target": "runtime:f90532c651f9e3eeef7d",
+      "action": {
+        "type": "click_point",
+        "x": 540,
+        "y": 699,
+        "row": {
+          "class": "android.widget.Button",
+          "resource_id": "",
+          "text": "RequestValidationError.UnsupportedClientIdPrefix\nopenid4vp_144",
+          "content_desc": "",
+          "bounds": [
+            48,
+            654,
+            1032,
+            744
+          ]
+        }
+      },
+      "status": "observed",
+      "outcome": "succeeded",
+      "event_id": "b4d585e2-8459-46b9-a24b-e625ccd35541"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+HomeGraph project root: `/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01`
+Paths below are repo-relative to that root. Pass them to Read/Grep as-is, or join as `<root>/<relative>` (use `/`). Do not invent experiment/result directory prefixes.
+
+**Exploration: DefaultDispatcherOverHttp**
+
+> **Coarse locate complete.** Treat Source + trail as already Read for these symbols. Answer from them; Avoid duplicate reads of unchanged ranges; ONE narrow Grep is OK only for residual literals / unindexed wiring — not a repo-wide storm.
+
+Local-symbol focus: **1** seed(s), **2** caller/callee neighbor(s) — compact explore (definition + edge trail, no related-file dump).
+
+**Blast radius — what depends on these (update/verify before editing)**
+
+- `DefaultDispatcherOverHttp` (openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt:36) — 15 callers in `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/OpenId4Vp.kt`; tests: `openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponseDispatcherTest.kt`, `openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt`
+
+**Call / use trail**
+
+- `DefaultDispatcherOverHttp` (class) — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt:36
+  ← used by `eu.europa.ec.eudi.openid4vp` (namespace) — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/OpenId4Vp.kt:16
+  ← used by `overRedirects` (method) — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/OpenId4Vp.kt:50
+  ← used by `test` (function) — openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponseDispatcherTest.kt:111
+  ← used by `test` (function) — openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponseDispatcherTest.kt:206
+  ← used by `test` (function) — openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponseDispatcherTest.kt:266
+  ← used by `test` (function) — openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponseDispatcherTest.kt:338
+  ← used by `test` (function) — openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponseDispatcherTest.kt:378
+  ← used by `test` (function) — openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponseDispatcherTest.kt:430
+
+> Prefer these call/use sites + Source below. Avoid duplicate reads of unchanged ranges; ONE narrow Grep only for residual unindexed wiring.
+
+**Source digests**
+
+> The displayed source ranges are available as evidence. Inspect omitted ranges or changed files when needed; avoid repeating unchanged ranges.
+
+**`openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt`** — DefaultDispatcherOverHttp(class)
+```kotlin
+
+34	 * Default implementation of [DispatcherOverHttp]
+35	 */
+36	internal class DefaultDispatcherOverHttp(
+37	    private val httpClient: HttpClient,
+38	) : DispatcherOverHttp,
+39	    ErrorDispatcher {
+40	    override suspend fun post(
+41	        request: ResolvedRequestObject,
+42	        consensus: Consensus,
+43	        encryptionParameters: EncryptionParameters?,
+44	    ): DispatchOutcome.VerifierResponse {
+45	        val response = request.responseWith(consensus, encryptionParameters)
+46	        return doPost(response)
+47	    }
+48	
+49	    override suspend fun post(
+50	        error: AuthorizationRequestError,
+51	        errorDispatchDetails: ErrorDispatchDetails,
+52	        encryptionParameters: EncryptionParameters?,
+53	    ): DispatchOutcome.VerifierResponse {
+54	        val response = error.responseWith(errorDispatchDetails, encryptionParameters)
+55	        return doPost(response)
+56	    }
+57	
+58	    private suspend fun doPost(response: AuthorizationResponse): DispatchOutcome.VerifierResponse {
+59	        val (responseUri, parameters) = formParameters(response)
+60	        return submitForm(httpClient, responseUri, parameters)
+61	    }
+62	
+63	    private fun formParameters(response: AuthorizationResponse): Pair<URL, Parameters> =
+64	        when (response) {
+65	            is DirectPost -> {
+66	                val parameters = parametersOf(null, response.data)
+67	                response.responseUri to parameters
+68	            }
+69	
+70	            is DirectPostJwt -> {
+71	                val parameters = parametersOf(response.responseEncryptionSpecification, response.data)
+72	                response.responseUri to parameters
+73	            }
+74	
+75	            else -> {
+76	                error("Unexpected response $response")
+77	            }
+78	        }
+79	
+80	    /**
+81	     * Submits an HTTP Form to [url] with the provided [parameters].
+82	     */
+83	    @OptIn(InternalAPI::class)
+84	    private suspend fun submitForm(
+85	        httpClient: HttpClient,
+86	        url: URL,
+87	        parameters: Parameters,
+88	    ): DispatchOutcome.VerifierResponse {
+89	        val response =
+90	            httpClient.post(url.toExternalForm()) {
+91	                expectSuccess = false
+92	                body = FormData(parameters)
+93	            }
+94	        val redirectUri = response.parseRedirectUri()
+95	        return when {
+96	            response.status.isSuccess() -> DispatchOutcome.VerifierResponse.Accepted(redirectUri)
+97	            else -> DispatchOutcome.VerifierResponse.Rejected(redirectUri)
+98	        }
+99	    }
+100	
+101	    /**
+102	     * Extracts the optional `redirect_uri` returned by th
+... (trimmed — answer from visible lines; do not Read the rest)
+```
+
+---
+> **Compact local explore complete — use the evidence shown.** Avoid duplicate reads of unchanged ranges;
+
+
+HomeGraph status=full — complete and up to date.

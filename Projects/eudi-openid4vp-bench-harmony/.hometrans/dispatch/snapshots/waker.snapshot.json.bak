@@ -1,0 +1,31 @@
+{
+  "ledger": {
+    "mtimeMs": 1795718838372.3652,
+    "size": 2241
+  },
+  "units": {
+    "chunk:g1c1": {
+      "state": "live",
+      "files": {
+        "logs/HEAD": {
+          "mtimeMs": 1795718646107.844,
+          "size": 296
+        },
+        "index": {
+          "mtimeMs": 1795718647800.6277,
+          "size": 11563
+        },
+        "COMMIT_EDITMSG": null,
+        "commit-info.md": null,
+        "issues.md": null,
+        "wiring.md": null,
+        "state_docs_used.md": null
+      }
+    }
+  },
+  "state": {
+    "mtimeMs": 1795718718757.519,
+    "size": 3491
+  },
+  "deadline": "2026-11-26T19:17:18.349Z"
+}

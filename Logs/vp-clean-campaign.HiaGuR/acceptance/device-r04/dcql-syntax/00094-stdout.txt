@@ -1,0 +1,143 @@
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "Text",
+        "text": "DCQL.Companion.serializer()",
+        "bounds": [
+          32,
+          157,
+          1248,
+          264
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "type": "Text",
+        "text": "fun eu.europa.ec.eudi.openid4vp.dcql.DCQL.Companion.serializer(): kotlinx.serialization.KSerializer<eu.europa.ec.eudi.openid4vp.dcql.DCQL>",
+        "bounds": [
+          32,
+          264,
+          1248,
+          695
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "type": "Text",
+        "text": "源码：openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:28",
+        "bounds": [
+          32,
+          695,
+          1248,
+          883
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "type": "Text",
+        "text": "参数与类型：\n",
+        "bounds": [
+          32,
+          883,
+          1248,
+          1071
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "id": "api_arguments",
+        "type": "TextArea",
+        "text": "{\"json\":}",
+        "bounds": [
+          32,
+          1071,
+          1248,
+          1501
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "type": "Text",
+        "text": "填入 {\"json\": <样本>} 可查看编码结果和往返后的 JSON。输入 {} 返回序列化器引用。",
+        "bounds": [
+          32,
+          1501,
+          1248,
+          1689
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "type": "Text",
+        "text": "复杂参数可填构造器字段；接口可填 {\"$type\":\"完整具体类型名\", ...字段} 或现有对象引用。省略的可选构造参数使用库默认值。HTTP 客户端默认使用真实网络；填写 responses 可指定可复现的模拟响应。",
+        "bounds": [
+          32,
+          1689,
+          1248,
+          2120
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "id": "api_run",
+        "type": "Button",
+        "bounds": [
+          32,
+          2120,
+          1248,
+          2288
+        ],
+        "clickable": true,
+        "children": [
+          {
+            "type": "Text",
+            "text": "运行 DCQL.Companion.serializer()",
+            "bounds": [
+              45,
+              2157,
+              1235,
+              2252
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "type": "Text",
+        "bounds": [
+          32,
+          2288,
+          1248,
+          2314
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      }
+    ]
+  }
+]
+
+New cli version 1.3.13-alpha available, run `devecocli update` to update
+New docs version 1.3.13-alpha available, run `devecocli docs update` to upgrade

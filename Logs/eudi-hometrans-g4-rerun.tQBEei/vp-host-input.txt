@@ -1,0 +1,10 @@
+作为 HomeTransPro 官方生产 DAG Runner 的宿主，继续本次 VP 迁移。这是正在进行的原生 run。禁止另开一个 VP run 或直接编排各步骤。
+
+本次使用已核对散列、含 G4 跳转证据修复的 HomeTransPro 源码快照。
+SKILLS_ROOT=/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills
+编排说明为 /Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-app-migrate/SKILL.md，工作流取 /Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-app-migrate/references/workflow.yaml。目录中的叶子 skill 和代理说明同样取自这份快照。
+原生 run 已执行，首个输出是 /Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-runner-start.json，状态文件是 /Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/dag-run-state.json。读取首个输出的 presentation 和 attempts 下原生请求。严格按 SKILL.md 的「确定性 DAG Runner」「宿主处理等待与回调」，仅通过原工具的 answer/complete 等受支持入口推进这个 run。流水线本身记录节点和结论，宿主不写 Runner 状态、不手工写阶段台账。
+
+采用既有变量中的 full 和 auto。按原工具流程执行 HomeTransPro 的宿主动作和 required skills，不改写、替换或修补工具、Android 源工程或工作流状态，不在流程之外补代码或绕过门禁。四项外部开发签发继续暂停。本任务只跑 VP，VCI 由外层在 VP 的原生终态确认后决定。
+
+实时通过 commentary 汇报原生 presentation 的阶段变化。遇到 Runner blocked、hard_stop 或工具要求停机的人为确认，立即停止本轮，保留错误原文、节点、控制目录和日志，不自动重试、不确认、不执行下游。不把预期的 waiting_external 当成阻塞。对 Runner 允许继续的软失败原样记录并由它调度。若到 terminal，报告原生结果和报告路径。

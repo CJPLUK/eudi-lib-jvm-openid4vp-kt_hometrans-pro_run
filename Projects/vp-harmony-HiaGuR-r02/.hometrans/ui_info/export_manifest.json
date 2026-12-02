@@ -1,0 +1,32 @@
+{
+  "campaign": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/utg_explore",
+  "package": "eu.eudi.bench.openid4vp",
+  "pages": [
+    {
+      "page_dir": "page_0001_MainActivity",
+      "static_node": "activity:MainActivity",
+      "viewports": 1,
+      "scroll_frames": 20,
+      "scroll_completeness": "truncated",
+      "state": "1/1"
+    },
+    {
+      "page_dir": "page_0002_ApiActivity",
+      "static_node": "activity:ApiActivity",
+      "viewports": 1,
+      "scroll_frames": 0,
+      "scroll_completeness": "no-container",
+      "state": "1/1"
+    }
+  ],
+  "skipped": [],
+  "dynamic_only": 0,
+  "missing_device_info": [],
+  "foreign_tree_captures": [],
+  "static_ws": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/utg_static",
+  "capture_digest": "2:fc870d12f1f76ece",
+  "new": [],
+  "changed": [],
+  "earlier": [],
+  "state_anchor_warnings": []
+}

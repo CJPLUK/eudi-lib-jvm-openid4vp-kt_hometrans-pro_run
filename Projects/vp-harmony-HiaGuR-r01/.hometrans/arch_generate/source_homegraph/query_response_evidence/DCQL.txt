@@ -1,0 +1,50 @@
+HomeGraph project root: `/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01`
+Paths below are repo-relative to that root. Pass them to Read/Grep as-is, or join as `<root>/<relative>` (use `/`). Do not invent experiment/result directory prefixes.
+
+**HomeGraph specialized route: usages**
+Status: complete
+Coverage: named API/member/constant/field usage sites only; no general call-flow or source dump was built.
+
+**Symbol usage sites** — `DCQL`
+
+> Full in-repo text sweep of every indexed source file: includes non-call references with no `calls` edge.
+
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt`
+    - 28: `data class DCQL(`
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt`
+    - 20: `import eu.europa.ec.eudi.openid4vp.dcql.DCQL`
+    - 148: `query: DCQL,`
+    - 361: `val query: DCQL,`
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt`
+    - 28: `import eu.europa.ec.eudi.openid4vp.dcql.DCQL`
+    - 201: `* @param knownDCQLQueriesPerScope a set of DCQL queries that a verifier may request via a pre-agreed scope`
+    - 207: `val knownDCQLQueriesPerScope: Map<String, DCQL> = emptyMap(),`
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt`
+    - 24: `import eu.europa.ec.eudi.openid4vp.dcql.DCQL`
+    - 40: `query: DCQL?,`
+    - 125: `query: DCQL,`
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt`
+    - 22: `import eu.europa.ec.eudi.openid4vp.dcql.DCQL`
+    - 118: `* Makes sure that [unvalidated] contains a [DCQL] query with [Format] the Wallet supports.`
+    - 127: `): DCQL {`
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationRequestErrorCode.kt`
+    - 42: `* DCQL Query does not conform to the OpenId4VP specification.`
+- `vpapp/src/main/kotlin/BenchBindings0.kt`
+    - 6: `import eu.europa.ec.eudi.openid4vp.dcql.DCQL`
+    - 64: `ApiCall("openid4vp_43","TransactionData.Companion.parse()","fun parse(\n            value: Base64UrlSafe,\n            q`
+    - 105: `ApiCall("openid4vp_84","ResolvedRequestObject()","/**\n * Represents an OAuth 2.0 authorization request for presenting a`
+- `vpapp/src/main/kotlin/BenchBindings1.kt`
+    - 14: `import eu.europa.ec.eudi.openid4vp.dcql.DCQL`
+    - 70: `ApiCall("openid4vp_295","VPConfiguration()","/**\n * Configuration options for OpenId4VP\n *\n * @param knownDCQLQueries`
+    - 71: `ApiCall("openid4vp_296","VPConfiguration.knownDCQLQueriesPerScope","val knownDCQLQueriesPerScope: Map<String, DCQL>","op`
+- `vpapp/src/main/kotlin/BenchBindings9.kt`
+    - 12: `ApiCall("openid4vp_660","DCQL()","@Serializable\ndata class DCQL(\n    /**\n     * A non-empty list of [Credential Queri`
+    - 13: `ApiCall("openid4vp_661","DCQL.credentials","/**\n     * A non-empty list of [Credential Queries][CredentialQuery], that `
+    - 14: `ApiCall("openid4vp_662","DCQL.credentialSets","/**\n     * A non-empty list of [credential set queries][CredentialSetQue`
+- `vpapp/src/main/kotlin/TypeCatalog.kt`
+    - 194: `"eu.europa.ec.eudi.openid4vp.dcql.DCQL" to eu.europa.ec.eudi.openid4vp.dcql.DCQL::class,`
+    - 226: `"eu.europa.ec.eudi.openid4vp.dcql.DCQL.Companion" to eu.europa.ec.eudi.openid4vp.dcql.DCQL.Companion::class,`
+
+> 10 file(s) — every indexed source file was swept, so this is the complete in-repo list. use the evidence shown from it: Avoid duplicate reads of unchanged ranges;
+
+HomeGraph status=full — complete and up to date.

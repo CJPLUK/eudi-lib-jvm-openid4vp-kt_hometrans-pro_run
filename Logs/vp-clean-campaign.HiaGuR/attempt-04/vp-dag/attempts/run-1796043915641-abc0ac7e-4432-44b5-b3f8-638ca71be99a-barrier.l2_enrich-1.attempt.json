@@ -1,0 +1,20 @@
+{
+  "attempt_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a:barrier.l2_enrich:1",
+  "file_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a-barrier.l2_enrich-1",
+  "node": "barrier.l2_enrich",
+  "index": 1,
+  "generation": 0,
+  "status": "done",
+  "started_at": "2026-11-30T14:30:22.396Z",
+  "request_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag/attempts/run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a-barrier.l2_enrich-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag/attempts/run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a-barrier.l2_enrich-1.result.json",
+  "attempt_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag/attempts/run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a-barrier.l2_enrich-1.attempt.json",
+  "updated_at": "2026-11-30T14:30:22.397Z",
+  "result": {
+    "status": "done",
+    "attempt_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a:barrier.l2_enrich:1",
+    "evidence": {
+      "all_needs_terminal": true
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "resume_summary/v1",
+  "node": "enrich.spec_gen",
+  "node_status": "done",
+  "run_at": "2026-11-27T14:25:44.086Z",
+  "at": "2026-11-27T14:41:07.966Z",
+  "source": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/reqgen/run-20261127-143221/generation/pages/specs.json",
+  "ok": true,
+  "run_dir": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/reqgen/run-20261127-143221",
+  "specs_json": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/reqgen/run-20261127-143221/generation/pages/specs.json",
+  "spec_count": 2,
+  "completeness": "complete",
+  "incomplete": null
+}

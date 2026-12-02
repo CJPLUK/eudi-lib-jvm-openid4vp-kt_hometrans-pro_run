@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="eu.europa.ec.eudi.openid4vp.dcql.DCQLParseTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-30T12:36:07.392Z" hostname="local-user" time="0.008">
+  <properties/>
+  <testcase name="test01()" classname="eu.europa.ec.eudi.openid4vp.dcql.DCQLParseTest" time="0.001"/>
+  <testcase name="test02()" classname="eu.europa.ec.eudi.openid4vp.dcql.DCQLParseTest" time="0.002"/>
+  <testcase name="test03()" classname="eu.europa.ec.eudi.openid4vp.dcql.DCQLParseTest" time="0.002"/>
+  <testcase name="test04()" classname="eu.europa.ec.eudi.openid4vp.dcql.DCQLParseTest" time="0.001"/>
+  <testcase name="test05()" classname="eu.europa.ec.eudi.openid4vp.dcql.DCQLParseTest" time="0.001"/>
+  <testcase name="whenIntentToRetainIsUsedWithNonMsoMdocFormatsAnExceptionIsRaised()" classname="eu.europa.ec.eudi.openid4vp.dcql.DCQLParseTest" time="0.0"/>
+  <testcase name="whenMsoMdocNamespaceMissingAnExceptionIsRaised()" classname="eu.europa.ec.eudi.openid4vp.dcql.DCQLParseTest" time="0.0"/>
+  <testcase name="whenMsoMdocClaimNameMissingAnExceptionIsRaised()" classname="eu.europa.ec.eudi.openid4vp.dcql.DCQLParseTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

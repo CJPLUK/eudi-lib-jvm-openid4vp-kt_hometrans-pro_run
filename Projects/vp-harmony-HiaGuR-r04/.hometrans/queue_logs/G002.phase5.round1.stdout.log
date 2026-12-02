@@ -1,0 +1,35 @@
+phase5_check — 2 file(s); blocking=5
+
+[static GATE, these files] 5 (blocking)
+  builder-param-by-value     features/apiconsole/src/main/ets/pages/ApiPage.ets:48  @Builder label(...) receives values computed from this positionally (this.vm.api?.title ?? '') — @Builder parameters are passed by value by default, so the UI i
+  builder-param-by-value     features/apiconsole/src/main/ets/pages/ApiPage.ets:49  @Builder label(...) receives values computed from this positionally (this.vm.api?.signature ?? '') — @Builder parameters are passed by value by default, so the 
+  builder-param-by-value     features/apiconsole/src/main/ets/pages/ApiPage.ets:50  @Builder label(...) receives values computed from this positionally (`源码：${this.vm.api?.source ?? ''}`) — @Builder parameters are passed by value by default, so
+  builder-param-by-value     features/apiconsole/src/main/ets/pages/ApiPage.ets:51  @Builder label(...) receives values computed from this positionally (this.vm.parameterLabel) — @Builder parameters are passed by value by default, so the UI ins
+  builder-param-by-value     features/apiconsole/src/main/ets/pages/ApiPage.ets:76  @Builder label(...) receives values computed from this positionally (this.vm.output) — @Builder parameters are passed by value by default, so the UI inside the 
+[static CANDIDATES, these files] 0 — annotate in the matching EVIDENCE item (a GATE is closed only by the fix or by the downgrade marker the checker verifies, never by EVIDENCE text)
+
+[missing_files] files not found (blocking): 0
+
+[unresolved_resources] $r / $rawfile that do not resolve in resources/ (blocking): 0
+
+[evidence_misnamed] EVIDENCE(name) not a Phase 5 heading verbatim (blocking: rename): 0
+
+[braces] brace balance (blocking): 0
+
+[drawing_uncovered] Android custom drawing (Canvas/onDraw) with no drawing Harmony counterpart (blocking): 0
+
+[drawing_candidates] Android custom drawing with no drawing counterpart anywhere in the ets root; no report to read a waiver from (candidate, not blocking: confirm with --group / --report): 0
+
+[branch_uncovered] state-branch list: uncaptured rows that say the branch is missing, or cite a .ets / line that does not exist (blocking): 0
+
+[degrade_reason_ruled_out] 已降级 whose only reason is 未捕获/未采集/数据层未接/不可达 — implement it from source, or name the platform gap (blocking): 0
+
+[branch_unlocated] state-branch list: uncaptured rows with no .ets file:line (give the line, or 不适用 with the reason): 0
+
+[evidence_uncovered_B] B-tier items with no EVIDENCE tag in these files (add one, or state N/A in the report): 2
+  参考输入证据
+  图标来源分级证据
+
+[evidence_overlong] EVIDENCE blocks over budget (compress: conclusion + source pointer): 0
+
+[forbidden_or_candidates] patterns to justify or fix: 0

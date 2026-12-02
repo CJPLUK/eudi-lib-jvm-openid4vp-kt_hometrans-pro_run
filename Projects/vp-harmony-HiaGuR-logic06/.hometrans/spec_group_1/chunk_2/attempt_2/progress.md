@@ -1,0 +1,7 @@
+2026-12-02T12:39:53.844498+00:00 原生内容重试开始：重新核对67场景和Runtime.kt。尚未转入自检。
+2026-12-02T13:39:19.612337+00:00 编码→全场景自检第1轮。依据：已接通96类数据载体、基础转换/回调、真实HTTP生命周期/精确模拟、普通与签名preregistered请求、DC通道、元数据协商/交易/证明信息及非加密响应；开始逐项67场景核对和host逻辑/密码向量检查。已实现范围如上；已知缺失：完整1210行为覆盖、JWE、X509/DID/VerifierAttestation信任和登记证书策略，不能宣称完整。
+2026-12-02T13:41:14.991398+00:00 第1轮结束：67场景逐项核查，22项未闭合；host脚本因测试误构造Result kind失败，原始AssertionError保留。原生hook通过。实际需修正：基础整数边界、URI语法、公开类型构造/默认值；签名向量尚未执行至终点。继续修正，不提交。
+2026-12-02T13:45:05.841101+00:00 编码→全场景自检第2轮。第1轮实际修正：Byte/Short/Int转换范围、Float转换、平台URI语法验证、源绑定varargs与callbackOr默认回调、交易工厂/解析、VerifierInfo/错误容器、ClientId/TrustedAuthority等公开操作、signed来源检查顺序和ClaimPathSerializer工厂。已实现范围增加这些行为；JWE、证书/DID/attestation及登记策略、完整1210实际行为覆盖仍缺；本轮再次逐项67场景，未构建。
+2026-12-02T13:47:19.555250+00:00 第2轮结束：host逻辑/ES256-384-512密码向量与签名HTTP路径通过，DC用例因错误复用HTTP payload遗漏dc_api响应方式失败，原始AssertionError保留。实质缺失JWE、全身份信任/登记策略与所有公开行为仍不能通过。实际继续修正：原生请求双destroy、inline编码/数值类型与散列、DC测试payload。
+2026-12-02T13:48:22.002812+00:00 编码→全场景自检第3轮（最后一轮）。第2轮实际修正：HTTP取消后的双重destroy、inline值类/整数序列化类型与浮点散列、DC签名测试payload；继续完整核对67场景。已实现普通/预登记签名请求与非加密响应/通用值基础；缺失JWE、X509/DID/attestation及登记策略与完整公开能力覆盖，不增加第4轮。
+2026-12-02T13:51:35.363Z Round 3 ended: host checks 50 PASS, native MVVM/px-vp hook PASS; 22/67 scenarios remain incomplete. Substantive JWE/full trust/registration policy and public behavior gaps remain. Procedure 2 validation_failure; no commit, no fourth iteration. Original test and report-writing failures preserved.

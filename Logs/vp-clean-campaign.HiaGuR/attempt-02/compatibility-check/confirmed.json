@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "validation_status": "complete",
+  "blocking_errors": [],
+  "warnings": [],
+  "inspection": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-02/compatibility-check/.hometrans/arch_generate/inspection.json",
+  "reconcile_mode": false,
+  "storage_presence": {
+    "database": false,
+    "preferences": true
+  },
+  "documents": {
+    "database": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/database_design.md",
+    "preferences": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/preferences_design.md"
+  },
+  "statistics": {
+    "inspection_databases": 0,
+    "document_databases": 0,
+    "inspection_preference_stores": 1,
+    "document_preference_stores": 1
+  }
+}

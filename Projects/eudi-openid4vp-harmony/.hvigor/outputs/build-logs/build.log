@@ -1,0 +1,1690 @@
+[2026-11-23T11:10:45.402] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-11-23T11:10:45.413] [DEBUG] debug-file - env: daemon=true
+[2026-11-23T11:10:45.403] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  modelVersion: '6.1.1',
+  dependencies: {},
+  execution: {},
+  logging: {},
+  debugging: {},
+  nodeOptions: {}
+}
+[2026-11-23T11:10:45.575] [DEBUG] debug-file - hvigor java daemon: Starting java daemon. jvmXmxValue=512m, jarPath=/Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/lib/hvigor-java-daemon.jar
+[2026-11-23T11:10:45.575] [DEBUG] debug-file - hvigor java daemon: Read cache file, 
+    port=45050, pid=54677, sessionId exists=true
+[2026-11-23T11:10:45.575] [DEBUG] debug-file - hvigor java daemon: Killing existing java daemon by pid=54677
+[2026-11-23T11:10:45.588] [DEBUG] debug-file - hvigor java daemon: tryConnect failed, Error: connect ECONNREFUSED 127.0.0.1:45050, will start new daemon
+[2026-11-23T11:10:45.592] [DEBUG] debug-file - java daemon started at port 45050 pid 2861
+[2026-11-23T11:10:45.601] [DEBUG] debug-file - session manager: set active socket. socketId=RxmMWpo-NOxOqEK0AAAB
+[2026-11-23T11:10:45.786] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-11-23T11:10:45.789] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-11-23T11:10:45.789] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-11-23T11:10:45.789] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-11-23T11:10:45.791] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-11-23T11:10:45.792] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-11-23T11:10:45.795] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-11-23T11:10:45.796] [DEBUG] debug-file - Since current hvigor version 6.24.4 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-11-23T11:10:45.796] [DEBUG] debug-file - Cache service initialization finished in 1 ms 
+[2026-11-23T11:10:45.796] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/hvigorfile.ts
+[2026-11-23T11:10:46.441] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-23T11:10:46.441] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-23T11:10:46.441] [DEBUG] debug-file - Starting plugin build process
+[2026-11-23T11:10:46.441] [DEBUG] debug-file - App plugin prepare start...
+[2026-11-23T11:10:46.441] [DEBUG] debug-file - App plugin prepare end...
+[2026-11-23T11:10:46.441] [DEBUG] debug-file - App plugin creating...
+[2026-11-23T11:10:46.518] [DEBUG] debug-file - App plugin register hook start...
+[2026-11-23T11:10:46.518] [DEBUG] debug-file - App plugin register hook end...
+[2026-11-23T11:10:46.518] [DEBUG] debug-file - Plugin build process completed
+[2026-11-23T11:10:46.518] [DEBUG] debug-file - Start initialize project's product build option map with build mode debug.
+[2026-11-23T11:10:46.519] [DEBUG] debug-file - Picking option from product 'default' with build mode 'debug'.
+[2026-11-23T11:10:46.519] [DEBUG] debug-file - Product 'default' build option initialized
+[2026-11-23T11:10:46.519] [DEBUG] debug-file - End initialize project's product build option map with build mode 'debug'.
+[2026-11-23T11:10:46.519] [DEBUG] debug-file - Obtain build option for product 'default'in this build.
+[2026-11-23T11:10:46.526] [DEBUG] debug-file - No signingConfig found, initRemoteHspCache failed.
+[2026-11-23T11:10:46.527] [DEBUG] debug-file - Local scan or download HarmonyOS sdk components toolchains,ets,js,native,previewer
+[2026-11-23T11:10:46.531] [DEBUG] debug-file - Local scan or download hmscore sdk components toolchains,ets,native
+[2026-11-23T11:10:46.533] [DEBUG] debug-file - Start recording SDK configuration permission data.
+[2026-11-23T11:10:46.548] [DEBUG] debug-file - Sdk init in 22 ms 
+[2026-11-23T11:10:46.550] [DEBUG] debug-file - Project task initialization takes 2 ms 
+[2026-11-23T11:10:46.550] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-23T11:10:46.550] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/hvigorfile.ts
+[2026-11-23T11:10:46.550] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/hvigorfile.ts
+[2026-11-23T11:10:46.551] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/hvigorfile.ts
+[2026-11-23T11:10:46.554] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-23T11:10:46.554] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-23T11:10:46.554] [DEBUG] debug-file - Starting plugin build process
+[2026-11-23T11:10:46.554] [DEBUG] debug-file - Hap plugin creating...
+[2026-11-23T11:10:46.554] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-23T11:10:46.560] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2026-11-23T11:10:46.560] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:46.560] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:46.560] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
+[2026-11-23T11:10:46.560] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
+[2026-11-23T11:10:46.560] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2026-11-23T11:10:46.560] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=release
+[2026-11-23T11:10:46.560] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:46.560] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:46.560] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
+[2026-11-23T11:10:46.561] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
+[2026-11-23T11:10:46.561] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2026-11-23T11:10:46.561] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2026-11-23T11:10:46.561] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:46.561] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:46.561] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
+[2026-11-23T11:10:46.561] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
+[2026-11-23T11:10:46.561] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2026-11-23T11:10:46.561] [DEBUG] debug-file - Obtain build option for module 'entry' target 'default'in this build.
+[2026-11-23T11:10:46.563] [DEBUG] debug-file - Module entry task initialization takes 2 ms 
+[2026-11-23T11:10:46.563] [DEBUG] debug-file - Hap plugin register hook start...
+[2026-11-23T11:10:46.563] [DEBUG] debug-file - Hap plugin register hook end...
+[2026-11-23T11:10:46.563] [DEBUG] debug-file - Plugin build process completed
+[2026-11-23T11:10:46.563] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-23T11:10:46.563] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/hvigorfile.ts
+[2026-11-23T11:10:46.563] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/hvigorfile.ts
+[2026-11-23T11:10:46.563] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/hvigorfile.ts
+[2026-11-23T11:10:46.565] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-23T11:10:46.565] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-23T11:10:46.565] [DEBUG] debug-file - Starting plugin build process
+[2026-11-23T11:10:46.565] [DEBUG] debug-file - Har plugin creating...
+[2026-11-23T11:10:46.565] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-23T11:10:46.580] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=apibench, buildMode=debug
+[2026-11-23T11:10:46.580] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:46.580] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:46.580] [DEBUG] debug-file - Module 'apibench' target 'default' build option initialized
+[2026-11-23T11:10:46.580] [DEBUG] debug-file - Module 'apibench' target 'ohosTest' build option initialized
+[2026-11-23T11:10:46.580] [DEBUG] debug-file - End initialize module-target build option map, moduleName=apibench
+[2026-11-23T11:10:46.580] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=apibench, buildMode=release
+[2026-11-23T11:10:46.580] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:46.580] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:46.580] [DEBUG] debug-file - Module 'apibench' target 'default' build option initialized
+[2026-11-23T11:10:46.580] [DEBUG] debug-file - Module 'apibench' target 'ohosTest' build option initialized
+[2026-11-23T11:10:46.580] [DEBUG] debug-file - End initialize module-target build option map, moduleName=apibench
+[2026-11-23T11:10:46.580] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=apibench, buildMode=debug
+[2026-11-23T11:10:46.580] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:46.580] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:46.580] [DEBUG] debug-file - Module 'apibench' target 'default' build option initialized
+[2026-11-23T11:10:46.580] [DEBUG] debug-file - Module 'apibench' target 'ohosTest' build option initialized
+[2026-11-23T11:10:46.580] [DEBUG] debug-file - End initialize module-target build option map, moduleName=apibench
+[2026-11-23T11:10:46.580] [DEBUG] debug-file - Obtain build option for module 'apibench' target 'default'in this build.
+[2026-11-23T11:10:46.581] [DEBUG] debug-file - Module apibench task initialization takes 1 ms 
+[2026-11-23T11:10:46.581] [DEBUG] debug-file - Har plugin register hook start...
+[2026-11-23T11:10:46.581] [DEBUG] debug-file - Har plugin register hook end...
+[2026-11-23T11:10:46.581] [DEBUG] debug-file - Plugin build process completed
+[2026-11-23T11:10:46.581] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-23T11:10:46.581] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/hvigorfile.ts
+[2026-11-23T11:10:46.581] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/hvigorfile.ts
+[2026-11-23T11:10:46.581] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/hvigorfile.ts
+[2026-11-23T11:10:46.583] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-23T11:10:46.583] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-23T11:10:46.583] [DEBUG] debug-file - Starting plugin build process
+[2026-11-23T11:10:46.583] [DEBUG] debug-file - Har plugin creating...
+[2026-11-23T11:10:46.583] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-23T11:10:46.584] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=openidpresentation, buildMode=debug
+[2026-11-23T11:10:46.584] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:46.584] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:46.584] [DEBUG] debug-file - Module 'openidpresentation' target 'default' build option initialized
+[2026-11-23T11:10:46.584] [DEBUG] debug-file - Module 'openidpresentation' target 'ohosTest' build option initialized
+[2026-11-23T11:10:46.584] [DEBUG] debug-file - End initialize module-target build option map, moduleName=openidpresentation
+[2026-11-23T11:10:46.584] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=openidpresentation, buildMode=release
+[2026-11-23T11:10:46.584] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:46.584] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:46.584] [DEBUG] debug-file - Module 'openidpresentation' target 'default' build option initialized
+[2026-11-23T11:10:46.584] [DEBUG] debug-file - Module 'openidpresentation' target 'ohosTest' build option initialized
+[2026-11-23T11:10:46.584] [DEBUG] debug-file - End initialize module-target build option map, moduleName=openidpresentation
+[2026-11-23T11:10:46.584] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=openidpresentation, buildMode=debug
+[2026-11-23T11:10:46.584] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:46.584] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:46.584] [DEBUG] debug-file - Module 'openidpresentation' target 'default' build option initialized
+[2026-11-23T11:10:46.584] [DEBUG] debug-file - Module 'openidpresentation' target 'ohosTest' build option initialized
+[2026-11-23T11:10:46.584] [DEBUG] debug-file - End initialize module-target build option map, moduleName=openidpresentation
+[2026-11-23T11:10:46.584] [DEBUG] debug-file - Obtain build option for module 'openidpresentation' target 'default'in this build.
+[2026-11-23T11:10:46.585] [DEBUG] debug-file - Module openidpresentation task initialization takes 1 ms 
+[2026-11-23T11:10:46.585] [DEBUG] debug-file - Har plugin register hook start...
+[2026-11-23T11:10:46.585] [DEBUG] debug-file - Har plugin register hook end...
+[2026-11-23T11:10:46.585] [DEBUG] debug-file - Plugin build process completed
+[2026-11-23T11:10:46.585] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-23T11:10:46.585] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/hvigorfile.ts
+[2026-11-23T11:10:46.585] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/hvigorfile.ts
+[2026-11-23T11:10:46.585] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/hvigorfile.ts
+[2026-11-23T11:10:46.587] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-23T11:10:46.587] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-23T11:10:46.587] [DEBUG] debug-file - Starting plugin build process
+[2026-11-23T11:10:46.587] [DEBUG] debug-file - Har plugin creating...
+[2026-11-23T11:10:46.587] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-23T11:10:46.588] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=platform, buildMode=debug
+[2026-11-23T11:10:46.588] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:46.588] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:46.588] [DEBUG] debug-file - Module 'platform' target 'default' build option initialized
+[2026-11-23T11:10:46.588] [DEBUG] debug-file - Module 'platform' target 'ohosTest' build option initialized
+[2026-11-23T11:10:46.588] [DEBUG] debug-file - End initialize module-target build option map, moduleName=platform
+[2026-11-23T11:10:46.588] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=platform, buildMode=release
+[2026-11-23T11:10:46.588] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:46.588] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:46.588] [DEBUG] debug-file - Module 'platform' target 'default' build option initialized
+[2026-11-23T11:10:46.588] [DEBUG] debug-file - Module 'platform' target 'ohosTest' build option initialized
+[2026-11-23T11:10:46.588] [DEBUG] debug-file - End initialize module-target build option map, moduleName=platform
+[2026-11-23T11:10:46.588] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=platform, buildMode=debug
+[2026-11-23T11:10:46.588] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:46.588] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:46.588] [DEBUG] debug-file - Module 'platform' target 'default' build option initialized
+[2026-11-23T11:10:46.588] [DEBUG] debug-file - Module 'platform' target 'ohosTest' build option initialized
+[2026-11-23T11:10:46.588] [DEBUG] debug-file - End initialize module-target build option map, moduleName=platform
+[2026-11-23T11:10:46.588] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-23T11:10:46.589] [DEBUG] debug-file - Module platform task initialization takes 1 ms 
+[2026-11-23T11:10:46.589] [DEBUG] debug-file - Har plugin register hook start...
+[2026-11-23T11:10:46.589] [DEBUG] debug-file - Har plugin register hook end...
+[2026-11-23T11:10:46.589] [DEBUG] debug-file - Plugin build process completed
+[2026-11-23T11:10:46.589] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-23T11:10:46.589] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/hvigorfile.ts
+[2026-11-23T11:10:46.589] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/hvigorfile.ts
+[2026-11-23T11:10:46.623] [DEBUG] debug-file - hvigorfile, resolve hvigorfile dependencies in 35 ms 
+[2026-11-23T11:10:46.623] [DEBUG] debug-file - project has submodules:entry,apibench,openidpresentation,platform
+[2026-11-23T11:10:46.623] [DEBUG] debug-file - module:apibench no need to execute packageHap
+[2026-11-23T11:10:46.623] [DEBUG] debug-file - module:openidpresentation no need to execute packageHap
+[2026-11-23T11:10:46.623] [DEBUG] debug-file - module:platform no need to execute packageHap
+[2026-11-23T11:10:46.624] [DEBUG] debug-file - start to load updatedOhPackageInfo to the disk
+[2026-11-23T11:10:46.625] [DEBUG] debug-file - load to the disk finished
+[2026-11-23T11:10:46.625] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-23T11:10:46.627] [DEBUG] debug-file - Module eudi-openid4vp-harmony Collected Dependency: 
+[2026-11-23T11:10:46.627] [DEBUG] debug-file - Module eudi-openid4vp-harmony's total dependency: 0
+[2026-11-23T11:10:46.627] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-23T11:10:46.628] [DEBUG] debug-file - Module entry Collected Dependency: /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench,/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation,/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform
+[2026-11-23T11:10:46.628] [DEBUG] debug-file - Module entry's total dependency: 3
+[2026-11-23T11:10:46.630] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-23T11:10:46.630] [DEBUG] debug-file - Module apibench Collected Dependency: /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform
+[2026-11-23T11:10:46.630] [DEBUG] debug-file - Module apibench's total dependency: 1
+[2026-11-23T11:10:46.630] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-23T11:10:46.630] [DEBUG] debug-file - Module openidpresentation Collected Dependency: /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform
+[2026-11-23T11:10:46.630] [DEBUG] debug-file - Module openidpresentation's total dependency: 1
+[2026-11-23T11:10:46.631] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-23T11:10:46.631] [DEBUG] debug-file - Module platform Collected Dependency: 
+[2026-11-23T11:10:46.631] [DEBUG] debug-file - Module platform's total dependency: 0
+[2026-11-23T11:10:46.631] [DEBUG] debug-file - Configuration phase cost:835 ms 
+[2026-11-23T11:10:46.632] [DEBUG] debug-file - Configuration task cost before running: 841 ms 
+[2026-11-23T11:10:46.633] [DEBUG] debug-file - Executing task :entry:clean
+[2026-11-23T11:10:46.633] [DEBUG] debug-file - clean: Worker pool is inactive.
+[2026-11-23T11:10:46.633] [DEBUG] debug-file - entry : clean cost memory 0.0815582275390625
+[2026-11-23T11:10:46.633] [DEBUG] debug-file - runTaskFromQueue task cost before running: 842 ms 
+[2026-11-23T11:10:46.633] [INFO] debug-file - Finished :entry:clean... after 1 ms 
+[2026-11-23T11:10:46.633] [DEBUG] debug-file - Executing task :apibench:clean
+[2026-11-23T11:10:46.633] [DEBUG] debug-file - clean: Worker pool is inactive.
+[2026-11-23T11:10:46.633] [DEBUG] debug-file - apibench : clean cost memory 0.0313720703125
+[2026-11-23T11:10:46.633] [DEBUG] debug-file - runTaskFromQueue task cost before running: 842 ms 
+[2026-11-23T11:10:46.633] [INFO] debug-file - Finished :apibench:clean... after 1 ms 
+[2026-11-23T11:10:46.633] [DEBUG] debug-file - Executing task :openidpresentation:clean
+[2026-11-23T11:10:46.633] [DEBUG] debug-file - clean: Worker pool is inactive.
+[2026-11-23T11:10:46.633] [DEBUG] debug-file - openidpresentation : clean cost memory 0.03154754638671875
+[2026-11-23T11:10:46.633] [DEBUG] debug-file - runTaskFromQueue task cost before running: 842 ms 
+[2026-11-23T11:10:46.633] [INFO] debug-file - Finished :openidpresentation:clean... after 1 ms 
+[2026-11-23T11:10:46.633] [DEBUG] debug-file - Executing task :platform:clean
+[2026-11-23T11:10:46.633] [DEBUG] debug-file - clean: Worker pool is inactive.
+[2026-11-23T11:10:46.633] [DEBUG] debug-file - platform : clean cost memory 0.03124237060546875
+[2026-11-23T11:10:46.633] [DEBUG] debug-file - runTaskFromQueue task cost before running: 842 ms 
+[2026-11-23T11:10:46.634] [INFO] debug-file - Finished :platform:clean... after 1 ms 
+[2026-11-23T11:10:46.634] [DEBUG] debug-file - Executing task ::clean
+[2026-11-23T11:10:46.634] [DEBUG] debug-file - clean: Worker pool is inactive.
+[2026-11-23T11:10:46.634] [DEBUG] debug-file - eudi-openid4vp-harmony : clean cost memory 0.0256500244140625
+[2026-11-23T11:10:46.634] [DEBUG] debug-file - runTaskFromQueue task cost before running: 842 ms 
+[2026-11-23T11:10:46.634] [INFO] debug-file - Finished ::clean... after 1 ms 
+[2026-11-23T11:10:46.634] [DEBUG] debug-file - Executing task :entry:init
+[2026-11-23T11:10:46.634] [DEBUG] debug-file - entry : init cost memory 0.0150604248046875
+[2026-11-23T11:10:46.634] [DEBUG] debug-file - runTaskFromQueue task cost before running: 843 ms 
+[2026-11-23T11:10:46.634] [INFO] debug-file - Finished :entry:init... after 1 ms 
+[2026-11-23T11:10:46.634] [DEBUG] debug-file - Executing task :apibench:init
+[2026-11-23T11:10:46.634] [DEBUG] debug-file - apibench : init cost memory 0.01282501220703125
+[2026-11-23T11:10:46.634] [DEBUG] debug-file - runTaskFromQueue task cost before running: 843 ms 
+[2026-11-23T11:10:46.634] [INFO] debug-file - Finished :apibench:init... after 1 ms 
+[2026-11-23T11:10:46.634] [DEBUG] debug-file - Executing task :openidpresentation:init
+[2026-11-23T11:10:46.634] [DEBUG] debug-file - openidpresentation : init cost memory 0.01297760009765625
+[2026-11-23T11:10:46.634] [DEBUG] debug-file - runTaskFromQueue task cost before running: 843 ms 
+[2026-11-23T11:10:46.634] [INFO] debug-file - Finished :openidpresentation:init... after 1 ms 
+[2026-11-23T11:10:46.634] [DEBUG] debug-file - Executing task :platform:init
+[2026-11-23T11:10:46.634] [DEBUG] debug-file - platform : init cost memory 0.01282501220703125
+[2026-11-23T11:10:46.634] [DEBUG] debug-file - runTaskFromQueue task cost before running: 843 ms 
+[2026-11-23T11:10:46.634] [INFO] debug-file - Finished :platform:init... after 1 ms 
+[2026-11-23T11:10:46.634] [DEBUG] debug-file - Executing task ::init
+[2026-11-23T11:10:46.634] [DEBUG] debug-file - eudi-openid4vp-harmony : init cost memory 0.01422119140625
+[2026-11-23T11:10:46.634] [DEBUG] debug-file - runTaskFromQueue task cost before running: 843 ms 
+[2026-11-23T11:10:46.634] [INFO] debug-file - Finished ::init... after 1 ms 
+[2026-11-23T11:10:46.635] [DEBUG] debug-file - Obtain build option for module 'entry' target 'default'in this build.
+[2026-11-23T11:10:46.635] [DEBUG] debug-file - Obtain build option for module 'entry' target 'ohosTest'in this build.
+[2026-11-23T11:10:46.635] [DEBUG] debug-file - Obtain build option for module 'apibench' target 'default'in this build.
+[2026-11-23T11:10:46.635] [DEBUG] debug-file - Obtain build option for module 'apibench' target 'ohosTest'in this build.
+[2026-11-23T11:10:46.635] [DEBUG] debug-file - Obtain build option for module 'openidpresentation' target 'default'in this build.
+[2026-11-23T11:10:46.636] [DEBUG] debug-file - Obtain build option for module 'openidpresentation' target 'ohosTest'in this build.
+[2026-11-23T11:10:46.636] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-23T11:10:46.636] [DEBUG] debug-file - Obtain build option for module 'platform' target 'ohosTest'in this build.
+[2026-11-23T11:10:46.637] [DEBUG] debug-file - Cleanup worker 0.
+[2026-11-23T11:10:46.637] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-11-23T11:10:46.637] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-11-23T11:10:46.637] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-11-23T11:10:46.637] [DEBUG] debug-file - Cleanup worker 1.
+[2026-11-23T11:10:46.637] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-11-23T11:10:46.637] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-11-23T11:10:46.637] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-11-23T11:10:46.637] [DEBUG] debug-file - hvigor build process will be closed.
+[2026-11-23T11:10:46.690] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-11-23T11:10:46.691] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-11-23T11:10:46.710] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-11-23T11:10:46.710] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-11-23T11:10:46.710] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-11-23T11:10:46.710] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-11-23T11:10:46.898] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-11-23T11:10:46.904] [DEBUG] debug-file - env: daemon=true
+[2026-11-23T11:10:46.899] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  modelVersion: '6.1.1',
+  dependencies: {},
+  execution: {},
+  logging: {},
+  debugging: {},
+  nodeOptions: {}
+}
+[2026-11-23T11:10:47.024] [DEBUG] debug-file - session manager: set active socket. socketId=3s2vBoGHL0ugehjXAAAD
+[2026-11-23T11:10:47.025] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-11-23T11:10:47.026] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-11-23T11:10:47.027] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-11-23T11:10:47.028] [DEBUG] debug-file - Cache service initialization finished in 1 ms 
+[2026-11-23T11:10:47.028] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/hvigorfile.ts
+[2026-11-23T11:10:47.030] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-23T11:10:47.030] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-23T11:10:47.030] [DEBUG] debug-file - Starting plugin build process
+[2026-11-23T11:10:47.030] [DEBUG] debug-file - App plugin prepare start...
+[2026-11-23T11:10:47.030] [DEBUG] debug-file - App plugin prepare end...
+[2026-11-23T11:10:47.030] [DEBUG] debug-file - App plugin creating...
+[2026-11-23T11:10:47.032] [DEBUG] debug-file - App plugin register hook start...
+[2026-11-23T11:10:47.032] [DEBUG] debug-file - App plugin register hook end...
+[2026-11-23T11:10:47.032] [DEBUG] debug-file - Plugin build process completed
+[2026-11-23T11:10:47.032] [DEBUG] debug-file - Start initialize project's product build option map with build mode debug.
+[2026-11-23T11:10:47.032] [DEBUG] debug-file - Picking option from product 'default' with build mode 'debug'.
+[2026-11-23T11:10:47.032] [DEBUG] debug-file - Product 'default' build option initialized
+[2026-11-23T11:10:47.032] [DEBUG] debug-file - End initialize project's product build option map with build mode 'debug'.
+[2026-11-23T11:10:47.032] [DEBUG] debug-file - Obtain build option for product 'default'in this build.
+[2026-11-23T11:10:47.035] [DEBUG] debug-file - No signingConfig found, initRemoteHspCache failed.
+[2026-11-23T11:10:47.036] [DEBUG] debug-file - Start recording SDK configuration permission data.
+[2026-11-23T11:10:47.045] [DEBUG] debug-file - Sdk init in 10 ms 
+[2026-11-23T11:10:47.046] [DEBUG] debug-file - Project task initialization takes 1 ms 
+[2026-11-23T11:10:47.046] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-23T11:10:47.046] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/hvigorfile.ts
+[2026-11-23T11:10:47.046] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/hvigorfile.ts
+[2026-11-23T11:10:47.046] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/hvigorfile.ts
+[2026-11-23T11:10:47.047] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-23T11:10:47.047] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-23T11:10:47.047] [DEBUG] debug-file - Starting plugin build process
+[2026-11-23T11:10:47.047] [DEBUG] debug-file - Hap plugin creating...
+[2026-11-23T11:10:47.048] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-23T11:10:47.048] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2026-11-23T11:10:47.048] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:47.048] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:47.048] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
+[2026-11-23T11:10:47.048] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
+[2026-11-23T11:10:47.048] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2026-11-23T11:10:47.048] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=release
+[2026-11-23T11:10:47.048] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:47.048] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:47.049] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
+[2026-11-23T11:10:47.049] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
+[2026-11-23T11:10:47.049] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2026-11-23T11:10:47.049] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2026-11-23T11:10:47.049] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:47.049] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:47.049] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
+[2026-11-23T11:10:47.049] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
+[2026-11-23T11:10:47.049] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2026-11-23T11:10:47.049] [DEBUG] debug-file - Obtain build option for module 'entry' target 'default'in this build.
+[2026-11-23T11:10:47.049] [DEBUG] debug-file - Module entry task initialization takes 1 ms 
+[2026-11-23T11:10:47.049] [DEBUG] debug-file - Hap plugin register hook start...
+[2026-11-23T11:10:47.049] [DEBUG] debug-file - Hap plugin register hook end...
+[2026-11-23T11:10:47.049] [DEBUG] debug-file - Plugin build process completed
+[2026-11-23T11:10:47.049] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-23T11:10:47.049] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/hvigorfile.ts
+[2026-11-23T11:10:47.049] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/hvigorfile.ts
+[2026-11-23T11:10:47.049] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/hvigorfile.ts
+[2026-11-23T11:10:47.051] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-23T11:10:47.051] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-23T11:10:47.051] [DEBUG] debug-file - Starting plugin build process
+[2026-11-23T11:10:47.051] [DEBUG] debug-file - Har plugin creating...
+[2026-11-23T11:10:47.051] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-23T11:10:47.051] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=apibench, buildMode=debug
+[2026-11-23T11:10:47.051] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:47.051] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:47.051] [DEBUG] debug-file - Module 'apibench' target 'default' build option initialized
+[2026-11-23T11:10:47.051] [DEBUG] debug-file - Module 'apibench' target 'ohosTest' build option initialized
+[2026-11-23T11:10:47.051] [DEBUG] debug-file - End initialize module-target build option map, moduleName=apibench
+[2026-11-23T11:10:47.051] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=apibench, buildMode=release
+[2026-11-23T11:10:47.051] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:47.051] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:47.051] [DEBUG] debug-file - Module 'apibench' target 'default' build option initialized
+[2026-11-23T11:10:47.051] [DEBUG] debug-file - Module 'apibench' target 'ohosTest' build option initialized
+[2026-11-23T11:10:47.051] [DEBUG] debug-file - End initialize module-target build option map, moduleName=apibench
+[2026-11-23T11:10:47.051] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=apibench, buildMode=debug
+[2026-11-23T11:10:47.051] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:47.051] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:47.052] [DEBUG] debug-file - Module 'apibench' target 'default' build option initialized
+[2026-11-23T11:10:47.052] [DEBUG] debug-file - Module 'apibench' target 'ohosTest' build option initialized
+[2026-11-23T11:10:47.052] [DEBUG] debug-file - End initialize module-target build option map, moduleName=apibench
+[2026-11-23T11:10:47.052] [DEBUG] debug-file - Obtain build option for module 'apibench' target 'default'in this build.
+[2026-11-23T11:10:47.053] [DEBUG] debug-file - Module apibench task initialization takes 1 ms 
+[2026-11-23T11:10:47.053] [DEBUG] debug-file - Har plugin register hook start...
+[2026-11-23T11:10:47.053] [DEBUG] debug-file - Har plugin register hook end...
+[2026-11-23T11:10:47.053] [DEBUG] debug-file - Plugin build process completed
+[2026-11-23T11:10:47.053] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-23T11:10:47.053] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/hvigorfile.ts
+[2026-11-23T11:10:47.053] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/hvigorfile.ts
+[2026-11-23T11:10:47.053] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/hvigorfile.ts
+[2026-11-23T11:10:47.057] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-23T11:10:47.057] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-23T11:10:47.057] [DEBUG] debug-file - Starting plugin build process
+[2026-11-23T11:10:47.057] [DEBUG] debug-file - Har plugin creating...
+[2026-11-23T11:10:47.057] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-23T11:10:47.057] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=openidpresentation, buildMode=debug
+[2026-11-23T11:10:47.057] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - Module 'openidpresentation' target 'default' build option initialized
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - Module 'openidpresentation' target 'ohosTest' build option initialized
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - End initialize module-target build option map, moduleName=openidpresentation
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=openidpresentation, buildMode=release
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - Module 'openidpresentation' target 'default' build option initialized
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - Module 'openidpresentation' target 'ohosTest' build option initialized
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - End initialize module-target build option map, moduleName=openidpresentation
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=openidpresentation, buildMode=debug
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - Module 'openidpresentation' target 'default' build option initialized
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - Module 'openidpresentation' target 'ohosTest' build option initialized
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - End initialize module-target build option map, moduleName=openidpresentation
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - Obtain build option for module 'openidpresentation' target 'default'in this build.
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - Module openidpresentation task initialization takes 1 ms 
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - Har plugin register hook start...
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - Har plugin register hook end...
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - Plugin build process completed
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/hvigorfile.ts
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/hvigorfile.ts
+[2026-11-23T11:10:47.058] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/hvigorfile.ts
+[2026-11-23T11:10:47.060] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-23T11:10:47.060] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-23T11:10:47.060] [DEBUG] debug-file - Starting plugin build process
+[2026-11-23T11:10:47.060] [DEBUG] debug-file - Har plugin creating...
+[2026-11-23T11:10:47.060] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-23T11:10:47.060] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=platform, buildMode=debug
+[2026-11-23T11:10:47.060] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - Module 'platform' target 'default' build option initialized
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - Module 'platform' target 'ohosTest' build option initialized
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - End initialize module-target build option map, moduleName=platform
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=platform, buildMode=release
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - Module 'platform' target 'default' build option initialized
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - Module 'platform' target 'ohosTest' build option initialized
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - End initialize module-target build option map, moduleName=platform
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=platform, buildMode=debug
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - Module 'platform' target 'default' build option initialized
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - Module 'platform' target 'ohosTest' build option initialized
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - End initialize module-target build option map, moduleName=platform
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - Module platform task initialization takes 1 ms 
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - Har plugin register hook start...
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - Har plugin register hook end...
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - Plugin build process completed
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/hvigorfile.ts
+[2026-11-23T11:10:47.061] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/hvigorfile.ts
+[2026-11-23T11:10:47.090] [DEBUG] debug-file - hvigorfile, resolve hvigorfile dependencies in 29 ms 
+[2026-11-23T11:10:47.090] [DEBUG] debug-file - project has submodules:entry,apibench,openidpresentation,platform
+[2026-11-23T11:10:47.090] [DEBUG] debug-file - module:apibench no need to execute packageHap
+[2026-11-23T11:10:47.090] [DEBUG] debug-file - module:openidpresentation no need to execute packageHap
+[2026-11-23T11:10:47.090] [DEBUG] debug-file - module:platform no need to execute packageHap
+[2026-11-23T11:10:47.090] [DEBUG] debug-file - start to load updatedOhPackageInfo to the disk
+[2026-11-23T11:10:47.091] [DEBUG] debug-file - load to the disk finished
+[2026-11-23T11:10:47.091] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-23T11:10:47.091] [DEBUG] debug-file - Module eudi-openid4vp-harmony Collected Dependency: 
+[2026-11-23T11:10:47.091] [DEBUG] debug-file - Module eudi-openid4vp-harmony's total dependency: 0
+[2026-11-23T11:10:47.091] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-23T11:10:47.092] [DEBUG] debug-file - Module entry Collected Dependency: /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench,/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation,/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform
+[2026-11-23T11:10:47.092] [DEBUG] debug-file - Module entry's total dependency: 3
+[2026-11-23T11:10:47.092] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-23T11:10:47.092] [DEBUG] debug-file - Module apibench Collected Dependency: /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform
+[2026-11-23T11:10:47.092] [DEBUG] debug-file - Module apibench's total dependency: 1
+[2026-11-23T11:10:47.093] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-23T11:10:47.093] [DEBUG] debug-file - Module openidpresentation Collected Dependency: /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform
+[2026-11-23T11:10:47.093] [DEBUG] debug-file - Module openidpresentation's total dependency: 1
+[2026-11-23T11:10:47.093] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-23T11:10:47.093] [DEBUG] debug-file - Module platform Collected Dependency: 
+[2026-11-23T11:10:47.093] [DEBUG] debug-file - Module platform's total dependency: 0
+[2026-11-23T11:10:47.093] [DEBUG] debug-file - Configuration phase cost:66 ms 
+[2026-11-23T11:10:47.094] [DEBUG] debug-file - Configuration task cost before running: 68 ms 
+[2026-11-23T11:10:47.096] [DEBUG] debug-file - Executing task :entry:default@PreBuild
+[2026-11-23T11:10:47.098] [DEBUG] debug-file - Task 'entry:default@PreBuild' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.152] [DEBUG] debug-file - current product is not Atomic service.
+[2026-11-23T11:10:47.152] [DEBUG] debug-file - Use tool [darwin: JAVA_HOME, CLASSPATH]
+ [
+  { JAVA_HOME: '/Volumes/AndroidDev/JDKs/temurin17/Contents/Home' },
+  { CLASSPATH: undefined }
+]
+[2026-11-23T11:10:47.152] [DEBUG] debug-file - Use tool [darwin: NODE_HOME]
+ [ { NODE_HOME: undefined } ]
+[2026-11-23T11:10:47.152] [DEBUG] debug-file - entry : default@PreBuild cost memory 7.673011779785156
+[2026-11-23T11:10:47.152] [DEBUG] debug-file - runTaskFromQueue task cost before running: 126 ms 
+[2026-11-23T11:10:47.153] [INFO] debug-file - Finished :entry:default@PreBuild... after 57 ms 
+[2026-11-23T11:10:47.153] [DEBUG] debug-file - Executing task :apibench:default@PreBuild
+[2026-11-23T11:10:47.154] [DEBUG] debug-file - Task 'apibench:default@PreBuild' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.163] [DEBUG] debug-file - current product is not Atomic service.
+[2026-11-23T11:10:47.163] [DEBUG] debug-file - Use tool [darwin: JAVA_HOME, CLASSPATH]
+ [
+  { JAVA_HOME: '/Volumes/AndroidDev/JDKs/temurin17/Contents/Home' },
+  { CLASSPATH: undefined }
+]
+[2026-11-23T11:10:47.163] [DEBUG] debug-file - Use tool [darwin: NODE_HOME]
+ [ { NODE_HOME: undefined } ]
+[2026-11-23T11:10:47.171] [DEBUG] debug-file - apibench : default@PreBuild cost memory 5.0183868408203125
+[2026-11-23T11:10:47.171] [DEBUG] debug-file - runTaskFromQueue task cost before running: 145 ms 
+[2026-11-23T11:10:47.172] [INFO] debug-file - Finished :apibench:default@PreBuild... after 19 ms 
+[2026-11-23T11:10:47.172] [DEBUG] debug-file - Executing task :platform:default@PreBuild
+[2026-11-23T11:10:47.176] [DEBUG] debug-file - Task 'platform:default@PreBuild' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.177] [DEBUG] debug-file - current product is not Atomic service.
+[2026-11-23T11:10:47.177] [DEBUG] debug-file - Use tool [darwin: JAVA_HOME, CLASSPATH]
+ [
+  { JAVA_HOME: '/Volumes/AndroidDev/JDKs/temurin17/Contents/Home' },
+  { CLASSPATH: undefined }
+]
+[2026-11-23T11:10:47.177] [DEBUG] debug-file - Use tool [darwin: NODE_HOME]
+ [ { NODE_HOME: undefined } ]
+[2026-11-23T11:10:47.177] [DEBUG] debug-file - platform : default@PreBuild cost memory 0.5183944702148438
+[2026-11-23T11:10:47.177] [DEBUG] debug-file - runTaskFromQueue task cost before running: 151 ms 
+[2026-11-23T11:10:47.177] [INFO] debug-file - Finished :platform:default@PreBuild... after 6 ms 
+[2026-11-23T11:10:47.178] [DEBUG] debug-file - Executing task :openidpresentation:default@PreBuild
+[2026-11-23T11:10:47.178] [DEBUG] debug-file - Task 'openidpresentation:default@PreBuild' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.179] [DEBUG] debug-file - current product is not Atomic service.
+[2026-11-23T11:10:47.179] [DEBUG] debug-file - Use tool [darwin: JAVA_HOME, CLASSPATH]
+ [
+  { JAVA_HOME: '/Volumes/AndroidDev/JDKs/temurin17/Contents/Home' },
+  { CLASSPATH: undefined }
+]
+[2026-11-23T11:10:47.179] [DEBUG] debug-file - Use tool [darwin: NODE_HOME]
+ [ { NODE_HOME: undefined } ]
+[2026-11-23T11:10:47.179] [DEBUG] debug-file - openidpresentation : default@PreBuild cost memory 0.51446533203125
+[2026-11-23T11:10:47.179] [DEBUG] debug-file - runTaskFromQueue task cost before running: 153 ms 
+[2026-11-23T11:10:47.180] [INFO] debug-file - Finished :openidpresentation:default@PreBuild... after 2 ms 
+[2026-11-23T11:10:47.180] [DEBUG] debug-file - Executing task :entry:default@CreateModuleInfo
+[2026-11-23T11:10:47.180] [DEBUG] debug-file - Task 'entry:default@CreateModuleInfo' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.180] [DEBUG] debug-file - entry : default@CreateModuleInfo cost memory 0.0408477783203125
+[2026-11-23T11:10:47.180] [DEBUG] debug-file - runTaskFromQueue task cost before running: 154 ms 
+[2026-11-23T11:10:47.180] [INFO] debug-file - Finished :entry:default@CreateModuleInfo... after 1 ms 
+[2026-11-23T11:10:47.180] [DEBUG] debug-file - Executing task :entry:default@GenerateMetadata
+[2026-11-23T11:10:47.180] [DEBUG] debug-file - Task 'entry:default@GenerateMetadata' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.181] [DEBUG] debug-file - entry : default@GenerateMetadata cost memory 0.059173583984375
+[2026-11-23T11:10:47.181] [DEBUG] debug-file - runTaskFromQueue task cost before running: 155 ms 
+[2026-11-23T11:10:47.181] [INFO] debug-file - Finished :entry:default@GenerateMetadata... after 1 ms 
+[2026-11-23T11:10:47.181] [DEBUG] debug-file - Executing task :entry:default@PreCheckSyscap
+[2026-11-23T11:10:47.181] [DEBUG] debug-file - entry : default@PreCheckSyscap cost memory 0.01581573486328125
+[2026-11-23T11:10:47.181] [DEBUG] debug-file - runTaskFromQueue task cost before running: 155 ms 
+[2026-11-23T11:10:47.181] [INFO] debug-file - Finished :entry:default@PreCheckSyscap... after 1 ms 
+[2026-11-23T11:10:47.182] [DEBUG] debug-file - Executing task :entry:default@GeneratePkgContextInfo
+[2026-11-23T11:10:47.183] [DEBUG] debug-file - Task 'entry:default@GeneratePkgContextInfo' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.183] [DEBUG] debug-file - entry : default@GeneratePkgContextInfo cost memory 0.55645751953125
+[2026-11-23T11:10:47.183] [DEBUG] debug-file - runTaskFromQueue task cost before running: 157 ms 
+[2026-11-23T11:10:47.183] [INFO] debug-file - Finished :entry:default@GeneratePkgContextInfo... after 2 ms 
+[2026-11-23T11:10:47.184] [DEBUG] debug-file - Executing task :entry:default@GeneratePkgSdkInfo
+[2026-11-23T11:10:47.184] [DEBUG] debug-file - Task 'entry:default@GeneratePkgSdkInfo' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.184] [DEBUG] debug-file - entry : default@GeneratePkgSdkInfo cost memory 0.15285491943359375
+[2026-11-23T11:10:47.184] [DEBUG] debug-file - runTaskFromQueue task cost before running: 158 ms 
+[2026-11-23T11:10:47.184] [INFO] debug-file - Finished :entry:default@GeneratePkgSdkInfo... after 1 ms 
+[2026-11-23T11:10:47.185] [DEBUG] debug-file - Executing task :entry:default@ProcessIntegratedHsp
+[2026-11-23T11:10:47.185] [DEBUG] debug-file - entry : default@ProcessIntegratedHsp cost memory 0.03940582275390625
+[2026-11-23T11:10:47.185] [DEBUG] debug-file - runTaskFromQueue task cost before running: 159 ms 
+[2026-11-23T11:10:47.185] [INFO] debug-file - Finished :entry:default@ProcessIntegratedHsp... after 1 ms 
+[2026-11-23T11:10:47.185] [DEBUG] debug-file - Executing task :platform:default@CreateHarBuildProfile
+[2026-11-23T11:10:47.185] [DEBUG] debug-file - Task 'platform:default@CreateHarBuildProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.185] [DEBUG] debug-file - platform : default@CreateHarBuildProfile cost memory 0.06121826171875
+[2026-11-23T11:10:47.185] [DEBUG] debug-file - runTaskFromQueue task cost before running: 159 ms 
+[2026-11-23T11:10:47.185] [INFO] debug-file - Finished :platform:default@CreateHarBuildProfile... after 1 ms 
+[2026-11-23T11:10:47.185] [DEBUG] debug-file - Executing task :platform:default@ConfigureCmake
+[2026-11-23T11:10:47.185] [DEBUG] debug-file - platform : default@ConfigureCmake cost memory 0.01465606689453125
+[2026-11-23T11:10:47.186] [DEBUG] debug-file - runTaskFromQueue task cost before running: 160 ms 
+[2026-11-23T11:10:47.186] [INFO] debug-file - Finished :platform:default@ConfigureCmake... after 1 ms 
+[2026-11-23T11:10:47.186] [DEBUG] debug-file - Executing task :platform:default@MergeProfile
+[2026-11-23T11:10:47.186] [DEBUG] debug-file - Task 'platform:default@MergeProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.186] [DEBUG] debug-file - Change app api release type with 'Release'
+[2026-11-23T11:10:47.186] [DEBUG] debug-file - Change app compile API version with '6.1.1.125'
+[2026-11-23T11:10:47.186] [DEBUG] debug-file - Change app target API version with '60101024'
+[2026-11-23T11:10:47.186] [DEBUG] debug-file - Change app minimum API version with '60101024'
+[2026-11-23T11:10:47.186] [DEBUG] debug-file - Use cli appEnvironment
+[2026-11-23T11:10:47.187] [DEBUG] debug-file - platform : default@MergeProfile cost memory 0.15218353271484375
+[2026-11-23T11:10:47.187] [DEBUG] debug-file - runTaskFromQueue task cost before running: 161 ms 
+[2026-11-23T11:10:47.187] [INFO] debug-file - Finished :platform:default@MergeProfile... after 1 ms 
+[2026-11-23T11:10:47.187] [DEBUG] debug-file - Executing task :entry:default@SyscapTransform
+[2026-11-23T11:10:47.187] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/main/syscap.json' from 'sysCapJsonPath' is not exists, just ignore.
+[2026-11-23T11:10:47.187] [DEBUG] debug-file - Task 'entry:default@SyscapTransform' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.187] [DEBUG] debug-file - entry : default@SyscapTransform cost memory 0.058349609375
+[2026-11-23T11:10:47.187] [DEBUG] debug-file - runTaskFromQueue task cost before running: 161 ms 
+[2026-11-23T11:10:47.187] [INFO] debug-file - Finished :entry:default@SyscapTransform... after 1 ms 
+[2026-11-23T11:10:47.187] [DEBUG] debug-file - Executing task :entry:default@ProcessRouterMap
+[2026-11-23T11:10:47.188] [DEBUG] debug-file - entry : default@ProcessRouterMap cost memory 0.1293182373046875
+[2026-11-23T11:10:47.188] [DEBUG] debug-file - runTaskFromQueue task cost before running: 162 ms 
+[2026-11-23T11:10:47.188] [INFO] debug-file - Finished :entry:default@ProcessRouterMap... after 1 ms 
+[2026-11-23T11:10:47.189] [DEBUG] debug-file - Executing task :entry:default@ProcessShareConfig
+[2026-11-23T11:10:47.189] [DEBUG] debug-file - entry : default@ProcessShareConfig cost memory 0.116424560546875
+[2026-11-23T11:10:47.189] [DEBUG] debug-file - runTaskFromQueue task cost before running: 163 ms 
+[2026-11-23T11:10:47.189] [INFO] debug-file - Finished :entry:default@ProcessShareConfig... after 1 ms 
+[2026-11-23T11:10:47.189] [DEBUG] debug-file - Executing task :entry:default@ProcessStartupConfig
+[2026-11-23T11:10:47.189] [DEBUG] debug-file - Task 'entry:default@ProcessStartupConfig' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.191] [DEBUG] debug-file - entry : default@ProcessStartupConfig cost memory -12.347831726074219
+[2026-11-23T11:10:47.191] [DEBUG] debug-file - runTaskFromQueue task cost before running: 165 ms 
+[2026-11-23T11:10:47.191] [INFO] debug-file - Finished :entry:default@ProcessStartupConfig... after 2 ms 
+[2026-11-23T11:10:47.191] [DEBUG] debug-file - Executing task :apibench:default@CreateHarBuildProfile
+[2026-11-23T11:10:47.191] [DEBUG] debug-file - Task 'apibench:default@CreateHarBuildProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.191] [DEBUG] debug-file - apibench : default@CreateHarBuildProfile cost memory 0.044921875
+[2026-11-23T11:10:47.191] [DEBUG] debug-file - runTaskFromQueue task cost before running: 165 ms 
+[2026-11-23T11:10:47.191] [INFO] debug-file - Finished :apibench:default@CreateHarBuildProfile... after 1 ms 
+[2026-11-23T11:10:47.191] [DEBUG] debug-file - Executing task :openidpresentation:default@CreateHarBuildProfile
+[2026-11-23T11:10:47.191] [DEBUG] debug-file - Task 'openidpresentation:default@CreateHarBuildProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.191] [DEBUG] debug-file - openidpresentation : default@CreateHarBuildProfile cost memory 0.04477691650390625
+[2026-11-23T11:10:47.191] [DEBUG] debug-file - runTaskFromQueue task cost before running: 165 ms 
+[2026-11-23T11:10:47.191] [INFO] debug-file - Finished :openidpresentation:default@CreateHarBuildProfile... after 1 ms 
+[2026-11-23T11:10:47.192] [DEBUG] debug-file - Executing task :platform:default@BuildNativeWithCmake
+[2026-11-23T11:10:47.192] [DEBUG] debug-file - platform : default@BuildNativeWithCmake cost memory 0.01462554931640625
+[2026-11-23T11:10:47.192] [DEBUG] debug-file - runTaskFromQueue task cost before running: 166 ms 
+[2026-11-23T11:10:47.192] [INFO] debug-file - Finished :platform:default@BuildNativeWithCmake... after 1 ms 
+[2026-11-23T11:10:47.192] [DEBUG] debug-file - Executing task :apibench:default@MergeProfile
+[2026-11-23T11:10:47.192] [DEBUG] debug-file - Task 'apibench:default@MergeProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.192] [DEBUG] debug-file - Change app api release type with 'Release'
+[2026-11-23T11:10:47.192] [DEBUG] debug-file - Change app compile API version with '6.1.1.125'
+[2026-11-23T11:10:47.192] [DEBUG] debug-file - Change app target API version with '60101024'
+[2026-11-23T11:10:47.192] [DEBUG] debug-file - Change app minimum API version with '60101024'
+[2026-11-23T11:10:47.192] [DEBUG] debug-file - Use cli appEnvironment
+[2026-11-23T11:10:47.192] [DEBUG] debug-file - apibench : default@MergeProfile cost memory 0.12033843994140625
+[2026-11-23T11:10:47.192] [DEBUG] debug-file - runTaskFromQueue task cost before running: 166 ms 
+[2026-11-23T11:10:47.192] [INFO] debug-file - Finished :apibench:default@MergeProfile... after 1 ms 
+[2026-11-23T11:10:47.192] [DEBUG] debug-file - Executing task :openidpresentation:default@MergeProfile
+[2026-11-23T11:10:47.193] [DEBUG] debug-file - Task 'openidpresentation:default@MergeProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.193] [DEBUG] debug-file - Change app api release type with 'Release'
+[2026-11-23T11:10:47.193] [DEBUG] debug-file - Change app compile API version with '6.1.1.125'
+[2026-11-23T11:10:47.193] [DEBUG] debug-file - Change app target API version with '60101024'
+[2026-11-23T11:10:47.193] [DEBUG] debug-file - Change app minimum API version with '60101024'
+[2026-11-23T11:10:47.193] [DEBUG] debug-file - Use cli appEnvironment
+[2026-11-23T11:10:47.193] [DEBUG] debug-file - openidpresentation : default@MergeProfile cost memory 0.13932037353515625
+[2026-11-23T11:10:47.193] [DEBUG] debug-file - runTaskFromQueue task cost before running: 167 ms 
+[2026-11-23T11:10:47.193] [INFO] debug-file - Finished :openidpresentation:default@MergeProfile... after 1 ms 
+[2026-11-23T11:10:47.193] [DEBUG] debug-file - Obtain build option for module 'apibench' target 'default'in this build.
+[2026-11-23T11:10:47.193] [DEBUG] debug-file - Obtain build option for module 'openidpresentation' target 'default'in this build.
+[2026-11-23T11:10:47.193] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-23T11:10:47.194] [DEBUG] debug-file - Executing task :entry:default@GenerateLoaderJson
+[2026-11-23T11:10:47.194] [DEBUG] debug-file - Task 'entry:default@GenerateLoaderJson' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.194] [DEBUG] debug-file - Obtain build option for module 'apibench' target 'default'in this build.
+[2026-11-23T11:10:47.194] [DEBUG] debug-file - Obtain build option for module 'openidpresentation' target 'default'in this build.
+[2026-11-23T11:10:47.194] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-23T11:10:47.195] [DEBUG] debug-file - Obtain build option for module 'apibench' target 'default'in this build.
+[2026-11-23T11:10:47.195] [DEBUG] debug-file - Obtain build option for module 'openidpresentation' target 'default'in this build.
+[2026-11-23T11:10:47.195] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-23T11:10:47.195] [DEBUG] debug-file - Obtain build option for module 'apibench' target 'default'in this build.
+[2026-11-23T11:10:47.195] [DEBUG] debug-file - Obtain build option for module 'openidpresentation' target 'default'in this build.
+[2026-11-23T11:10:47.195] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-23T11:10:47.195] [DEBUG] debug-file - Obtain build option for module 'apibench' target 'default'in this build.
+[2026-11-23T11:10:47.195] [DEBUG] debug-file - Obtain build option for module 'openidpresentation' target 'default'in this build.
+[2026-11-23T11:10:47.195] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-23T11:10:47.195] [DEBUG] debug-file - Obtain build option for module 'apibench' target 'default'in this build.
+[2026-11-23T11:10:47.195] [DEBUG] debug-file - Obtain build option for module 'openidpresentation' target 'default'in this build.
+[2026-11-23T11:10:47.195] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-23T11:10:47.196] [DEBUG] debug-file - entry : default@GenerateLoaderJson cost memory 0.6216888427734375
+[2026-11-23T11:10:47.196] [DEBUG] debug-file - runTaskFromQueue task cost before running: 170 ms 
+[2026-11-23T11:10:47.196] [DEBUG] debug-file - Obtain build option for module 'apibench' target 'default'in this build.
+[2026-11-23T11:10:47.196] [DEBUG] debug-file - Obtain build option for module 'openidpresentation' target 'default'in this build.
+[2026-11-23T11:10:47.196] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-23T11:10:47.196] [DEBUG] debug-file - Obtain build option for module 'apibench' target 'default'in this build.
+[2026-11-23T11:10:47.196] [DEBUG] debug-file - Obtain build option for module 'openidpresentation' target 'default'in this build.
+[2026-11-23T11:10:47.196] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-23T11:10:47.196] [INFO] debug-file - Finished :entry:default@GenerateLoaderJson... after 3 ms 
+[2026-11-23T11:10:47.196] [DEBUG] debug-file - Executing task :entry:default@CreateBuildProfile
+[2026-11-23T11:10:47.196] [DEBUG] debug-file - Task 'entry:default@CreateBuildProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.197] [DEBUG] debug-file - entry : default@CreateBuildProfile cost memory 0.06555938720703125
+[2026-11-23T11:10:47.197] [DEBUG] debug-file - runTaskFromQueue task cost before running: 171 ms 
+[2026-11-23T11:10:47.197] [INFO] debug-file - Finished :entry:default@CreateBuildProfile... after 1 ms 
+[2026-11-23T11:10:47.197] [DEBUG] debug-file - Executing task :apibench:default@ConfigureCmake
+[2026-11-23T11:10:47.197] [DEBUG] debug-file - apibench : default@ConfigureCmake cost memory 0.01453399658203125
+[2026-11-23T11:10:47.197] [DEBUG] debug-file - runTaskFromQueue task cost before running: 171 ms 
+[2026-11-23T11:10:47.197] [INFO] debug-file - Finished :apibench:default@ConfigureCmake... after 1 ms 
+[2026-11-23T11:10:47.197] [DEBUG] debug-file - Executing task :openidpresentation:default@ConfigureCmake
+[2026-11-23T11:10:47.197] [DEBUG] debug-file - openidpresentation : default@ConfigureCmake cost memory 0.01457977294921875
+[2026-11-23T11:10:47.197] [DEBUG] debug-file - runTaskFromQueue task cost before running: 171 ms 
+[2026-11-23T11:10:47.197] [INFO] debug-file - Finished :openidpresentation:default@ConfigureCmake... after 1 ms 
+[2026-11-23T11:10:47.197] [DEBUG] debug-file - Executing task :platform:default@BuildNativeWithNinja
+[2026-11-23T11:10:47.197] [DEBUG] debug-file - platform : default@BuildNativeWithNinja cost memory 0.02521514892578125
+[2026-11-23T11:10:47.197] [DEBUG] debug-file - runTaskFromQueue task cost before running: 172 ms 
+[2026-11-23T11:10:47.198] [INFO] debug-file - Finished :platform:default@BuildNativeWithNinja... after 1 ms 
+[2026-11-23T11:10:47.198] [DEBUG] debug-file - Executing task :entry:default@MergeProfile
+[2026-11-23T11:10:47.198] [DEBUG] debug-file - Task 'entry:default@MergeProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.198] [DEBUG] debug-file - Change app api release type with 'Release'
+[2026-11-23T11:10:47.198] [DEBUG] debug-file - Change app compile API version with '6.1.1.125'
+[2026-11-23T11:10:47.198] [DEBUG] debug-file - Change app target API version with '60101024'
+[2026-11-23T11:10:47.198] [DEBUG] debug-file - Change app minimum API version with '60101024'
+[2026-11-23T11:10:47.198] [DEBUG] debug-file - Use cli appEnvironment
+[2026-11-23T11:10:47.198] [DEBUG] debug-file - entry : default@MergeProfile cost memory 0.2529754638671875
+[2026-11-23T11:10:47.198] [DEBUG] debug-file - runTaskFromQueue task cost before running: 172 ms 
+[2026-11-23T11:10:47.198] [INFO] debug-file - Finished :entry:default@MergeProfile... after 1 ms 
+[2026-11-23T11:10:47.199] [DEBUG] debug-file - Executing task :apibench:default@BuildNativeWithCmake
+[2026-11-23T11:10:47.199] [DEBUG] debug-file - apibench : default@BuildNativeWithCmake cost memory 0.01454925537109375
+[2026-11-23T11:10:47.199] [DEBUG] debug-file - runTaskFromQueue task cost before running: 173 ms 
+[2026-11-23T11:10:47.199] [INFO] debug-file - Finished :apibench:default@BuildNativeWithCmake... after 1 ms 
+[2026-11-23T11:10:47.199] [DEBUG] debug-file - Executing task :openidpresentation:default@BuildNativeWithCmake
+[2026-11-23T11:10:47.199] [DEBUG] debug-file - openidpresentation : default@BuildNativeWithCmake cost memory 0.01459503173828125
+[2026-11-23T11:10:47.199] [DEBUG] debug-file - runTaskFromQueue task cost before running: 173 ms 
+[2026-11-23T11:10:47.199] [INFO] debug-file - Finished :openidpresentation:default@BuildNativeWithCmake... after 1 ms 
+[2026-11-23T11:10:47.199] [DEBUG] debug-file - Executing task :platform:default@ProcessLibs
+[2026-11-23T11:10:47.200] [DEBUG] debug-file - Worker dispatch failed, running processLibs on main thread.
+[2026-11-23T11:10:47.200] [DEBUG] debug-file - platform : default@ProcessLibs cost memory 0.2948455810546875
+[2026-11-23T11:10:47.200] [DEBUG] debug-file - runTaskFromQueue task cost before running: 174 ms 
+[2026-11-23T11:10:47.200] [INFO] debug-file - Finished :platform:default@ProcessLibs... after 2 ms 
+[2026-11-23T11:10:47.200] [DEBUG] debug-file - Executing task :entry:default@MakePackInfo
+[2026-11-23T11:10:47.201] [DEBUG] debug-file - Module Pack Info:  {
+  summary: {
+    app: { bundleName: 'c***y', bundleType: 'app', version: [Object] },
+    modules: [ [Object] ]
+  },
+  packages: [
+    {
+      deviceType: [Array],
+      moduleType: 'entry',
+      deliveryWithInstall: true,
+      name: 'entry-default'
+    }
+  ]
+}
+[2026-11-23T11:10:47.201] [DEBUG] debug-file - entry : default@MakePackInfo cost memory 0.1534271240234375
+[2026-11-23T11:10:47.201] [DEBUG] debug-file - runTaskFromQueue task cost before running: 175 ms 
+[2026-11-23T11:10:47.201] [INFO] debug-file - Finished :entry:default@MakePackInfo... after 1 ms 
+[2026-11-23T11:10:47.201] [DEBUG] debug-file - Executing task :entry:default@ProcessProfile
+[2026-11-23T11:10:47.202] [DEBUG] debug-file - Task 'entry:default@ProcessProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.202] [DEBUG] debug-file - [
+  '/Applications/DevEco-Studio.app/Contents/tools/node/bin/node',
+  '/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/ets/build-tools/ets-loader/bin/ark/ts2abc.js',
+  '--target-api-version',
+  '24'
+]
+[2026-11-23T11:10:47.328] [DEBUG] debug-file - 24.0.0.0
+[2026-11-23T11:10:47.328] [DEBUG] debug-file - No need to add fake ui ability because of not in preview process.
+[2026-11-23T11:10:47.328] [DEBUG] debug-file - entry : default@ProcessProfile cost memory 0.29205322265625
+[2026-11-23T11:10:47.328] [DEBUG] debug-file - runTaskFromQueue task cost before running: 302 ms 
+[2026-11-23T11:10:47.329] [INFO] debug-file - Finished :entry:default@ProcessProfile... after 128 ms 
+[2026-11-23T11:10:47.329] [DEBUG] debug-file - Executing task :entry:default@ConfigureCmake
+[2026-11-23T11:10:47.329] [DEBUG] debug-file - entry : default@ConfigureCmake cost memory 0.0146026611328125
+[2026-11-23T11:10:47.329] [DEBUG] debug-file - runTaskFromQueue task cost before running: 303 ms 
+[2026-11-23T11:10:47.329] [INFO] debug-file - Finished :entry:default@ConfigureCmake... after 1 ms 
+[2026-11-23T11:10:47.329] [DEBUG] debug-file - Executing task :platform:default@DoNativeStrip
+[2026-11-23T11:10:47.329] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/build/default/intermediates/binxo/default' from 'doBinxoNativeLibs' is not exists, just ignore.
+[2026-11-23T11:10:47.329] [DEBUG] debug-file - Task 'platform:default@DoNativeStrip' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.330] [DEBUG] debug-file - platform : default@DoNativeStrip cost memory 0.08821868896484375
+[2026-11-23T11:10:47.330] [DEBUG] debug-file - runTaskFromQueue task cost before running: 304 ms 
+[2026-11-23T11:10:47.330] [INFO] debug-file - Finished :platform:default@DoNativeStrip... after 1 ms 
+[2026-11-23T11:10:47.331] [DEBUG] debug-file - restool module names: entry,apibench,openidpresentation,platform; moduleName=entry, taskName=default@ProcessResource
+[2026-11-23T11:10:47.332] [DEBUG] debug-file - Executing task :entry:default@ProcessResource
+[2026-11-23T11:10:47.332] [DEBUG] debug-file - Task 'entry:default@ProcessResource' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.332] [DEBUG] debug-file - entry : default@ProcessResource cost memory 0.115325927734375
+[2026-11-23T11:10:47.332] [DEBUG] debug-file - runTaskFromQueue task cost before running: 306 ms 
+[2026-11-23T11:10:47.332] [INFO] debug-file - Finished :entry:default@ProcessResource... after 1 ms 
+[2026-11-23T11:10:47.332] [DEBUG] debug-file - Executing task :entry:default@BuildNativeWithCmake
+[2026-11-23T11:10:47.333] [DEBUG] debug-file - entry : default@BuildNativeWithCmake cost memory 0.0147247314453125
+[2026-11-23T11:10:47.333] [DEBUG] debug-file - runTaskFromQueue task cost before running: 307 ms 
+[2026-11-23T11:10:47.333] [INFO] debug-file - Finished :entry:default@BuildNativeWithCmake... after 1 ms 
+[2026-11-23T11:10:47.333] [DEBUG] debug-file - Executing task :apibench:default@BuildNativeWithNinja
+[2026-11-23T11:10:47.333] [DEBUG] debug-file - apibench : default@BuildNativeWithNinja cost memory 0.02576446533203125
+[2026-11-23T11:10:47.333] [DEBUG] debug-file - runTaskFromQueue task cost before running: 307 ms 
+[2026-11-23T11:10:47.333] [INFO] debug-file - Finished :apibench:default@BuildNativeWithNinja... after 1 ms 
+[2026-11-23T11:10:47.333] [DEBUG] debug-file - Executing task :openidpresentation:default@BuildNativeWithNinja
+[2026-11-23T11:10:47.333] [DEBUG] debug-file - openidpresentation : default@BuildNativeWithNinja cost memory 0.026031494140625
+[2026-11-23T11:10:47.333] [DEBUG] debug-file - runTaskFromQueue task cost before running: 307 ms 
+[2026-11-23T11:10:47.333] [INFO] debug-file - Finished :openidpresentation:default@BuildNativeWithNinja... after 1 ms 
+[2026-11-23T11:10:47.334] [DEBUG] debug-file - restool module names: entry,apibench,openidpresentation,platform; moduleName=entry, taskName=default@CompileResource
+[2026-11-23T11:10:47.334] [DEBUG] debug-file - Executing task :entry:default@CompileResource
+[2026-11-23T11:10:47.335] [DEBUG] debug-file - Use tool [/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains/restool]
+ [
+  '/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains/restool',
+  '-l',
+  '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/resConfig.json'
+]
+[2026-11-23T11:10:47.335] [DEBUG] debug-file - current process  memoryUsage: {
+  rss: 300974080,
+  heapTotal: 184991744,
+  heapUsed: 149961008,
+  external: 3498812,
+  arrayBuffers: 695637
+} os memoryUsage :15.84130859375
+[2026-11-23T11:10:47.366] [DEBUG] debug-file - Info: Pack: normal pack mode
+
+[2026-11-23T11:10:47.686] [DEBUG] debug-file - Info: hardware concurrency count is : 10
+Info: thread count is : 10
+
+[2026-11-23T11:10:47.686] [DEBUG] debug-file - Info: thread pool is started
+
+[2026-11-23T11:10:47.687] [DEBUG] debug-file - Info: GenericCompiler::CompileFiles
+
+[2026-11-23T11:10:47.692] [DEBUG] debug-file - Info: GenericCompiler::CompileFiles
+
+[2026-11-23T11:10:47.692] [DEBUG] debug-file - Warning: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/main/resources/base/media/background.png' is defined repeatedly.
+Warning: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/main/resources/base/media/foreground.png' is defined repeatedly.
+Warning: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/main/resources/base/media/layered_image.json' is defined repeatedly.
+
+[2026-11-23T11:10:47.693] [DEBUG] debug-file - Info: GenericCompiler::CompileFiles
+
+[2026-11-23T11:10:47.696] [DEBUG] debug-file - 11-23 11:10:47.696  2940 31693504 E C01400/ImageTranscoderUtils: DecodeToRGBA IN
+
+[2026-11-23T11:10:47.696] [DEBUG] debug-file - 11-23 11:10:47.696  2940 31693504 E C01400/ImageTranscoderUtils: ImageFilter IN /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/AppScope/resources/base/media/background.png
+
+[2026-11-23T11:10:47.717] [DEBUG] debug-file - 11-23 11:10:47.717  2940 31693504 E C01400/ImageTranscoderUtils: DecodeToRGBA IN
+11-23 11:10:47.717  2940 31693504 E C01400/ImageTranscoderUtils: ImageFilter IN /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/AppScope/resources/base/media/foreground.png
+
+[2026-11-23T11:10:47.731] [DEBUG] debug-file - Info: can't scale media json file.
+
+[2026-11-23T11:10:47.731] [DEBUG] debug-file - Warning: The width or height of the png file referenced by the icon exceeds the limit (41 pixels)
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/AppScope/resources/base/media/background.png
+
+[2026-11-23T11:10:47.731] [DEBUG] debug-file - Warning: The width or height of the png file referenced by the icon exceeds the limit (41 pixels)
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/AppScope/resources/base/media/foreground.png
+Warning: /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/AppScope/resources/base/media/layered_image.json is not png format
+
+[2026-11-23T11:10:47.731] [DEBUG] debug-file - Info: restool resources compile success.
+
+[2026-11-23T11:10:47.731] [DEBUG] debug-file - Info: thread pool is stopped
+
+[2026-11-23T11:10:47.733] [WARN] debug-file - Warning: 'page_text_font_size' conflict, first declared.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/main/resources/base/element/float.json
+but declared again.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/src/main/resources/base/element/float.json
+Warning: 'page_text_font_size' conflict, first declared.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/main/resources/base/element/float.json
+but declared again.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/src/main/resources/base/element/float.json
+Warning: 'page_show' conflict, first declared.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/src/main/resources/base/element/string.json
+but declared again.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/src/main/resources/base/element/string.json
+Warning: 'page_text_font_size' conflict, first declared.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/main/resources/base/element/float.json
+but declared again.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/src/main/resources/base/element/float.json
+Warning: 'page_show' conflict, first declared.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/src/main/resources/base/element/string.json
+but declared again.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/src/main/resources/base/element/string.json
+
+[2026-11-23T11:10:47.733] [DEBUG] debug-file - entry : default@CompileResource cost memory 0.6436691284179688
+[2026-11-23T11:10:47.733] [DEBUG] debug-file - runTaskFromQueue task cost before running: 707 ms 
+[2026-11-23T11:10:47.734] [INFO] debug-file - Finished :entry:default@CompileResource... after 400 ms 
+[2026-11-23T11:10:47.734] [DEBUG] debug-file - Executing task :apibench:default@ProcessLibs
+[2026-11-23T11:10:47.734] [DEBUG] debug-file - Worker dispatch failed, running processLibs on main thread.
+[2026-11-23T11:10:47.735] [DEBUG] debug-file - apibench : default@ProcessLibs cost memory 0.25740814208984375
+[2026-11-23T11:10:47.735] [DEBUG] debug-file - runTaskFromQueue task cost before running: 709 ms 
+[2026-11-23T11:10:47.735] [INFO] debug-file - Finished :apibench:default@ProcessLibs... after 1 ms 
+[2026-11-23T11:10:47.735] [DEBUG] debug-file - Executing task :openidpresentation:default@ProcessLibs
+[2026-11-23T11:10:47.735] [DEBUG] debug-file - Worker dispatch failed, running processLibs on main thread.
+[2026-11-23T11:10:47.735] [DEBUG] debug-file - openidpresentation : default@ProcessLibs cost memory 0.3889007568359375
+[2026-11-23T11:10:47.735] [DEBUG] debug-file - runTaskFromQueue task cost before running: 710 ms 
+[2026-11-23T11:10:47.736] [INFO] debug-file - Finished :openidpresentation:default@ProcessLibs... after 1 ms 
+[2026-11-23T11:10:47.736] [DEBUG] debug-file - Executing task :entry:default@CompileArkTS
+[2026-11-23T11:10:47.736] [DEBUG] debug-file - obfuscationOptions: undefined
+[2026-11-23T11:10:47.737] [DEBUG] debug-file - Task 'entry:default@CompileArkTS' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.740] [DEBUG] debug-file - build config:
+[2026-11-23T11:10:47.741] [DEBUG] debug-file - {
+  moduleType: 'entry',
+  perf: 0,
+  targetName: '.default',
+  packageManagerType: 'ohpm',
+  localPropertiesPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/local.properties',
+  isPreview: false,
+  isOhosTest: false,
+  isLocalTest: false,
+  buildMode: 'Debug',
+  hotReloadBuild: undefined,
+  watchMode: 'false',
+  aceProfilePath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/resources/base/profile',
+  etsLoaderPath: '/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/ets/build-tools/ets-loader',
+  modulePath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry',
+  testFrameworkPar: {
+    testMode: undefined,
+    coveragePathFilter: undefined,
+    coverageMode: undefined
+  },
+  needCoverageInsert: false,
+  debugLine: false,
+  projectTopDir: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony',
+  compileSdkVersion: 24,
+  compatibleSdkVersion: 24,
+  originCompatibleSdkVersion: '6.1.1(24)',
+  compatibleSdkVersionStage: undefined,
+  bundleName: 'c***y',
+  etsLoaderVersion: '6.1.1.125',
+  etsLoaderReleaseType: 'Release',
+  aotCompileMode: 'type',
+  apPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/modules.ap',
+  entryModuleName: 'entry',
+  entryModuleVersion: '1.0.0',
+  entryPackageName: 'entry',
+  allModuleNameHash: 'b626015f5c64fa1a96913e1e571ae222aa692c681329b149f58a3a12b0fbeacc',
+  externalApiPaths: [ '/Applications/DevEco-Studio.app/Contents/sdk/default/hms/ets' ],
+  compilerTypes: [],
+  isCrossplatform: false,
+  hvigorPluginFile: undefined,
+  compilePluginPath: undefined,
+  buildGeneratedProfilePath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/generated/profile/default',
+  bundleType: 'app',
+  arkTSVersion: undefined,
+  apiVersion: 24,
+  needCompleteSourcesMap: false,
+  isFaMode: false,
+  buildDir: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build',
+  deviceTypes: [ 'phone' ],
+  pkgContextInfo: {
+    apibench: {
+      packageName: 'apibench',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.0',
+      entryPath: 'Index.ets',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    openidpresentation: {
+      packageName: 'openidpresentation',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.0',
+      entryPath: 'Index.ets',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    platform: {
+      packageName: 'platform',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.0',
+      entryPath: 'Index.ets',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    '@ohos/hypium': {
+      packageName: '@ohos/hypium',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.25',
+      entryPath: 'index.js',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    '@ohos/hamock': {
+      packageName: '@ohos/hamock',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.0',
+      entryPath: 'index.ets',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    entry: {
+      packageName: 'entry',
+      bundleName: '*****',
+      moduleName: '',
+      version: '',
+      entryPath: 'src/main/',
+      isSO: false,
+      dependencyAlias: ''
+    }
+  },
+  ohPackagePathMap: {},
+  dependencyAliasMap: {},
+  permission: { requestPermissions: undefined, definePermissions: undefined },
+  useGetCurrentBundleName: false,
+  projectArkOption: undefined,
+  sourceMapDir: undefined,
+  branchElimination: false,
+  transformLib: undefined,
+  tsImportSendable: false,
+  resolveConflictMode: true,
+  depName2RootPath: {},
+  depName2DepInfo: {},
+  depName2OhExports: {},
+  rootPathSet: [ '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony' ],
+  useNativeResolver: true,
+  shouldEmitJs: true,
+  useTscResolve: false,
+  singleFileEmit: false,
+  userProjectConfig: {
+    autoLazyImport: false,
+    allowEmptyBundleName: false,
+    reExportCheckMode: 'noCheck',
+    executionMode: 'memory',
+    usePathPlaceholder: false,
+    writeRollupCache: true,
+    isExpandImportEnabled: false,
+    expandImportExclude: '',
+    lazyImportExclude: '',
+    lazyImportInclude: '',
+    ignoreCrossplatformCheck: false,
+    isHarDeduplicateEnabled: false,
+    skipOhModulesLint: false,
+    enableStrictCheckOHModule: false,
+    disableSendableCheckRules: [],
+    useDeclarationFileSignature: false,
+    customizedOptions: undefined,
+    integratedHsp: false,
+    isPreloadSoEnabled: false
+  },
+  executionMode: 'memory',
+  arkCompileCachePath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/cache/default/default@CompileArkTS/esmodule',
+  autoLazyFilter: undefined,
+  isHarDeduplicateEnabled: false,
+  intermediateHarDuplicateDirPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/har_duplicate/default',
+  autoLazyImport: false,
+  allowEmptyBundleName: false,
+  reExportCheckMode: 'noCheck',
+  usePathPlaceholder: false,
+  writeRollupCache: true,
+  isExpandImportEnabled: false,
+  expandImportExclude: '',
+  lazyImportExclude: '',
+  lazyImportInclude: '',
+  ignoreCrossplatformCheck: false,
+  skipOhModulesLint: false,
+  enableStrictCheckOHModule: false,
+  disableSendableCheckRules: [],
+  useDeclarationFileSignature: false,
+  customizedOptions: undefined,
+  integratedHsp: false,
+  isPreloadSoEnabled: false,
+  strictMode: {
+    caseSensitiveCheck: true,
+    useNormalizedOHMUrl: true,
+    noExternalImportByPath: true
+  },
+  useNormalizedOHMUrl: true,
+  caseSensitiveCheck: true,
+  strictCheckerOnly: false,
+  aceModuleJsonPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/ark_module.json',
+  appResource: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/ResourceTable.txt',
+  rawFileResource: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/resources/rawfile',
+  resourceTableHash: '63c8a75d64aad79c34c3fb52c286d86de307d4176fe84b3a8fdc9ffe18f258ef',
+  runtimeOS: 'HarmonyOS',
+  sdkInfo: 'false:24:6.1.1.125:Release',
+  aceModuleRoot: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/main/ets',
+  compileMode: 'esmodule',
+  aceSuperVisualPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/main/supervisual',
+  aceBuildJson: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/loader/default/loader.json',
+  cachePath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/cache/default/default@CompileArkTS/esmodule/debug',
+  aceModuleBuild: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/loader_out/default/ets',
+  supportChunks: true,
+  declaredFilesPath: undefined,
+  shouldCollectDirectImportees: false,
+  isByteCodeHarOptimize: false,
+  expandImportPath: undefined,
+  resourceTableTs: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/generated/r/default/ResourceTable.ts',
+  moduleMetaInfoFiles: [
+    {
+      filePath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/generated/r/default/ResourceTable.ts',
+      ohmurl: '&entry/build/generated/r/ResourceTable&'
+    }
+  ],
+  pkgNameToPkgBriefInfo: {
+    apibench: {
+      pkgRoot: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench',
+      pkgName: 'apibench',
+      sourceRoots: [Array],
+      originalSourceRoots: undefined
+    },
+    openidpresentation: {
+      pkgRoot: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation',
+      pkgName: 'openidpresentation',
+      sourceRoots: [Array],
+      originalSourceRoots: undefined
+    },
+    platform: {
+      pkgRoot: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform',
+      pkgName: 'platform',
+      sourceRoots: [Array],
+      originalSourceRoots: undefined
+    },
+    entry: {
+      pkgRoot: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry',
+      originalSourceRoots: undefined,
+      sourceRoots: [Array],
+      pkgName: 'entry'
+    }
+  },
+  projectModel: {
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/main': {
+      moduleName: 'entry',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/.test/default/intermediates/src/ohosTest/ets': {
+      moduleName: 'entry_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/ohosTest': {
+      moduleName: 'entry_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry': {
+      moduleName: 'entry',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/src/main': {
+      moduleName: 'apibench',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/.test/default/intermediates/src/ohosTest/ets': {
+      moduleName: 'apibench_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/src/ohosTest': {
+      moduleName: 'apibench_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench': {
+      moduleName: 'apibench',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/src/main': {
+      moduleName: 'openidpresentation',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/.test/default/intermediates/src/ohosTest/ets': {
+      moduleName: 'openidpresentation_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/src/ohosTest': {
+      moduleName: 'openidpresentation_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation': {
+      moduleName: 'openidpresentation',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/src/main': {
+      moduleName: 'platform',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/.test/default/intermediates/src/ohosTest/ets': {
+      moduleName: 'platform_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/src/ohosTest': {
+      moduleName: 'platform_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform': {
+      moduleName: 'platform',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony': {
+      moduleName: 'eudi-openid4vp-harmony',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony'
+    }
+  },
+  pkgJsonFileHash: '60db0c5c7f8840d9ae6fad46ab18cd1a3e256f3f5e719a53e2dc730550b21691',
+  allModulePaths: [
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry',
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench',
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation',
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform'
+  ],
+  routerMap: {},
+  obfuscationOptions: undefined,
+  byteCodeHarToDependencyKeys: undefined,
+  compileBlockPkg: [],
+  mockParams: {
+    decorator: '@MockSetup',
+    packageName: '@ohos/hamock',
+    etsSourceRootPath: 'src/main/ets',
+    mockConfigPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/mock/mock-config.json5',
+    mockConfigKey2ModuleInfo: {},
+    source2ModuleIdMap: {}
+  },
+  copyCodeResourceEnable: false,
+  copyCodeResourceExcludes: [],
+  copyCodeResourceIncludes: undefined,
+  uiTransformOptimization: false,
+  sdkPath: '/Applications/DevEco-Studio.app/Contents/sdk',
+  needPreloadSoFileSet: {},
+  preloadSoFilePath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/preload/default/preload.json',
+  useSourceHash: false,
+  localModuleParamMap: {},
+  otherPaths: {
+    'apibench/*': [
+      '../../../../../features/apibench/src/main/*',
+      '../../../../../features/apibench/build/default/generated/profile/default/*'
+    ],
+    'openidpresentation/*': [
+      '../../../../../features/openidpresentation/src/main/*',
+      '../../../../../features/openidpresentation/build/default/generated/profile/default/*'
+    ],
+    'platform/*': [
+      '../../../../../common/platform/src/main/*',
+      '../../../../../common/platform/build/default/generated/profile/default/*'
+    ],
+    'entry/*': [ '../*', '../../../build/default/generated/profile/default/*' ]
+  },
+  collectImportersConfig: undefined
+}
+[2026-11-23T11:10:47.741] [DEBUG] debug-file - Compile arkts with external api path: /Applications/DevEco-Studio.app/Contents/sdk/default/hms/ets
+[2026-11-23T11:10:47.741] [DEBUG] debug-file - default@CompileArkTS work[0] is submitted.
+[2026-11-23T11:10:47.741] [DEBUG] debug-file - default@CompileArkTS work[0] is pushed to ready queue.
+[2026-11-23T11:10:47.741] [DEBUG] debug-file - A work dispatched to worker[9] failed because unable to get work from ready queue.
+[2026-11-23T11:10:47.741] [DEBUG] debug-file - A work dispatched to worker[8] failed because unable to get work from ready queue.
+[2026-11-23T11:10:47.741] [DEBUG] debug-file - A work dispatched to worker[7] failed because unable to get work from ready queue.
+[2026-11-23T11:10:47.741] [DEBUG] debug-file - A work dispatched to worker[6] failed because unable to get work from ready queue.
+[2026-11-23T11:10:47.741] [DEBUG] debug-file - A work dispatched to worker[5] failed because unable to get work from ready queue.
+[2026-11-23T11:10:47.741] [DEBUG] debug-file - Create  resident worker with id: 4.
+[2026-11-23T11:10:47.742] [DEBUG] debug-file - default@CompileArkTS work[0] has been dispatched to worker[4].
+[2026-11-23T11:10:47.742] [DEBUG] debug-file - default@CompileArkTS work[0] is dispatched.
+[2026-11-23T11:10:47.742] [DEBUG] debug-file - entry : default@CompileArkTS cost memory 2.1495819091796875
+[2026-11-23T11:10:47.742] [DEBUG] debug-file - Executing task :entry:default@BuildJS
+[2026-11-23T11:10:47.742] [DEBUG] debug-file - Task 'entry:default@BuildJS' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.742] [DEBUG] debug-file - entry : default@BuildJS cost memory 0.156402587890625
+[2026-11-23T11:10:47.742] [DEBUG] debug-file - runTaskFromQueue task cost before running: 717 ms 
+[2026-11-23T11:10:47.743] [INFO] debug-file - Finished :entry:default@BuildJS... after 1 ms 
+[2026-11-23T11:10:47.743] [DEBUG] debug-file - Executing task :apibench:default@DoNativeStrip
+[2026-11-23T11:10:47.743] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/build/default/intermediates/binxo/default' from 'doBinxoNativeLibs' is not exists, just ignore.
+[2026-11-23T11:10:47.743] [DEBUG] debug-file - Task 'apibench:default@DoNativeStrip' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.743] [DEBUG] debug-file - apibench : default@DoNativeStrip cost memory 0.05872344970703125
+[2026-11-23T11:10:47.743] [DEBUG] debug-file - runTaskFromQueue task cost before running: 717 ms 
+[2026-11-23T11:10:47.743] [INFO] debug-file - Finished :apibench:default@DoNativeStrip... after 1 ms 
+[2026-11-23T11:10:47.743] [DEBUG] debug-file - Executing task :openidpresentation:default@DoNativeStrip
+[2026-11-23T11:10:47.743] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/build/default/intermediates/binxo/default' from 'doBinxoNativeLibs' is not exists, just ignore.
+[2026-11-23T11:10:47.743] [DEBUG] debug-file - Task 'openidpresentation:default@DoNativeStrip' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.743] [DEBUG] debug-file - openidpresentation : default@DoNativeStrip cost memory 0.0559539794921875
+[2026-11-23T11:10:47.744] [DEBUG] debug-file - runTaskFromQueue task cost before running: 718 ms 
+[2026-11-23T11:10:47.744] [INFO] debug-file - Finished :openidpresentation:default@DoNativeStrip... after 1 ms 
+[2026-11-23T11:10:47.744] [DEBUG] debug-file - Executing task :entry:default@BuildNativeWithNinja
+[2026-11-23T11:10:47.744] [DEBUG] debug-file - entry : default@BuildNativeWithNinja cost memory 0.0262451171875
+[2026-11-23T11:10:47.744] [DEBUG] debug-file - runTaskFromQueue task cost before running: 718 ms 
+[2026-11-23T11:10:47.744] [INFO] debug-file - Finished :entry:default@BuildNativeWithNinja... after 1 ms 
+[2026-11-23T11:10:47.744] [DEBUG] debug-file - Executing task :entry:default@ProcessLibs
+[2026-11-23T11:10:47.745] [DEBUG] debug-file - Worker dispatch failed, running processLibs on main thread.
+[2026-11-23T11:10:47.745] [DEBUG] debug-file - entry : default@ProcessLibs cost memory 0.8419647216796875
+[2026-11-23T11:10:47.745] [DEBUG] debug-file - runTaskFromQueue task cost before running: 719 ms 
+[2026-11-23T11:10:47.745] [INFO] debug-file - Finished :entry:default@ProcessLibs... after 2 ms 
+[2026-11-23T11:10:47.746] [DEBUG] debug-file - Executing task :entry:default@DoNativeStrip
+[2026-11-23T11:10:47.746] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/binxo/default' from 'doBinxoNativeLibs' is not exists, just ignore.
+[2026-11-23T11:10:47.746] [DEBUG] debug-file - Task 'entry:default@DoNativeStrip' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.746] [DEBUG] debug-file - entry : default@DoNativeStrip cost memory 0.05602264404296875
+[2026-11-23T11:10:47.746] [DEBUG] debug-file - runTaskFromQueue task cost before running: 720 ms 
+[2026-11-23T11:10:47.746] [INFO] debug-file - Finished :entry:default@DoNativeStrip... after 1 ms 
+[2026-11-23T11:10:47.746] [DEBUG] debug-file - Executing task :entry:default@CacheNativeLibs
+[2026-11-23T11:10:47.746] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/binxo/default' from 'cacheBinxoNativeLibs' is not exists, just ignore.
+[2026-11-23T11:10:47.746] [DEBUG] debug-file - Task 'entry:default@CacheNativeLibs' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:47.747] [DEBUG] debug-file - default@CacheNativeLibs work[1] is submitted.
+[2026-11-23T11:10:47.747] [DEBUG] debug-file - default@CacheNativeLibs work[1] is pushed to ready queue.
+[2026-11-23T11:10:47.747] [DEBUG] debug-file - A work dispatched to worker[9] failed because unable to get work from ready queue.
+[2026-11-23T11:10:47.747] [DEBUG] debug-file - Create  resident worker with id: 8.
+[2026-11-23T11:10:47.747] [DEBUG] debug-file - default@CacheNativeLibs work[1] has been dispatched to worker[8].
+[2026-11-23T11:10:47.747] [DEBUG] debug-file - default@CacheNativeLibs work[1] is dispatched.
+[2026-11-23T11:10:47.747] [DEBUG] debug-file - entry : default@CacheNativeLibs cost memory 0.165924072265625
+[2026-11-23T11:10:47.977] [DEBUG] debug-file - worker[8] has one work done.
+[2026-11-23T11:10:47.978] [DEBUG] debug-file - default@CacheNativeLibs work[1] done.
+[2026-11-23T11:10:47.978] [DEBUG] debug-file - A work dispatched to worker[8] failed because unable to get work from ready queue.
+[2026-11-23T11:10:47.978] [INFO] debug-file - Finished :entry:default@CacheNativeLibs... after 3 ms 
+[2026-11-23T11:10:49.782] [DEBUG] debug-file - worker[4] has one work done.
+[2026-11-23T11:10:49.782] [DEBUG] debug-file - Ark compile task finished.finished time is 2157815697283125
+[2026-11-23T11:10:49.783] [DEBUG] debug-file - default@CompileArkTS work[0] done.
+[2026-11-23T11:10:49.783] [DEBUG] debug-file - A work dispatched to worker[4] failed because unable to get work from ready queue.
+[2026-11-23T11:10:49.784] [INFO] debug-file - Finished :entry:default@CompileArkTS... after 1 s 552 ms 
+[2026-11-23T11:10:49.784] [DEBUG] debug-file - Executing task :entry:default@GeneratePkgModuleJson
+[2026-11-23T11:10:49.784] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/preload/default/preload.json' from 'preloadSoJsonPath' is not exists, just ignore.
+[2026-11-23T11:10:49.784] [DEBUG] debug-file - Error occurs while handling @Input 'shouldDeduplicateHar': The "data" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received undefined
+[2026-11-23T11:10:49.784] [DEBUG] debug-file - Task 'entry:default@GeneratePkgModuleJson' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:49.785] [DEBUG] debug-file - entry : default@GeneratePkgModuleJson cost memory 0.13292694091796875
+[2026-11-23T11:10:49.785] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 759 ms 
+[2026-11-23T11:10:49.785] [INFO] debug-file - Finished :entry:default@GeneratePkgModuleJson... after 1 ms 
+[2026-11-23T11:10:49.785] [DEBUG] debug-file - Executing task :entry:default@ProcessCompiledResources
+[2026-11-23T11:10:49.785] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/preload/default/preload.json' from 'preloadSoJsonPath' is not exists, just ignore.
+[2026-11-23T11:10:49.785] [DEBUG] debug-file - Task 'entry:default@ProcessCompiledResources' cost while wrapping incremental declarations: 1 ms 
+[2026-11-23T11:10:49.785] [DEBUG] debug-file - entry : default@ProcessCompiledResources cost memory 0.0572967529296875
+[2026-11-23T11:10:49.785] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 759 ms 
+[2026-11-23T11:10:49.785] [INFO] debug-file - Finished :entry:default@ProcessCompiledResources... after 1 ms 
+[2026-11-23T11:10:49.786] [DEBUG] debug-file - Executing task :entry:default@PackageHap
+[2026-11-23T11:10:49.787] [DEBUG] debug-file - Use tool [/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains/lib/app_packing_tool.jar]
+ [
+  'java',
+  '-Dfile.encoding=utf-8',
+  '-jar',
+  '/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains/lib/app_packing_tool.jar',
+  '--mode',
+  'hap',
+  '--force',
+  'true',
+  '--lib-path',
+  '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/stripped_native_libs/default',
+  '--json-path',
+  '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/package/default/module.json',
+  '--resources-path',
+  '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/resources',
+  '--index-path',
+  '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/resources.index',
+  '--pack-info-path',
+  '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/outputs/default/pack.info',
+  '--out-path',
+  '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/outputs/default/entry-default-unsigned.hap',
+  '--ets-path',
+  '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/loader_out/default/ets',
+  '--pkg-context-path',
+  '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/loader/default/pkgContextInfo.json'
+]
+[2026-11-23T11:10:49.787] [DEBUG] debug-file - default@PackageHap work[2] is submitted.
+[2026-11-23T11:10:49.787] [DEBUG] debug-file - default@PackageHap work[2] is pushed to ready queue.
+[2026-11-23T11:10:49.787] [DEBUG] debug-file - A work dispatched to worker[9] failed because unable to get work from ready queue.
+[2026-11-23T11:10:49.787] [DEBUG] debug-file - default@PackageHap work[2] has been dispatched to worker[8].
+[2026-11-23T11:10:49.787] [DEBUG] debug-file - default@PackageHap work[2] is dispatched.
+[2026-11-23T11:10:49.787] [DEBUG] debug-file - entry : default@PackageHap cost memory 0.33594512939453125
+[2026-11-23T11:10:49.804] [DEBUG] debug-file - current process  memoryUsage: {
+  rss: 716603392,
+  heapTotal: 82083840,
+  heapUsed: 50242632,
+  external: 2202840,
+  arrayBuffers: 49386
+} os memoryUsage :15.860122680664062
+[2026-11-23T11:10:49.997] [DEBUG] debug-file - worker[8] has one work done.
+[2026-11-23T11:10:49.997] [DEBUG] debug-file - default@PackageHap work[2] done.
+[2026-11-23T11:10:49.997] [DEBUG] debug-file - A work dispatched to worker[8] failed because unable to get work from ready queue.
+[2026-11-23T11:10:49.997] [INFO] debug-file - Finished :entry:default@PackageHap... after 195 ms 
+[2026-11-23T11:10:49.998] [DEBUG] debug-file - Executing task :entry:default@PackingCheck
+[2026-11-23T11:10:49.999] [DEBUG] debug-file - entry : default@PackingCheck cost memory 0.3438873291015625
+[2026-11-23T11:10:49.999] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 973 ms 
+[2026-11-23T11:10:49.999] [INFO] debug-file - Finished :entry:default@PackingCheck... after 2 ms 
+[2026-11-23T11:10:50.000] [DEBUG] debug-file - Executing task :entry:default@SignHap
+[2026-11-23T11:10:50.000] [WARN] debug-file - Will skip sign 'hos_hap'. No signingConfigs profile is configured in current project.
+             If needed, configure the signingConfigs in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/build-profile.json5.
+[2026-11-23T11:10:50.000] [DEBUG] debug-file - entry : default@SignHap cost memory 0.04929351806640625
+[2026-11-23T11:10:50.000] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 974 ms 
+[2026-11-23T11:10:50.000] [INFO] debug-file - Finished :entry:default@SignHap... after 1 ms 
+[2026-11-23T11:10:50.000] [DEBUG] debug-file - Executing task :entry:default@CollectDebugSymbol
+[2026-11-23T11:10:50.001] [DEBUG] debug-file - entry : default@CollectDebugSymbol cost memory 0.09122467041015625
+[2026-11-23T11:10:50.001] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 975 ms 
+[2026-11-23T11:10:50.001] [INFO] debug-file - Finished :entry:default@CollectDebugSymbol... after 1 ms 
+[2026-11-23T11:10:50.001] [DEBUG] debug-file - Executing task :entry:assembleHap
+[2026-11-23T11:10:50.001] [DEBUG] debug-file - entry : assembleHap cost memory 0.01264190673828125
+[2026-11-23T11:10:50.001] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 975 ms 
+[2026-11-23T11:10:50.001] [INFO] debug-file - Finished :entry:assembleHap... after 1 ms 
+[2026-11-23T11:10:50.001] [INFO] debug-file - BUILD SUCCESSFUL in 2 s 975 ms 
+[2026-11-23T11:10:50.001] [DEBUG] debug-file - Update task entry:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/AppScope/app.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task entry:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/main/module.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task entry:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task entry:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task entry:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/main/resources/base/profile/main_pages.json cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task entry:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/hvigor/hvigor-config.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task entry:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/mock/mock-config.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task entry:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/oh-package.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task entry:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/oh-package.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Incremental task entry:default@PreBuild post-execution cost:1 ms .
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task apibench:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/AppScope/app.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task apibench:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/src/main/module.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task apibench:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task apibench:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task apibench:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/hvigor/hvigor-config.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task apibench:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/oh-package.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task apibench:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/oh-package.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Incremental task apibench:default@PreBuild post-execution cost:1 ms .
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task platform:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/AppScope/app.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task platform:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/src/main/module.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task platform:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task platform:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task platform:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/hvigor/hvigor-config.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task platform:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/oh-package.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task platform:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/oh-package.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Incremental task platform:default@PreBuild post-execution cost:1 ms .
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task openidpresentation:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/AppScope/app.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task openidpresentation:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/src/main/module.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task openidpresentation:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.002] [DEBUG] debug-file - Update task openidpresentation:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task openidpresentation:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/hvigor/hvigor-config.json5 cache by regenerate.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task openidpresentation:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/oh-package.json5 cache by regenerate.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task openidpresentation:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/oh-package.json5 cache by regenerate.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Incremental task openidpresentation:default@PreBuild post-execution cost:1 ms .
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task entry:default@CreateModuleInfo output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/generated/profile/default/ModuleInfo.ts cache.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Incremental task entry:default@CreateModuleInfo post-execution cost:1 ms .
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task entry:default@GenerateMetadata input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/main/module.json5 cache by regenerate.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task entry:default@GenerateMetadata output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/hap_metadata/default/output_metadata.json cache.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Incremental task entry:default@GenerateMetadata post-execution cost:1 ms .
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task entry:default@GeneratePkgContextInfo output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/loader/default/pkgContextInfo.json cache.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgContextInfo post-execution cost:1 ms .
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task entry:default@GeneratePkgSdkInfo output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/loader/default/pkgSdkInfo.json cache.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgSdkInfo post-execution cost:1 ms .
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task entry:default@ProcessIntegratedHsp output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/build/cache/default/integrated_hsp/integratedHspCache.json cache.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Incremental task entry:default@ProcessIntegratedHsp post-execution cost:1 ms .
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task platform:default@CreateHarBuildProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/AppScope/app.json5 cache by regenerate.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task platform:default@CreateHarBuildProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task platform:default@CreateHarBuildProfile output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/BuildProfile.ets cache.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Incremental task platform:default@CreateHarBuildProfile post-execution cost:1 ms .
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task platform:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/AppScope/app.json5 cache by regenerate.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task platform:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task platform:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/src/main/module.json5 cache by regenerate.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task platform:default@MergeProfile output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/build/default/intermediates/merge_profile/default/module.json cache.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Incremental task platform:default@MergeProfile post-execution cost:1 ms .
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task entry:default@SyscapTransform input file:/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains/syscap_tool cache by regenerate.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task entry:default@SyscapTransform input file:/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/ets/api/device-define cache by regenerate.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task entry:default@SyscapTransform output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/syscap/default/rpcid.sc cache.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Incremental task entry:default@SyscapTransform post-execution cost:1 ms .
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/oh-package.json5 cache by regenerate.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/oh-package.json5 cache by regenerate.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/main/module.json5 cache by regenerate.
+[2026-11-23T11:10:50.003] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/loader/default/pkgContextInfo.json cache by regenerate.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/router_map/default/temp-router-map.json cache.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/router_map/default/loader-router-map.json cache.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Incremental task entry:default@ProcessRouterMap post-execution cost:1 ms .
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task entry:default@ProcessShareConfig input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/oh-package.json5 cache by regenerate.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task entry:default@ProcessShareConfig input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/oh-package.json5 cache by regenerate.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task entry:default@ProcessShareConfig input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/main/module.json5 cache by regenerate.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task entry:default@ProcessShareConfig input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/loader/default/pkgContextInfo.json cache by regenerate.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task entry:default@ProcessShareConfig output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/share_config/default/temp-share-config.json cache.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Incremental task entry:default@ProcessShareConfig post-execution cost:1 ms .
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task entry:default@ProcessStartupConfig input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/loader/default/pkgContextInfo.json cache by regenerate.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task entry:default@ProcessStartupConfig output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/startup/default/startup_config.json cache.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Incremental task entry:default@ProcessStartupConfig post-execution cost:1 ms .
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task apibench:default@CreateHarBuildProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/AppScope/app.json5 cache by regenerate.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task apibench:default@CreateHarBuildProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task apibench:default@CreateHarBuildProfile output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/BuildProfile.ets cache.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Incremental task apibench:default@CreateHarBuildProfile post-execution cost:1 ms .
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task openidpresentation:default@CreateHarBuildProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/AppScope/app.json5 cache by regenerate.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task openidpresentation:default@CreateHarBuildProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task openidpresentation:default@CreateHarBuildProfile output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/BuildProfile.ets cache.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Incremental task openidpresentation:default@CreateHarBuildProfile post-execution cost:1 ms .
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task apibench:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/AppScope/app.json5 cache by regenerate.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task apibench:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task apibench:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/src/main/module.json5 cache by regenerate.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task apibench:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/build/default/intermediates/merge_profile/default/module.json cache by regenerate.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task apibench:default@MergeProfile output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/build/default/intermediates/merge_profile/default/module.json cache.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Incremental task apibench:default@MergeProfile post-execution cost:1 ms .
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task openidpresentation:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/AppScope/app.json5 cache by regenerate.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task openidpresentation:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task openidpresentation:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/src/main/module.json5 cache by regenerate.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task openidpresentation:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/build/default/intermediates/merge_profile/default/module.json cache by regenerate.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task openidpresentation:default@MergeProfile output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/build/default/intermediates/merge_profile/default/module.json cache.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Incremental task openidpresentation:default@MergeProfile post-execution cost:1 ms .
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Obtain build option for module 'apibench' target 'default'in this build.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Obtain build option for module 'openidpresentation' target 'default'in this build.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task entry:default@GenerateLoaderJson input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/mock/mock-config.json5 cache by regenerate.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task entry:default@GenerateLoaderJson input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/loader/default/pkgContextInfo.json cache by regenerate.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task entry:default@GenerateLoaderJson input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/router_map/default/temp-router-map.json cache by regenerate.
+[2026-11-23T11:10:50.004] [DEBUG] debug-file - Update task entry:default@GenerateLoaderJson output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/loader/default/loader.json cache.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Incremental task entry:default@GenerateLoaderJson post-execution cost:1 ms .
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task entry:default@CreateBuildProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/AppScope/app.json5 cache by regenerate.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task entry:default@CreateBuildProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task entry:default@CreateBuildProfile output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/generated/profile/default/BuildProfile.ets cache.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Incremental task entry:default@CreateBuildProfile post-execution cost:1 ms .
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task entry:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/AppScope/app.json5 cache by regenerate.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task entry:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task entry:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/main/module.json5 cache by regenerate.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task entry:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/build/default/intermediates/merge_profile/default/module.json cache by regenerate.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task entry:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/build/default/intermediates/merge_profile/default/module.json cache by regenerate.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task entry:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/build/default/intermediates/merge_profile/default/module.json cache by regenerate.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task entry:default@MergeProfile output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/merge_profile/default/module.json cache.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Incremental task entry:default@MergeProfile post-execution cost:1 ms .
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task platform:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task platform:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task platform:default@ProcessLibs output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/build/default/intermediates/libs/default cache.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Incremental task platform:default@ProcessLibs post-execution cost:1 ms .
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task entry:default@MakePackInfo input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/AppScope/app.json5 cache by regenerate.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task entry:default@MakePackInfo input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/main/module.json5 cache by regenerate.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task entry:default@MakePackInfo input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task entry:default@MakePackInfo output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/outputs/default/pack.info cache.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Incremental task entry:default@MakePackInfo post-execution cost:1 ms .
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task entry:default@ProcessProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/merge_profile/default/module.json cache by regenerate.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task entry:default@ProcessProfile output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/process_profile/default/module.json cache.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Incremental task entry:default@ProcessProfile post-execution cost:1 ms .
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task platform:default@DoNativeStrip input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task platform:default@DoNativeStrip output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/build/default/intermediates/stripped_native_libs/default cache.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Incremental task platform:default@DoNativeStrip post-execution cost:1 ms .
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task entry:default@ProcessResource output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/resConfig.json cache.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task entry:default@ProcessResource output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/opt-compression.json cache.
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Incremental task entry:default@ProcessResource post-execution cost:1 ms .
+[2026-11-23T11:10:50.005] [DEBUG] debug-file - Update task entry:default@CompileResource input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/main/resources cache by regenerate.
+[2026-11-23T11:10:50.006] [DEBUG] debug-file - Update task entry:default@CompileResource input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/src/main/resources cache by regenerate.
+[2026-11-23T11:10:50.006] [DEBUG] debug-file - Update task entry:default@CompileResource input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/src/main/resources cache by regenerate.
+[2026-11-23T11:10:50.006] [DEBUG] debug-file - Update task entry:default@CompileResource input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/src/main/resources cache by regenerate.
+[2026-11-23T11:10:50.006] [DEBUG] debug-file - Update task entry:default@CompileResource input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/AppScope/resources cache by regenerate.
+[2026-11-23T11:10:50.006] [DEBUG] debug-file - Update task entry:default@CompileResource input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/process_profile/default/module.json cache by regenerate.
+[2026-11-23T11:10:50.006] [DEBUG] debug-file - Update task entry:default@CompileResource input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/resConfig.json cache by regenerate.
+[2026-11-23T11:10:50.006] [DEBUG] debug-file - Update task entry:default@CompileResource output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default cache.
+[2026-11-23T11:10:50.006] [DEBUG] debug-file - Update task entry:default@CompileResource output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/generated/r/default/ResourceTable.h cache.
+[2026-11-23T11:10:50.006] [DEBUG] debug-file - Update task entry:default@CompileResource output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/generated/r/default/ResourceTable.ts cache.
+[2026-11-23T11:10:50.007] [DEBUG] debug-file - Update task entry:default@CompileResource output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/generated/r/default cache.
+[2026-11-23T11:10:50.007] [DEBUG] debug-file - Incremental task entry:default@CompileResource post-execution cost:2 ms .
+[2026-11-23T11:10:50.007] [DEBUG] debug-file - Update task apibench:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.007] [DEBUG] debug-file - Update task apibench:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.007] [DEBUG] debug-file - Update task apibench:default@ProcessLibs output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/build/default/intermediates/libs/default cache.
+[2026-11-23T11:10:50.007] [DEBUG] debug-file - Incremental task apibench:default@ProcessLibs post-execution cost:1 ms .
+[2026-11-23T11:10:50.007] [DEBUG] debug-file - Update task openidpresentation:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.007] [DEBUG] debug-file - Update task openidpresentation:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.007] [DEBUG] debug-file - Update task openidpresentation:default@ProcessLibs output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/build/default/intermediates/libs/default cache.
+[2026-11-23T11:10:50.007] [DEBUG] debug-file - Incremental task openidpresentation:default@ProcessLibs post-execution cost:1 ms .
+[2026-11-23T11:10:50.007] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/loader/default cache by regenerate.
+[2026-11-23T11:10:50.007] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/Index.ets cache by regenerate.
+[2026-11-23T11:10:50.007] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/Index.ets cache by regenerate.
+[2026-11-23T11:10:50.007] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/Index.ets cache by regenerate.
+[2026-11-23T11:10:50.007] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/src/main/ets cache by regenerate.
+[2026-11-23T11:10:50.007] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/src/main/ets cache by regenerate.
+[2026-11-23T11:10:50.008] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/src/main/ets cache by regenerate.
+[2026-11-23T11:10:50.008] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/resources/rawfile cache by regenerate.
+[2026-11-23T11:10:50.008] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/ResourceTable.txt cache by regenerate.
+[2026-11-23T11:10:50.008] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/ark_module.json cache by regenerate.
+[2026-11-23T11:10:50.008] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/resources/base/profile cache by regenerate.
+[2026-11-23T11:10:50.008] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/main/ets cache by regenerate.
+[2026-11-23T11:10:50.008] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/loader/default/pkgContextInfo.json cache by regenerate.
+[2026-11-23T11:10:50.008] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/generated/profile/default/BuildProfile.ets cache by regenerate.
+[2026-11-23T11:10:50.008] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/BuildProfile.ets cache by regenerate.
+[2026-11-23T11:10:50.008] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/BuildProfile.ets cache by regenerate.
+[2026-11-23T11:10:50.008] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/BuildProfile.ets cache by regenerate.
+[2026-11-23T11:10:50.008] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/src/mock/mock-config.json5 cache by regenerate.
+[2026-11-23T11:10:50.008] [DEBUG] debug-file - Update task entry:default@CompileArkTS output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/loader_out/default/ets cache.
+[2026-11-23T11:10:50.008] [DEBUG] debug-file - Incremental task entry:default@CompileArkTS post-execution cost:2 ms .
+[2026-11-23T11:10:50.008] [DEBUG] debug-file - Update task entry:default@BuildJS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/loader/default cache by regenerate.
+[2026-11-23T11:10:50.008] [DEBUG] debug-file - Update task entry:default@BuildJS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/Index.ets cache by regenerate.
+[2026-11-23T11:10:50.008] [DEBUG] debug-file - Update task entry:default@BuildJS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/Index.ets cache by regenerate.
+[2026-11-23T11:10:50.008] [DEBUG] debug-file - Update task entry:default@BuildJS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/Index.ets cache by regenerate.
+[2026-11-23T11:10:50.008] [DEBUG] debug-file - Update task entry:default@BuildJS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/resources/rawfile cache by regenerate.
+[2026-11-23T11:10:50.008] [DEBUG] debug-file - Update task entry:default@BuildJS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/ResourceTable.txt cache by regenerate.
+[2026-11-23T11:10:50.008] [DEBUG] debug-file - Update task entry:default@BuildJS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/ark_module.json cache by regenerate.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task entry:default@BuildJS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/resources/base/profile cache by regenerate.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task entry:default@BuildJS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/loader/default/pkgContextInfo.json cache by regenerate.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task entry:default@BuildJS output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/loader_out/default/js cache.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Incremental task entry:default@BuildJS post-execution cost:1 ms .
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task apibench:default@DoNativeStrip input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task apibench:default@DoNativeStrip output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/build/default/intermediates/stripped_native_libs/default cache.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Incremental task apibench:default@DoNativeStrip post-execution cost:1 ms .
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task openidpresentation:default@DoNativeStrip input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task openidpresentation:default@DoNativeStrip output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/build/default/intermediates/stripped_native_libs/default cache.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Incremental task openidpresentation:default@DoNativeStrip post-execution cost:1 ms .
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task entry:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/apibench/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task entry:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/features/openidpresentation/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task entry:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/common/platform/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task entry:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task entry:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build-profile.json5 cache by regenerate.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task entry:default@ProcessLibs output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/libs/default cache.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Incremental task entry:default@ProcessLibs post-execution cost:1 ms .
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task entry:default@DoNativeStrip input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task entry:default@DoNativeStrip output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/stripped_native_libs/default cache.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Incremental task entry:default@DoNativeStrip post-execution cost:1 ms .
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task entry:default@CacheNativeLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/stripped_native_libs/default cache by regenerate.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task entry:default@CacheNativeLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task entry:default@CacheNativeLibs output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/patch/default/base_native_libs.json cache.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task entry:default@CacheNativeLibs output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/patch/default/binxo_native_libs.json cache.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Incremental task entry:default@CacheNativeLibs post-execution cost:1 ms .
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task entry:default@GeneratePkgModuleJson input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/module.json cache by regenerate.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task entry:default@GeneratePkgModuleJson output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/package/default/module.json cache.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgModuleJson post-execution cost:1 ms .
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Incremental task entry:default@ProcessCompiledResources post-execution cost:1 ms .
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task entry:default@PackageHap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/stripped_native_libs/default cache by regenerate.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task entry:default@PackageHap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/module.json cache by regenerate.
+[2026-11-23T11:10:50.009] [DEBUG] debug-file - Update task entry:default@PackageHap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/resources cache by regenerate.
+[2026-11-23T11:10:50.010] [DEBUG] debug-file - Update task entry:default@PackageHap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/res/default/resources.index cache by regenerate.
+[2026-11-23T11:10:50.010] [DEBUG] debug-file - Update task entry:default@PackageHap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/outputs/default/pack.info cache by regenerate.
+[2026-11-23T11:10:50.010] [DEBUG] debug-file - Update task entry:default@PackageHap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/loader_out/default/ets cache by regenerate.
+[2026-11-23T11:10:50.010] [DEBUG] debug-file - Update task entry:default@PackageHap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/loader/default/pkgContextInfo.json cache by regenerate.
+[2026-11-23T11:10:50.010] [DEBUG] debug-file - Update task entry:default@PackageHap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/loader_out/default/ets/sourceMaps.map cache by regenerate.
+[2026-11-23T11:10:50.010] [DEBUG] debug-file - Update task entry:default@PackageHap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/generated/profile/default/BuildProfile.ets cache by regenerate.
+[2026-11-23T11:10:50.010] [DEBUG] debug-file - Update task entry:default@PackageHap output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/outputs/default/entry-default-unsigned.hap cache.
+[2026-11-23T11:10:50.010] [DEBUG] debug-file - Update task entry:default@PackageHap output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/source_map/default/sourceMaps.map cache.
+[2026-11-23T11:10:50.010] [DEBUG] debug-file - Update task entry:default@PackageHap output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/outputs/default/mapping/sourceMaps.map cache.
+[2026-11-23T11:10:50.010] [DEBUG] debug-file - Incremental task entry:default@PackageHap post-execution cost:1 ms .
+[2026-11-23T11:10:50.010] [DEBUG] debug-file - Update task entry:default@SignHap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/outputs/default/entry-default-unsigned.hap cache by regenerate.
+[2026-11-23T11:10:50.010] [DEBUG] debug-file - Update task entry:default@SignHap output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/outputs/default/entry-default-signed.hap cache.
+[2026-11-23T11:10:50.010] [DEBUG] debug-file - Incremental task entry:default@SignHap post-execution cost:1 ms .
+[2026-11-23T11:10:50.010] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/loader_out/default/ets/sourceMaps.map cache by regenerate.
+[2026-11-23T11:10:50.010] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-23T11:10:50.010] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/products/entry/build/default/outputs/default/symbol cache.
+[2026-11-23T11:10:50.010] [DEBUG] debug-file - Incremental task entry:default@CollectDebugSymbol post-execution cost:1 ms .
+[2026-11-23T11:10:50.016] [DEBUG] debug-file - Cleanup worker 8.
+[2026-11-23T11:10:50.016] [DEBUG] debug-file - Worker 8 has been cleaned up.
+[2026-11-23T11:10:50.016] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-11-23T11:10:50.016] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-11-23T11:10:50.016] [DEBUG] debug-file - hvigor build process will be closed.
+[2026-11-23T11:10:50.018] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-11-23T11:10:50.018] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-11-23T11:10:50.019] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-11-23T11:10:50.019] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-11-23T11:10:50.019] [DEBUG] debug-file - worker[8] exits with exit code 1.

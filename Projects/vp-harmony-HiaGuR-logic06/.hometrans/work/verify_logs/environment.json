@@ -1,0 +1,8 @@
+{
+  "harmony_project_dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04",
+  "deveco_studio_path": "/Applications/DevEco-Studio.app/Contents",
+  "devecocli": "/Volumes/AndroidDev/Tooling/global/bin/devecocli",
+  "mode": "unsigned",
+  "reason": "app.signingConfigs empty; product references default but no configured signing material",
+  "build_profile_untouched": true
+}

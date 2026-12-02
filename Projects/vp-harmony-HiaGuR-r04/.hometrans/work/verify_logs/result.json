@@ -1,0 +1,33 @@
+{
+  "static": {
+    "exit_code": 0,
+    "gate": 0,
+    "files_scanned": 24,
+    "modules": 4,
+    "candidates": 3
+  },
+  "build": {
+    "status": "SUCCESS",
+    "rounds": 1,
+    "errors_fixed": 0,
+    "mode": "unsigned",
+    "hap": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/products/apitest/build/default/outputs/default/apitest-default-unsigned.hap",
+    "build_profile": "untouched"
+  },
+  "smoke": {
+    "ok": true,
+    "verdict": "PASS",
+    "rounds": 1,
+    "wait_ms": 5000,
+    "device": "127.0.0.1:5555",
+    "bundle": "com.example.vpharmonyhiagurr04",
+    "ability": "ApplicationAbility",
+    "evidence": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/work/verify_logs/smoke.round1.stdout.log",
+    "fix_commits": []
+  },
+  "files_edited": [
+    "local.properties"
+  ],
+  "code_files_edited": [],
+  "protocol_acceptance": "not performed by UI Step6"
+}

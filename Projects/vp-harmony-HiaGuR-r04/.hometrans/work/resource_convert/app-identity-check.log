@@ -1,0 +1,4 @@
+[app_identity] --check
+  app icon : $media:ic_bench_launcher_layered_image
+  app name : $string:app_name = "EUDI openid4vp Bench"
+  GATE: PASS

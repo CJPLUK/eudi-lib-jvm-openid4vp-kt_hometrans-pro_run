@@ -1,0 +1,7 @@
+{
+  "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:adopt.signing:1",
+  "ok": false,
+  "set_vars": {},
+  "reason": "仅模拟器，不要求 devecocli auth login；签名未生成",
+  "note": "check_signing exit 1: configs=[]; hdc target 127.0.0.1:5555; auth status: Not logged in. No signature generation or file modification performed."
+}

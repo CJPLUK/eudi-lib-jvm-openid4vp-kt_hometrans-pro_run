@@ -1,0 +1,25 @@
+{
+  "wave": 1,
+  "wave_base": "f27d335125e00325aa867f7e954e322947a3f394",
+  "groups": [
+    1
+  ],
+  "engine": {
+    "android": {
+      "path": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench",
+      "initialized": true,
+      "lastIndexed": "2026-11-26T18:25:19.765Z",
+      "fileCount": 98,
+      "degraded": false,
+      "reason": null
+    },
+    "hmos": {
+      "path": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei",
+      "initialized": true,
+      "lastIndexed": "2026-11-27T14:41:21.583Z",
+      "fileCount": 86,
+      "degraded": false,
+      "reason": null
+    }
+  }
+}

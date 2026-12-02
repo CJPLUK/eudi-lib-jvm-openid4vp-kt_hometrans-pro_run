@@ -1,0 +1,160 @@
+{
+ "schema": "a2h-capture-audit/1",
+ "generated_at": "2026-11-30T11:49:39.524Z",
+ "ui_info": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info",
+ "ok": true,
+ "degraded": true,
+ "summary": {
+  "pages": 2,
+  "captured": 2,
+  "source_only": 0,
+  "scrollable": 1,
+  "scroll_complete": 0,
+  "scroll_gap": 0,
+  "scroll_degraded": 1,
+  "blank_gap": 0,
+  "screenshot_gap": 0,
+  "pages_json_rows": 2,
+  "manifest_rows": 2,
+  "waivers": 0,
+  "blocking": 0,
+  "warnings": 0,
+  "sweep_disabled": false,
+  "waived_gaps": 0,
+  "degraded_findings": 1,
+  "degraded_unwaived": 1
+ },
+ "pages": [
+  {
+   "page_id": "page_0001_MainActivity",
+   "dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity",
+   "tier": "captured",
+   "node": "activity:MainActivity",
+   "label": "MainActivity",
+   "frames": 20,
+   "screenshots": [
+    "page_0001_MainActivity/screenshot.png",
+    "page_0001_MainActivity/screenshot_scroll_1.png",
+    "page_0001_MainActivity/screenshot_scroll_2.png",
+    "page_0001_MainActivity/screenshot_scroll_3.png",
+    "page_0001_MainActivity/screenshot_scroll_4.png",
+    "page_0001_MainActivity/screenshot_scroll_5.png",
+    "page_0001_MainActivity/screenshot_scroll_6.png",
+    "page_0001_MainActivity/screenshot_scroll_7.png",
+    "page_0001_MainActivity/screenshot_scroll_8.png",
+    "page_0001_MainActivity/screenshot_scroll_9.png",
+    "page_0001_MainActivity/screenshot_scroll_10.png",
+    "page_0001_MainActivity/screenshot_scroll_11.png",
+    "page_0001_MainActivity/screenshot_scroll_12.png",
+    "page_0001_MainActivity/screenshot_scroll_13.png",
+    "page_0001_MainActivity/screenshot_scroll_14.png",
+    "page_0001_MainActivity/screenshot_scroll_15.png",
+    "page_0001_MainActivity/screenshot_scroll_16.png",
+    "page_0001_MainActivity/screenshot_scroll_17.png",
+    "page_0001_MainActivity/screenshot_scroll_18.png",
+    "page_0001_MainActivity/screenshot_scroll_19.png",
+    "page_0001_MainActivity/screenshot_scroll_20.png"
+   ],
+   "view_trees": [
+    "page_0001_MainActivity/view.xml",
+    "page_0001_MainActivity/view_scroll_1.xml",
+    "page_0001_MainActivity/view_scroll_2.xml",
+    "page_0001_MainActivity/view_scroll_3.xml",
+    "page_0001_MainActivity/view_scroll_4.xml",
+    "page_0001_MainActivity/view_scroll_5.xml",
+    "page_0001_MainActivity/view_scroll_6.xml",
+    "page_0001_MainActivity/view_scroll_7.xml",
+    "page_0001_MainActivity/view_scroll_8.xml",
+    "page_0001_MainActivity/view_scroll_9.xml",
+    "page_0001_MainActivity/view_scroll_10.xml",
+    "page_0001_MainActivity/view_scroll_11.xml",
+    "page_0001_MainActivity/view_scroll_12.xml",
+    "page_0001_MainActivity/view_scroll_13.xml",
+    "page_0001_MainActivity/view_scroll_14.xml",
+    "page_0001_MainActivity/view_scroll_15.xml",
+    "page_0001_MainActivity/view_scroll_16.xml",
+    "page_0001_MainActivity/view_scroll_17.xml",
+    "page_0001_MainActivity/view_scroll_18.xml",
+    "page_0001_MainActivity/view_scroll_19.xml",
+    "page_0001_MainActivity/view_scroll_20.xml"
+   ],
+   "scroll": {
+    "scrollers": [
+     {
+      "frame": "view.xml",
+      "class": "android.widget.ScrollView",
+      "bounds": "[24,654][1056,2313]",
+      "resource_id": ""
+     }
+    ],
+    "frames": 20,
+    "completeness": "truncated",
+    "source_scrollable": false,
+    "probe": null,
+    "verdict": "degraded"
+   },
+   "pixels": {
+    "verdict": "accepted",
+    "level": "rich",
+    "reasons": [],
+    "frame": "screenshot.png"
+   },
+   "gaps": [
+    {
+     "code": "scroll_truncated",
+     "detail": "completeness=truncated, 20 frame(s); 1 scroller(s)"
+    }
+   ],
+   "warnings": [],
+   "blocking": [],
+   "degraded": [
+    {
+     "code": "scroll_truncated",
+     "detail": "completeness=truncated, 20 frame(s); 1 scroller(s)"
+    }
+   ]
+  },
+  {
+   "page_id": "page_0002_ApiActivity",
+   "dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0002_ApiActivity",
+   "tier": "captured",
+   "node": "activity:ApiActivity",
+   "label": "ApiActivity",
+   "frames": 0,
+   "screenshots": [
+    "page_0002_ApiActivity/screenshot.png"
+   ],
+   "view_trees": [
+    "page_0002_ApiActivity/view.xml"
+   ],
+   "scroll": {
+    "scrollers": [],
+    "frames": 0,
+    "completeness": "no-container",
+    "source_scrollable": false,
+    "probe": null,
+    "verdict": "ok"
+   },
+   "pixels": {
+    "verdict": "accepted",
+    "level": "rich",
+    "reasons": [],
+    "frame": "screenshot.png"
+   },
+   "gaps": [],
+   "warnings": [],
+   "blocking": [],
+   "degraded": []
+  }
+ ],
+ "blocking": [],
+ "degraded_findings": [
+  {
+   "page_id": "page_0001_MainActivity",
+   "code": "scroll_truncated",
+   "detail": "completeness=truncated, 20 frame(s); 1 scroller(s)"
+  }
+ ],
+ "warnings": [],
+ "waivers": []
+}

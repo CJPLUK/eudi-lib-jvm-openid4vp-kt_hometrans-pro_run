@@ -1,0 +1,9 @@
+[1m
+Callees of "ClaimPath" (2):
+[0m
+[36mmethod      [0m[37mclaimPathElement[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:201[0m
+
+[36mclass       [0m[37mClaimPath[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:40[0m
+

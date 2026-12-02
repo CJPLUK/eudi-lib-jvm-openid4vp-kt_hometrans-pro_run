@@ -1,0 +1,11 @@
+I2: Android index read-only per user; existing current-run index query Activities verified. No source writes.
+I2: hmos sync ok; state_docs available; api_docs available; homecheck installed and SDK paths available.
+I3 baseline 1c5e0878162f698291ef5b78c1312c93d33c09db, 1 file .gitignore. Docs baseline present; seed skipped.
+I4 wiring 32 paths: framework31 abilities1 database0 routes0. shared_layer auto source_kind android MVVM true review2 width10 max32.
+S0 wave1 group1 g01-vpapp specs2 scenarios51 chunks2 (7,44); chunk2 atomic oversized. F0 skipped members<2.
+w0 sync ok lastIndexed2026-11-30T12:09:28.632Z duration1272ms
+chunk:g1c1 evidence completed stateDocs available commit62575a0fa12f1f8ead1662184ec4ef59cb29c13c; API doc budget gap per commit-info manual follow-up. Device verification pending B3.
+chunk:g1c2 attempt1 evidence failed reason issues validation_failure; 44-scenario implementation chain incomplete; no commit/build/device acceptance. Native retry claimed attempt2; retains same worktree and validated design, baseDirty ClaimPath/Dcql.
+attempt2 evidence failed issues; content-exhausted; G1 failed, so1+so2 failed as a group, no landing; failed branch and nine partial files preserved for evidence, not delivery.
+B2 check_permissions.ts exit2: [ERROR] no module.json5 found under the project root: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02
+Stopped at native permission-completeness check; no substitute check, no tooling/state patch, no B3/build/smoke or protocol acceptance claimed.

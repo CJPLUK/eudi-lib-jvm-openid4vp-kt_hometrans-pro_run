@@ -1,0 +1,7 @@
+[app_identity]
+  Android icon / name: @drawable/ic_bench_launcher / @string/app_name
+  app.json5 icon      : $media:ic_bench_launcher_layered_image
+  app.json5 label     : $string:app_name = "EUDI openid4vp Bench"
+  app name qualifiers: base
+  AppScope files     : 3
+  json5 fields edited: 5

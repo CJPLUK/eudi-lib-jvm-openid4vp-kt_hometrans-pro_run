@@ -1,0 +1,63 @@
+{
+  "schema": "spec_group_plan/v2",
+  "generated_at": "2026-11-26T18:42:42.784Z",
+  "config": {
+    "specs_json": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/reqgen/run-20261126-182504/generation/pages/specs.json",
+    "specs_json_sha256": "d860b7c4de0866f470d775cc35d5bc7987464b941a4a530bb0913e6825f823d8",
+    "hmos": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony",
+    "design_dir": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/spec_design",
+    "grouping": "dir",
+    "design_granularity": "chunk",
+    "max_scenarios_per_chunk": 32
+  },
+  "groups": [
+    {
+      "G": 1,
+      "group_id": "g01-vpapp",
+      "specs": [
+        {
+          "so_id": 1,
+          "index": 1,
+          "spec_file": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/reqgen/run-20261126-182504/generation/pages/g01-vpapp/公开调用目录与实时搜索-SPEC.md",
+          "spec_stem": "公开调用目录与实时搜索-SPEC",
+          "ui_sequence": "",
+          "scenarios": 5
+        },
+        {
+          "so_id": 2,
+          "index": 2,
+          "spec_file": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/reqgen/run-20261126-182504/generation/pages/g01-vpapp/公开调用参数执行与真实结果-SPEC.md",
+          "spec_stem": "公开调用参数执行与真实结果-SPEC",
+          "ui_sequence": "",
+          "scenarios": 52
+        }
+      ],
+      "total_scenarios": 57,
+      "group_ui_sequence": "",
+      "merged_spec": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/spec_group_1/merged_spec.md",
+      "chunks": [
+        {
+          "spec_ids": [
+            1
+          ],
+          "scenario_count": 5,
+          "oversized": false,
+          "spec_file": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/spec_group_1/chunk_1_spec.md",
+          "design_file": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/spec_design/SPEC_DESIGN_G1_c1.md",
+          "ui_sequence": ""
+        },
+        {
+          "spec_ids": [
+            2
+          ],
+          "scenario_count": 52,
+          "oversized": true,
+          "spec_file": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/spec_group_1/chunk_2_spec.md",
+          "design_file": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/spec_design/SPEC_DESIGN_G1_c2.md",
+          "ui_sequence": ""
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

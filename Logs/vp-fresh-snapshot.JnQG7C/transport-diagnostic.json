@@ -1,0 +1,41 @@
+[
+  {
+    "case": "as_passed",
+    "send": [
+      0,
+      "",
+      ""
+    ],
+    "evidence": [
+      1,
+      "total 16\ndrwxrwxrwx 2 u0_a207 u0_a207 4096 2026-11-27 17:32 .\ndrwx------ 3 u0_a207 u0_a207 4096 2026-11-27 17:32 ..\n",
+      "cat: vp_diag_as_passed/tar.log: No such file or directory\ncat: vp_diag_as_passed/files/catalog-count.txt: No such file or directory\n"
+    ]
+  },
+  {
+    "case": "single_string",
+    "send": [
+      0,
+      "",
+      ""
+    ],
+    "evidence": [
+      0,
+      "total 28\ndrwxrwxrwx 3 u0_a207 u0_a207 4096 2026-11-27 17:32 .\ndrwx------ 4 u0_a207 u0_a207 4096 2026-11-27 17:32 ..\ndrwxrwx--x 2 u0_a207 u0_a207 4096 2026-11-27 17:31 files\n-rw-rw-rw- 1 u0_a207 u0_a207    0 2026-11-27 17:32 tar.log\n1210",
+      ""
+    ]
+  },
+  {
+    "case": "plain_arg",
+    "send": [
+      0,
+      "",
+      ""
+    ],
+    "evidence": [
+      0,
+      "total 28\ndrwxrwxrwx 3 u0_a207 u0_a207 4096 2026-11-27 17:32 .\ndrwx------ 5 u0_a207 u0_a207 4096 2026-11-27 17:32 ..\ndrwxrwx--x 2 u0_a207 u0_a207 4096 2026-11-27 17:31 files\n-rw-rw-rw- 1 u0_a207 u0_a207    0 2026-11-27 17:32 tar.log\n1210",
+      ""
+    ]
+  }
+]

@@ -1,0 +1,2 @@
+{"serving": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/utg_explore/fixtures", "port": 49788, "fixture_server_url": "http://10.0.2.2:49788/", "adb_reverse": false}
+127.0.0.1 - - [27/Nov/2026 17:19:39] "HEAD / HTTP/1.1" 200 -

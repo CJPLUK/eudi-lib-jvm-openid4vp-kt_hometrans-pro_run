@@ -1,0 +1,1 @@
+host_env check: host=unknown background_ready=false action=enable；编排 auto 已预答拒绝重启，按阻塞波次派发；宿主提供 collaboration 原生子代理工具，保持真实 report 文件接续。

@@ -1,0 +1,8 @@
+{
+ "schema": "utg-recovery/1",
+ "class": "C-locate",
+ "project": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r04",
+ "question": "Each item is ONE step that failed on the device. `screen_before` is the screen the step started from. Propose the gestures (at most 5) that achieve `goal` from that screen, using only controls you can see in the tree/screenshot: tap by resource id or exact visible text, tap the first row of the single list, back, scroll, wait. Read the edge's code to know which control fires it. Answer 'unreachable' when the screen shows the goal cannot be reached in this state (empty list, feature absent), 'cannot-tell' otherwise. Never propose coordinates.",
+ "count": 0,
+ "items": []
+}

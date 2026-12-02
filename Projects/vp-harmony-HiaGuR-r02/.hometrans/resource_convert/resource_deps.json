@@ -1,0 +1,162 @@
+{
+  "project": "vp-android-HiaGuR-r02",
+  "project_path": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r02",
+  "is_apk": false,
+  "generated_at": "2026-11-30T11:25:56.683Z",
+  "base_theme": null,
+  "res_dirs": [
+    "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r02/vpapp/src/main/res",
+    "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/resource_convert/decoded/res"
+  ],
+  "resources": [
+    {
+      "ref": "@color/bench_launcher_background",
+      "type": "color",
+      "name": "bench_launcher_background",
+      "kind": "value",
+      "resolved": true,
+      "sources": [
+        {
+          "dir": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r02/vpapp/src/main/res",
+          "rel": "values/colors.xml",
+          "tag": "color"
+        },
+        {
+          "dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/resource_convert/decoded/res",
+          "rel": "values/colors.xml",
+          "tag": "color"
+        }
+      ],
+      "origin": "file:drawable/ic_bench_launcher.xml",
+      "deps": []
+    },
+    {
+      "ref": "@drawable/ic_bench_foreground",
+      "type": "drawable",
+      "name": "ic_bench_foreground",
+      "kind": "file",
+      "resolved": true,
+      "sources": [
+        {
+          "dir": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r02/vpapp/src/main/res",
+          "rel": "drawable/ic_bench_foreground.xml"
+        },
+        {
+          "dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/resource_convert/decoded/res",
+          "rel": "drawable/ic_bench_foreground.xml"
+        }
+      ],
+      "origin": "file:drawable/ic_bench_launcher.xml",
+      "deps": []
+    },
+    {
+      "ref": "@drawable/ic_bench_launcher",
+      "type": "drawable",
+      "name": "ic_bench_launcher",
+      "kind": "file",
+      "resolved": true,
+      "sources": [
+        {
+          "dir": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r02/vpapp/src/main/res",
+          "rel": "drawable/ic_bench_launcher.xml"
+        },
+        {
+          "dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/resource_convert/decoded/res",
+          "rel": "drawable/ic_bench_launcher.xml"
+        }
+      ],
+      "origin": "manifest:AndroidManifest.xml",
+      "deps": [
+        "color/bench_launcher_background",
+        "drawable/ic_bench_foreground",
+        "color/bench_launcher_background",
+        "drawable/ic_bench_foreground"
+      ]
+    },
+    {
+      "ref": "@layout/key",
+      "type": "layout",
+      "name": "key",
+      "kind": "value",
+      "resolved": false,
+      "sources": [],
+      "origin": "source:openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt#viewbinding:KeyBinding",
+      "deps": [],
+      "reason": "file resource not found in any matching directory"
+    },
+    {
+      "ref": "@string/app_name",
+      "type": "string",
+      "name": "app_name",
+      "kind": "value",
+      "resolved": true,
+      "sources": [
+        {
+          "dir": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r02/vpapp/src/main/res",
+          "rel": "values/strings.xml",
+          "tag": "string"
+        },
+        {
+          "dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/resource_convert/decoded/res",
+          "rel": "values/strings.xml",
+          "tag": "string"
+        }
+      ],
+      "origin": "manifest:AndroidManifest.xml",
+      "deps": []
+    }
+  ],
+  "system_refs": [
+    "@android:style/Theme.Material.Light.NoActionBar"
+  ],
+  "theme_refs": [],
+  "id_refs": [],
+  "unresolved_theme_attrs": [],
+  "stages": {
+    "stage1_source_scan": {
+      "files_scanned": 86,
+      "r_refs_found": 2,
+      "android_r_refs": 0,
+      "br_refs_found": 0,
+      "annotation_refs_found": 0
+    },
+    "stage2_manifest": {
+      "manifest_path": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r02/vpapp/src/main/AndroidManifest.xml",
+      "seeds": [
+        "@drawable/ic_bench_launcher",
+        "@string/app_name",
+        "@string/app_name",
+        "@drawable/ic_bench_launcher"
+      ]
+    },
+    "stage3_file_location": {
+      "qualifier_dirs": 4,
+      "files_indexed": 4
+    },
+    "stage4_recursive": {
+      "visited_count": 5,
+      "max_depth_reached": 2
+    },
+    "stage5_theme": {
+      "base_theme": null,
+      "resolved_attr_count": 0,
+      "unresolved_attr_count": 0,
+      "resolutions": []
+    }
+  },
+  "summary": {
+    "total": 5,
+    "resolved": 4,
+    "unresolved": 1,
+    "by_type": {
+      "color": 1,
+      "drawable": 2,
+      "layout": 1,
+      "string": 1
+    },
+    "by_kind": {
+      "value": 3,
+      "file": 2
+    }
+  }
+}

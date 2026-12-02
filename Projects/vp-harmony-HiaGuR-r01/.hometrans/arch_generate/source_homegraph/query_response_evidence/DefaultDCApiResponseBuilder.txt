@@ -1,0 +1,88 @@
+HomeGraph project root: `/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01`
+Paths below are repo-relative to that root. Pass them to Read/Grep as-is, or join as `<root>/<relative>` (use `/`). Do not invent experiment/result directory prefixes.
+
+**Exploration: DefaultDCApiResponseBuilder**
+
+> **Coarse locate complete.** Treat Source + trail as already Read for these symbols. Answer from them; Avoid duplicate reads of unchanged ranges; ONE narrow Grep is OK only for residual literals / unindexed wiring — not a repo-wide storm.
+
+Local-symbol focus: **1** seed(s), **2** caller/callee neighbor(s) — compact explore (definition + edge trail, no related-file dump).
+
+**Blast radius — what depends on these (update/verify before editing)**
+
+- `DefaultDCApiResponseBuilder` (openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDCApiResponseBuilder.kt:26) — 6 callers in `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/OpenId4Vp.kt`; tests: `openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt`
+
+**Call / use trail**
+
+- `DefaultDCApiResponseBuilder` (class) — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDCApiResponseBuilder.kt:26
+  ← used by `eu.europa.ec.eudi.openid4vp` (namespace) — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/OpenId4Vp.kt:16
+  ← used by `overDcApi` (method) — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/OpenId4Vp.kt:78
+  ← used by ``if response mode is dc_api, positive consensus is assembled as vp_token JsonObject`` (method) — openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:954
+  ← used by ``if response mode is dc_api jwt, positive consensus is assembled as an encrypted response embedded in JsonObject`` (method) — openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:999
+  ← used by ``if response dc_api, negative consensus is assembled as JsonObject`` (method) — openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:1068
+  ← used by ``dc api errors are assembled as json objects`` (method) — openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:1100
+
+> Prefer these call/use sites + Source below. Avoid duplicate reads of unchanged ranges; ONE narrow Grep only for residual unindexed wiring.
+
+**Source digests**
+
+> The displayed source ranges are available as evidence. Inspect omitted ranges or changed files when needed; avoid repeating unchanged ranges.
+
+**`openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDCApiResponseBuilder.kt`** — DefaultDCApiResponseBuilder(class)
+```kotlin
+
+24	 * Default implementation of [DCApiResponseBuilder]
+25	 */
+26	internal class DefaultDCApiResponseBuilder : DCApiResponseBuilder {
+27	    override suspend fun assembleResponse(
+28	        request: ResolvedRequestObject,
+29	        consensus: Consensus,
+30	        encryptionParameters: EncryptionParameters?,
+31	    ): JsonObject {
+32	        require(consensus is Consensus.NegativeConsensus || consensus is Consensus.PositiveConsensus) {
+33	            "Invalid consensus. Expected either negative consensus or PositiveConsensus.VPTokenConsensus. " +
+34	                "Actual consensus: ${consensus::class::simpleName}"
+35	        }
+36	        val response = request.responseWith(consensus, encryptionParameters)
+37	        require(response is AuthorizationResponse.DCApi || response is AuthorizationResponse.DCApiJwt) {
+38	            "Unsupported response mode: ${response::class.simpleName} for request coming from DC API channel"
+39	        }
+40	        return doAssemble(response)
+41	    }
+42	
+43	    override fun assembleErrorResponse(error: AuthorizationRequestError): JsonObject =
+44	        buildJsonObject {
+45	            val errorCode = AuthorizationRequestErrorCode.fromError(error)
+46	            put("error", JsonPrimitive(errorCode.code))
+47	        }
+48	
+49	    private fun doAssemble(response: AuthorizationResponse): JsonObject =
+50	        when (response) {
+51	            is AuthorizationResponse.DCApi -> {
+52	                response.data.asJsonObject()
+53	            }
+54	
+55	            is AuthorizationResponse.DCApiJwt -> {
+56	                buildJsonObject {
+57	                    put("response", JsonPrimitive(response.encryptData()))
+58	                }
+59	            }
+60	
+61	            else -> {
+62	                error("Unsupported authorization response ${response::class::simpleName} for dispatching over DC API")
+63	            }
+64	        }
+65	
+66	    private fun AuthorizationResponse.DCApiJwt.encryptData(): Jwt {
+67	        val responseEncryptionSpecification = responseEncryptionSpecification
+68	        requireNotNull(responseEncryptionSpecification) { "Response Encryption specification missing" }
+69	        return responseEncryptionSpecification.encrypt(data)
+70	    }
+71	}
+72	
+```
+
+---
+> **Compact local explore complete — use the evidence shown.** Avoid duplicate reads of unchanged ranges;
+
+
+HomeGraph status=full — complete and up to date.

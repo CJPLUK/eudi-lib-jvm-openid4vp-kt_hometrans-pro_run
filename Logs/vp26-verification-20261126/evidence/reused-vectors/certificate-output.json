@@ -1,0 +1,90 @@
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "Scroll",
+        "bounds": [
+          0,
+          137,
+          1280,
+          2734
+        ],
+        "scrollable": true,
+        "children": [
+          {
+            "id": "api-arguments",
+            "type": "TextArea",
+            "text": "{\"_extension\": \"MIIErjCCApagAwIBAgIUTnVtEQzfcZfXHvA6FxBGLB+AurEwDQYJKoZIhvcNAQELBQAwIzEhMB8GA1UEAwwYRVVESVZlcmlmaWVyc0dSSXNzdWluZ0NBMB4XDTIzMTIxMTA4MjUzOFoXDTI1MTIwNzE2MTc1N1owSTEYMBYGA1UEAwwPdmVyaWZpZXJFeGFtcGxlMQ8wDQYDVQQHDAZBdGhlbnMxDzANBgNVBAgMBkF0dGlraTELMAkGA1UEBhMCR1IwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDF3t2QFWfj6CTZcN6TzgscBzb0rABsBFV0i7LlcxT44nFYX87BaDn+9Vdp9h+w5DPPO7CGjS3HKFMAgqL+FGgY7UVmWVJIqlndTu4lnyeHyjQPIz3zZrCs/0XivR+/6LHTeZFBQKeSrPnIvkVKe01DWRk1p+MfXEsHf2/YuxloW6EZ2u0GUTq1EoeU25XMz9dVzcfVOLnxxI+1xCIuTrzhgGzR90w93JgOWbOysO1//lI3VLQnr1WwraVxZD2m/PeK8bg5d7Y1v58W9nXm/1ITA/zrvu7W325X4gCgKWHSAkXxVM+knWBzITfofYvZFHWea7QAo7EyWzMkZLPnB5kLAgMBAAGjgbMwgbAwDAYDVR0TAQH/BAIwADAfBgNVHSMEGDAWgBSYEpAHtoQdXtNLz7FZ0EPTuJAjQjA7BgNVHREENDAyghN2ZXJpZmllci5leGFtcGxlLmdyhhtodHRwczovL3ZlcmlmaWVyLmV4YW1wbGUuZ3IwEwYDVR0lBAwwCgYIKwYBBQUHAwEwHQYDVR0OBBYEFHMc7VMopZlAysU6gtxuoJQDWYGrMA4GA1UdDwEB/wQEAwIFoDANBgkqhkiG9w0BAQsFAAOCAgEAYMoknZcoOqAlH+DSEPilQJKAzDrkNoH1p68/lhSi0iMazT832TWhT2gvOp5FhXR0bJJvWHzCRn7SDO702nlRhUc+qbBHs/Smtk1lUi02W+xZH77aBKkXDYnHJXrzX/5tfXcTD+Ma4VoKAFxqGK76juw6WykTkRoAvjJPOJ9Il3hDGyzfsW1T0JXtNQY0CaTXIdbQunGtrXrC52912Yg+SJm3RX/AapV08RKAlYxnp1AmcdJ5W3M9hc60Gj5E6xDU3CKv6qpVm00n9MfTdvK9ydtCSKk/xfFLDb7txXUwfeUADaB6iAET3pu8sDWvJQ6FBElgkOI8f/vebHfWTSYN7Zyf4ca7fuXLOg3Z53FvysfMU6wH4WXlO0gQwVvE6D4ryHQYd5o4htmM3aktlhw1lWukRGjA+eA9p2/QlBf3YwcEvNs3SIWFnvOrMuMqq/zIHQj8jBDs8pJmIqY3ifVSqyFwtR/XWKwNezOtejmOjz93P+KgXa2r9bJgrpfuSbLBOxiy3/Gc74q01BWS8OoTGs7tvLz0A+5qTtVYXVMRyyQnjGfswdGwfCBLC8sXfqduQD/COggJibHt2y9f22f6N29sVVK0xaLP5+uV/WYU0fU0+jfSLIpuXW+dEUDylvz876/wO0Jry+aG90TBJRkYtTeQ+DUkZHwyODKMD64GM5g=\"}",
+            "bounds": [
+              32,
+              137,
+              1248,
+              1097
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Text",
+            "text": "复杂参数可填构造器字段；接口可填 {\"$type\":\"完整具体类型名\", ...字段} 或现有对象引用。省略的可选构造参数使用库默认值。HTTP 客户端默认使用真实网络；填写 responses 可指定可复现的模拟响应。",
+            "bounds": [
+              32,
+              1096,
+              1248,
+              1452
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Button",
+            "bounds": [
+              32,
+              1452,
+              1248,
+              1620
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "type": "Text",
+                "text": "运行 legalName()",
+                "bounds": [
+                  60,
+                  1508,
+                  1220,
+                  1565
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "Text",
+            "text": "调用失败：Error\n_extension: X509Certificate needs a factory result object reference or concrete $type\n    at anonymous apibench (features/apibench/src/main/ets/invocation/ModelInvocation.ets:26:40)\n    at decodeArguments apibench (features/apibench/src/main/ets/invocation/ModelInvocation.ets:14:18)\n    at execute apibench (features/apibench/src/main/ets/invocation/PublicInvocation.ets:15:88)\n    at run apibench (features/apibench/src/main/ets/viewmodel/ApiViewModel.ets:75:25)\n    at anonymous entry (products/entry/src/main/ets/pages/ApiPage.ets:83:34)\n",
+            "bounds": [
+              32,
+              1620,
+              1248,
+              2702
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+]
+
+New cli version 1.3.13-alpha available, run `devecocli update` to update
+New docs version 1.3.13-alpha available, run `devecocli docs update` to upgrade

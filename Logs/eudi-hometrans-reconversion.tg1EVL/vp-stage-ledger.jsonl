@@ -1,0 +1,18 @@
+{"event":"run_start","profile":"full","from_node":"bootstrap","resume":false,"spec_engine":"page-specgen","at":"2026-11-26T18:22:20.322Z"}
+{"event":"node","node":"bootstrap","status":"done","at":"2026-11-26T18:22:20.398Z"}
+{"event":"node","node":"discover.android_index","status":"done","at":"2026-11-26T18:22:20.455Z"}
+{"event":"node","node":"discover.arch","status":"done","at":"2026-11-26T18:22:20.512Z"}
+{"event":"node","node":"boot.workspace","status":"done","at":"2026-11-26T18:22:20.569Z"}
+{"event":"node","node":"discover.utg_static","status":"done","at":"2026-11-26T18:23:43.267Z"}
+{"event":"node","node":"review.arch","status":"done","at":"2026-11-26T18:23:43.346Z"}
+{"event":"node","node":"discover.utg_snapshot","status":"done","at":"2026-11-26T18:23:43.483Z"}
+{"event":"node","node":"ui.batch","status":"failed","reason":"state_doc.mjs check exit 1: resolved=26; mix-migration / mix-usage / mix-usage-pre19 unresolved under 状态管理V1-V2迁移指导/ (docs were reorganised or retitled; update DOCS in state_doc.mjs). 原流程要求人工确认是否无官方文档转换；auto 模式无此安全默认，按 policy.leaf_questions 返回 ok:false；未修改技能映射、未绕过门禁。","at":"2026-11-26T18:25:04.502Z"}
+{"event":"node","node":"review.ui_batch","status":"done","at":"2026-11-26T18:25:04.662Z"}
+{"event":"node","node":"enrich.spec_gen","status":"done","reason":"published completeness=incomplete-known; incomplete={\"failedShards\":[\"g01-vpapp\"],\"unresolvedReasonCodes\":[\"group-failed\"]}; delivery_status=failed; native G4 Api edge token failed in 3 attempts","at":"2026-11-26T18:40:48.600Z"}
+{"event":"node","node":"review.spec_gen","status":"done","at":"2026-11-26T18:40:48.693Z"}
+{"event":"node","node":"enrich.module_docs","status":"done","at":"2026-11-26T18:42:02.541Z"}
+{"event":"node","node":"barrier.l2_enrich","status":"done","at":"2026-11-26T18:42:02.566Z"}
+{"event":"node","node":"adopt.signing","status":"failed","reason":"仅模拟器，不要求 devecocli auth login；签名未生成。check_signing configs=[]；devecocli auth status: Not logged in","at":"2026-11-26T18:42:25.221Z"}
+{"event":"node","node":"adopt.specs_json","status":"done","at":"2026-11-26T18:42:25.279Z"}
+{"event":"node","node":"logic.spec_pipeline","status":"failed","reason":"check_spec_pipeline_done exit 3: all 1 groups failed; no code landed; groups_terminal=true finalized=true groups_done=0 groups_failed=1 specs_done=0 specs_failed=2 open_chunks=0 final_build=SUCCESS homecheck=pass smoke=PASS; coding missing_proof: UI catalog/search/count/detail anchors absent","at":"2026-11-26T18:56:20.530Z"}
+{"event":"node","node":"logic.finalize","status":"done","reason":"报告已写；原生兜底构建 SUCCESS，仅模板壳；迁移验收未通过，UI failed，业务 0/2，全部 soft failures 与 SPEC incomplete-known 已列明","at":"2026-11-26T18:59:03.202Z"}

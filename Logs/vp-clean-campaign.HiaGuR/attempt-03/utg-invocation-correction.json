@@ -1,0 +1,8 @@
+{
+  "locale_probe_stdout": "",
+  "initial_phase_a_args": [
+    "--lang",
+    "en-US"
+  ],
+  "correction": "设备 locale 输出为空，应省略 --lang；重新执行 Phase A，并在 Phase B 同样省略 --lang。此为本叶子内纠正调用，未创建新 Runner run。"
+}

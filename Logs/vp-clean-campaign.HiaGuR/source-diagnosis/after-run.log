@@ -1,0 +1,3 @@
+调用完成
+@1 : eu.europa.ec.eudi.openid4vp.PreregisteredClient
+PreregisteredClient(clientId=diag246, legalName=BenchVerifier, jarConfig=(ES256, {"keys":[{"kty":"EC","use":"sig","crv":"P-256","kid":"diag-246","x":"zkTLfa_56qNjkw8iFQlEt_4q1gRJi5JIwuUsDH74L1A","y":"-KmZ6aBGn-UyerOOhsg81061J9IIvsZ6dzu7AY3gsWc","alg":"ES256"}]}))

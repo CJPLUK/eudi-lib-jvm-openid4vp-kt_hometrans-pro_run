@@ -1,0 +1,10 @@
+--- a/vpapp/src/main/kotlin/Activities.kt
++++ b/vpapp/src/main/kotlin/Activities.kt
+@@ -29,6 +29,7 @@
+ class MainActivity : BenchActivity() {
+     override fun onCreate(state: Bundle?) {
+         super.onCreate(state)
++        filesDir.resolve("catalog-count.txt").writeText(Catalog.all.size.toString())
+         title = if(packageName.endsWith("openid4vp")) "EUDI OpenID4VP API 测试" else "EUDI OpenID4VCI API 测试"
+         val root=column()
+         root.addView(label(title.toString()).also { it.textSize=22f; it.setTextColor(Color.BLACK) })

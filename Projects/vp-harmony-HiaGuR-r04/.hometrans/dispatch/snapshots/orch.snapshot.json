@@ -1,0 +1,24 @@
+{
+  "ledger": {
+    "mtimeMs": 1796213535977.236,
+    "size": 938
+  },
+  "state": null,
+  "units": {
+    "chunk:g1c1": {
+      "state": "dispatched",
+      "files": {
+        "logs/HEAD": {
+          "mtimeMs": 1796213525909.555,
+          "size": 296
+        },
+        "COMMIT_EDITMSG": null,
+        "commit-info.md": null,
+        "issues.md": null,
+        "wiring.md": null,
+        "state_docs_used.md": null
+      }
+    }
+  },
+  "deadline": "2026-12-02T12:42:06.223Z"
+}

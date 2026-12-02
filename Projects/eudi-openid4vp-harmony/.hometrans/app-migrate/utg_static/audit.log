@@ -1,0 +1,7 @@
+[audit] nodes=4 edges=3 orphans=3 (non-entry 1) kind_unknown=0 unlabelled_edges=3
+[audit] by_kind={'activity': 4}
+[audit] by_mechanism={'startActivity-explicit': 3}
+[audit] by_provenance={'static:homegraph': 3}
+[audit] interactions=0 unresolved_interactions=0 ownerless_interactions=6 interaction_review=pending
+[audit] INFO: Non-entry nodes with no inbound edge: activity:bench.openid4vp.ui.ApiActivity
+[audit] WARN: 3/3 edges carry no on-screen label (100%). Dynamic exploration navigates by label, so these edges are not actionable. Check that label resolution covered this project's label sources (menu XML android:title, layout contentDescription/text, manifest android:label).

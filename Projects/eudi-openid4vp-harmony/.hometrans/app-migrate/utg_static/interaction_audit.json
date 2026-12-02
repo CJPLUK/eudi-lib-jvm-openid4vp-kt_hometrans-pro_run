@@ -1,0 +1,13 @@
+{
+  "status": "pending",
+  "count": 0,
+  "unresolved": 0,
+  "ownerless": 6,
+  "limitations": [
+    "Inventory covers XML onClick and setOnClickListener, not every event API.",
+    "Bounded source windows are evidence candidates, not a call-graph proof.",
+    "Resolve includes, binding expressions, inherited handlers and shared factories manually when ambiguous."
+  ],
+  "prescreened": 6,
+  "items": []
+}

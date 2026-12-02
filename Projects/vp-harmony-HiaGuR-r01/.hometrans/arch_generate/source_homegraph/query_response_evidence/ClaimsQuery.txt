@@ -1,0 +1,99 @@
+HomeGraph project root: `/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01`
+Paths below are repo-relative to that root. Pass them to Read/Grep as-is, or join as `<root>/<relative>` (use `/`). Do not invent experiment/result directory prefixes.
+
+**Exploration: ClaimsQuery**
+
+> **Coarse locate complete.** Treat Source + trail as already Read for these symbols. Answer from them; Avoid duplicate reads of unchanged ranges; ONE narrow Grep is OK only for residual literals / unindexed wiring — not a repo-wide storm.
+
+Local-symbol focus: **1** seed(s), **2** caller/callee neighbor(s) — compact explore (definition + edge trail, no related-file dump).
+
+**Blast radius — what depends on these (update/verify before editing)**
+
+- `ClaimsQuery` (openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:448) — 7 callers in `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt`, `vpapp/src/main/kotlin/BenchBindings9.kt`; tests: `openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt`, `vpapp/src/test/kotlin/bench/FixtureContracts.kt`, `vpapp/src/test/kotlin/bench/P1PresentationContractsTest.kt`, `vpapp/src/test/kotlin/bench/SerializerFactoryTest.kt`
+
+**Call / use trail**
+
+- `ClaimsQuery` (class) — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:448
+  ← used by `sdJwtVc` (method) — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:461
+  ← used by `mdoc` (method) — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:467
+  ← used by `testCredentialQuery` (function) — openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:1118
+
+> Prefer these call/use sites + Source below. Avoid duplicate reads of unchanged ranges; ONE narrow Grep only for residual unindexed wiring.
+
+**Source digests**
+
+> The displayed source ranges are available as evidence. Inspect omitted ranges or changed files when needed; avoid repeating unchanged ranges.
+
+**`openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt`** — ClaimsQuery(class)
+```kotlin
+
+446	}
+447	
+448	@Serializable
+449	data class ClaimsQuery(
+450	    @SerialName(OpenId4VPSpec.DCQL_ID) val id: ClaimId? = null,
+451	    @Required @SerialName(OpenId4VPSpec.DCQL_PATH) val path: ClaimPath,
+452	    @SerialName(OpenId4VPSpec.DCQL_VALUES) val values: JsonArray? = null,
+453	    @SerialName(OpenId4VPSpec.DCQL_MSO_MDOC_INTENT_TO_RETAIN) override val intentToRetain: Boolean? = null,
+454	) : MsoMdocClaimsQueryExtension,
+455	    java.io.Serializable {
+456	    init {
+457	        values?.ensureContainsOnlyPrimitives()
+458	    }
+459	
+460	    companion object {
+461	        fun sdJwtVc(
+462	            id: ClaimId? = null,
+463	            path: ClaimPath,
+464	            values: JsonArray? = null,
+465	        ): ClaimsQuery = ClaimsQuery(id, path, values, null)
+466	
+467	        fun mdoc(
+468	            id: ClaimId? = null,
+469	            path: ClaimPath,
+470	            values: JsonArray? = null,
+471	            intentToRetain: Boolean? = null,
+472	        ): ClaimsQuery = ClaimsQuery(id, path, values, intentToRetain).also { ensureMsoMdoc(it) }
+473	
+474	        fun mdoc(
+475	            id: ClaimId? = null,
+476	            namespace: String,
+477	            claimName: String,
+478	            values: JsonArray? = null,
+479	            intentToRetain: Boolean? = null,
+480	        ): ClaimsQuery = mdoc(id, ClaimPath.claim(namespace).claim(claimName), values, intentToRetain)
+481	
+482	        fun ensureMsoMdoc(claimsQuery: ClaimsQuery) {
+483	            require(2 == claimsQuery.path.value.size) {
+484	                "ClaimPaths for MSO MDoc based formats must have exactly two elements"
+485	            }
+486	            require(claimsQuery.path.value.all { it is ClaimPathElement.Claim }) {
+487	                "ClaimPaths for MSO MDoc based formats must contain only Claim ClaimPathElements"
+488	            }
+489	        }
+490	
+491	        fun ensureNotMsoMdoc(claimsQuery: ClaimsQuery) {
+492	            require(null == claimsQuery.intentToRetain) {
+493	                "'${OpenId4VPSpec.DCQL_MSO_MDOC_INTENT_TO_RETAIN}' can be used only with MSO MDoc based formats"
+494	            }
+495	        }
+496	
+497	        fun JsonArray.ensureContainsOnlyPrimitives() {
+498	            val nonPrimitiveElements =
+499	                mapIndexedNotNull { index, jsonElement ->
+500	                    if (jsonElement !is JsonPrimitive || jsonElement == JsonNull) {
+501	                        index
+502	                    } else {
+503	                        null
+504	                    }
+505	                }
+506	            require(nonPrimitiveElements.isEmpty()) {
+507	                "${OpenId4VPSpec.DCQL_VALUES} should contain only primitive, non-null, elements. Violati
+... (trimmed — answer from visible lines; do not Read the rest)
+```
+
+---
+> **Compact local explore complete — use the evidence shown.** Avoid duplicate reads of unchanged ranges;
+
+
+HomeGraph status=full — complete and up to date.

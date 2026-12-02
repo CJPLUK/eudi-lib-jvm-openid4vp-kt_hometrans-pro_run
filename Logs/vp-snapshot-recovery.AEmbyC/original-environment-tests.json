@@ -1,0 +1,12 @@
+[
+  {
+    "persistent": true,
+    "result": "FAIL",
+    "error": "restore_app_data failed before any app data was removed: tar did not finish the unpack"
+  },
+  {
+    "persistent": false,
+    "result": "FAIL",
+    "error": "restore_app_data failed before any app data was removed: tar did not finish the unpack"
+  }
+]

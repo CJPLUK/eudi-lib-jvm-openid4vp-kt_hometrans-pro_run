@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "build": "SUCCESS",
+  "command": "devecocli build --modules bench",
+  "output_hap_paths": [
+    "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/products/bench/build/default/outputs/default/bench-default-unsigned.hap"
+  ],
+  "build_type": "Unsigned HAP",
+  "detected_mode": "unsigned \u2014 app.signingConfigs is empty",
+  "signing": null,
+  "build_profile": "untouched (SHA-256 verified)",
+  "iterations": 1,
+  "total_errors_fixed": 0,
+  "changes": [],
+  "commit": null,
+  "note": "Native compile gate passed; no source fixes or commit required. Entry module is products/bench per authoritative root build-profile.json5. Skill has no report output input; caller-requested report directory used."
+}

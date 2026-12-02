@@ -1,0 +1,41 @@
+<!-- state_doc key=api-preferences catalog=harmonyos-references slug=js-apis-data-preferences devecocli=1.3.12 -->
+### getSync^10+^
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+getSync(key: string, defValue: ValueType): ValueType
+
+从缓存的Preferences实例中获取键对应的值，如果值为null或者非默认值类型，返回默认数据defValue，此为同步接口。
+
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
+
+**系统能力：** SystemCapability.DistributedDataManager.Preferences.Core
+
+**参数：**
+
+|参数名|类型|必填|说明|
+|:-------|:----------------------|:-|:---------------------------------------------|
+|key|string|是|要获取的存储Key名称，不能为空，最大长度限制为[MAX_KEY_LENGTH](#常量)。|
+|defValue|[ValueType](#valuetype)|是|默认返回值。|
+
+**返回值：**
+
+|类型|说明|
+|:----------------------|:-------|
+|[ValueType](#valuetype)|返回键对应的值。|
+
+**错误码：**
+
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal.md)和[用户首选项错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-preferences.md)。
+
+|错误码ID|错误信息|
+|:-------|:-------------------------------------------------------------------------------------------------------------------------------------------|
+|401|Parameter error. Possible causes:1. Mandatory parameters are left unspecified;2. Incorrect parameter types;3. Parameter verification failed.|
+|15500000|Inner error. 适用版本：11+|
+
+**示例：**
+
+```ts
+let value: preferences.ValueType = dataPreferences.getSync('startup', 'default');
+```
+

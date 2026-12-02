@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "validation_status": "incomplete",
+  "blocking_errors": [
+    {
+      "code": "preferences_empty_state_contract",
+      "message": "preferences document must use the exact empty-state format when corresponding storage does not exist"
+    },
+    {
+      "code": "invented_preferences_content",
+      "message": "preferences_design.md contains store or key content although no key-value storage was recovered"
+    }
+  ],
+  "warnings": [],
+  "inspection": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/inspection.json",
+  "reconcile_mode": false,
+  "storage_presence": {
+    "database": false,
+    "preferences": false
+  },
+  "documents": {
+    "database": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/database_design.md",
+    "preferences": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/preferences_design.md"
+  },
+  "statistics": {
+    "inspection_databases": 0,
+    "document_databases": 0,
+    "inspection_preference_stores": 0,
+    "document_preference_stores": 1
+  }
+}

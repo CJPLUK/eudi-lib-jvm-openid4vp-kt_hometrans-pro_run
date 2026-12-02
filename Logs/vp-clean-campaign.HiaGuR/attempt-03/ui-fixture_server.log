@@ -1,0 +1,2 @@
+{"serving": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/utg_explore/fixtures", "port": 65000, "fixture_server_url": "http://10.0.2.2:65000/", "adb_reverse": false}
+127.0.0.1 - - [30/Nov/2026 13:00:16] "HEAD / HTTP/1.1" 200 -

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="eu.europa.ec.eudi.openid4vp.ClientTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-30T12:36:04.516Z" hostname="local-user" time="0.184">
+  <properties/>
+  <testcase name="legal name$eu_europa_ec_eudi_openid4vp_test()" classname="eu.europa.ec.eudi.openid4vp.ClientTest" time="0.184"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

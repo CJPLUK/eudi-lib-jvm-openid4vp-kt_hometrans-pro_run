@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="bench.SerializerFactoryTest" tests="24" skipped="0" failures="0" errors="0" timestamp="2026-11-30T13:02:04.364Z" hostname="local-user" time="0.008">
+  <properties/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_833]" classname="bench.SerializerFactoryTest" time="0.002"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_867]" classname="bench.SerializerFactoryTest" time="0.0"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_884]" classname="bench.SerializerFactoryTest" time="0.001"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_886]" classname="bench.SerializerFactoryTest" time="0.0"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_903]" classname="bench.SerializerFactoryTest" time="0.0"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_906]" classname="bench.SerializerFactoryTest" time="0.0"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_910]" classname="bench.SerializerFactoryTest" time="0.001"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_911]" classname="bench.SerializerFactoryTest" time="0.0"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_924]" classname="bench.SerializerFactoryTest" time="0.001"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_925]" classname="bench.SerializerFactoryTest" time="0.0"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_926]" classname="bench.SerializerFactoryTest" time="0.0"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_930]" classname="bench.SerializerFactoryTest" time="0.001"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_939]" classname="bench.SerializerFactoryTest" time="0.0"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_942]" classname="bench.SerializerFactoryTest" time="0.0"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_944]" classname="bench.SerializerFactoryTest" time="0.0"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_945]" classname="bench.SerializerFactoryTest" time="0.0"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_947]" classname="bench.SerializerFactoryTest" time="0.001"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_961]" classname="bench.SerializerFactoryTest" time="0.0"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_962]" classname="bench.SerializerFactoryTest" time="0.0"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_963]" classname="bench.SerializerFactoryTest" time="0.0"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_1079]" classname="bench.SerializerFactoryTest" time="0.001"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_1117]" classname="bench.SerializerFactoryTest" time="0.0"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_1154]" classname="bench.SerializerFactoryTest" time="0.0"/>
+  <testcase name="encodesDecodesAndRejectsInvalidInput[openid4vp_1207]" classname="bench.SerializerFactoryTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

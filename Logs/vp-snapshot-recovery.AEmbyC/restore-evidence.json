@@ -1,0 +1,17 @@
+{
+  "device": "emulator-5590",
+  "app": "eu.eudi.bench.openid4vp",
+  "filename": "files/catalog-count.txt",
+  "initial_launch_count": 1210,
+  "snapshot": "/Volumes/AndroidDev/Logs/vp-snapshot-recovery.AEmbyC/campaign/snapshots/fresh.tar",
+  "archive_count": 1210,
+  "file_absent_after_clear": true,
+  "native_restore_action": {
+    "type": "restore_app_data",
+    "archive": "/Volumes/AndroidDev/Logs/vp-snapshot-recovery.AEmbyC/campaign/snapshots/fresh.tar",
+    "clear_dirs": "all"
+  },
+  "app_process_running_at_restored_read": false,
+  "restored_before_launch": 1210,
+  "after_relaunch": 1210
+}

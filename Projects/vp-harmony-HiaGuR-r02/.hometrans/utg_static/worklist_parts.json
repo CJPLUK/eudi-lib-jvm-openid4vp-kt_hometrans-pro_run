@@ -1,0 +1,17 @@
+{
+ "size": 40,
+ "parts": [
+  {
+   "stage": "view_interactions",
+   "worklist": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/utg_static/view_interactions_worklist.part0.json",
+   "answers": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/utg_static/view_interactions_answers.part0.json",
+   "items": 2
+  },
+  {
+   "stage": "nl_hints",
+   "worklist": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/utg_static/nl_hints_worklist.part0.json",
+   "answers": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/utg_static/nl_hints_answers.part0.json",
+   "items": 1
+  }
+ ]
+}

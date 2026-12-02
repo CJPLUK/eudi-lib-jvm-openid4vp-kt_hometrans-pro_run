@@ -1,0 +1,22 @@
+{
+  "i18n/mirror-drift-baseline.json": "3a414ecce33ee8d2cf5df78c810573022f90053201e1a154efcd1c1cc8206647",
+  "i18n/skills/a2h-app-migrate/references/workflow.yaml": "8ad198694d33162e70a25c6d2f06b0cd060871008a0cc11c8d1ae71e32d16c0e",
+  "i18n/skills/a2h-app-migrate/test/test_finalize.mjs": "42827db44f34eb2f786340a4397b3bbd3258e9ef300667e5d8c3c46fcfe20bea",
+  "i18n/skills/a2h-page-specgen/SKILL.md": "9c6c6c453fbd1acfc91b7501f248b87c9d4deb349aa2d9d374fc304948b61e7c",
+  "i18n/skills/a2h-page-specgen/references/gates.md": "d42c0444bfead886c76b81753684c031aa446f2f0463a79f25e6c2f2bd3e99c4",
+  "i18n/skills/a2h-page-specgen/references/spec-template.md": "0fdf1b7f223f526506f57d0ea399212740bd9ac194b274f334c7b9a2abe336f7",
+  "i18n/skills/a2h-page-specgen/scripts/gate.mjs": "a80dc760c0a4ab5ec55b7bf01279c9892d0e8455ebf5e3224dfa34ee61d7ce59",
+  "i18n/skills/a2h-page-specgen/scripts/test/behavior-finalize.test.mjs": "eb13fa145678c9787f9ae456a4a3f4bd6ae1c558ee3a011a0ffbf41ea35d7b1b",
+  "i18n/skills/a2h-page-specgen/scripts/test/gate.test.mjs": "4bd8e9ed7cb8514033c252200091bd2ccee92114918fffa4e0ae2cc9637a5265",
+  "skills/a2h-app-migrate/references/workflow.yaml": "ad3e80683e0b1676347320130b1235315a850675959851f60e662936d6177919",
+  "skills/a2h-app-migrate/test/test_finalize.mjs": "7ac9f6f0e2154b6b45ceb5cab1be5a202184c6440ba5b71d9a082ba06ec649a3",
+  "skills/a2h-page-specgen/SKILL.md": "a0bed2c50ac79758b0296cd4eac580041aa39dce579d17775b6a2cf9b7581f45",
+  "skills/a2h-page-specgen/references/gates.md": "2d9db2573a5b4675977533e0c3e37ff9c715cd3dc9d14709621143749d7c5c19",
+  "skills/a2h-page-specgen/references/spec-template.md": "f4aab6bba2facfdb3abed68945662ce25d5893a63e4299e9cdd7566daf33c2c6",
+  "skills/a2h-page-specgen/scripts/finalize.mjs": "50b5d3aa5fbd6d75feca9c37193e164ad3ddea305a99657462d010e6d4ac2553",
+  "skills/a2h-page-specgen/scripts/gate.mjs": "6456ce23e48152107b7eabff0bd87f114d8145d7de0871ef1aac7253e8fb894d",
+  "skills/a2h-page-specgen/scripts/lib/navigation-coverage.mjs": "433c8afcf26f1d35bfe224a5c9a5ba99f9902491f2b0c03507f706b8ba343339",
+  "skills/a2h-page-specgen/scripts/test/behavior-finalize.test.mjs": "809be872a22605f4a89dd5806ad2eacfa96dc4b40777ef3a5166c3fec616d9b8",
+  "skills/a2h-page-specgen/scripts/test/gate.test.mjs": "a151603a6df8867a7fab09dca54c4b332e6adfd9a139cd4047cc688a10191769",
+  "skills/a2h-page-specgen/scripts/test/navigation-coverage.test.mjs": "f3452679d8deacd10317f3d526e7ef1268c13d7d95851fec32360139498bbd92"
+}

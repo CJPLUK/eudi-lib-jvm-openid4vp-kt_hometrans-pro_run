@@ -1,0 +1,22 @@
+{
+  "schema_version": "2.0",
+  "validation_status": "complete",
+  "blocking_errors": [],
+  "warnings": [],
+  "document": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/project_design.md",
+  "packaging_mode": "layered",
+  "conversion_mode": "direct",
+  "project_kind": "application",
+  "allow_existing": false,
+  "existing_annotations": [],
+  "statistics": {
+    "tree_paths": 34,
+    "leaf_paths": 15,
+    "semantic_rows": 11,
+    "existing_annotations": 0
+  },
+  "semantic_review": {
+    "performed_by_script": false,
+    "note": "Business-domain correctness, capability cohesion, and source-to-target architectural fidelity require HomeGraph-assisted or explicitly degraded local model review. In logical mode this includes Android-to-logical abstraction and logical-to-HarmonyOS projection; in direct mode it includes responsibility-preserving conversion with only necessary boundary changes."
+  }
+}

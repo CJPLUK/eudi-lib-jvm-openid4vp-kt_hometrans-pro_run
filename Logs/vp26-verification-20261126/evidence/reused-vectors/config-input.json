@@ -1,0 +1,1 @@
+{"vpFormatsSupported": {"sdJwtVc": {}}, "supportedClientIdPrefixes": [{"$type": "eu.europa.ec.eudi.openid4vp.SupportedClientIdPrefix.Preregistered", "clients": {"client_id": {"clientId": "client_id", "legalName": "verifierExample"}}}]}

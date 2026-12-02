@@ -1,0 +1,19 @@
+{
+ "from": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/app-migrate/utg_static",
+ "stages": {
+  "view_interactions": {
+   "carried": 2,
+   "remaining": 0,
+   "complete": true
+  },
+  "state_guard": {
+   "carried": 0,
+   "remaining": 0
+  },
+  "nl_hints": {
+   "carried": 1,
+   "remaining": 0,
+   "complete": true
+  }
+ }
+}

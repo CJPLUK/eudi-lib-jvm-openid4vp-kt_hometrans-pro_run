@@ -1,0 +1,25 @@
+{
+  "attempt_id": "run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b:bootstrap:1",
+  "set_vars": {
+    "SPEC_ENGINE": "page-specgen",
+    "SPEC_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/app-migrate/reqgen/run-20261130-140127/generation/pages",
+    "INTERACTIVE_GATES": "",
+    "HMOS_MODE": "existing_project",
+    "SERIALIZE_DISCOVER": false,
+    "APP_MODULE": ":vpapp",
+    "DEVECO_HOME": "/Applications/DevEco-Studio.app/Contents",
+    "ADB_SERIAL": "emulator-5680",
+    "ADB_PATH": "",
+    "ENGINE_MODE": "auto",
+    "WAVE_WIDTH": 10,
+    "MAX_SCENARIOS_PER_CHUNK": 32,
+    "SPEC_CONCURRENCY": 8,
+    "INTERACTION_MODE": "auto",
+    "ENV_PREFLIGHT_PASSED": true
+  },
+  "status": "done",
+  "evidence": {
+    "actions": 13,
+    "preflight_passed": true
+  }
+}

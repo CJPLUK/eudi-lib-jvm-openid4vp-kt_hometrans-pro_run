@@ -1,0 +1,37 @@
+{
+  "schema": "a2h-production-attempt/v1",
+  "run_id": "run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d",
+  "node": "discover.arch",
+  "attempt_id": "run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d:discover.arch:1",
+  "cursor": 0,
+  "vars": {},
+  "history": [
+    {
+      "action": "before_run:clear_gate_checkpoint",
+      "index": 0,
+      "output": {
+        "script": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-app-migrate/scripts/human_review_gate.mjs",
+        "args": [
+          "--gate",
+          "arch",
+          "--hmos",
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02",
+          "--checkpoint",
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/app-migrate/checkpoints/arch-reviewed.ok",
+          "--clear-checkpoint",
+          "--archive-stale-report"
+        ],
+        "exit_code": 0,
+        "stdout": "no existing architecture docs, nothing to archive: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans\ncheckpoint does not exist, nothing to delete: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/app-migrate/checkpoints/arch-reviewed.ok\n",
+        "stderr": "",
+        "json": null
+      }
+    }
+  ],
+  "wait": null,
+  "phase": "actions",
+  "preflight_passed": false,
+  "updated_at": "2026-11-30T11:22:28.794Z",
+  "before_run_cursor": 1,
+  "before_run_done": true
+}

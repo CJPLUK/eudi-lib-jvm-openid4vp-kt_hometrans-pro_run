@@ -1,0 +1,10 @@
+{
+  "attempt_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8:review.arch:1",
+  "status": "done",
+  "evidence": {
+    "gate": "arch",
+    "confirmed_by": "auto",
+    "upstream_failed": false,
+    "output": "[OK] Wrote arch review checkpoint: /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/app-migrate/checkpoints/arch-reviewed.ok"
+  }
+}

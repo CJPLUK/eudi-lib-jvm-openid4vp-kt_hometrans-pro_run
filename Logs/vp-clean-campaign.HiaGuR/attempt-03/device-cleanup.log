@@ -1,0 +1,14 @@
+Native host declared stopped, run_cycle and fixture service processes have exited. No external adb client sockets exist.
+COMMAND     PID    USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+adb       16711 local-user   10u  IPv4 0xa8a4f3906a68e833      0t0  TCP 127.0.0.1:5099 (LISTEN)
+adb       16711 local-user   12u  IPv4  0xef6c54dae335b51      0t0  TCP 127.0.0.1:58013->127.0.0.1:5681 (ESTABLISHED)
+qemu-syst 17623 local-user   38u  IPv4 0xb6db98a376b74eda      0t0  TCP 127.0.0.1:5681 (LISTEN)
+qemu-syst 17623 local-user   39u  IPv6 0x109f774a93b15e49      0t0  TCP [::1]:5681 (LISTEN)
+qemu-syst 17623 local-user   42u  IPv4 0x1777e63f1889a321      0t0  TCP 127.0.0.1:5680 (LISTEN)
+qemu-syst 17623 local-user   43u  IPv6 0xb4ecef5870521b6f      0t0  TCP [::1]:5680 (LISTEN)
+qemu-syst 17623 local-user   67u  IPv4 0xe24c62e2976b8135      0t0  TCP 127.0.0.1:5681->127.0.0.1:58013 (ESTABLISHED)
+
+OK: killing emulator, bye bye
+OK
+
+VP_HiaGuR_r03 exited and 5099, 5680, 5681 were released.

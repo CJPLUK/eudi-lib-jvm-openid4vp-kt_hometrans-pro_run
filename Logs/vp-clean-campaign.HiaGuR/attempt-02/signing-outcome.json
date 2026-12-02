@@ -1,0 +1,7 @@
+{
+  "attempt_id": "run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d:adopt.signing:1",
+  "ok": false,
+  "reason": "仅模拟器，不要求 devecocli auth login；签名未生成",
+  "note": "hdc 仅 127.0.0.1:5555；devecocli auth status: Not logged in；配置未改动。",
+  "set_vars": {}
+}

@@ -1,0 +1,11 @@
+{
+ "done": [
+  "initial",
+  "first"
+ ],
+ "round_start_covered": 0,
+ "started_at": 1795800618.347303,
+ "waiting": [],
+ "blocked_on": [],
+ "snapshot_mode": "tar"
+}

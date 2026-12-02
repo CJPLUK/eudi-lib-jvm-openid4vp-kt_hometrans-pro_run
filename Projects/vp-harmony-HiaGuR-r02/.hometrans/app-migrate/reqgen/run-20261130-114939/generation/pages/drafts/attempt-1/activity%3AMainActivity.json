@@ -1,0 +1,235 @@
+{
+  "page_id": "activity:MainActivity",
+  "title": "公开API目录与搜索",
+  "summary": "本页提供本应用全部真实公开调用项的目录入口，展示用途说明、搜索框、总数和当前显示数量。用户可按名称或编号即时筛选，搜索原文保存至本地并在重新进入时恢复；选中条目后携带对应编号进入调用详情。目录只负责查找与导航，执行行为由用户在调用详情中明确触发，系统边缘变化时保持内容可读。",
+  "discovery_digest": "ee9f0daee10b366a8eb192c0cfadff9e55efaf399fe7b67511047cd8b69cba1f",
+  "scenarios": [
+    {
+      "title": "首次进入展示完整调用目录",
+      "steps": [
+        "从应用启动入口进入公开调用目录，本地 catalog 尚无字符串 search_query 时创建空字符串记录。",
+        "显示标题“EUDI OpenID4VP API 测试”和说明“每个按钮调用对应的真实公开 API。输入支持 JSON；前次调用产生的 @编号可通过 {\"$ref\":\"@1\"} 传入。网络请求只在点击相关 API 后执行。”。",
+        "显示提示“搜索类型、方法或 API 编号”；按本次真实目录顺序显示全部 1210 项，按钮第一行显示真实名称、第二行显示编号，数量文案为“公开可调用项：1210；当前显示：1210”。"
+      ],
+      "contracts": {
+        "stores": [
+          {
+            "name": "catalog",
+            "key": "search_query",
+            "type": "字符串",
+            "default": "空字符串",
+            "note": "保存原始搜索文字，取值不限于枚举。"
+          }
+        ]
+      }
+    },
+    {
+      "title": "重新进入恢复已保存搜索",
+      "steps": [
+        "在 catalog 已保存字符串 search_query 的状态下重新进入公开调用目录，未取到字符串时默认使用空字符串。",
+        "搜索框显示已保存的原文字串并将光标放在末尾，按标题或编号不区分大小写的包含关系恢复匹配列表。",
+        "数量区域按真实目录与匹配结果显示“公开可调用项：总数；当前显示：匹配数”，每个按钮仍显示真实名称和编号。"
+      ],
+      "contracts": {
+        "stores": [
+          {
+            "name": "catalog",
+            "key": "search_query",
+            "type": "字符串",
+            "default": "空字符串",
+            "note": "保存原始搜索文字，取值不限于枚举。"
+          }
+        ]
+      }
+    },
+    {
+      "title": "输入搜索即时保存并筛选",
+      "steps": [
+        "在公开调用目录输入搜索文字，选择能够命中真实标题或编号的文字。",
+        "把原样输入作为字符串写入 catalog 的 search_query，空字符串为默认值；匹配时不去除首尾空白，标题或编号包含输入即可命中，匹配不区分大小写。",
+        "立即重建匹配按钮列表并更新“公开可调用项：总数；当前显示：匹配数”，目录搜索不会执行网络请求。"
+      ],
+      "contracts": {
+        "stores": [
+          {
+            "name": "catalog",
+            "key": "search_query",
+            "type": "字符串",
+            "default": "空字符串",
+            "note": "保存原始搜索文字，取值不限于枚举。"
+          }
+        ]
+      }
+    },
+    {
+      "title": "无匹配搜索展示零项结果",
+      "steps": [
+        "在公开调用目录输入搜索文字，文字在全部真实标题和编号中均无匹配。",
+        "将搜索原文作为字符串保存到 catalog 的 search_query，默认空字符串，保留输入框文字。",
+        "显示“公开可调用项：1210；当前显示：0”，列表不显示调用按钮，也不额外添加空态提示。"
+      ],
+      "contracts": {
+        "stores": [
+          {
+            "name": "catalog",
+            "key": "search_query",
+            "type": "字符串",
+            "default": "空字符串",
+            "note": "保存原始搜索文字，取值不限于枚举。"
+          }
+        ]
+      }
+    },
+    {
+      "title": "清空搜索恢复全部调用项",
+      "steps": [
+        "在已筛选的公开调用目录清空搜索框全部文字。",
+        "把空字符串保存到 catalog 的字符串 search_query，空字符串也是该键默认值。",
+        "立即恢复全部真实调用按钮，数量显示“公开可调用项：1210；当前显示：1210”。"
+      ],
+      "contracts": {
+        "stores": [
+          {
+            "name": "catalog",
+            "key": "search_query",
+            "type": "字符串",
+            "default": "空字符串",
+            "note": "保存原始搜索文字，取值不限于枚举。"
+          }
+        ]
+      }
+    },
+    {
+      "title": "选择目录条目进入调用详情",
+      "steps": [
+        "在公开调用目录点击所选调用条目的按钮，来源页面为公开调用目录，触发动作是点击该条目。",
+        "携带所选真实编号 api_id 进入目标调用详情页，详情显示对应调用标题；导航期间不执行该调用。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "详情导航数据",
+            "fields": [
+              {
+                "name": "api_id",
+                "type": "字符串",
+                "nullable": false,
+                "note": "所选条目的真实公开调用编号。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "系统边缘变化保持内容可读",
+      "steps": [
+        "公开调用目录显示后收到系统边缘遮挡范围变化，将遮挡量叠加到内容原始边距。",
+        "标题和说明文字支持选择，目录列表支持纵向滚动，内容保持在系统遮挡区域内侧。"
+      ]
+    }
+  ],
+  "coverage": {
+    "edges": [
+      {
+        "item": "activity:ApiActivity",
+        "source": "activity:MainActivity",
+        "trigger": "onClick@vpapp/src/main/kotlin/Activities.kt:59",
+        "by_scenario": 6
+      }
+    ],
+    "widgets": [],
+    "interactions": [
+      {
+        "item": "输入搜索",
+        "by_scenario": 3
+      },
+      {
+        "item": "vpapp/src/main/kotlin/Activities.kt:64",
+        "by_scenario": 3
+      }
+    ],
+    "excluded": [],
+    "behaviors": [
+      {
+        "assertion_id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+        "status": "specified",
+        "scenario": 6,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_ea37a90e6f2415de4f6736d1049f812fa28552b4a63a621fee7a2c96505c7f73",
+        "status": "specified",
+        "scenario": 1,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_c551b4edd644b31f3df26b045d39efab9003fe36b3d8cd2e097df3b1751821f9",
+        "status": "specified",
+        "scenario": 2,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_ac26b64a5f21f23d8c356e8ff3bb494b134938b94a60d5fe420a4b09eef35667",
+        "status": "specified",
+        "scenario": 3,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_e99883d1b4ea197145d810adbf0e8032bf4c18b7d90ee4ea2cabe051a5c49590",
+        "status": "specified",
+        "scenario": 4,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_3f9454a78752674ec7c98d595bd7d8dae82e0b59e90f08980a0deea40eb20c93",
+        "status": "specified",
+        "scenario": 5,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_2397331bcc46fb087de5a78327b58df9e86f514774268d5425d306b50b35e17f",
+        "status": "specified",
+        "scenario": 7,
+        "steps": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "anchors": [
+    "vpapp/src/main/kotlin/Activities.kt:29",
+    "vpapp/src/main/kotlin/Activities.kt:36",
+    "vpapp/src/main/kotlin/Activities.kt:49",
+    "vpapp/src/main/kotlin/Activities.kt:59",
+    "vpapp/src/main/kotlin/Activities.kt:64",
+    "vpapp/src/main/kotlin/Activities.kt:16",
+    "vpapp/src/main/kotlin/Catalog.kt:2",
+    "vpapp/src/main/kotlin/BenchBindings0.kt:18"
+  ],
+  "spec_id": "activity:MainActivity"
+}

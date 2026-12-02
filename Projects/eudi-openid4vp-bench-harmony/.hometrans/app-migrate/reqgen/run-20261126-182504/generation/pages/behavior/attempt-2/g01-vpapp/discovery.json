@@ -1,0 +1,4983 @@
+{
+  "schema_version": "behavior-ledger-v2",
+  "attempt": 2,
+  "pages": [
+    {
+      "page_id": "activity:MainActivity",
+      "attempt": 2,
+      "assertions": [
+        {
+          "subject": {
+            "page_id": "activity:MainActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "首次进入目录时展示真实公开调用目录"
+          },
+          "preconditions": [],
+          "source_branch": "首次进入目录时展示真实公开调用目录",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户启动应用后进入公开 API 目录页面。 页面显示标题“EUDI OpenID4VP API 测试”和说明“每个按钮调用对应的真实公开 API。输入支持 JSON；前次调用产生的 @编号可通过 {\"$ref\":\"@1\"} 传入。网络请求只在点击相关 API 后执行。”。 按内置公开调用目录的顺序展示全部条目，每个按钮显示条目名称和 API 编号。 显示“公开可调用项：”后的目录总项数以及“当前显示：”后的当前条目数；搜索框提示“搜索类型、方法或 API 编号”。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 32,
+                "end": 56
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Catalog.kt",
+              "span": {
+                "start": 2,
+                "end": 2
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_084b07a80db34dc5f0b952e6aee0998ffe9852114f255cdf9eb8bf18733958f0",
+          "id": "ba_017155d320d836efbcd1dab3e2ac56e897e20c937717f260cd3de2e79a6db687"
+        },
+        {
+          "subject": {
+            "page_id": "activity:MainActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "输入搜索文字时展示名称或编号的匹配条目"
+          },
+          "preconditions": [],
+          "source_branch": "输入搜索文字时展示名称或编号的匹配条目",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户在目录页面的搜索框中输入搜索文字。 对条目名称和 API 编号执行不区分大小写的包含匹配，不裁剪用户输入的首尾空白。 移除原有展示条目后按原目录顺序显示匹配按钮，并保持公开总数、更新当前显示数。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 40,
+                "end": 55
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Catalog.kt",
+              "span": {
+                "start": 2,
+                "end": 2
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [
+            "cand_d91c2e67dc66ce29321d77b3375b7cb86e16a931f41b156178a97bd85beaeee2"
+          ],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_b0b10f857459a92c3a75105ec12afead18ce26d43f2f5e485fc6678e3c304c44",
+          "id": "ba_48a8e4bf65de784af04fb32fc6ba809b4cf6c6a96ae92fdb8abafb52be997e61"
+        },
+        {
+          "subject": {
+            "page_id": "activity:MainActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "搜索文字没有匹配时展示空列表和零计数"
+          },
+          "preconditions": [],
+          "source_branch": "搜索文字没有匹配时展示空列表和零计数",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户在目录页面输入无法匹配名称或 API 编号的搜索文字。 名称和编号都不包含该文字时不展示任何条目按钮。 保留公开调用总数，并将“当前显示：”后的数量显示为 0。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 40,
+                "end": 55
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_ca538945a81f558730bfffcd08be3495c89c521231c712e92c42cdc1f182285e",
+          "id": "ba_5fdbf5b96f427abbe69ad322e938d9bf1dc7a70a24f59532fd31df9f52c8bb3c"
+        },
+        {
+          "subject": {
+            "page_id": "activity:MainActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "清空搜索文字后恢复展示完整调用目录"
+          },
+          "preconditions": [],
+          "source_branch": "清空搜索文字后恢复展示完整调用目录",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户在已有筛选文字的目录页面清空搜索框。 空文字能够匹配每个条目的名称或编号，按原目录顺序重新展示全部条目按钮。 当前显示数量恢复为公开调用总数量。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 40,
+                "end": 55
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Catalog.kt",
+              "span": {
+                "start": 2,
+                "end": 2
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_1a079d4fccc4855143b40be92c4e92f415e443d33ac798482574ccf8c206cc1e",
+          "id": "ba_6edef287e3e44c5671cd0223086bbac123e4874ec2566ee37275c8fbd252d07e"
+        },
+        {
+          "subject": {
+            "page_id": "activity:MainActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "startactivity-explicit",
+            "target": "activity:ApiActivity"
+          },
+          "preconditions": [],
+          "source_branch": "unconditional",
+          "outcomes": [
+            {
+              "kind": "navigation",
+              "description": "Navigate to activity:ApiActivity",
+              "target": "activity:ApiActivity"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 50,
+                "end": 50
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "provenance": {
+            "method": "structural",
+            "profile": "static-source-v2"
+          },
+          "candidate_ids": [],
+          "behavior_key": "bk_83523d3626b2fe9634dd6c86f4dc8d4aa0409044f3e694249e0fb7867ef444d2",
+          "id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a"
+        }
+      ],
+      "source_unit_reviews": [
+        {
+          "source_unit_id": "su_6dec757fa321ec566ca4f8e58cc4b02386d7c3d5d14ae6b77c3f3027b55c81ce",
+          "status": "reviewed",
+          "reviewed_digest": "45e8006fc34e95a3d792cb1ea269597c5bdcd6c29f4d59195335350c3ce4c832",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+          "status": "reviewed",
+          "reviewed_digest": "fab9c47d105bb97574c76c4e698dd1ed028d70e49ded2dd240b5f16d239fd20b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+          "status": "reviewed",
+          "reviewed_digest": "9ed9ac76daaf739c854b94a1c7547240c558e3399caf92431411d7cfec3c491d",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+          "status": "reviewed",
+          "reviewed_digest": "e71c98c2b2f11af7b5bc589edd2942064ee5c6d8d7fb353037b3252ae0e6c50b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+          "status": "reviewed",
+          "reviewed_digest": "60c16a0dad8f81abe0f487e0461e0f4b54ea478152b5fd8ed1fc74908f37239a",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+          "status": "reviewed",
+          "reviewed_digest": "d007a410f61a4e8a90ed54cd5abf7575c8a3be838b83de4b8868bf2009a39ce0",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+          "status": "reviewed",
+          "reviewed_digest": "48364a1a3548d64228d64dcfe7a9a1d98057ebf4423f85e0a6c8ccf2035f866d",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+          "status": "reviewed",
+          "reviewed_digest": "cc463db278982a35fad41c15fb3fd459cf7531f627f6d54ec03ba2aff2a1c1f9",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+          "status": "reviewed",
+          "reviewed_digest": "1f87a840e18e62690d1967d8849c086d7cdda2d41f3c4ed74fb30ff34bfcb018",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+          "status": "reviewed",
+          "reviewed_digest": "a8605d2d1655cf9f3948efeed6e07454d47b948b63a93ca5132eb2022c895fc5",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+          "status": "reviewed",
+          "reviewed_digest": "8cb0f5aaeaf4c86dc5c76b645ddc8b8920a6d422c02c0f3d7c2fb97bf14a62b5",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+          "status": "reviewed",
+          "reviewed_digest": "e09b60f964e0615a14d63b3f8f251633915ccc96207cddd9b110e13ab2dee22a",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+          "status": "reviewed",
+          "reviewed_digest": "cf6f04a39d3b28489377c53686fb495b11ddb5c9653ddc2e1ebdc14c19bd526f",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+          "status": "reviewed",
+          "reviewed_digest": "6e560cdf7574d079c99af664598997a03de52b1a733b8fa2f28a1320d0d36c2b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+          "status": "reviewed",
+          "reviewed_digest": "8d9827b1c98ad99ff214d54e6035c989cd5842f2476a01ef0f241a61fcaaf853",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+          "status": "reviewed",
+          "reviewed_digest": "ce0c5fda9d6840cba905401c36d35212d0f11db0a7f8db6b0e61a5bc245e4ea7",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+          "status": "reviewed",
+          "reviewed_digest": "27423fe331cdeec2756f0bfc1e1233e69f7fd4495fa7e54693e532e0dcf363c8",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+          "status": "reviewed",
+          "reviewed_digest": "0613b5198d9827c7ab434a6b62246accd8d42ffe3ea557ee027e05e942f894c8",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+          "status": "reviewed",
+          "reviewed_digest": "083ea2a3da6b3b9cc45c4bb324b23c359f7fbadb07a7e511db66d12eab911ea1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+          "status": "reviewed",
+          "reviewed_digest": "54b30321b1777295c2d00dbe0dab7dcaea0c06c13b51fae7e18cc4238fafb994",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+          "status": "reviewed",
+          "reviewed_digest": "ec80e8e2bc5ea39e51edc82fdb67c106774f769ba0140e00eef3e229b3ea5f60",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+          "status": "reviewed",
+          "reviewed_digest": "feae1146f1b45ff15fb1f71a81d2cb907616f76c7a61f1d835e2cbcc0fcf8e26",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+          "status": "reviewed",
+          "reviewed_digest": "ac286c6a470303c4e33536ac041e239b7e248046b94244688461c3238df37f55",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+          "status": "reviewed",
+          "reviewed_digest": "fff5e2a800be992368efee2b50aec2f3ba9208f1238f6ab1b1b2e4443285f7a9",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+          "status": "reviewed",
+          "reviewed_digest": "a58c66e0b6861305dbbd1c058c7dcbb43d5edb86d64e70bbcae2f958a3a98ae1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+          "status": "reviewed",
+          "reviewed_digest": "3de61e1098ff698271c65b46f76f284a3578d05283c128124aca3db72446b046",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+          "status": "reviewed",
+          "reviewed_digest": "4560e16a207ffe593ac95e38b08d7f78299cd5e88ee3a2abe9f601678469b8c1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+          "status": "reviewed",
+          "reviewed_digest": "3d8add144ad425813d71c0bc22e7d1b9d4d0eeb584eaf98e1e52664aace46290",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+          "status": "reviewed",
+          "reviewed_digest": "bd9c828167fca9ffcd8c5f0da154e6dafadc5ff69aaecc8b10db55af78623e31",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+          "status": "reviewed",
+          "reviewed_digest": "67b1e50a44c1e456a29653e2434118cbcc0880ed8e956f563edda7ef519f1743",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_017155d320d836efbcd1dab3e2ac56e897e20c937717f260cd3de2e79a6db687",
+            "ba_48a8e4bf65de784af04fb32fc6ba809b4cf6c6a96ae92fdb8abafb52be997e61",
+            "ba_5fdbf5b96f427abbe69ad322e938d9bf1dc7a70a24f59532fd31df9f52c8bb3c",
+            "ba_6edef287e3e44c5671cd0223086bbac123e4874ec2566ee37275c8fbd252d07e",
+            "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a"
+          ]
+        },
+        {
+          "source_unit_id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+          "status": "reviewed",
+          "reviewed_digest": "e8c3ab78648355fa630b16c054f572e4075a5192db005c8205e0d71a4b15bea5",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+          "status": "reviewed",
+          "reviewed_digest": "01239d6c3df20abd5a712db320f8feb3d90e05fe51b6d3fe3634047b4922c2f9",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+          "status": "reviewed",
+          "reviewed_digest": "8a5358760f7ec0679ac5c99baf0947483a5aab58d4e612a7c599f58c15390b2f",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_017155d320d836efbcd1dab3e2ac56e897e20c937717f260cd3de2e79a6db687",
+            "ba_48a8e4bf65de784af04fb32fc6ba809b4cf6c6a96ae92fdb8abafb52be997e61",
+            "ba_6edef287e3e44c5671cd0223086bbac123e4874ec2566ee37275c8fbd252d07e"
+          ]
+        },
+        {
+          "source_unit_id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+          "status": "reviewed",
+          "reviewed_digest": "ae90ccec09e10ca6e6db5e518a6def4e5563d70c64825ebf2e42c79bb566f330",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+          "status": "reviewed",
+          "reviewed_digest": "4fbe7a5c979d5e5e085326516697f05592edb0b7b3179e919c186f195adbaa11",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+          "status": "reviewed",
+          "reviewed_digest": "aa130681ac3341f01678d88e336cee7d5673ed5db93b81570718bcd65ef48614",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+          "status": "reviewed",
+          "reviewed_digest": "d5ab12a4bff09a223e0d68b6278b322a4e4f6d3b332548035608dcfc94cfbf0b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+          "status": "reviewed",
+          "reviewed_digest": "af7436ff2187724b90882aa46d6ba2f707e263bc361a8317f21bbd219befca43",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+          "status": "reviewed",
+          "reviewed_digest": "acda8aeaf5f68ff0df8eb5dccf523c5a2fb572416331fe9ee19edb39de21b2f1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        }
+      ],
+      "planned": [
+        {
+          "assertion_id": "ba_017155d320d836efbcd1dab3e2ac56e897e20c937717f260cd3de2e79a6db687",
+          "status": "specified",
+          "scenario": 1,
+          "steps": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_48a8e4bf65de784af04fb32fc6ba809b4cf6c6a96ae92fdb8abafb52be997e61",
+          "status": "specified",
+          "scenario": 2,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_5fdbf5b96f427abbe69ad322e938d9bf1dc7a70a24f59532fd31df9f52c8bb3c",
+          "status": "specified",
+          "scenario": 3,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_6edef287e3e44c5671cd0223086bbac123e4874ec2566ee37275c8fbd252d07e",
+          "status": "specified",
+          "scenario": 4,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+          "status": "specified",
+          "scenario": 5,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        }
+      ],
+      "evidence_reviews": [
+        {
+          "assertion_id": "ba_017155d320d836efbcd1dab3e2ac56e897e20c937717f260cd3de2e79a6db687",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_48a8e4bf65de784af04fb32fc6ba809b4cf6c6a96ae92fdb8abafb52be997e61",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_5fdbf5b96f427abbe69ad322e938d9bf1dc7a70a24f59532fd31df9f52c8bb3c",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_6edef287e3e44c5671cd0223086bbac123e4874ec2566ee37275c8fbd252d07e",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+          "status": "supported"
+        }
+      ],
+      "candidate_reviews": [
+        {
+          "candidate_id": "cand_d91c2e67dc66ce29321d77b3375b7cb86e16a931f41b156178a97bd85beaeee2",
+          "status": "supported"
+        }
+      ],
+      "candidate_dispositions": [
+        {
+          "candidate_id": "cand_d91c2e67dc66ce29321d77b3375b7cb86e16a931f41b156178a97bd85beaeee2",
+          "status": "promoted",
+          "assertion_id": "ba_48a8e4bf65de784af04fb32fc6ba809b4cf6c6a96ae92fdb8abafb52be997e61",
+          "review_status": "reviewed"
+        }
+      ],
+      "promotions": [
+        {
+          "candidate_id": "cand_d91c2e67dc66ce29321d77b3375b7cb86e16a931f41b156178a97bd85beaeee2",
+          "assertion_id": "ba_48a8e4bf65de784af04fb32fc6ba809b4cf6c6a96ae92fdb8abafb52be997e61"
+        }
+      ],
+      "resolutions": [
+        {
+          "unknown_id": "unk_0219f330a007d5037b82cc87e374b1ac03fef0e2c63879a7db716663d995bab4",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+              "span": {
+                "start": 28,
+                "end": 105
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 29,
+                "end": 66
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_99ec7744a07effd21e37b80a105bbc124106c58bc5fe01846b99282702793bdf",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 75,
+                "end": 104
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_be45cece0c6d1667ad8b2e53ae4d6cb4f629610290a610cbd6557604d25a8c80",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+              "span": {
+                "start": 28,
+                "end": 105
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 29,
+                "end": 66
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_085d3c077afa0c280d685225d1a4d32df7ee692ff88c06df01fe3377dd86d350",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+              "span": {
+                "start": 28,
+                "end": 105
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 29,
+                "end": 66
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_fdfce18e8b4d2d641b8b232c254804accc89f62fd1e4a8866c9a70626dfa625e",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 75,
+                "end": 104
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_4c113904df1637969f902fb7c1217a8e3155ef9258550dd4c7791cfc63196c81",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+              "span": {
+                "start": 28,
+                "end": 105
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 29,
+                "end": 66
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        }
+      ]
+    },
+    {
+      "page_id": "activity:ApiActivity",
+      "attempt": 2,
+      "assertions": [
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "选择有效调用条目后展示参数和初始输入"
+          },
+          "preconditions": [],
+          "source_branch": "选择有效调用条目后展示参数和初始输入",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户从目录选择有效 API 编号后进入调用详情页面。 按 api_id 精确找到条目，展示所选名称、完整签名、带“源码：”前缀的来源文本以及“参数与类型：”后的每个参数名称和类型。 初始 JSON 按参数顺序生成：_receiver 和 _extension 使用 $ref 为 @1 的对象，可空参数使用 null，文本参数使用空文本，布尔参数使用 false，整数参数使用 1，列表和集合参数使用空数组，其余参数使用空对象。 将初始 JSON 格式化显示在可编辑输入框，显示“运行 ”后连接当前条目名称的按钮，结果区域初始为空。 显示说明“复杂参数可填构造器字段；接口可填 {\"$type\":\"完整具体类型名\", ...字段} 或现有对象引用。省略的可选构造参数使用库默认值。HTTP 客户端默认使用真实网络；填写 responses 可指定可复现的模拟响应。”。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 63,
+                "end": 91
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Catalog.kt",
+              "span": {
+                "start": 2,
+                "end": 2
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 25,
+                "end": 25
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_9f059544b52b73129e1dafe75eb7e615c524b92331c73d512ef22338328286a2",
+          "id": "ba_fac43ac27dd56366b50205ecea000dcdb341aaef3c632e255ae4431dd123f180"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "未携带调用编号进入时关闭调用详情页面"
+          },
+          "preconditions": [],
+          "source_branch": "未携带调用编号进入时关闭调用详情页面",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "调用详情页面被打开时没有收到 api_id 文本。 立即关闭当前详情页面，不展示参数和运行内容。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 63,
+                "end": 66
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_cced929096b91f8b8d3721f8c1963b4481c93788bab48374e8c6ed6a635e2d84",
+          "id": "ba_64dd8b5a277fa9e054bdca5f3800d94e66ac76a2e7303dccf61e4f403e997726"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "点击运行后在执行期间禁止再次触发调用"
+          },
+          "preconditions": [],
+          "source_branch": "点击运行后在执行期间禁止再次触发调用",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户进入有效调用详情页面并点击运行按钮。 立即禁用运行按钮，将结果区域改为“运行中…”。 把输入解析为 JSON 对象，按当前条目的参数类型转换后执行条目绑定的真实公开调用，执行期间不允许通过该按钮再次提交。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 90,
+                "end": 106
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 25,
+                "end": 25
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings0.kt",
+              "span": {
+                "start": 19,
+                "end": 52
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings8.kt",
+              "span": {
+                "start": 14,
+                "end": 52
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_726c46bb767626f00f355705e81340480081b29b61bb70fe350ce1bce567f9b2",
+          "id": "ba_c164b12cebcdbb8e46f18e5ef8c6dc579da2281570d6e08ed4f580b861967afa"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "输入不是合法对象时显示解析失败并恢复运行"
+          },
+          "preconditions": [],
+          "source_branch": "输入不是合法对象时显示解析失败并恢复运行",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户在调用详情输入框填写无法解析为 JSON 对象的内容并点击运行。 解析失败后显示“调用失败：”连接实际错误类型，随后显示优先取原因的错误消息以及最多 8 条调用栈信息。 恢复运行按钮为可点击状态，保留用户输入的内容。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 92,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_05f635fc669f336b38bda05340b5e217ead49b0fe37a736a5b281d1e8cfa1356",
+          "id": "ba_8fe031b1063f6a2db0bc073485419c0de75d0c7bba64ec2593f8545055797f36"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "真实调用完成后展示空结果而不建立对象引用"
+          },
+          "preconditions": [],
+          "source_branch": "真实调用完成后展示空结果而不建立对象引用",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户提交能够完成且产生空结果的真实公开调用。 结果区域显示“调用完成”换行后连接 null 文本，不为该空结果建立对象编号。 恢复运行按钮为可点击状态。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 26,
+                "end": 40
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_9f5c52241b9e16292d2d01b3948c623c963d96c9d028d8ebff989abee8866731",
+          "id": "ba_a20d4a96a57f8bddb13b78d159f8cb009eabaad9f514fd953c432d719f1303a2"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "真实调用完成后保存非空对象并展示会话引用"
+          },
+          "preconditions": [],
+          "source_branch": "真实调用完成后保存非空对象并展示会话引用",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户提交能够产生非空对象的真实公开调用。 在当前应用进程的会话中递增分配 @编号并保存原始对象。 显示“调用完成”，随后展示对象编号、实际类型和对象的文本；对象文本生成失败时使用实际类型名称。 恢复运行按钮为可点击状态，后续调用可使用 $ref 指向该对象。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 26,
+                "end": 40
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_2d0b714019d34b5c3e8260bd356e6a777a85dc3c48d89f72de57f11b63d84219",
+          "id": "ba_9dc6d02ecc581261562db11b6ada0c47432ac87f6bc9b4a985457528ebd104b1"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "真实调用产生列表时展示最多二十个子项引用"
+          },
+          "preconditions": [],
+          "source_branch": "真实调用产生列表时展示最多二十个子项引用",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户提交能够产生列表结果的真实公开调用。 先保存并显示列表本身的会话对象编号。 按原列表顺序为前 20 个子项执行相同的结果保存，并以从 0 开始的方括号编号逐项展示；空子项显示 null。 在“调用完成”后的结果中显示列表及已展开子项，恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 26,
+                "end": 40
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_6c823d1baff707a5e417e4cf7d4930ac9ec45b74d50c64a336a7ebe4a942ac53",
+          "id": "ba_352966cb007d044c043e2096c417b3bfdb5d61551f8a97c652653ddc94c86de8"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "真实调用产生二元组合时展示两个成员引用"
+          },
+          "preconditions": [],
+          "source_branch": "真实调用产生二元组合时展示两个成员引用",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户提交能够产生二元组合的真实公开调用。 先保存二元组合本身，再分别保存 first 和 second 成员，空成员显示 null。 显示“调用完成”及组合编号、类型、文本与 first 和 second 的展开内容，恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 26,
+                "end": 40
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_76ae4684418244976ede505461650bf8a31dcc5a1107fa1358eec1f591c42c2b",
+          "id": "ba_182c42e369a601b8665682d630ab82df9b35358d8ed75a163518196caa6cdf67"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "公开调用以失败结果结束时展示实际调用错误"
+          },
+          "preconditions": [],
+          "source_branch": "公开调用以失败结果结束时展示实际调用错误",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户提交真实公开调用，该调用产生失败结果或执行错误。 对结果包装先提取实际结果，失败时停止结果保存。 结果区域显示“调用失败：”后的实际错误类型、优先取原因的消息和最多 8 条调用栈信息。 无论失败出现在参数转换、公开调用还是结果保存阶段，都恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 26,
+                "end": 40
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Util.kt",
+              "span": {
+                "start": 20,
+                "end": 27
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/ResultOps.kt",
+              "span": {
+                "start": 24,
+                "end": 47
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_23df0839e1bf0211f7eca7746a5c8fd26c198cb05cd25aaf430ce35e43e52a9f",
+          "id": "ba_ed6f83847aee4cc9d4025cf0920df101462c7fce44b03c17f812818704d6435a"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "序列化器条目没有样本时返回可复用引用"
+          },
+          "preconditions": [],
+          "source_branch": "序列化器条目没有样本时返回可复用引用",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户选择目录中的序列化器工厂条目并进入详情。 显示提示“填入 {\"json\": <样本>} 可查看编码结果和往返后的 JSON。输入 {} 返回序列化器引用。”。 用户输入空 JSON 对象后运行该条目，保存实际产生的序列化器对象并在“调用完成”后展示其会话引用。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 85,
+                "end": 108
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 26,
+                "end": 40
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_1d584d19d743c0ae7db919807cf09e481d2c489efe243c62c6ad6fcd686a0d1d",
+          "id": "ba_ea44e0ab063e09f4db9e1ba8000836709d94d9ec7e8a970d332dc03dcea839bf"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "序列化器条目带样本时展示编码与往返结果"
+          },
+          "preconditions": [],
+          "source_branch": "序列化器条目带样本时展示编码与往返结果",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户在序列化器条目的输入中提供 json 样本后点击运行。 调用实际序列化器将样本解码，再编码为 JSON，并将编码结果再次解码。 格式化展示包含 encoded 和 roundTrip 的 JSON 对象，encoded 为首次编码结果，roundTrip 为第二次解码后再次编码的结果。 结果区域以“调用完成”开头并恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 128
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/JWSAlgorithmSerializer.kt",
+              "span": {
+                "start": 26,
+                "end": 36
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Json.kt",
+              "span": {
+                "start": 21,
+                "end": 24
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_e28a2796710f6fb633e2ba2f5e40610c23d40735f6d3fdcfc5d7d5dff64c7fa2",
+          "id": "ba_6a4187f19eed5bc588d1cf111c7d318ceb7d0839eea60d9e73fa19e5ab6b84ba"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "序列化样本不符合目标数据约束时显示失败"
+          },
+          "preconditions": [],
+          "source_branch": "序列化样本不符合目标数据约束时显示失败",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户在序列化器条目中填写不符合该数据约束的 json 样本并运行。 样本解码或编码失败时停止往返处理。 显示“调用失败：”后的实际错误类型、原因消息和最多 8 条调用栈信息，并恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 128
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Json.kt",
+              "span": {
+                "start": 27,
+                "end": 50
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt",
+              "span": {
+                "start": 136,
+                "end": 158
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_5a8bb473f38ef0b918195f168acfc121248bb6dd562d7323ff4e31d4b4231587",
+          "id": "ba_56d9aa3931e4b26487bcab967cf0b44803498e25d95b0997b9e8fe979a88b608"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "已有对象引用类型匹配时复用同一个会话对象"
+          },
+          "preconditions": [],
+          "source_branch": "已有对象引用类型匹配时复用同一个会话对象",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户在当前调用参数的对象中提供 $ref，值为之前结果中的 @编号，然后点击运行。 优先查找会话保存的原始对象，并验证该对象符合参数所需类型。 类型匹配时将同一个对象用于真实公开调用，完成后按实际结果展示调用完成内容。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 53,
+                "end": 64
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 108
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_52822c0221d44eb7254a5962cbec9ee476735849e4f52298b3d9ef699152b558",
+          "id": "ba_76584a6c4470c7e152eac6b7e970e651974e368a4db4b54e56b235c97320b504"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "对象引用编号不存在时显示引用查找失败"
+          },
+          "preconditions": [],
+          "source_branch": "对象引用编号不存在时显示引用查找失败",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户填写会话中不存在的 $ref 编号并点击运行。 对象查找失败后不执行目标公开调用。 显示“调用失败：”后的实际错误类型，以及包含 Unknown object reference 和该编号的原因消息，并恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 53,
+                "end": 60
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 109,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_cefbac535cea5a7b31f5a3533a129619b3380903e99a7c6032d192b06c3d63c3",
+          "id": "ba_4d5412b0a80c23cc80e411f20d6ea19cdbc1fe00cffd990c390157558df9109a"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "对象引用类型不匹配时显示实际类型校验失败"
+          },
+          "preconditions": [],
+          "source_branch": "对象引用类型不匹配时显示实际类型校验失败",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户将已有对象的 $ref 填入不兼容的参数位置后点击运行。 识别对象的实际类型与目标参数不兼容后停止参数转换。 显示“调用失败：”后的实际错误类型和包含该编号、实际类型、期望类型的动态原因消息，并恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 55,
+                "end": 61
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 109,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_ae0419793a378c945efb624cd72851beb645719aad37e353de8d5ef03bd0b128",
+          "id": "ba_2372666b4c1e72955ae32494a03588fbc0a4b628ea44a546220256c3ed1b1244"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "输入嵌套深度达到限制时提示复用对象引用"
+          },
+          "preconditions": [],
+          "source_branch": "输入嵌套深度达到限制时提示复用对象引用",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户提交需要递归转换且深度达到 16 的嵌套输入。 在进入该层转换时停止解码，不执行该次目标调用。 显示“调用失败：”后的实际错误类型和包含出错参数位置、提示使用之前对象引用的原因消息，并恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 53,
+                "end": 54
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 109,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_a7321227a5a2627fcf360840476047aeb79bcd9a695c5301b05087c40ee17dc7",
+          "id": "ba_bfff89aedb63cebc68e90f4e6b8cf27f4fd991b3de596b0088b8189803109912"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "基础参数缺省时使用源码定义的转换默认值"
+          },
+          "preconditions": [],
+          "source_branch": "基础参数缺省时使用源码定义的转换默认值",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户在调用详情提交缺少基础参数值的 JSON 对象。 可空类型缺省或值为 null 时保持空值；文本缺省为空文本，字符缺省为 a，布尔解析失败或缺省为 false，整数和浮点数解析失败或缺省为 1。 JSON 值类缺省使用对应的空对象、空数组、空文本或 null，再把实际转换结果交给当前公开调用。 调用成功后在结果区域显示“调用完成”和实际结果，并恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 63,
+                "end": 80
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_e2acbd12644ad320ed09ac0cd58e6e49047d8e439ed4b56fb35b8ce992d8121e",
+          "id": "ba_5534e1bc18781d80d386abbfe5f4cebadf1245dc3aa49e66a0629ec0f3675a28"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "集合映射和二元组合参数按目标类型逐项转换"
+          },
+          "preconditions": [],
+          "source_branch": "集合映射和二元组合参数按目标类型逐项转换",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户在调用详情为集合、映射或二元组合参数填写 JSON 后运行。 列表、集合和可遍历数据从数组按元素目标类型递归转换，缺省数组为空；集合去除重复元素。 映射从 JSON 对象逐个转换键和值，缺省对象为空；二元组合从数组下标 0 和 1 的位置分别按目标类型转换。 调用成功后在结果区域显示“调用完成”和实际结果，并恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 100,
+                "end": 116
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_a83f23d0d423017dd2a0d46eb9e619681f349172848ff37ed84ccc505d86ae2e",
+          "id": "ba_06bb29e86eb13fe5e21af81942cae947afc510c46fdee1bf592ea3848bab098b"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "时间地址二进制与算法参数按约定格式转换"
+          },
+          "preconditions": [],
+          "source_branch": "时间地址二进制与算法参数按约定格式转换",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户为当前条目填写时间、地址、二进制或算法参数并运行。 地址缺省使用 https://issuer.example，时刻缺省使用当前时刻，时长缺省使用 PT5M，时钟缺省使用当前 UTC 时钟；显式时间文本按其格式解析。 二进制文本按 URL 安全 Base64 解码，缺省为空字节；签名算法缺省为 ES256，加密算法缺省为 ECDH-ES，加密方法缺省为 A256GCM；密钥按用户提供的 JWK JSON 解析。 将转换值用于真实调用并展示实际结果，恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 81,
+                "end": 99
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_f87ac2846a6e724e452db32f79b0d8b48b81966f41fd6c4e5b6fbfeb50fba253",
+          "id": "ba_cba31ec8c49d9f994143e99d437c13e95e726b3b09bb923490754169665fc533"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "未提供模拟响应时按调用输入执行真实网络行为"
+          },
+          "preconditions": [],
+          "source_branch": "未提供模拟响应时按调用输入执行真实网络行为",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户为当前条目提供 HTTP 能力参数但不提供 responses 对象，然后点击运行。 创建真实网络能力，JSON 解析忽略未知字段，HTTP 非成功状态不在客户端层自动变成成功或错误提示。 只有所选公开调用实际需要请求时才访问它指定的地址，完成后展示真实结果并恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 88,
+                "end": 97
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 89,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_986a7e4f57cc9cd57e83d3d58ad5eae0293d60dc9a139f0373d8a11ba9ceae78",
+          "id": "ba_e3f6f00e068eea2b2ca33f675d27d2d5bb0903c515ade85c56ef7fdceb93d11a"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "提供模拟响应时按完整请求地址选择本地响应"
+          },
+          "preconditions": [],
+          "source_branch": "提供模拟响应时按完整请求地址选择本地响应",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户在 HTTP 能力参数中填写 responses 对象并运行。 以实际请求的完整 URL 查找 responses 对应项，使用其中 body 文本和 status 数值构造响应。 body 缺省使用空 JSON 对象文本，status 缺省为 200，响应内容类型为 application/json，随后由真实协议逻辑解析该响应。 展示实际公开调用产生的完成内容并恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 88,
+                "end": 97
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_170869dc68da25c8971c14973dfb6c4234d269f957c620f48d1857341e2c0826",
+          "id": "ba_3213feb55afc4ba01553b711a744bee0384bb16e35d7ab8738c3c6ef88e2a352"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "模拟响应缺少实际请求地址时显示明确失败"
+          },
+          "preconditions": [],
+          "source_branch": "模拟响应缺少实际请求地址时显示明确失败",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户提供 responses 对象，但没有配置实际调用所请求的完整 URL。 查找模拟响应失败，不向真实网络回退。 显示“调用失败：”后的实际错误类型和包含 No mock response for 及实际 URL 的原因消息，恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 88,
+                "end": 97
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 109,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_4428145ccfa732eb93dc515640e00b1309c29b4e45e8bf4e6a104231eeb4bc0c",
+          "id": "ba_d93011028b513cc6f648379acd337c88863935d4017831363464b9073f1b6fda"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "显式指定兼容具体类型时构造对应公开对象"
+          },
+          "preconditions": [],
+          "source_branch": "显式指定兼容具体类型时构造对应公开对象",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户在复杂参数对象中提供 $type，值为公开类型目录中的完整具体类型名称。 确认该类型属于参数要求的类型后，从输入移除 $type 并按该具体类型递归构造对象。 将构造对象传给所选真实公开调用，展示实际完成结果并恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 117,
+                "end": 128
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/TypeCatalog.kt",
+              "span": {
+                "start": 3,
+                "end": 229
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_60a41525dd31ae7276444402e2f839bf2eaf5a6e5d9e2dc4e2a11c4f01955c65",
+          "id": "ba_9e83d8444a15427051be2748865e20e0bb5cd0ded28de094c1c4f14aa1c38c4e"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "具体类型未知或不兼容时停止调用并显示失败"
+          },
+          "preconditions": [],
+          "source_branch": "具体类型未知或不兼容时停止调用并显示失败",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户在参数对象中提供未知或不符合目标参数的 $type 后点击运行。 查找公开类型目录或验证类型归属失败时停止构造对象，不执行目标调用。 结果区域显示“调用失败：”和实际动态类型错误原因，并恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 121,
+                "end": 127
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/TypeCatalog.kt",
+              "span": {
+                "start": 3,
+                "end": 229
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 109,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_f81a5aaec53730c12a316dc976545b5048544d79f05663eaea38e5044a095595",
+          "id": "ba_83a2ea6565d2d8e65bab1246e0118a8c9b00d8377822e84b4c3f55b791b0f496"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "接口参数提供固定回调结果时按目标类型回传"
+          },
+          "preconditions": [],
+          "source_branch": "接口参数提供固定回调结果时按目标类型回传",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户为接口参数提供带 $return 的对象后运行。 创建该接口的可调用对象，业务方法被调用时将 $return 的内容按该方法所需的结果类型转换并回传。 将接口对象用于当前真实公开调用，并展示实际完成结果。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 128,
+                "end": 138
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 43,
+                "end": 51
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_f58c1a9e013d6350d9184d175dc47e31f159d0b8d95d36ec5921ec218d00b09f",
+          "id": "ba_455cdd9981845e562b43b970c2bc090e0a76c3ad01821d86de14e8a85b698db0"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "接口参数缺少可调用内容时显示输入指导"
+          },
+          "preconditions": [],
+          "source_branch": "接口参数缺少可调用内容时显示输入指导",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户为接口参数提供既无有效引用、无具体类型且没有 $return 的对象并运行。 停止接口对象构造，显示“调用失败：”后的实际错误类型。 原因消息说明该参数需要已有 $ref、具体 $type 或带 $return 的回调内容，并恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 117,
+                "end": 139
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 109,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_d8a408d2529c79da8d4e73ee0e64f2f5e2600d27c6434c574086fc11c0046f9d",
+          "id": "ba_505afedf179ab066195ac09fd4020f70e2727033ce09bb1d8f4bc1c03f527749"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "普通复杂参数按公开构造参数并保留可选默认值"
+          },
+          "preconditions": [],
+          "source_branch": "普通复杂参数按公开构造参数并保留可选默认值",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户为普通复杂类型参数提供包含构造字段的 JSON 对象后运行。 从公开构造方式中选择必填参数数量最少的一项，只为必填字段和输入明确提供的可选字段进行递归转换。 省略的可选构造字段使用库本来的默认值，将构造结果用于当前真实公开调用并显示结果。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 139,
+                "end": 144
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_205220535db55febd5b7ebf5f4d3612b9eefb47abfc8a54b2774f9e3d83a64d1",
+          "id": "ba_889528a152ee008405630d846d1e51a58a0dbf0e09d71271b9276b83937c8505"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "缺少可用构造方式时提示提供工厂对象引用"
+          },
+          "preconditions": [],
+          "source_branch": "缺少可用构造方式时提示提供工厂对象引用",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户提交一个无法通过公开构造方式创建的复杂参数。 停止参数创建，在结果区域显示“调用失败：”后的实际错误类型和需要工厂结果对象引用或具体类型的原因。 恢复运行按钮，保留用户原输入以便修改。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 139,
+                "end": 144
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 109,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_11162cd93eab5849435505e4b677769bae12b9332c67c08b32aa17483824412a",
+          "id": "ba_8ec0bb9083e2ec38d84ea28ada85f0bb305c20f755eabb2aede909a798420d7c"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "单例和枚举参数使用实际类型目录中的值"
+          },
+          "preconditions": [],
+          "source_branch": "单例和枚举参数使用实际类型目录中的值",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户在调用详情提交单例或枚举参数后运行。 单例直接使用其唯一对象；枚举按输入文本匹配名称，未匹配到时使用该枚举的第一项。 将该真实值交给当前公开调用并展示实际结果。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 117,
+                "end": 120
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/TypeCatalog.kt",
+              "span": {
+                "start": 3,
+                "end": 229
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_b590fe2e13e917720fdc7c9b3fe27388d5e761bf5f826c96d6492fd7766d18f4",
+          "id": "ba_02ffbe02954b738f271fa1f932a6e31457a4a081915f726b08807f87d87af576"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "真实调用超过三十秒时显示超时失败并可重试"
+          },
+          "preconditions": [],
+          "source_branch": "真实调用超过三十秒时显示超时失败并可重试",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户点击运行后，真实公开调用在 30 秒内未完成。 终止本次等待，在结果区域显示“调用失败：”后的实际超时类型、原因和最多 8 条调用栈信息。 恢复运行按钮，用户可以修改输入后再次提交。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 94,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_be6c9af6751c1dd8c1d4dda2eef81253fc9837eade902f44e8e60ce715af03e6",
+          "id": "ba_c76af15e19e604c4d2a2894026eb646f6af115d72c99dd9e035b1c724b2e95cc"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "退出调用页面时取消仍在进行的运行任务"
+          },
+          "preconditions": [],
+          "source_branch": "退出调用页面时取消仍在进行的运行任务",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户在真实公开调用仍运行时退出调用详情页面。 取消该页面的执行任务并向上传播取消状态，不把普通退出取消写成调用失败内容。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 59,
+                "end": 62
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 109,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Util.kt",
+              "span": {
+                "start": 20,
+                "end": 27
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_b5bc14efa27047fd51c29b5cbe5bd0ea7798799dd1ae2e49864770e42efd81de",
+          "id": "ba_ede9e4eed9f949a7e5f80537028156eb6350f14c3df9b0d402d2f42d34c1bc42"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "回调参数引用已有可调用对象时复用其真实行为"
+          },
+          "preconditions": [],
+          "source_branch": "回调参数引用已有可调用对象时复用其真实行为",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户为回调参数填写包含 $ref 的对象并运行。 按该编号从会话中取出已经保存的可调用对象，后续回调使用该对象的真实行为。 调用成功后展示真实完成内容。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 43,
+                "end": 51
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings0.kt",
+              "span": {
+                "start": 230,
+                "end": 230
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings8.kt",
+              "span": {
+                "start": 39,
+                "end": 39
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_5b15762063b4e14273fc8f92827c85996dedcf41646846575518b69bbe973267",
+          "id": "ba_599e6c4799ff37d7a7ddaa85e994c69071efa314e795b6857ab39e172a93042b"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "指定的回调引用不存在时显示查找失败"
+          },
+          "preconditions": [],
+          "source_branch": "指定的回调引用不存在时显示查找失败",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户为回调参数填写会话中不存在的 $ref 后运行。 停止取得回调对象，显示“调用失败：”后的实际错误类型和包含 Unknown callback reference 及编号的动态消息。 恢复运行按钮并保留原始输入。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 43,
+                "end": 51
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 109,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_b7881eb50fc1c960633fa8c614dabfb1ecce6b377da4cdc499c74963d5cd93e4",
+          "id": "ba_003f128fcd383ceabb0a7d7bbbb7f7e8b2b00b22cb190a82b87ccfa435d89f19"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "省略可选证书名称回调时沿用原来的证书提取"
+          },
+          "preconditions": [],
+          "source_branch": "省略可选证书名称回调时沿用原来的证书提取",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户选择取得客户端法定名称的公开调用，填写客户端对象而不提供可选的 legalName 参数。 预注册客户端使用保存的法定名称，证书客户端使用证书主题中的第一个非空公共名称，其余客户端没有法定名称。 实际名称或空结果通过“调用完成”后的内容展示。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings0.kt",
+              "span": {
+                "start": 55,
+                "end": 58
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+              "span": {
+                "start": 89,
+                "end": 115
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 108
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_a08d53130c0ea0ec3e4ca872e9a513af94859e8806a7c0638ce14932ea8f25e7",
+          "id": "ba_2202acb6cd5306524c7193b1741e76212822c7d41ff0d2a171467317bd5a7862"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "交易数据解析成功后保留原始编码与查询归属"
+          },
+          "preconditions": [],
+          "source_branch": "交易数据解析成功后保留原始编码与查询归属",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户调用交易数据解析，提供 URL 安全且没有填充符的 Base64 文本以及凭证查询。 将文本按 UTF-8 解码为 JSON 对象，读取 type 和 credential_ids 文本数组，确认每个标识存在于给定凭证查询且属于同一种凭证格式。 对 dc+sd-jwt 或 mso_mdoc 构造对应交易数据，保持原始 value、解码 json、type 与 credentialIds，作为真实结果保存并展示。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+              "span": {
+                "start": 117,
+                "end": 287
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt",
+              "span": {
+                "start": 18,
+                "end": 20
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Json.kt",
+              "span": {
+                "start": 27,
+                "end": 50
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings0.kt",
+              "span": {
+                "start": 61,
+                "end": 79
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_ca17b784ed947b5b901c0317d78e2f2ecbd0d4d82b87b503add0c662efad0ae4",
+          "id": "ba_1709244116621bd9daa3d9947820832aa2b04bd7004e0eb6fa95e57fdb1911ae"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "交易数据引用未知查询标识时显示真实校验失败"
+          },
+          "preconditions": [],
+          "source_branch": "交易数据引用未知查询标识时显示真实校验失败",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户调用交易数据解析，提供 credential_ids 中包含查询未声明标识的有效编码。 先解码并读取标识，发现标识不在给定查询内后停止交易数据解析。 显示“调用失败：”后的实际错误类型和指出无效 credential_ids 及未知标识的动态原因，恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+              "span": {
+                "start": 146,
+                "end": 175
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 109,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings0.kt",
+              "span": {
+                "start": 61,
+                "end": 61
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_978bab1311e4983305cab805d388d9c531decfd93c48d45a596fb5d88730cb1e",
+          "id": "ba_4f619db2f073f1c6ae6997b5add22e91ce44e9ba1728526facd8134fe84a2493"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "非空合法格式值构造后可作为会话对象继续调用"
+          },
+          "preconditions": [],
+          "source_branch": "非空合法格式值构造后可作为会话对象继续调用",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户为凭证格式构造公开调用填写非空白 value 后运行。 保留用户提供的格式文本，不裁剪或替换其内容。 将创建出的真实格式对象保存在会话中，显示可复用对象编号及实际文本。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt",
+              "span": {
+                "start": 20,
+                "end": 36
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 26,
+                "end": 40
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 108
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_61aa5ad62d9d246b8b4d28424809fe3144bdcd80228b599de873f81e39565c35",
+          "id": "ba_e7fa148418175256da59376b24d3832e2e9398c9c0c2b3a8cf5fa11574fe574c"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "空白格式值被库拒绝后显示真实构造失败"
+          },
+          "preconditions": [],
+          "source_branch": "空白格式值被库拒绝后显示真实构造失败",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户为凭证格式构造填写空文本或只有空白的 value 后运行。 按实际库约束拒绝构造该格式对象。 结果区域显示“调用失败：”后的实际错误类型及库产生的格式不可空白原因，并恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt",
+              "span": {
+                "start": 20,
+                "end": 27
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 109,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_30296e6a5466ab7da5d5168008d4d0bd350393af32161cab28af4feed7f1d0ed",
+          "id": "ba_42b0217a4c00afd46bfba4279cecf8fe414a6448f3779d33223ea8345649081c"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "声明路径按名称通配符和数组下标进行编码往返"
+          },
+          "preconditions": [],
+          "source_branch": "声明路径按名称通配符和数组下标进行编码往返",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户调用声明路径相关操作，使用非空路径，路径元素分别是声明名称、非负整数下标或全部数组元素。 追加元素或另一条路径时保持顺序；取得父路径时移除末元素，取得尾路径时移除首元素，只剩一个元素时父路径和尾路径均为空。 路径包含判断要求当前路径长度不超过目标路径，逐项匹配；全部数组元素能够包含数组下标或另一个全部数组元素，声明名称与具体下标只与相同元素匹配。 序列化时名称写成字符串、数组下标写成整数、全部数组元素写成 null；往返结果在调用完成内容中展示。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+              "span": {
+                "start": 40,
+                "end": 242
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings8.kt",
+              "span": {
+                "start": 14,
+                "end": 52
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 118,
+                "end": 128
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_5043222763519860c42c0dd61df7934dced6b443aa5b3b8fd86da5560347166e",
+          "id": "ba_c8a2871c9e248c3b7c1b161ed71e12915c1a3e174a677f6f38f17cfcae7f1e74"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "声明路径包含负数组下标时显示实际构造失败"
+          },
+          "preconditions": [],
+          "source_branch": "声明路径包含负数组下标时显示实际构造失败",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户在声明路径元素构造中填写负数 index 后运行。 拒绝创建负数组下标，停止后续公开调用。 显示“调用失败：”后的实际错误类型及数组下标必须非负的原因，恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+              "span": {
+                "start": 130,
+                "end": 138
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 109,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_39ed28014a4b1f7bb1d9c6581ed6f4e1d60e5f5d8382597553bd83ab1db6ac44",
+          "id": "ba_e896d4d6aa7aa47235a8f6b92653abe518d6bbffff76213b71e00daab2f8691c"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "数字凭证查询使用有效唯一标识和有效引用"
+          },
+          "preconditions": [],
+          "source_branch": "数字凭证查询使用有效唯一标识和有效引用",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户调用数字凭证查询相关构造，提供非空 credentials，各查询 id 由字母、数字、下划线或连字符组成且不重复。 凭证查询的 multiple 缺省为 false，require_cryptographic_holder_binding 缺省为 true；提供 credential_sets 时其 options 必须为非空标识数组，required 缺省为 true，所有引用标识必须属于 credentials。 提供 claims 时列表非空且已指定的 id 不重复；提供 claim_sets 时每条声明都有 id，集合及每个标识数组非空、无重复，引用必须属于已有 claims。 合法查询经实际构造与序列化产生对应 JSON，结果在调用完成内容中展示。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+              "span": {
+                "start": 27,
+                "end": 132
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+              "span": {
+                "start": 193,
+                "end": 434
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+              "span": {
+                "start": 572,
+                "end": 581
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt",
+              "span": {
+                "start": 48,
+                "end": 65
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 108
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_9a3237aaa3b5b19e5fd58b96b1363ac5f7e5f94e4ae319ae57ef6d91924ea9dd",
+          "id": "ba_52290b3ff507abd7a5e999ea97cce5e33be3ff8a6ad8ab9d570b9c0509a23cbe"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "凭证查询存在未知集合引用时显示实际校验错误"
+          },
+          "preconditions": [],
+          "source_branch": "凭证查询存在未知集合引用时显示实际校验错误",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户构造含 credential_sets 的数字凭证查询，其中 options 引用了 credentials 中不存在的查询 id。 检索每个集合与选项中的未知标识后拒绝该查询。 结果区域显示“调用失败：”后的实际错误类型，以及包含集合序号、选项序号和未知标识的库生成原因，恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+              "span": {
+                "start": 79,
+                "end": 132
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 109,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_9ea6c416476e3dbe3e7dc37becc77ef7eaade0faa5b9022fdc38094644e3b606",
+          "id": "ba_33214c84169350b5ddf2b09ade3dc975a2f024ab569f7e58446d63a05f55fb4a"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "通过重定向请求解析有效授权并保留请求字段"
+          },
+          "preconditions": [],
+          "source_branch": "通过重定向请求解析有效授权并保留请求字段",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户选择授权请求解析调用，填写 uri 和有效钱包配置后运行。 从 uri 读取 client_id、request、request_uri、request_uri_method 或明文请求字段；request 与 request_uri 不能同时提供，request_uri_method 仅接受 get 或 post，引用请求地址必须使用 HTTPS。 按配置获取请求后鉴别客户端并验证签名、时效及请求字段；response_type 必须是 vp_token，nonce 必须提供，dcql_query 与移除 openid 后的 scope 只能选一个查询来源，并检查所需凭证格式受钱包支持。 解析成功的请求保留 client、responseMode、state、nonce、responseEncryptionSpecification、vpFormatsSupported、query、transactionData 和 verifierInfo，作为真实会话对象展示。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 75,
+                "end": 238
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+              "span": {
+                "start": 93,
+                "end": 152
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+              "span": {
+                "start": 51,
+                "end": 184
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+              "span": {
+                "start": 83,
+                "end": 184
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+              "span": {
+                "start": 354,
+                "end": 364
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 108
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/AuthorizationRequest.kt",
+              "span": {
+                "start": 25,
+                "end": 87
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/UriSupport.kt",
+              "span": {
+                "start": 20,
+                "end": 56
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_fc5596a652907bd7804d992f4f1bf01624c9230a213ff3bc3a1ffb0f1c00d080",
+          "id": "ba_d1ddd10b5ad923c079b32d24563db051a106a203f68f1b418d5e2ae75ea54eed"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "引用请求用指定方法取得并校验授权请求内容"
+          },
+          "preconditions": [],
+          "source_branch": "引用请求用指定方法取得并校验授权请求内容",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户运行需要获取 request_uri 内容的授权解析调用。 未指定方法或指定 get 时使用 GET，要求配置支持 GET；指定 post 且配置支持时使用 POST，否则回退 GET。 请求的 Accept 为 application/oauth-authz-req+jwt；POST 按配置加入 wallet_nonce 和 wallet_metadata 表单字段，未启用的字段不发送；需要加密请求时使用本次临时密钥解密。 检查实际签名算法受支持、client_id 一致、使用随机值时 wallet_nonce 一致、启用受众检查时 aud 只有一个值且等于预期；成功后继续真实授权解析并展示结果。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+              "span": {
+                "start": 69,
+                "end": 268
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 228,
+                "end": 237
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt",
+              "span": {
+                "start": 39,
+                "end": 44
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 108
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_188e377b0c88fca52677b5f3d852a4ff5d938e8968dcbead827fa8dc8437ac6c",
+          "id": "ba_bb0b7426ddcab65145bdfd8ba19ca84a2cd53f2074c97866235b27f93c760252"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "签名或客户端身份无效时保留协议拒绝结果"
+          },
+          "preconditions": [],
+          "source_branch": "签名或客户端身份无效时保留协议拒绝结果",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户运行授权请求解析，但输入的签名或客户端身份证明无法通过实际验证。 依请求通道、客户端前缀和钱包配置返回具体的无效授权结果；HTTP 获取失败的结果不带错误派发内容，认证失败仅在配置允许所有客户端派发时尝试生成派发内容，验证后的失败保留可用派发内容。 把该协议结果作为实际对象保存并在“调用完成”后展示；协议无效结果本身不伪装成授权成功。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 191,
+                "end": 220
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+              "span": {
+                "start": 250,
+                "end": 360
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+              "span": {
+                "start": 441,
+                "end": 587
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+              "span": {
+                "start": 648,
+                "end": 675
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 108
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_e0688ef81e988fc6ec17af80aca589cf1c5da6d6f28e0c277cf2b90ce18ec261",
+          "id": "ba_10fd049325501f52a22d19b8897ccc800456f9eedec6f342020697741e5a5627"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "数字凭证通道按协议和来源解析有效请求对象"
+          },
+          "preconditions": [],
+          "source_branch": "数字凭证通道按协议和来源解析有效请求对象",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户运行数字凭证通道解析，填写 protocol、origin 和 requestData。 protocol 只接受 openid4vp-v1-unsigned、openid4vp-v1-signed、openid4vp-v1-multisigned；请求中 request 为对象时按多签名请求处理，为基本值时按紧凑签名请求处理，否则按未签名请求处理，并确认所选协议与形态一致。 未签名请求使用 origin 作为客户端来源，签名请求还要求 expected_origins 包含 origin；验证通过后保留凭证查询和 nonce，state 为空。 将成功解析对象保存为会话引用，并展示实际完成结果。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+              "span": {
+                "start": 28,
+                "end": 126
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+              "span": {
+                "start": 97,
+                "end": 195
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+              "span": {
+                "start": 34,
+                "end": 71
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+              "span": {
+                "start": 412,
+                "end": 421
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt",
+              "span": {
+                "start": 110,
+                "end": 112
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 108
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_154b6bb0b0921485d0cde0cdaff413178bdde4f46f95bb0f4d18d7c4f0589aad",
+          "id": "ba_e56eef2872292a9bba3c505b15a5aa97ed45c2472d68fdc2d6ca178f492d8c3a"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "数字凭证通道使用不支持协议时展示拒绝结果"
+          },
+          "preconditions": [],
+          "source_branch": "数字凭证通道使用不支持协议时展示拒绝结果",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户运行数字凭证通道解析，protocol 不在支持的协议名称中。 返回不支持交换协议的无效解析结果，错误派发内容为空。 将该真实协议拒绝对象保存并在调用完成内容中展示。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+              "span": {
+                "start": 28,
+                "end": 66
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+              "span": {
+                "start": 583,
+                "end": 590
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 108
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_d9191cbca528070161906e247de13962c6da5623acbb21c6e4677bcbcc077370",
+          "id": "ba_cfa38a0f93358799ae84b8cb56165d7d2c0e10765cede1277783ff778963e716"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "协商响应加密时依据钱包顺序选择共同密钥和方法"
+          },
+          "preconditions": [],
+          "source_branch": "协商响应加密时依据钱包顺序选择共同密钥和方法",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户运行需要加密响应的请求解析，提供钱包加密能力与验证方元数据。 验证 jwks 非空且 kid 不重复；需要加密时筛选同时具有 kid 与 alg 的密钥，未提供 encrypted_response_enc_values_supported 时使用 A128GCM。 按钱包支持的方法顺序选择验证方支持的第一种方法，再按钱包算法顺序选择 alg 匹配且密钥类型可用的第一把密钥；ECDH-ES 算法族使用 EC 密钥，RSA 算法族使用 RSA 密钥。 成功的协商结果保留加密算法、方法和接收密钥，作为解析对象内容展示。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt",
+              "span": {
+                "start": 35,
+                "end": 195
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+              "span": {
+                "start": 123,
+                "end": 157
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 225,
+                "end": 263
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+              "span": {
+                "start": 303,
+                "end": 311
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 108
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_bfdedab9af59bb587aa443ea269c62e0cb6958782f7345c1c3c57ccb2e70fba3",
+          "id": "ba_99ad23a4c644606387725965b5b341da1aa528212338db464baba848871f4daf"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "直接提交响应后展示验证方接受的结果"
+          },
+          "preconditions": [],
+          "source_branch": "直接提交响应后展示验证方接受的结果",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户调用直接提交响应，提供有效已解析请求与持有者同意内容。 向请求指定的 response_uri 发出 POST，使用 application/x-www-form-urlencoded 表单；明文成功响应包含 vp_token 及存在时的 state，加密响应使用 response 承载加密内容。 解析验证方响应中可选的 redirect_uri 文本，HTTP 成功状态形成接受结果，保留该回跳地址。 将真实接受结果保存为会话对象，并在调用完成内容中展示。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+              "span": {
+                "start": 96,
+                "end": 138
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+              "span": {
+                "start": 83,
+                "end": 145
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+              "span": {
+                "start": 230,
+                "end": 274
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+              "span": {
+                "start": 86,
+                "end": 119
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 108
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_4192816b893272443d5b89dfaac86f48b54cee97736e3e8bd1a1bc2f62890ad3",
+          "id": "ba_6cc98de75c4fc95137ec2fe345066be6e915c8739d500c11609a560b0d7c378a"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "直接提交响应后保留验证方非成功状态的拒绝结果"
+          },
+          "preconditions": [],
+          "source_branch": "直接提交响应后保留验证方非成功状态的拒绝结果",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户运行直接提交响应调用，验证方返回非成功 HTTP 状态。 仍按真实响应解析可选 redirect_uri，形成验证方拒绝结果，不将非成功状态改成接受。 把实际拒绝结果保存为会话引用并在调用完成内容中展示。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+              "span": {
+                "start": 83,
+                "end": 145
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+              "span": {
+                "start": 64,
+                "end": 88
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 108
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_0223d27bc84db06dc8cb6c181622f3d783820e7d70c2d0d6e5f79a36d8be8510",
+          "id": "ba_f935786dd3cbe38ac1dc79e0f0d0780cb746ef86c25293d5402b49b0a520e366"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "重定向响应按照查询或片段模式编码结果地址"
+          },
+          "preconditions": [],
+          "source_branch": "重定向响应按照查询或片段模式编码结果地址",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户运行重定向响应生成调用，提供有效请求和持有者同意内容。 query 与 query.jwt 模式把响应字段加入目标地址查询部分，fragment 与 fragment.jwt 模式把响应字段写入目标地址片段部分。 需要加密时使用 response 字段承载加密内容，否则编码实际协议载荷；只返回生成的重定向地址，不自动打开外部页面。 将该真实地址结果保存并在调用完成内容中展示。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+              "span": {
+                "start": 96,
+                "end": 118
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+              "span": {
+                "start": 148,
+                "end": 224
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+              "span": {
+                "start": 254,
+                "end": 260
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 108
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_8f9db52d1820bd3dfb768b1e820fd5cf85fca5dc608b60663df8993cfe31ad51",
+          "id": "ba_f235e11ca1c786ba3639eb8d92d29e22990c33b054ccbc5f743e026503e7f96f"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "activate",
+            "target": "回调参数未引用对象时使用默认固定响应"
+          },
+          "preconditions": [],
+          "source_branch": "回调参数未引用对象时使用默认固定响应",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "用户为回调参数填写不带 $ref 的对象后运行。 使用当前公开调用绑定的默认回调，回调被触发时从 $return 读取内容并按所需类型生成结果。 调用成功后在结果区域展示真实完成内容。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 43,
+                "end": 51
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings0.kt",
+              "span": {
+                "start": 230,
+                "end": 230
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings8.kt",
+              "span": {
+                "start": 39,
+                "end": 39
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 99,
+                "end": 108
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_1955c3ab9a7098fba4bbe8c5b367e09e33c1e52a44451a75e77a2f7e02b1678b",
+          "id": "ba_d3fdf2bd7f14e7c2b27310dd8411cbf13871e2b397eebce4902b1f8e9f437f6a"
+        }
+      ],
+      "source_unit_reviews": [
+        {
+          "source_unit_id": "su_6dec757fa321ec566ca4f8e58cc4b02386d7c3d5d14ae6b77c3f3027b55c81ce",
+          "status": "reviewed",
+          "reviewed_digest": "45e8006fc34e95a3d792cb1ea269597c5bdcd6c29f4d59195335350c3ce4c832",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+          "status": "reviewed",
+          "reviewed_digest": "fab9c47d105bb97574c76c4e698dd1ed028d70e49ded2dd240b5f16d239fd20b",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_2202acb6cd5306524c7193b1741e76212822c7d41ff0d2a171467317bd5a7862",
+            "ba_1709244116621bd9daa3d9947820832aa2b04bd7004e0eb6fa95e57fdb1911ae",
+            "ba_4f619db2f073f1c6ae6997b5add22e91ce44e9ba1728526facd8134fe84a2493",
+            "ba_d1ddd10b5ad923c079b32d24563db051a106a203f68f1b418d5e2ae75ea54eed",
+            "ba_10fd049325501f52a22d19b8897ccc800456f9eedec6f342020697741e5a5627",
+            "ba_cfa38a0f93358799ae84b8cb56165d7d2c0e10765cede1277783ff778963e716"
+          ]
+        },
+        {
+          "source_unit_id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+          "status": "reviewed",
+          "reviewed_digest": "9ed9ac76daaf739c854b94a1c7547240c558e3399caf92431411d7cfec3c491d",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_99ad23a4c644606387725965b5b341da1aa528212338db464baba848871f4daf"
+          ]
+        },
+        {
+          "source_unit_id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+          "status": "reviewed",
+          "reviewed_digest": "e71c98c2b2f11af7b5bc589edd2942064ee5c6d8d7fb353037b3252ae0e6c50b",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_e7fa148418175256da59376b24d3832e2e9398c9c0c2b3a8cf5fa11574fe574c",
+            "ba_42b0217a4c00afd46bfba4279cecf8fe414a6448f3779d33223ea8345649081c"
+          ]
+        },
+        {
+          "source_unit_id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+          "status": "reviewed",
+          "reviewed_digest": "60c16a0dad8f81abe0f487e0461e0f4b54ea478152b5fd8ed1fc74908f37239a",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_6cc98de75c4fc95137ec2fe345066be6e915c8739d500c11609a560b0d7c378a",
+            "ba_f935786dd3cbe38ac1dc79e0f0d0780cb746ef86c25293d5402b49b0a520e366",
+            "ba_f235e11ca1c786ba3639eb8d92d29e22990c33b054ccbc5f743e026503e7f96f"
+          ]
+        },
+        {
+          "source_unit_id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+          "status": "reviewed",
+          "reviewed_digest": "d007a410f61a4e8a90ed54cd5abf7575c8a3be838b83de4b8868bf2009a39ce0",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_52290b3ff507abd7a5e999ea97cce5e33be3ff8a6ad8ab9d570b9c0509a23cbe",
+            "ba_bb0b7426ddcab65145bdfd8ba19ca84a2cd53f2074c97866235b27f93c760252",
+            "ba_e56eef2872292a9bba3c505b15a5aa97ed45c2472d68fdc2d6ca178f492d8c3a"
+          ]
+        },
+        {
+          "source_unit_id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+          "status": "reviewed",
+          "reviewed_digest": "48364a1a3548d64228d64dcfe7a9a1d98057ebf4423f85e0a6c8ccf2035f866d",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_99ad23a4c644606387725965b5b341da1aa528212338db464baba848871f4daf"
+          ]
+        },
+        {
+          "source_unit_id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+          "status": "reviewed",
+          "reviewed_digest": "cc463db278982a35fad41c15fb3fd459cf7531f627f6d54ec03ba2aff2a1c1f9",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_ed6f83847aee4cc9d4025cf0920df101462c7fce44b03c17f812818704d6435a",
+            "ba_ede9e4eed9f949a7e5f80537028156eb6350f14c3df9b0d402d2f42d34c1bc42"
+          ]
+        },
+        {
+          "source_unit_id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+          "status": "reviewed",
+          "reviewed_digest": "1f87a840e18e62690d1967d8849c086d7cdda2d41f3c4ed74fb30ff34bfcb018",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_c8a2871c9e248c3b7c1b161ed71e12915c1a3e174a677f6f38f17cfcae7f1e74",
+            "ba_e896d4d6aa7aa47235a8f6b92653abe518d6bbffff76213b71e00daab2f8691c"
+          ]
+        },
+        {
+          "source_unit_id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+          "status": "reviewed",
+          "reviewed_digest": "a8605d2d1655cf9f3948efeed6e07454d47b948b63a93ca5132eb2022c895fc5",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_52290b3ff507abd7a5e999ea97cce5e33be3ff8a6ad8ab9d570b9c0509a23cbe",
+            "ba_33214c84169350b5ddf2b09ade3dc975a2f024ab569f7e58446d63a05f55fb4a"
+          ]
+        },
+        {
+          "source_unit_id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+          "status": "reviewed",
+          "reviewed_digest": "8cb0f5aaeaf4c86dc5c76b645ddc8b8920a6d422c02c0f3d7c2fb97bf14a62b5",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_1709244116621bd9daa3d9947820832aa2b04bd7004e0eb6fa95e57fdb1911ae"
+          ]
+        },
+        {
+          "source_unit_id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+          "status": "reviewed",
+          "reviewed_digest": "e09b60f964e0615a14d63b3f8f251633915ccc96207cddd9b110e13ab2dee22a",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_6a4187f19eed5bc588d1cf111c7d318ceb7d0839eea60d9e73fa19e5ab6b84ba"
+          ]
+        },
+        {
+          "source_unit_id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+          "status": "reviewed",
+          "reviewed_digest": "cf6f04a39d3b28489377c53686fb495b11ddb5c9653ddc2e1ebdc14c19bd526f",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_6a4187f19eed5bc588d1cf111c7d318ceb7d0839eea60d9e73fa19e5ab6b84ba",
+            "ba_56d9aa3931e4b26487bcab967cf0b44803498e25d95b0997b9e8fe979a88b608",
+            "ba_1709244116621bd9daa3d9947820832aa2b04bd7004e0eb6fa95e57fdb1911ae"
+          ]
+        },
+        {
+          "source_unit_id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+          "status": "reviewed",
+          "reviewed_digest": "6e560cdf7574d079c99af664598997a03de52b1a733b8fa2f28a1320d0d36c2b",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_56d9aa3931e4b26487bcab967cf0b44803498e25d95b0997b9e8fe979a88b608"
+          ]
+        },
+        {
+          "source_unit_id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+          "status": "reviewed",
+          "reviewed_digest": "8d9827b1c98ad99ff214d54e6035c989cd5842f2476a01ef0f241a61fcaaf853",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_ed6f83847aee4cc9d4025cf0920df101462c7fce44b03c17f812818704d6435a"
+          ]
+        },
+        {
+          "source_unit_id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+          "status": "reviewed",
+          "reviewed_digest": "ce0c5fda9d6840cba905401c36d35212d0f11db0a7f8db6b0e61a5bc245e4ea7",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_d1ddd10b5ad923c079b32d24563db051a106a203f68f1b418d5e2ae75ea54eed"
+          ]
+        },
+        {
+          "source_unit_id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+          "status": "reviewed",
+          "reviewed_digest": "27423fe331cdeec2756f0bfc1e1233e69f7fd4495fa7e54693e532e0dcf363c8",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_99ad23a4c644606387725965b5b341da1aa528212338db464baba848871f4daf"
+          ]
+        },
+        {
+          "source_unit_id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+          "status": "reviewed",
+          "reviewed_digest": "0613b5198d9827c7ab434a6b62246accd8d42ffe3ea557ee027e05e942f894c8",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_e56eef2872292a9bba3c505b15a5aa97ed45c2472d68fdc2d6ca178f492d8c3a",
+            "ba_cfa38a0f93358799ae84b8cb56165d7d2c0e10765cede1277783ff778963e716"
+          ]
+        },
+        {
+          "source_unit_id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+          "status": "reviewed",
+          "reviewed_digest": "083ea2a3da6b3b9cc45c4bb324b23c359f7fbadb07a7e511db66d12eab911ea1",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_d1ddd10b5ad923c079b32d24563db051a106a203f68f1b418d5e2ae75ea54eed",
+            "ba_bb0b7426ddcab65145bdfd8ba19ca84a2cd53f2074c97866235b27f93c760252",
+            "ba_10fd049325501f52a22d19b8897ccc800456f9eedec6f342020697741e5a5627"
+          ]
+        },
+        {
+          "source_unit_id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+          "status": "reviewed",
+          "reviewed_digest": "54b30321b1777295c2d00dbe0dab7dcaea0c06c13b51fae7e18cc4238fafb994",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_d1ddd10b5ad923c079b32d24563db051a106a203f68f1b418d5e2ae75ea54eed",
+            "ba_10fd049325501f52a22d19b8897ccc800456f9eedec6f342020697741e5a5627",
+            "ba_e56eef2872292a9bba3c505b15a5aa97ed45c2472d68fdc2d6ca178f492d8c3a"
+          ]
+        },
+        {
+          "source_unit_id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+          "status": "reviewed",
+          "reviewed_digest": "ec80e8e2bc5ea39e51edc82fdb67c106774f769ba0140e00eef3e229b3ea5f60",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_d1ddd10b5ad923c079b32d24563db051a106a203f68f1b418d5e2ae75ea54eed",
+            "ba_bb0b7426ddcab65145bdfd8ba19ca84a2cd53f2074c97866235b27f93c760252"
+          ]
+        },
+        {
+          "source_unit_id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+          "status": "reviewed",
+          "reviewed_digest": "feae1146f1b45ff15fb1f71a81d2cb907616f76c7a61f1d835e2cbcc0fcf8e26",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_d1ddd10b5ad923c079b32d24563db051a106a203f68f1b418d5e2ae75ea54eed",
+            "ba_e56eef2872292a9bba3c505b15a5aa97ed45c2472d68fdc2d6ca178f492d8c3a"
+          ]
+        },
+        {
+          "source_unit_id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+          "status": "reviewed",
+          "reviewed_digest": "ac286c6a470303c4e33536ac041e239b7e248046b94244688461c3238df37f55",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_d1ddd10b5ad923c079b32d24563db051a106a203f68f1b418d5e2ae75ea54eed"
+          ]
+        },
+        {
+          "source_unit_id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+          "status": "reviewed",
+          "reviewed_digest": "fff5e2a800be992368efee2b50aec2f3ba9208f1238f6ab1b1b2e4443285f7a9",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_6cc98de75c4fc95137ec2fe345066be6e915c8739d500c11609a560b0d7c378a",
+            "ba_f935786dd3cbe38ac1dc79e0f0d0780cb746ef86c25293d5402b49b0a520e366",
+            "ba_f235e11ca1c786ba3639eb8d92d29e22990c33b054ccbc5f743e026503e7f96f"
+          ]
+        },
+        {
+          "source_unit_id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+          "status": "reviewed",
+          "reviewed_digest": "a58c66e0b6861305dbbd1c058c7dcbb43d5edb86d64e70bbcae2f958a3a98ae1",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_99ad23a4c644606387725965b5b341da1aa528212338db464baba848871f4daf",
+            "ba_6cc98de75c4fc95137ec2fe345066be6e915c8739d500c11609a560b0d7c378a"
+          ]
+        },
+        {
+          "source_unit_id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+          "status": "reviewed",
+          "reviewed_digest": "3de61e1098ff698271c65b46f76f284a3578d05283c128124aca3db72446b046",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+          "status": "reviewed",
+          "reviewed_digest": "4560e16a207ffe593ac95e38b08d7f78299cd5e88ee3a2abe9f601678469b8c1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+          "status": "reviewed",
+          "reviewed_digest": "3d8add144ad425813d71c0bc22e7d1b9d4d0eeb584eaf98e1e52664aace46290",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+          "status": "reviewed",
+          "reviewed_digest": "bd9c828167fca9ffcd8c5f0da154e6dafadc5ff69aaecc8b10db55af78623e31",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+          "status": "reviewed",
+          "reviewed_digest": "67b1e50a44c1e456a29653e2434118cbcc0880ed8e956f563edda7ef519f1743",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_fac43ac27dd56366b50205ecea000dcdb341aaef3c632e255ae4431dd123f180",
+            "ba_64dd8b5a277fa9e054bdca5f3800d94e66ac76a2e7303dccf61e4f403e997726",
+            "ba_c164b12cebcdbb8e46f18e5ef8c6dc579da2281570d6e08ed4f580b861967afa",
+            "ba_8fe031b1063f6a2db0bc073485419c0de75d0c7bba64ec2593f8545055797f36",
+            "ba_a20d4a96a57f8bddb13b78d159f8cb009eabaad9f514fd953c432d719f1303a2",
+            "ba_9dc6d02ecc581261562db11b6ada0c47432ac87f6bc9b4a985457528ebd104b1",
+            "ba_352966cb007d044c043e2096c417b3bfdb5d61551f8a97c652653ddc94c86de8",
+            "ba_182c42e369a601b8665682d630ab82df9b35358d8ed75a163518196caa6cdf67",
+            "ba_ed6f83847aee4cc9d4025cf0920df101462c7fce44b03c17f812818704d6435a",
+            "ba_ea44e0ab063e09f4db9e1ba8000836709d94d9ec7e8a970d332dc03dcea839bf",
+            "ba_6a4187f19eed5bc588d1cf111c7d318ceb7d0839eea60d9e73fa19e5ab6b84ba",
+            "ba_56d9aa3931e4b26487bcab967cf0b44803498e25d95b0997b9e8fe979a88b608",
+            "ba_76584a6c4470c7e152eac6b7e970e651974e368a4db4b54e56b235c97320b504",
+            "ba_4d5412b0a80c23cc80e411f20d6ea19cdbc1fe00cffd990c390157558df9109a",
+            "ba_2372666b4c1e72955ae32494a03588fbc0a4b628ea44a546220256c3ed1b1244",
+            "ba_bfff89aedb63cebc68e90f4e6b8cf27f4fd991b3de596b0088b8189803109912",
+            "ba_5534e1bc18781d80d386abbfe5f4cebadf1245dc3aa49e66a0629ec0f3675a28",
+            "ba_06bb29e86eb13fe5e21af81942cae947afc510c46fdee1bf592ea3848bab098b",
+            "ba_cba31ec8c49d9f994143e99d437c13e95e726b3b09bb923490754169665fc533",
+            "ba_e3f6f00e068eea2b2ca33f675d27d2d5bb0903c515ade85c56ef7fdceb93d11a",
+            "ba_3213feb55afc4ba01553b711a744bee0384bb16e35d7ab8738c3c6ef88e2a352",
+            "ba_d93011028b513cc6f648379acd337c88863935d4017831363464b9073f1b6fda",
+            "ba_9e83d8444a15427051be2748865e20e0bb5cd0ded28de094c1c4f14aa1c38c4e",
+            "ba_83a2ea6565d2d8e65bab1246e0118a8c9b00d8377822e84b4c3f55b791b0f496",
+            "ba_455cdd9981845e562b43b970c2bc090e0a76c3ad01821d86de14e8a85b698db0",
+            "ba_505afedf179ab066195ac09fd4020f70e2727033ce09bb1d8f4bc1c03f527749",
+            "ba_889528a152ee008405630d846d1e51a58a0dbf0e09d71271b9276b83937c8505",
+            "ba_8ec0bb9083e2ec38d84ea28ada85f0bb305c20f755eabb2aede909a798420d7c",
+            "ba_02ffbe02954b738f271fa1f932a6e31457a4a081915f726b08807f87d87af576",
+            "ba_c76af15e19e604c4d2a2894026eb646f6af115d72c99dd9e035b1c724b2e95cc",
+            "ba_ede9e4eed9f949a7e5f80537028156eb6350f14c3df9b0d402d2f42d34c1bc42",
+            "ba_003f128fcd383ceabb0a7d7bbbb7f7e8b2b00b22cb190a82b87ccfa435d89f19",
+            "ba_2202acb6cd5306524c7193b1741e76212822c7d41ff0d2a171467317bd5a7862",
+            "ba_4f619db2f073f1c6ae6997b5add22e91ce44e9ba1728526facd8134fe84a2493",
+            "ba_e7fa148418175256da59376b24d3832e2e9398c9c0c2b3a8cf5fa11574fe574c",
+            "ba_42b0217a4c00afd46bfba4279cecf8fe414a6448f3779d33223ea8345649081c",
+            "ba_c8a2871c9e248c3b7c1b161ed71e12915c1a3e174a677f6f38f17cfcae7f1e74",
+            "ba_e896d4d6aa7aa47235a8f6b92653abe518d6bbffff76213b71e00daab2f8691c",
+            "ba_52290b3ff507abd7a5e999ea97cce5e33be3ff8a6ad8ab9d570b9c0509a23cbe",
+            "ba_33214c84169350b5ddf2b09ade3dc975a2f024ab569f7e58446d63a05f55fb4a",
+            "ba_d1ddd10b5ad923c079b32d24563db051a106a203f68f1b418d5e2ae75ea54eed",
+            "ba_bb0b7426ddcab65145bdfd8ba19ca84a2cd53f2074c97866235b27f93c760252",
+            "ba_10fd049325501f52a22d19b8897ccc800456f9eedec6f342020697741e5a5627",
+            "ba_e56eef2872292a9bba3c505b15a5aa97ed45c2472d68fdc2d6ca178f492d8c3a",
+            "ba_cfa38a0f93358799ae84b8cb56165d7d2c0e10765cede1277783ff778963e716",
+            "ba_99ad23a4c644606387725965b5b341da1aa528212338db464baba848871f4daf",
+            "ba_6cc98de75c4fc95137ec2fe345066be6e915c8739d500c11609a560b0d7c378a",
+            "ba_f935786dd3cbe38ac1dc79e0f0d0780cb746ef86c25293d5402b49b0a520e366",
+            "ba_f235e11ca1c786ba3639eb8d92d29e22990c33b054ccbc5f743e026503e7f96f",
+            "ba_d3fdf2bd7f14e7c2b27310dd8411cbf13871e2b397eebce4902b1f8e9f437f6a"
+          ]
+        },
+        {
+          "source_unit_id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+          "status": "reviewed",
+          "reviewed_digest": "e8c3ab78648355fa630b16c054f572e4075a5192db005c8205e0d71a4b15bea5",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_c164b12cebcdbb8e46f18e5ef8c6dc579da2281570d6e08ed4f580b861967afa",
+            "ba_599e6c4799ff37d7a7ddaa85e994c69071efa314e795b6857ab39e172a93042b",
+            "ba_2202acb6cd5306524c7193b1741e76212822c7d41ff0d2a171467317bd5a7862",
+            "ba_1709244116621bd9daa3d9947820832aa2b04bd7004e0eb6fa95e57fdb1911ae",
+            "ba_4f619db2f073f1c6ae6997b5add22e91ce44e9ba1728526facd8134fe84a2493",
+            "ba_d3fdf2bd7f14e7c2b27310dd8411cbf13871e2b397eebce4902b1f8e9f437f6a"
+          ]
+        },
+        {
+          "source_unit_id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+          "status": "reviewed",
+          "reviewed_digest": "01239d6c3df20abd5a712db320f8feb3d90e05fe51b6d3fe3634047b4922c2f9",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_c164b12cebcdbb8e46f18e5ef8c6dc579da2281570d6e08ed4f580b861967afa",
+            "ba_599e6c4799ff37d7a7ddaa85e994c69071efa314e795b6857ab39e172a93042b",
+            "ba_c8a2871c9e248c3b7c1b161ed71e12915c1a3e174a677f6f38f17cfcae7f1e74",
+            "ba_d3fdf2bd7f14e7c2b27310dd8411cbf13871e2b397eebce4902b1f8e9f437f6a"
+          ]
+        },
+        {
+          "source_unit_id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+          "status": "reviewed",
+          "reviewed_digest": "8a5358760f7ec0679ac5c99baf0947483a5aab58d4e612a7c599f58c15390b2f",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_fac43ac27dd56366b50205ecea000dcdb341aaef3c632e255ae4431dd123f180"
+          ]
+        },
+        {
+          "source_unit_id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+          "status": "reviewed",
+          "reviewed_digest": "ae90ccec09e10ca6e6db5e518a6def4e5563d70c64825ebf2e42c79bb566f330",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_fac43ac27dd56366b50205ecea000dcdb341aaef3c632e255ae4431dd123f180",
+            "ba_c164b12cebcdbb8e46f18e5ef8c6dc579da2281570d6e08ed4f580b861967afa",
+            "ba_a20d4a96a57f8bddb13b78d159f8cb009eabaad9f514fd953c432d719f1303a2",
+            "ba_9dc6d02ecc581261562db11b6ada0c47432ac87f6bc9b4a985457528ebd104b1",
+            "ba_352966cb007d044c043e2096c417b3bfdb5d61551f8a97c652653ddc94c86de8",
+            "ba_182c42e369a601b8665682d630ab82df9b35358d8ed75a163518196caa6cdf67",
+            "ba_ed6f83847aee4cc9d4025cf0920df101462c7fce44b03c17f812818704d6435a",
+            "ba_ea44e0ab063e09f4db9e1ba8000836709d94d9ec7e8a970d332dc03dcea839bf",
+            "ba_76584a6c4470c7e152eac6b7e970e651974e368a4db4b54e56b235c97320b504",
+            "ba_4d5412b0a80c23cc80e411f20d6ea19cdbc1fe00cffd990c390157558df9109a",
+            "ba_2372666b4c1e72955ae32494a03588fbc0a4b628ea44a546220256c3ed1b1244",
+            "ba_bfff89aedb63cebc68e90f4e6b8cf27f4fd991b3de596b0088b8189803109912",
+            "ba_5534e1bc18781d80d386abbfe5f4cebadf1245dc3aa49e66a0629ec0f3675a28",
+            "ba_06bb29e86eb13fe5e21af81942cae947afc510c46fdee1bf592ea3848bab098b",
+            "ba_cba31ec8c49d9f994143e99d437c13e95e726b3b09bb923490754169665fc533",
+            "ba_e3f6f00e068eea2b2ca33f675d27d2d5bb0903c515ade85c56ef7fdceb93d11a",
+            "ba_3213feb55afc4ba01553b711a744bee0384bb16e35d7ab8738c3c6ef88e2a352",
+            "ba_d93011028b513cc6f648379acd337c88863935d4017831363464b9073f1b6fda",
+            "ba_9e83d8444a15427051be2748865e20e0bb5cd0ded28de094c1c4f14aa1c38c4e",
+            "ba_83a2ea6565d2d8e65bab1246e0118a8c9b00d8377822e84b4c3f55b791b0f496",
+            "ba_455cdd9981845e562b43b970c2bc090e0a76c3ad01821d86de14e8a85b698db0",
+            "ba_505afedf179ab066195ac09fd4020f70e2727033ce09bb1d8f4bc1c03f527749",
+            "ba_889528a152ee008405630d846d1e51a58a0dbf0e09d71271b9276b83937c8505",
+            "ba_8ec0bb9083e2ec38d84ea28ada85f0bb305c20f755eabb2aede909a798420d7c",
+            "ba_02ffbe02954b738f271fa1f932a6e31457a4a081915f726b08807f87d87af576",
+            "ba_599e6c4799ff37d7a7ddaa85e994c69071efa314e795b6857ab39e172a93042b",
+            "ba_003f128fcd383ceabb0a7d7bbbb7f7e8b2b00b22cb190a82b87ccfa435d89f19",
+            "ba_e7fa148418175256da59376b24d3832e2e9398c9c0c2b3a8cf5fa11574fe574c",
+            "ba_d3fdf2bd7f14e7c2b27310dd8411cbf13871e2b397eebce4902b1f8e9f437f6a"
+          ]
+        },
+        {
+          "source_unit_id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+          "status": "reviewed",
+          "reviewed_digest": "4fbe7a5c979d5e5e085326516697f05592edb0b7b3179e919c186f195adbaa11",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_9e83d8444a15427051be2748865e20e0bb5cd0ded28de094c1c4f14aa1c38c4e",
+            "ba_83a2ea6565d2d8e65bab1246e0118a8c9b00d8377822e84b4c3f55b791b0f496",
+            "ba_02ffbe02954b738f271fa1f932a6e31457a4a081915f726b08807f87d87af576"
+          ]
+        },
+        {
+          "source_unit_id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+          "status": "reviewed",
+          "reviewed_digest": "aa130681ac3341f01678d88e336cee7d5673ed5db93b81570718bcd65ef48614",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+          "status": "reviewed",
+          "reviewed_digest": "d5ab12a4bff09a223e0d68b6278b322a4e4f6d3b332548035608dcfc94cfbf0b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+          "status": "reviewed",
+          "reviewed_digest": "af7436ff2187724b90882aa46d6ba2f707e263bc361a8317f21bbd219befca43",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+          "status": "reviewed",
+          "reviewed_digest": "acda8aeaf5f68ff0df8eb5dccf523c5a2fb572416331fe9ee19edb39de21b2f1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        }
+      ],
+      "planned": [
+        {
+          "assertion_id": "ba_fac43ac27dd56366b50205ecea000dcdb341aaef3c632e255ae4431dd123f180",
+          "status": "specified",
+          "scenario": 1,
+          "steps": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_64dd8b5a277fa9e054bdca5f3800d94e66ac76a2e7303dccf61e4f403e997726",
+          "status": "specified",
+          "scenario": 2,
+          "steps": [
+            1,
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c164b12cebcdbb8e46f18e5ef8c6dc579da2281570d6e08ed4f580b861967afa",
+          "status": "specified",
+          "scenario": 3,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_8fe031b1063f6a2db0bc073485419c0de75d0c7bba64ec2593f8545055797f36",
+          "status": "specified",
+          "scenario": 4,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_a20d4a96a57f8bddb13b78d159f8cb009eabaad9f514fd953c432d719f1303a2",
+          "status": "specified",
+          "scenario": 5,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_9dc6d02ecc581261562db11b6ada0c47432ac87f6bc9b4a985457528ebd104b1",
+          "status": "specified",
+          "scenario": 6,
+          "steps": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_352966cb007d044c043e2096c417b3bfdb5d61551f8a97c652653ddc94c86de8",
+          "status": "specified",
+          "scenario": 7,
+          "steps": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_182c42e369a601b8665682d630ab82df9b35358d8ed75a163518196caa6cdf67",
+          "status": "specified",
+          "scenario": 8,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_ed6f83847aee4cc9d4025cf0920df101462c7fce44b03c17f812818704d6435a",
+          "status": "specified",
+          "scenario": 9,
+          "steps": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_ea44e0ab063e09f4db9e1ba8000836709d94d9ec7e8a970d332dc03dcea839bf",
+          "status": "specified",
+          "scenario": 10,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_6a4187f19eed5bc588d1cf111c7d318ceb7d0839eea60d9e73fa19e5ab6b84ba",
+          "status": "specified",
+          "scenario": 11,
+          "steps": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_56d9aa3931e4b26487bcab967cf0b44803498e25d95b0997b9e8fe979a88b608",
+          "status": "specified",
+          "scenario": 12,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_76584a6c4470c7e152eac6b7e970e651974e368a4db4b54e56b235c97320b504",
+          "status": "specified",
+          "scenario": 13,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_4d5412b0a80c23cc80e411f20d6ea19cdbc1fe00cffd990c390157558df9109a",
+          "status": "specified",
+          "scenario": 14,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_2372666b4c1e72955ae32494a03588fbc0a4b628ea44a546220256c3ed1b1244",
+          "status": "specified",
+          "scenario": 15,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_bfff89aedb63cebc68e90f4e6b8cf27f4fd991b3de596b0088b8189803109912",
+          "status": "specified",
+          "scenario": 16,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_5534e1bc18781d80d386abbfe5f4cebadf1245dc3aa49e66a0629ec0f3675a28",
+          "status": "specified",
+          "scenario": 17,
+          "steps": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_06bb29e86eb13fe5e21af81942cae947afc510c46fdee1bf592ea3848bab098b",
+          "status": "specified",
+          "scenario": 18,
+          "steps": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_cba31ec8c49d9f994143e99d437c13e95e726b3b09bb923490754169665fc533",
+          "status": "specified",
+          "scenario": 19,
+          "steps": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_e3f6f00e068eea2b2ca33f675d27d2d5bb0903c515ade85c56ef7fdceb93d11a",
+          "status": "specified",
+          "scenario": 20,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_3213feb55afc4ba01553b711a744bee0384bb16e35d7ab8738c3c6ef88e2a352",
+          "status": "specified",
+          "scenario": 21,
+          "steps": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_d93011028b513cc6f648379acd337c88863935d4017831363464b9073f1b6fda",
+          "status": "specified",
+          "scenario": 22,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_9e83d8444a15427051be2748865e20e0bb5cd0ded28de094c1c4f14aa1c38c4e",
+          "status": "specified",
+          "scenario": 23,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_83a2ea6565d2d8e65bab1246e0118a8c9b00d8377822e84b4c3f55b791b0f496",
+          "status": "specified",
+          "scenario": 24,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_455cdd9981845e562b43b970c2bc090e0a76c3ad01821d86de14e8a85b698db0",
+          "status": "specified",
+          "scenario": 25,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_505afedf179ab066195ac09fd4020f70e2727033ce09bb1d8f4bc1c03f527749",
+          "status": "specified",
+          "scenario": 26,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_889528a152ee008405630d846d1e51a58a0dbf0e09d71271b9276b83937c8505",
+          "status": "specified",
+          "scenario": 27,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_8ec0bb9083e2ec38d84ea28ada85f0bb305c20f755eabb2aede909a798420d7c",
+          "status": "specified",
+          "scenario": 28,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_02ffbe02954b738f271fa1f932a6e31457a4a081915f726b08807f87d87af576",
+          "status": "specified",
+          "scenario": 29,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c76af15e19e604c4d2a2894026eb646f6af115d72c99dd9e035b1c724b2e95cc",
+          "status": "specified",
+          "scenario": 30,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_ede9e4eed9f949a7e5f80537028156eb6350f14c3df9b0d402d2f42d34c1bc42",
+          "status": "specified",
+          "scenario": 31,
+          "steps": [
+            1,
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_599e6c4799ff37d7a7ddaa85e994c69071efa314e795b6857ab39e172a93042b",
+          "status": "specified",
+          "scenario": 32,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_003f128fcd383ceabb0a7d7bbbb7f7e8b2b00b22cb190a82b87ccfa435d89f19",
+          "status": "specified",
+          "scenario": 33,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_2202acb6cd5306524c7193b1741e76212822c7d41ff0d2a171467317bd5a7862",
+          "status": "specified",
+          "scenario": 34,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_1709244116621bd9daa3d9947820832aa2b04bd7004e0eb6fa95e57fdb1911ae",
+          "status": "specified",
+          "scenario": 35,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_4f619db2f073f1c6ae6997b5add22e91ce44e9ba1728526facd8134fe84a2493",
+          "status": "specified",
+          "scenario": 36,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_e7fa148418175256da59376b24d3832e2e9398c9c0c2b3a8cf5fa11574fe574c",
+          "status": "specified",
+          "scenario": 37,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_42b0217a4c00afd46bfba4279cecf8fe414a6448f3779d33223ea8345649081c",
+          "status": "specified",
+          "scenario": 38,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c8a2871c9e248c3b7c1b161ed71e12915c1a3e174a677f6f38f17cfcae7f1e74",
+          "status": "specified",
+          "scenario": 39,
+          "steps": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_e896d4d6aa7aa47235a8f6b92653abe518d6bbffff76213b71e00daab2f8691c",
+          "status": "specified",
+          "scenario": 40,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_52290b3ff507abd7a5e999ea97cce5e33be3ff8a6ad8ab9d570b9c0509a23cbe",
+          "status": "specified",
+          "scenario": 41,
+          "steps": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_33214c84169350b5ddf2b09ade3dc975a2f024ab569f7e58446d63a05f55fb4a",
+          "status": "specified",
+          "scenario": 42,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_d1ddd10b5ad923c079b32d24563db051a106a203f68f1b418d5e2ae75ea54eed",
+          "status": "specified",
+          "scenario": 43,
+          "steps": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_bb0b7426ddcab65145bdfd8ba19ca84a2cd53f2074c97866235b27f93c760252",
+          "status": "specified",
+          "scenario": 44,
+          "steps": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_10fd049325501f52a22d19b8897ccc800456f9eedec6f342020697741e5a5627",
+          "status": "specified",
+          "scenario": 45,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_e56eef2872292a9bba3c505b15a5aa97ed45c2472d68fdc2d6ca178f492d8c3a",
+          "status": "specified",
+          "scenario": 46,
+          "steps": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_cfa38a0f93358799ae84b8cb56165d7d2c0e10765cede1277783ff778963e716",
+          "status": "specified",
+          "scenario": 47,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_99ad23a4c644606387725965b5b341da1aa528212338db464baba848871f4daf",
+          "status": "specified",
+          "scenario": 48,
+          "steps": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_6cc98de75c4fc95137ec2fe345066be6e915c8739d500c11609a560b0d7c378a",
+          "status": "specified",
+          "scenario": 49,
+          "steps": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_f935786dd3cbe38ac1dc79e0f0d0780cb746ef86c25293d5402b49b0a520e366",
+          "status": "specified",
+          "scenario": 50,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_f235e11ca1c786ba3639eb8d92d29e22990c33b054ccbc5f743e026503e7f96f",
+          "status": "specified",
+          "scenario": 51,
+          "steps": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_d3fdf2bd7f14e7c2b27310dd8411cbf13871e2b397eebce4902b1f8e9f437f6a",
+          "status": "specified",
+          "scenario": 52,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "review_status": "reviewed"
+        }
+      ],
+      "evidence_reviews": [
+        {
+          "assertion_id": "ba_fac43ac27dd56366b50205ecea000dcdb341aaef3c632e255ae4431dd123f180",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_64dd8b5a277fa9e054bdca5f3800d94e66ac76a2e7303dccf61e4f403e997726",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_c164b12cebcdbb8e46f18e5ef8c6dc579da2281570d6e08ed4f580b861967afa",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_8fe031b1063f6a2db0bc073485419c0de75d0c7bba64ec2593f8545055797f36",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_a20d4a96a57f8bddb13b78d159f8cb009eabaad9f514fd953c432d719f1303a2",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_9dc6d02ecc581261562db11b6ada0c47432ac87f6bc9b4a985457528ebd104b1",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_352966cb007d044c043e2096c417b3bfdb5d61551f8a97c652653ddc94c86de8",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_182c42e369a601b8665682d630ab82df9b35358d8ed75a163518196caa6cdf67",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_ed6f83847aee4cc9d4025cf0920df101462c7fce44b03c17f812818704d6435a",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_ea44e0ab063e09f4db9e1ba8000836709d94d9ec7e8a970d332dc03dcea839bf",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_6a4187f19eed5bc588d1cf111c7d318ceb7d0839eea60d9e73fa19e5ab6b84ba",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_56d9aa3931e4b26487bcab967cf0b44803498e25d95b0997b9e8fe979a88b608",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_76584a6c4470c7e152eac6b7e970e651974e368a4db4b54e56b235c97320b504",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_4d5412b0a80c23cc80e411f20d6ea19cdbc1fe00cffd990c390157558df9109a",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_2372666b4c1e72955ae32494a03588fbc0a4b628ea44a546220256c3ed1b1244",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_bfff89aedb63cebc68e90f4e6b8cf27f4fd991b3de596b0088b8189803109912",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_5534e1bc18781d80d386abbfe5f4cebadf1245dc3aa49e66a0629ec0f3675a28",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_06bb29e86eb13fe5e21af81942cae947afc510c46fdee1bf592ea3848bab098b",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_cba31ec8c49d9f994143e99d437c13e95e726b3b09bb923490754169665fc533",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_e3f6f00e068eea2b2ca33f675d27d2d5bb0903c515ade85c56ef7fdceb93d11a",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_3213feb55afc4ba01553b711a744bee0384bb16e35d7ab8738c3c6ef88e2a352",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_d93011028b513cc6f648379acd337c88863935d4017831363464b9073f1b6fda",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_9e83d8444a15427051be2748865e20e0bb5cd0ded28de094c1c4f14aa1c38c4e",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_83a2ea6565d2d8e65bab1246e0118a8c9b00d8377822e84b4c3f55b791b0f496",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_455cdd9981845e562b43b970c2bc090e0a76c3ad01821d86de14e8a85b698db0",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_505afedf179ab066195ac09fd4020f70e2727033ce09bb1d8f4bc1c03f527749",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_889528a152ee008405630d846d1e51a58a0dbf0e09d71271b9276b83937c8505",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_8ec0bb9083e2ec38d84ea28ada85f0bb305c20f755eabb2aede909a798420d7c",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_02ffbe02954b738f271fa1f932a6e31457a4a081915f726b08807f87d87af576",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_c76af15e19e604c4d2a2894026eb646f6af115d72c99dd9e035b1c724b2e95cc",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_ede9e4eed9f949a7e5f80537028156eb6350f14c3df9b0d402d2f42d34c1bc42",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_599e6c4799ff37d7a7ddaa85e994c69071efa314e795b6857ab39e172a93042b",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_003f128fcd383ceabb0a7d7bbbb7f7e8b2b00b22cb190a82b87ccfa435d89f19",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_2202acb6cd5306524c7193b1741e76212822c7d41ff0d2a171467317bd5a7862",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_1709244116621bd9daa3d9947820832aa2b04bd7004e0eb6fa95e57fdb1911ae",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_4f619db2f073f1c6ae6997b5add22e91ce44e9ba1728526facd8134fe84a2493",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_e7fa148418175256da59376b24d3832e2e9398c9c0c2b3a8cf5fa11574fe574c",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_42b0217a4c00afd46bfba4279cecf8fe414a6448f3779d33223ea8345649081c",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_c8a2871c9e248c3b7c1b161ed71e12915c1a3e174a677f6f38f17cfcae7f1e74",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_e896d4d6aa7aa47235a8f6b92653abe518d6bbffff76213b71e00daab2f8691c",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_52290b3ff507abd7a5e999ea97cce5e33be3ff8a6ad8ab9d570b9c0509a23cbe",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_33214c84169350b5ddf2b09ade3dc975a2f024ab569f7e58446d63a05f55fb4a",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_d1ddd10b5ad923c079b32d24563db051a106a203f68f1b418d5e2ae75ea54eed",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_bb0b7426ddcab65145bdfd8ba19ca84a2cd53f2074c97866235b27f93c760252",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_10fd049325501f52a22d19b8897ccc800456f9eedec6f342020697741e5a5627",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_e56eef2872292a9bba3c505b15a5aa97ed45c2472d68fdc2d6ca178f492d8c3a",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_cfa38a0f93358799ae84b8cb56165d7d2c0e10765cede1277783ff778963e716",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_99ad23a4c644606387725965b5b341da1aa528212338db464baba848871f4daf",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_6cc98de75c4fc95137ec2fe345066be6e915c8739d500c11609a560b0d7c378a",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_f935786dd3cbe38ac1dc79e0f0d0780cb746ef86c25293d5402b49b0a520e366",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_f235e11ca1c786ba3639eb8d92d29e22990c33b054ccbc5f743e026503e7f96f",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_d3fdf2bd7f14e7c2b27310dd8411cbf13871e2b397eebce4902b1f8e9f437f6a",
+          "status": "supported"
+        }
+      ],
+      "candidate_reviews": [
+        {
+          "candidate_id": "cand_6747c4163c0c7a5ece4885c5f51a971ee23df5e747f7ee3317888d8234da1c60",
+          "status": "supported"
+        }
+      ],
+      "candidate_dispositions": [
+        {
+          "candidate_id": "cand_6747c4163c0c7a5ece4885c5f51a971ee23df5e747f7ee3317888d8234da1c60",
+          "status": "waived",
+          "reason": "out-of-scope",
+          "scope_rule": "external-surface",
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 29,
+                "end": 58
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 59,
+                "end": 130
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        }
+      ],
+      "promotions": [],
+      "resolutions": [
+        {
+          "unknown_id": "unk_0219f330a007d5037b82cc87e374b1ac03fef0e2c63879a7db716663d995bab4",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+              "span": {
+                "start": 28,
+                "end": 105
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 29,
+                "end": 66
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_99ec7744a07effd21e37b80a105bbc124106c58bc5fe01846b99282702793bdf",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 75,
+                "end": 104
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_d1ddd10b5ad923c079b32d24563db051a106a203f68f1b418d5e2ae75ea54eed"
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_be45cece0c6d1667ad8b2e53ae4d6cb4f629610290a610cbd6557604d25a8c80",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+              "span": {
+                "start": 28,
+                "end": 105
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 29,
+                "end": 66
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_085d3c077afa0c280d685225d1a4d32df7ee692ff88c06df01fe3377dd86d350",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+              "span": {
+                "start": 28,
+                "end": 105
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 29,
+                "end": 66
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_fdfce18e8b4d2d641b8b232c254804accc89f62fd1e4a8866c9a70626dfa625e",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 75,
+                "end": 104
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_d1ddd10b5ad923c079b32d24563db051a106a203f68f1b418d5e2ae75ea54eed"
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_4c113904df1637969f902fb7c1217a8e3155ef9258550dd4c7791cfc63196c81",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+              "span": {
+                "start": 28,
+                "end": 105
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 29,
+                "end": 66
+              },
+              "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        }
+      ]
+    }
+  ]
+}

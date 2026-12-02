@@ -1,0 +1,18 @@
+{
+  "pages": [
+    {
+      "page_dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0001_MainActivity",
+      "ui_sequence": "根页面 → 启动应用，进入首页(Main Activity)",
+      "evidence_tier": "captured",
+      "scroll_frames": 20,
+      "scroll_completeness": "truncated"
+    },
+    {
+      "page_dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0002_ApiActivity",
+      "ui_sequence": "根页面 → 点击任意一个 API 条目",
+      "evidence_tier": "captured",
+      "scroll_frames": 0,
+      "scroll_completeness": "no-container"
+    }
+  ]
+}

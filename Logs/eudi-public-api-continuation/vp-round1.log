@@ -1,0 +1,498 @@
+Starting a Gradle Daemon, 1 busy and 11 stopped Daemons could not be reused, use --status for details
+
+> Configure project :openid4vp
+w: ⚠️ Deprecated Gradle Version
+The used Gradle version (Gradle 8.14.3) is deprecated and will not be supported in future Kotlin Gradle Plugin releases.
+The minimum supported Gradle version will become Gradle 8.14.4 in Kotlin 2.5.0.
+
+This warning can be suppressed in 'gradle.properties':
+    kotlin.suppressGradlePluginWarnings=DeprecatedGradleVersionWarning
+Solution: Please update the Gradle version to at least Gradle 8.14.4.
+
+Warning: SDK processing. This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+
+> Task :openid4vp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :openid4vp:compileKotlin UP-TO-DATE
+> Task :openid4vp:compileJava NO-SOURCE
+> Task :openid4vp:processResources NO-SOURCE
+> Task :openid4vp:classes UP-TO-DATE
+> Task :openid4vp:jar UP-TO-DATE
+> Task :vpapp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :vpapp:preBuild UP-TO-DATE
+> Task :vpapp:preDebugBuild UP-TO-DATE
+> Task :vpapp:checkDebugAarMetadata UP-TO-DATE
+> Task :vpapp:generateDebugResValues UP-TO-DATE
+> Task :vpapp:mapDebugSourceSetPaths UP-TO-DATE
+> Task :vpapp:generateDebugResources UP-TO-DATE
+> Task :vpapp:mergeDebugResources UP-TO-DATE
+> Task :vpapp:packageDebugResources UP-TO-DATE
+> Task :vpapp:parseDebugLocalResources UP-TO-DATE
+> Task :vpapp:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :vpapp:extractDeepLinksDebug UP-TO-DATE
+> Task :vpapp:processDebugMainManifest UP-TO-DATE
+> Task :vpapp:processDebugManifest UP-TO-DATE
+> Task :vpapp:processDebugManifestForPackage UP-TO-DATE
+> Task :vpapp:processDebugResources UP-TO-DATE
+> Task :vpapp:compileDebugKotlin UP-TO-DATE
+> Task :vpapp:javaPreCompileDebug UP-TO-DATE
+> Task :vpapp:compileDebugJavaWithJavac NO-SOURCE
+> Task :vpapp:bundleDebugClassesToRuntimeJar UP-TO-DATE
+> Task :vpapp:bundleDebugClassesToCompileJar UP-TO-DATE
+> Task :vpapp:preDebugUnitTestBuild UP-TO-DATE
+> Task :vpapp:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :vpapp:processDebugJavaRes UP-TO-DATE
+
+> Task :vpapp:compileDebugUnitTestKotlin
+w: file:///Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/src/test/kotlin/bench/FixtureContracts.kt:79:49 Java type mismatch: inferred type is 'Any?', but 'Any' was expected.
+w: file:///Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/src/test/kotlin/bench/FixtureContracts.kt:79:72 Java type mismatch: inferred type is 'Any?', but 'Any' was expected.
+w: file:///Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/src/test/kotlin/bench/FixtureContracts.kt:246:37 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Array<(out) CapturedType(*)!>?'.
+
+> Task :vpapp:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :vpapp:processDebugUnitTestJavaRes
+
+> Task :vpapp:testDebugUnitTest FAILED
+
+FixtureContracts > verifiesBinding[openid4vp_38] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_39] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_40] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_41] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_46] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_47] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_48] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_49] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_50] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_51] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_52] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_55] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_56] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_57] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_58] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_59] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_68] FAILED
+    java.lang.NullPointerException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_72] FAILED
+    java.lang.NullPointerException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_93] FAILED
+    java.lang.NullPointerException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_103] FAILED
+    java.lang.NullPointerException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_177] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_178] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_179] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_180] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_260] FAILED
+    java.util.NoSuchElementException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_266] FAILED
+    java.lang.reflect.InvocationTargetException at FixtureContracts.kt:64
+        Caused by: java.lang.IllegalArgumentException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_284] FAILED
+    java.lang.IllegalArgumentException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_285] FAILED
+    java.lang.reflect.InvocationTargetException at FixtureContracts.kt:64
+        Caused by: java.lang.IllegalArgumentException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_286] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_287] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_288] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_289] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_290] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_295] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_296] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_297] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_298] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_299] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_300] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_301] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_302] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_317] FAILED
+    java.lang.reflect.InvocationTargetException at FixtureContracts.kt:64
+        Caused by: java.lang.IllegalArgumentException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_318] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_319] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_320] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_321] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_322] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_323] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_324] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_330] FAILED
+    java.lang.reflect.InvocationTargetException at FixtureContracts.kt:64
+        Caused by: java.lang.IllegalArgumentException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_353] FAILED
+    java.lang.reflect.InvocationTargetException at FixtureContracts.kt:64
+        Caused by: java.lang.IllegalArgumentException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_383] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_384] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_385] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_386] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_387] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_388] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_389] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_390] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_391] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_392] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_393] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_394] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_395] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_396] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_397] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_398] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_399] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_400] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_401] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_402] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_403] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_404] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_405] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_406] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_423] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_424] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_425] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_426] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_583] FAILED
+    java.lang.reflect.InvocationTargetException at FixtureContracts.kt:64
+        Caused by: java.lang.IllegalArgumentException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_584] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_585] FAILED
+    java.lang.reflect.InvocationTargetException at FixtureContracts.kt:64
+        Caused by: java.lang.IllegalArgumentException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_586] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_587] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_588] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_589] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_590] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_591] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_592] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_608] FAILED
+    java.lang.reflect.InvocationTargetException at FixtureContracts.kt:64
+        Caused by: java.lang.IllegalArgumentException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_609] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_610] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_611] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_612] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_613] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_642] FAILED
+    java.lang.AssertionError at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_643] FAILED
+    java.lang.IndexOutOfBoundsException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_662] FAILED
+    java.lang.NullPointerException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_665] FAILED
+    java.lang.NullPointerException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_746] FAILED
+    java.lang.AssertionError at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_751] FAILED
+    java.lang.AssertionError at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_773] FAILED
+    java.lang.reflect.InvocationTargetException at FixtureContracts.kt:148
+        Caused by: java.lang.IllegalStateException at FixtureContracts.kt:148
+
+FixtureContracts > verifiesBinding[openid4vp_793] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_794] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_795] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_818] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_819] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_820] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_830] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_831] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_832] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_843] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_844] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_845] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_846] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_847] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_848] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_852] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_853] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_854] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_899] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_900] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_901] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_993] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_994] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_995] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_1007] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_1008] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_1009] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_1034] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_1035] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_1036] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_1105] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_1106] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_1107] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_1139] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_1140] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+FixtureContracts > verifiesBinding[openid4vp_1141] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:64
+
+695 tests completed, 138 failed
+
+[Incubating] Problems report is available at: file:///Volumes/AndroidDev/Projects/eudi-openid4vp-bench/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':vpapp:testDebugUnitTest'.
+> There were failing tests. See the report at: file:///Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/build/reports/tests/testDebugUnitTest/index.html
+
+* Try:
+> Run with --scan to get full insights.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 10s
+24 actionable tasks: 3 executed, 21 up-to-date

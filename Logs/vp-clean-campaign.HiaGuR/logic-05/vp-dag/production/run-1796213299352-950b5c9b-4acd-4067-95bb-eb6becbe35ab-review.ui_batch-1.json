@@ -1,0 +1,21 @@
+{
+  "schema": "a2h-production-attempt/v1",
+  "run_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab",
+  "node": "review.ui_batch",
+  "attempt_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab:review.ui_batch:1",
+  "cursor": 0,
+  "vars": {},
+  "history": [
+    {
+      "action": "capture_audit",
+      "exit_code": 0,
+      "stdout": "[DEGRADED] capture audit: 2 page(s): 2 captured, 0 source-only; scrollable 1, complete 0, scroll-gap 0, scroll-degraded 1 (1 unwaived); blank 0; missing screenshot/tree 0; pages.json 2 row(s); waivers 0\n  ~ page_0001_MainActivity: scroll_truncated — completeness=truncated, 20 frame(s); 1 scroller(s)\n  Degraded (not blocking): the first viewport is real, the rest converts from source. Re-capture with capture_fast.mjs (hybrid) or the explorer sweep, or record the decision with --allow-degraded --reason.\n",
+      "stderr": ""
+    }
+  ],
+  "wait": null,
+  "phase": "actions",
+  "preflight_passed": false,
+  "updated_at": "2026-12-02T12:09:41.703Z",
+  "capture_audited": true
+}

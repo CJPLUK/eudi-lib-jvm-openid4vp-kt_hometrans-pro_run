@@ -1,0 +1,10 @@
+[mount] arch directory tree: 20 directories
+[exists] 18 directories already exist
+[delete] entry template module
+[generate] products/entry (type=HAP)
+[generate] features/apibench (type=HAR)
+[generate] features/openidpresentation (type=HAR)
+[generate] common/platform (type=HAR)
+
+scaffold done; structure validation passed.
+target project directory: /Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony

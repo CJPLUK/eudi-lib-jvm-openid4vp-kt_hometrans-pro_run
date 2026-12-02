@@ -1,0 +1,639 @@
+--------- beginning of main
+11-30 12:34:47.930  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:47.951  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 545<547, inputStateId=522, lastInputStateId=523
+11-30 12:34:47.957  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:47.957  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 547<548, inputStateId=524, lastInputStateId=525
+11-30 12:34:47.968  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:47.986  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.007  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.026  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.026  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 551<552, inputStateId=528, lastInputStateId=529
+11-30 12:34:48.055  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.055  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 553<556, inputStateId=530, lastInputStateId=531
+11-30 12:34:48.056  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.067  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.075  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.091  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.094  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.099  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.100  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.101  1454  1857 I native  : I0000 00:00:1796042088.101747    1857 input-context-store.cc:203] Using roll back input context for operation: [FetchSuggestions] rolled back operation: [OverrideDecodedCandidates] reason: client [536] vs decoder [538]
+11-30 12:34:48.106  1454  1904 D EGL_emulation: app_time_stats: avg=33.43ms min=10.62ms max=69.62ms count=26
+11-30 12:34:48.116  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 560<561, inputStateId=538, lastInputStateId=536
+11-30 12:34:48.150  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.152  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.174  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.176  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.180  1454  1454 I KeyboardViewController: KeyboardViewController.lambda$showSelfAndAncestors$6():641 current view doesn't has the priority com.google.android.libraries.inputmethod.accesspoint.widget.AccessPointsBar{f10a89a I.E...... ......ID 0,0-850,116 #7f0b0018 app:id/0_resource_name_obfuscated} to show itself, DEFAULT
+11-30 12:34:48.181  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.205  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.222  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.226  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.243  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.246  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 570<571, inputStateId=549, lastInputStateId=550
+11-30 12:34:48.247  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.248  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.254  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.272  4616  4634 D EGL_emulation: app_time_stats: avg=16.32ms min=3.90ms max=37.99ms count=40
+11-30 12:34:48.279  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.280  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.282  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.296  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.320  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.323  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.323  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 578<579, inputStateId=558, lastInputStateId=559
+11-30 12:34:48.358  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.376  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.377  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.380  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 582<583, inputStateId=562, lastInputStateId=563
+11-30 12:34:48.381  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.398  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.427  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.439  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.443  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.444  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 587<590, inputStateId=567, lastInputStateId=568
+11-30 12:34:48.445  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.462  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.466  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 590<592, inputStateId=570, lastInputStateId=571
+11-30 12:34:48.466  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+--------- beginning of system
+11-30 12:34:48.472   568   672 D ActivityManager: freezing 3392 com.google.android.gms.ui
+11-30 12:34:48.498  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.499  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.510  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.539  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.540  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.543  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.569  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.571  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.578  1454  1857 I native  : I0000 00:00:1796042088.578885    1857 input-context-store.cc:203] Using roll back input context for operation: [FetchSuggestions] rolled back operation: [OverrideDecodedCandidates] reason: client [578] vs decoder [580]
+11-30 12:34:48.600  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.601  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 599<600, inputStateId=580, lastInputStateId=578
+11-30 12:34:48.604  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.605  1454  1857 I native  : I0000 00:00:1796042088.605027    1857 input-context-store.cc:203] Using roll back input context for operation: [FetchSuggestions] rolled back operation: [OverrideDecodedCandidates] reason: client [583] vs decoder [585]
+11-30 12:34:48.605  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.623  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.627  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 602<605, inputStateId=585, lastInputStateId=588
+11-30 12:34:48.627  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 603<605, inputStateId=587, lastInputStateId=588
+11-30 12:34:48.628  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.629  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.632  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.635  1454  1857 I native  : I0000 00:00:1796042088.635263    1857 input-context-store.cc:203] Using roll back input context for operation: [FetchSuggestions] rolled back operation: [OverrideDecodedCandidates] reason: client [588] vs decoder [590]
+11-30 12:34:48.666  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.667  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.672  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 605<610, inputStateId=590, lastInputStateId=593
+11-30 12:34:48.672  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 608<610, inputStateId=592, lastInputStateId=593
+11-30 12:34:48.698  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.701  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.702  1454  1857 I native  : I0000 00:00:1796042088.702693    1857 input-context-store.cc:262] Ignoring stale client request for FetchSuggestions
+11-30 12:34:48.730  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.730  1454  1857 I native  : I0000 00:00:1796042088.730811    1857 input-context-store.cc:262] Ignoring stale client request for FetchSuggestions
+11-30 12:34:48.745  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.747  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.747  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 610<617, inputStateId=594, lastInputStateId=597
+11-30 12:34:48.747  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 612<617, inputStateId=595, lastInputStateId=597
+11-30 12:34:48.749  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.749  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 614<618, inputStateId=596, lastInputStateId=599
+11-30 12:34:48.749  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.751  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 617<619, inputStateId=598, lastInputStateId=599
+11-30 12:34:48.774  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.777  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.780  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.782  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.809  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 622<624, inputStateId=603, lastInputStateId=604
+11-30 12:34:48.811  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.820  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.827  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.829  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.831  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.852  1454  1454 I KeyboardViewController: KeyboardViewController.lambda$showSelfAndAncestors$6():641 current view doesn't has the priority com.google.android.libraries.inputmethod.accesspoint.widget.AccessPointsBar{f10a89a I.E...... ......ID 0,0-850,116 #7f0b0018 app:id/0_resource_name_obfuscated} to show itself, DEFAULT
+11-30 12:34:48.865  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.878  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.893  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.899  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.899  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 629<631, inputStateId=612, lastInputStateId=613
+11-30 12:34:48.899  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.905  1454  1857 I native  : I0000 00:00:1796042088.905854    1857 input-context-store.cc:203] Using roll back input context for operation: [FetchSuggestions] rolled back operation: [OverrideDecodedCandidates] reason: client [613] vs decoder [615]
+11-30 12:34:48.918  1454  1454 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+11-30 12:34:48.918  1454  1454 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 631<632, inputStateId=615, lastInputStateId=613
+11-30 12:34:48.949  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.967   568   598 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:48.972  1454  1454 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+11-30 12:34:48.980  1454  1454 I ImeTracker: com.google.android.inputmethod.latin:52ac43e: onRequestHide at ORIGIN_IME reason HIDE_SOFT_INPUT_FROM_IME fromUser false
+11-30 12:34:48.985   568   598 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:48.985  1454  1454 I GoogleInputMethodService: GoogleInputMethodService.onFinishInputView():2393 
+11-30 12:34:48.986  4616  4616 D InsetsController: hide(ime(), fromIme=true)
+11-30 12:34:48.990   959  1037 D WindowManagerShell: onKeepClearAreasChanged: restricted={}, unrestricted={}
+11-30 12:34:49.007   371   371 I netd    : tetherGetStats() -> {[]} <0.22ms>
+11-30 12:34:49.014  1203  1639 D EGL_emulation: app_time_stats: avg=12639.03ms min=12639.03ms max=12639.03ms count=1
+11-30 12:34:49.014  1454  1454 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():152 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+11-30 12:34:49.015  1454  1454 I InputBundle: InputBundle.consumeEvent():884 Skip consuming an event as keyboard status is 0
+11-30 12:34:49.015  1454  1454 I VoiceInputHandler: VoiceInputHandler.onDeactivateIme():115 unregistering TalkbackStateListener
+11-30 12:34:49.015  1454  1454 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():124 shutdown()
+11-30 12:34:49.018  1454  1454 E native  : E0000 00:00:1796042089.018942    1454 key-correction-manager.cc:337] User feature cache is not ready for key correction!
+11-30 12:34:49.019  1454  1454 I AndroidIME: AbstractIme.onDeactivate():202 LatinIme.onDeactivate()
+11-30 12:34:49.022  1454  1818 W ModuleManager: ModuleManager.loadModule():473 Module mgc is not available
+11-30 12:34:49.032  1454  1454 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+11-30 12:34:49.032  1454  1454 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+11-30 12:34:49.051   568   672 D ActivityManager: freezing 1918 com.google.android.as.oss
+11-30 12:34:49.055   568   881 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-30 12:34:49.055   568   881 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-30 12:34:49.055   568   881 D InetDiagMessage: Destroyed live tcp sockets for uids={10142} in 1ms
+11-30 12:34:49.102  4817  4817 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:34:49.104  4817  4817 I AndroidRuntime: Using default boot image
+11-30 12:34:49.104  4817  4817 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:34:49.105  4817  4817 I app_process: Core platform API reporting enabled, enforcing=false
+11-30 12:34:49.106  4817  4817 I app_process: Using CollectorTypeCMC GC.
+11-30 12:34:49.171  4817  4817 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+11-30 12:34:49.175  4817  4817 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+11-30 12:34:49.175  4817  4817 D app_process: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/8/icu") succeeded. 
+11-30 12:34:49.175  4817  4817 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt75l.dat
+11-30 12:34:49.176  4817  4817 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+11-30 12:34:49.176  4817  4817 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+11-30 12:34:49.180  4817  4817 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*724373495]#PCL[/system/framework/android.test.mock.jar*1452759902]} | PCL[])
+11-30 12:34:49.180  4817  4817 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*2496447986]#PCL[/system/framework/android.test.base.jar*724373495]} | PCL[/system/framework/android.test.runner.jar*2496447986])
+11-30 12:34:49.189  4817  4817 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+11-30 12:34:49.189  4817  4817 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:34:49.194  4817  4817 D UiAutomationConnection: Created on user UserHandle{0}
+11-30 12:34:49.194  4817  4817 I UiAutomation: Initialized for user 0 on display 0
+11-30 12:34:49.194  4817  4817 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+11-30 12:34:49.196   568  1994 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+11-30 12:34:49.196   568  1994 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation, flags=0x0) when called by user 0
+11-30 12:34:49.197   568  1994 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-30 12:34:49.198   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.198   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.198   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.198   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.198   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.198   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.198  4817  4828 V UiAutomation: Init UiAutomation@9cdb5a0[id=4, displayId=0, flags=0]
+11-30 12:34:49.198   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.199  1547  1877 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+11-30 12:34:49.199   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.199   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.199   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.199   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.199   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.199   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.199   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.199   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.199   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.199   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.199   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.199   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.199   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.199   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.199   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.199   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.199   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.199   568   568 D BatterySaverPolicy: accessibility changed to true, updating policy.
+11-30 12:34:49.199   568  1994 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-30 12:34:49.200   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.200   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.200   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.200   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.200   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.200   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.200   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.200   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.200   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.200   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.200   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.200   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.200   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.200   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.200   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.200   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:49.201  1547  1781 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+11-30 12:34:49.202  1547  1781 I AiAiEcho: EchoTargets: 
+11-30 12:34:49.202  1547  1781 I AiAiEcho: Filtered by AiAi flag check: 
+11-30 12:34:49.202  1547  1781 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:49.202  1547  1781 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:49.202  1547  1781 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+11-30 12:34:49.203  1547  1781 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+11-30 12:34:49.203  1547  1781 I AiAiEcho: EchoTargets: 
+11-30 12:34:49.203  1547  1781 I AiAiEcho: Filtered by AiAi flag check: 
+11-30 12:34:49.203  1547  1781 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:49.203  1547  1781 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:49.203  1547  1781 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+11-30 12:34:49.203  1547  1781 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+11-30 12:34:49.203  1547  1781 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+11-30 12:34:49.204  1547  2335 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+11-30 12:34:49.204  1547  1781 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+11-30 12:34:49.204  1547  1781 I AiAiEcho: EchoTargets: 
+11-30 12:34:49.204  1547  1781 I AiAiEcho: Filtered by AiAi flag check: 
+11-30 12:34:49.204  1547  1781 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:49.204  1547  1781 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:49.204  1547  1781 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+11-30 12:34:49.204   959   959 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+11-30 12:34:49.204  1203  1203 D SsBaseTemplateCard: No text view can be set up
+11-30 12:34:49.204  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:49.204  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:49.204  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:49.204  1203  1203 I SsBaseTemplateCard: Secondary card pane is null
+11-30 12:34:49.204  1547  1781 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+11-30 12:34:49.204  1547  1781 I AiAiEcho: EchoTargets: 
+11-30 12:34:49.204  1547  1781 I AiAiEcho: Filtered by AiAi flag check: 
+11-30 12:34:49.204  1547  1781 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:49.204  1547  1781 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:49.204  1547  1781 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+11-30 12:34:49.204  1547  1781 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+11-30 12:34:49.204   959   959 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+11-30 12:34:49.205  1547  1781 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+11-30 12:34:49.205  1203  1203 D SsBaseTemplateCard: No text view can be set up
+11-30 12:34:49.205  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:49.205  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:49.205  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:49.205  1203  1203 I SsBaseTemplateCard: Secondary card pane is null
+11-30 12:34:49.215  4616  4616 I ImeTracker: eu.eudi.bench.openid4vp:5bbe619b: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+11-30 12:34:49.224   568   693 I ImeTracker: eu.eudi.bench.openid4vp:5bbe619b: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-30 12:34:49.225  4616  4616 I ImeTracker: com.google.android.inputmethod.latin:52ac43e: onHidden
+11-30 12:34:49.286  4616  4634 D EGL_emulation: app_time_stats: avg=22.99ms min=0.73ms max=104.50ms count=33
+11-30 12:34:50.037   568   598 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.205  4817  4817 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+11-30 12:34:50.206   568  1145 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-30 12:34:50.206   568  1145 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+11-30 12:34:50.207   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.207   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.207   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.207   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.207   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.207   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.208   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.208   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.208   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.208   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.208   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.208   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.208   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.208   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.208   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.208   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.208   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.208   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.208   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.208   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.208   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.208   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.208   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.208   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:50.208   568   568 D BatterySaverPolicy: accessibility changed to false, updating policy.
+11-30 12:34:50.209  1547  2335 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+11-30 12:34:50.209  1547  1781 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+11-30 12:34:50.209  4817  4817 D AndroidRuntime: Shutting down VM
+11-30 12:34:50.209  1547  1781 I AiAiEcho: EchoTargets: 
+11-30 12:34:50.209  1547  1781 I AiAiEcho: Filtered by AiAi flag check: 
+11-30 12:34:50.209  1547  1781 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:50.209  1547  1781 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:50.209  1547  1781 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+11-30 12:34:50.209  1547  1781 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+11-30 12:34:50.209  1547  1781 I AiAiEcho: EchoTargets: 
+11-30 12:34:50.209  1547  1781 I AiAiEcho: Filtered by AiAi flag check: 
+11-30 12:34:50.209  1547  1781 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:50.209  1547  1781 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:50.209  1547  1781 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+11-30 12:34:50.210  1547  1781 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+11-30 12:34:50.210  1547  1781 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+11-30 12:34:50.212   959   959 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+11-30 12:34:50.212  1203  1203 D SsBaseTemplateCard: No text view can be set up
+11-30 12:34:50.212  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:50.212  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:50.212  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:50.212  1203  1203 I SsBaseTemplateCard: Secondary card pane is null
+11-30 12:34:50.450  4616  4634 D EGL_emulation: app_time_stats: avg=96.98ms min=33.56ms max=233.81ms count=12
+11-30 12:34:51.106  4831  4831 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+11-30 12:34:51.107  4831  4831 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+11-30 12:34:51.114   155   155 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+11-30 12:34:51.114  4831  4832 I Gralloc4: mapper 4.x is not supported
+--------- beginning of kernel
+11-30 12:34:51.118   154   154 I servicemanager: Caller(pid=4831,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+11-30 12:34:51.262  4835  4835 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:34:51.265  4835  4835 I AndroidRuntime: Using default boot image
+11-30 12:34:51.265  4835  4835 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:34:51.265  4835  4835 I app_process: Core platform API reporting enabled, enforcing=false
+11-30 12:34:51.266  4835  4835 I app_process: Using CollectorTypeCMC GC.
+11-30 12:34:51.292  4835  4835 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+11-30 12:34:51.295  4835  4835 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+11-30 12:34:51.295  4835  4835 D app_process: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/8/icu") succeeded. 
+11-30 12:34:51.295  4835  4835 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt75l.dat
+11-30 12:34:51.296  4835  4835 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+11-30 12:34:51.296  4835  4835 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+11-30 12:34:51.297  4835  4835 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*724373495]#PCL[/system/framework/android.test.mock.jar*1452759902]} | PCL[])
+11-30 12:34:51.297  4835  4835 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*2496447986]#PCL[/system/framework/android.test.base.jar*724373495]} | PCL[/system/framework/android.test.runner.jar*2496447986])
+11-30 12:34:51.303  4835  4835 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+11-30 12:34:51.303  4835  4835 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:34:51.304  4835  4835 D UiAutomationConnection: Created on user UserHandle{0}
+11-30 12:34:51.304  4835  4835 I UiAutomation: Initialized for user 0 on display 0
+11-30 12:34:51.304  4835  4835 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+11-30 12:34:51.305   568  1993 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+11-30 12:34:51.305   568  1993 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation, flags=0x0) when called by user 0
+11-30 12:34:51.305   568  1993 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-30 12:34:51.306  1547  2335 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+11-30 12:34:51.306   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.306   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.306   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.306   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.306   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.306  1547  1781 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+11-30 12:34:51.306  1547  1781 I AiAiEcho: EchoTargets: 
+11-30 12:34:51.306  1547  1781 I AiAiEcho: Filtered by AiAi flag check: 
+11-30 12:34:51.306  1547  1781 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:51.306  1547  1781 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:51.306  1547  1781 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+11-30 12:34:51.306  4835  4846 V UiAutomation: Init UiAutomation@26663b2[id=5, displayId=0, flags=0]
+11-30 12:34:51.307   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.307  1547  1781 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+11-30 12:34:51.307   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.307   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.307   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.307   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.307  1547  1781 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+11-30 12:34:51.307   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.307   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.307  1547  1781 I AiAiEcho: EchoTargets: 
+11-30 12:34:51.307  1547  1781 I AiAiEcho: Filtered by AiAi flag check: 
+11-30 12:34:51.307  1547  1781 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:51.307  1547  1781 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:51.307   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.307  1547  1781 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+11-30 12:34:51.307   959   959 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+11-30 12:34:51.307   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.307   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.307   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.307   568  1993 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-30 12:34:51.308  1547  2335 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+11-30 12:34:51.308  1547  1781 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+11-30 12:34:51.308  1547  1781 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+11-30 12:34:51.308  1547  1781 I AiAiEcho: EchoTargets: 
+11-30 12:34:51.308  1547  1781 I AiAiEcho: Filtered by AiAi flag check: 
+11-30 12:34:51.308  1547  1781 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:51.308  1547  1781 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:51.308  1547  1781 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+11-30 12:34:51.308  1547  1781 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+11-30 12:34:51.308  1547  1781 I AiAiEcho: EchoTargets: 
+11-30 12:34:51.308  1547  1781 I AiAiEcho: Filtered by AiAi flag check: 
+11-30 12:34:51.308  1547  1781 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:51.308  1547  1781 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:51.308  1547  1781 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+11-30 12:34:51.308   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.308  1547  1781 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+11-30 12:34:51.308  1547  1781 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+11-30 12:34:51.309   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.309   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.309   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.309   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.309   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.309   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.309   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.309   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.310   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.310   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.310   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.310   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.310   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.310  1203  1203 D SsBaseTemplateCard: No text view can be set up
+11-30 12:34:51.310  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:51.310  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:51.310  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:51.310  1203  1203 I SsBaseTemplateCard: Secondary card pane is null
+11-30 12:34:51.310  1203  1203 D SsBaseTemplateCard: No text view can be set up
+11-30 12:34:51.310  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:51.310  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:51.310   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.310  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:51.310  1203  1203 I SsBaseTemplateCard: Secondary card pane is null
+11-30 12:34:51.310   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.310   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.310   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.311   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.311   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.311   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.312   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.312   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.312   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:51.312   568   568 D BatterySaverPolicy: accessibility changed to true, updating policy.
+11-30 12:34:51.312   959   959 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+11-30 12:34:51.450  4616  4634 D EGL_emulation: app_time_stats: avg=500.00ms min=495.50ms max=504.51ms count=2
+11-30 12:34:51.531  4616  4616 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@0@eu.eudi.bench.openid4vp>
+11-30 12:34:52.322  4835  4835 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+11-30 12:34:52.325   568  1145 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-30 12:34:52.325   568  1145 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+11-30 12:34:52.325   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.325   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.325   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.325   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.325   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.326  4835  4835 D AndroidRuntime: Shutting down VM
+11-30 12:34:52.326   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.326  1547  2335 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+11-30 12:34:52.326   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.326   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.326   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.326   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.326   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.326   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.326   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.327   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.327   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.327   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.327   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.327   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.327   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.327   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.328   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.328   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.328   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.328   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:52.328   568   568 D BatterySaverPolicy: accessibility changed to false, updating policy.
+11-30 12:34:52.332  1547  1781 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+11-30 12:34:52.332  1547  1781 I AiAiEcho: EchoTargets: 
+11-30 12:34:52.332  1547  1781 I AiAiEcho: Filtered by AiAi flag check: 
+11-30 12:34:52.332  1547  1781 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:52.332  1547  1781 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:52.332  1547  1781 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+11-30 12:34:52.332  1547  1781 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+11-30 12:34:52.332  1547  1781 I AiAiEcho: EchoTargets: 
+11-30 12:34:52.332  1547  1781 I AiAiEcho: Filtered by AiAi flag check: 
+11-30 12:34:52.332  1547  1781 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:52.332  1547  1781 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:52.332  1547  1781 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+11-30 12:34:52.333  1547  1781 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+11-30 12:34:52.333  1547  1781 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+11-30 12:34:52.334   959   959 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+11-30 12:34:52.334  1203  1203 D SsBaseTemplateCard: No text view can be set up
+11-30 12:34:52.334  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:52.334  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:52.334  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:52.334  1203  1203 I SsBaseTemplateCard: Secondary card pane is null
+11-30 12:34:52.969  4616  4634 D EGL_emulation: app_time_stats: avg=506.26ms min=495.99ms max=519.90ms count=3
+11-30 12:34:53.185   412  4312 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+11-30 12:34:53.185   568  1526 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+11-30 12:34:53.187   412   514 D AudioFlinger: mixer(0xb400007a27c278e0) throttle end: throttle time(35)
+11-30 12:34:53.233   412   514 D AudioFlinger: mixer(0xb400007a27c278e0) throttle end: throttle time(33)
+11-30 12:34:53.347   412   514 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+11-30 12:34:53.973  4616  4634 D EGL_emulation: app_time_stats: avg=21.37ms min=12.90ms max=214.99ms count=47
+11-30 12:34:54.231  4861  4861 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 12:34:54.233  4861  4861 I AndroidRuntime: Using default boot image
+11-30 12:34:54.233  4861  4861 I AndroidRuntime: Leaving lock profiling enabled
+11-30 12:34:54.234  4861  4861 I app_process: Core platform API reporting enabled, enforcing=false
+11-30 12:34:54.234  4861  4861 I app_process: Using CollectorTypeCMC GC.
+11-30 12:34:54.258  4861  4861 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+11-30 12:34:54.262  4861  4861 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+11-30 12:34:54.262  4861  4861 D app_process: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/8/icu") succeeded. 
+11-30 12:34:54.262  4861  4861 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt75l.dat
+11-30 12:34:54.262  4861  4861 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+11-30 12:34:54.262  4861  4861 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+11-30 12:34:54.263  4861  4861 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*724373495]#PCL[/system/framework/android.test.mock.jar*1452759902]} | PCL[])
+11-30 12:34:54.264  4861  4861 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*2496447986]#PCL[/system/framework/android.test.base.jar*724373495]} | PCL[/system/framework/android.test.runner.jar*2496447986])
+11-30 12:34:54.269  4861  4861 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+11-30 12:34:54.269  4861  4861 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-30 12:34:54.271  4861  4861 D UiAutomationConnection: Created on user UserHandle{0}
+11-30 12:34:54.271  4861  4861 I UiAutomation: Initialized for user 0 on display 0
+11-30 12:34:54.271  4861  4861 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+11-30 12:34:54.271   568  1525 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+11-30 12:34:54.271   568  1525 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation, flags=0x0) when called by user 0
+11-30 12:34:54.272   568  1525 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-30 12:34:54.272  1547  2335 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+11-30 12:34:54.272   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.272   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.272   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.272   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273  1547  1781 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+11-30 12:34:54.273  1547  1781 I AiAiEcho: EchoTargets: 
+11-30 12:34:54.273  1547  1781 I AiAiEcho: Filtered by AiAi flag check: 
+11-30 12:34:54.273  1547  1781 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:54.273  1547  1781 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:54.273  1547  1781 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+11-30 12:34:54.273  1547  1781 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+11-30 12:34:54.273  1547  1781 I AiAiEcho: EchoTargets: 
+11-30 12:34:54.273  1547  1781 I AiAiEcho: Filtered by AiAi flag check: 
+11-30 12:34:54.273  1547  1781 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273  1547  1781 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:54.273  1547  1781 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273  4861  4872 V UiAutomation: Init UiAutomation@f4b68cd[id=6, displayId=0, flags=0]
+11-30 12:34:54.273  1547  1781 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273  1547  1781 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   959   959 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   568  1145 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.273   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.274   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.274   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.274   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.274   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.274   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.274   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.274   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.274   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.274  1547  1877 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+11-30 12:34:54.274  1547  1781 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+11-30 12:34:54.274  1547  1781 I AiAiEcho: EchoTargets: 
+11-30 12:34:54.274  1547  1781 I AiAiEcho: Filtered by AiAi flag check: 
+11-30 12:34:54.274  1547  1781 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:54.274  1547  1781 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:54.274  1547  1781 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+11-30 12:34:54.274  1547  1781 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+11-30 12:34:54.276  1547  1781 I AiAiEcho: EchoTargets: 
+11-30 12:34:54.276  1547  1781 I AiAiEcho: Filtered by AiAi flag check: 
+11-30 12:34:54.276  1547  1781 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:54.276  1547  1781 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:54.276  1547  1781 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+11-30 12:34:54.276  1547  1781 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+11-30 12:34:54.276   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.276   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:54.276   568   568 D BatterySaverPolicy: accessibility changed to true, updating policy.
+11-30 12:34:54.277  1547  1781 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+11-30 12:34:54.278  1203  1203 D SsBaseTemplateCard: No text view can be set up
+11-30 12:34:54.278   959   959 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+11-30 12:34:54.278  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:54.278  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:54.278  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:54.278  1203  1203 I SsBaseTemplateCard: Secondary card pane is null
+11-30 12:34:54.278  1203  1203 D SsBaseTemplateCard: No text view can be set up
+11-30 12:34:54.278  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:54.278  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:54.278  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:54.278  1203  1203 I SsBaseTemplateCard: Secondary card pane is null
+11-30 12:34:55.277  4861  4861 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+11-30 12:34:55.278   568  1145 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-30 12:34:55.278   568  1145 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+11-30 12:34:55.279  4861  4861 D AndroidRuntime: Shutting down VM
+11-30 12:34:55.279   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.279   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.279   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.279   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.279   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.279   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.280   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.280   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.280   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.280   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.280   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.280   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.280   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.280   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.280   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.280   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.280  1547  1877 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+11-30 12:34:55.280   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.280   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.280   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.280   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.280   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.280   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.280   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.280   568   568 W IPCThreadState: Sending oneway calls to frozen process.
+11-30 12:34:55.280   568   568 D BatterySaverPolicy: accessibility changed to false, updating policy.
+11-30 12:34:55.280  1547  1781 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+11-30 12:34:55.281  1547  1781 I AiAiEcho: EchoTargets: 
+11-30 12:34:55.281  1547  1781 I AiAiEcho: Filtered by AiAi flag check: 
+11-30 12:34:55.281  1547  1781 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:55.281  1547  1781 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:55.282  1547  1781 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+11-30 12:34:55.282  1547  1781 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+11-30 12:34:55.282  1547  1781 I AiAiEcho: EchoTargets: 
+11-30 12:34:55.282  1547  1781 I AiAiEcho: Filtered by AiAi flag check: 
+11-30 12:34:55.282  1547  1781 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:55.282  1547  1781 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+11-30 12:34:55.282  1547  1781 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+11-30 12:34:55.283  1547  1781 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+11-30 12:34:55.283  1547  1781 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+11-30 12:34:55.283  1203  1203 D SsBaseTemplateCard: No text view can be set up
+11-30 12:34:55.283  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:55.283  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:55.283  1203  1203 D SsBaseTemplateCard: Passed-in item info is null
+11-30 12:34:55.283  1203  1203 I SsBaseTemplateCard: Secondary card pane is null
+11-30 12:34:55.284   959   959 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+11-30 12:34:55.466  4616  4634 D EGL_emulation: app_time_stats: avg=186.50ms min=15.32ms max=497.87ms count=8
+11-30 12:34:56.057   568   585 D OomAdjuster: Not killing cached processes
+11-30 12:34:56.057  1624  1624 D BoundBrokerSvc: onUnbind: Intent { act=com.google.firebase.dynamiclinks.service.START pkg=com.google.android.gms }
+11-30 12:34:56.146  4878  4878 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+11-30 12:34:56.146  4878  4878 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+11-30 12:34:56.153   155   155 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+11-30 12:34:56.153  4878  4879 I Gralloc4: mapper 4.x is not supported
+11-30 12:34:56.157   154   154 I servicemanager: Caller(pid=4878,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+11-30 12:34:56.225   375  4760 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 298112

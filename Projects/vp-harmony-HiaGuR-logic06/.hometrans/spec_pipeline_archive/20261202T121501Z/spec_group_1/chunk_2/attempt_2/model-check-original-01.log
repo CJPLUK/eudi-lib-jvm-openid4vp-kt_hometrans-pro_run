@@ -1,0 +1,10 @@
+file:///Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/spec_group_1/chunk_2/attempt_2/model-test/QueryBindings.ts:1
+import { Inputs, InputDecoder, RuntimeType, PublicTypeRegistry, RuntimeValue, RuntimeObject, RuntimeAddress } from './InvocationRuntime.ts';
+                                                                              ^^^^^^^^^^^^^
+SyntaxError: The requested module './InvocationRuntime.ts' does not provide an export named 'RuntimeObject'
+    at #asyncInstantiate (node:internal/modules/esm/module_job:327:21)
+    at async ModuleJob.run (node:internal/modules/esm/module_job:431:5)
+    at async node:internal/modules/esm/loader:643:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.19.0

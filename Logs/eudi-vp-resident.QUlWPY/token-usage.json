@@ -1,0 +1,125 @@
+{
+  "time": "2026-11-27T17:26:47.521003+00:00",
+  "run_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8",
+  "runner_status": "waiting_external",
+  "root": "01a21dfc-08ce-7313-bd96-d41cc0529341",
+  "scope": "Workflow root thread and its recursively related workers; cumulative totals counted once per thread. Cached input is included in input.",
+  "session_count": 10,
+  "usage": {
+    "input_tokens": 37940220,
+    "cached_input_tokens": 37326848,
+    "output_tokens": 49333,
+    "reasoning_output_tokens": 7667,
+    "cache_write_input_tokens": 0,
+    "total_tokens": 37989553,
+    "uncached_input_tokens": 613372
+  },
+  "input_tokens": 37940220,
+  "cached_input_tokens": 37326848,
+  "output_tokens": 49333,
+  "reasoning_output_tokens": 7667,
+  "cache_write_input_tokens": 0,
+  "total_tokens": 37989553,
+  "uncached_input_tokens": 613372,
+  "per_session": {
+    "01a21dfc-08ce-7313-bd96-d41cc0529341": {
+      "input_tokens": 22409178,
+      "cached_input_tokens": 22120192,
+      "output_tokens": 26446,
+      "reasoning_output_tokens": 3128,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 22435624,
+      "uncached_input_tokens": 288986
+    },
+    "01a21dfc-5e6e-72d0-8416-564b1e2047dc": {
+      "input_tokens": 41020,
+      "cached_input_tokens": 27008,
+      "output_tokens": 58,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 41078,
+      "uncached_input_tokens": 14012
+    },
+    "01a21dfd-c8bd-7140-acb7-e73d50fb4751": {
+      "input_tokens": 1365728,
+      "cached_input_tokens": 1342080,
+      "output_tokens": 1998,
+      "reasoning_output_tokens": 218,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 1367726,
+      "uncached_input_tokens": 23648
+    },
+    "01a21dfd-df8c-7d11-9c7b-8c8f68b394fb": {
+      "input_tokens": 2639655,
+      "cached_input_tokens": 2595072,
+      "output_tokens": 5421,
+      "reasoning_output_tokens": 974,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 2645076,
+      "uncached_input_tokens": 44583
+    },
+    "01a21dfd-fdab-7863-bd04-dd894f00b4af": {
+      "input_tokens": 1720314,
+      "cached_input_tokens": 1673472,
+      "output_tokens": 4543,
+      "reasoning_output_tokens": 1013,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 1724857,
+      "uncached_input_tokens": 46842
+    },
+    "01a21e02-469a-7e31-9b1b-7c286fd8b3e0": {
+      "input_tokens": 495529,
+      "cached_input_tokens": 481920,
+      "output_tokens": 865,
+      "reasoning_output_tokens": 30,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 496394,
+      "uncached_input_tokens": 13609
+    },
+    "01a21e02-7ac0-7413-a217-32ba52067097": {
+      "input_tokens": 485591,
+      "cached_input_tokens": 477568,
+      "output_tokens": 585,
+      "reasoning_output_tokens": 45,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 486176,
+      "uncached_input_tokens": 8023
+    },
+    "01a21e03-adbe-7120-91e9-66e27bff2b37": {
+      "input_tokens": 41043,
+      "cached_input_tokens": 40320,
+      "output_tokens": 63,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 41106,
+      "uncached_input_tokens": 723
+    },
+    "01a21e04-2365-7a31-8a5f-f5cb358cf75e": {
+      "input_tokens": 4514207,
+      "cached_input_tokens": 4435584,
+      "output_tokens": 5357,
+      "reasoning_output_tokens": 641,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 4519564,
+      "uncached_input_tokens": 78623
+    },
+    "01a21e08-adcf-7160-aabf-30b2c27a0f91": {
+      "input_tokens": 4227955,
+      "cached_input_tokens": 4133632,
+      "output_tokens": 3997,
+      "reasoning_output_tokens": 1618,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 4231952,
+      "uncached_input_tokens": 94323
+    }
+  },
+  "event_source_differences": [
+    "01a21dfc-08ce-7313-bd96-d41cc0529341"
+  ],
+  "unlinked_host_threads": [],
+  "host_stopped": true,
+  "host_last_message": {
+    "time": "2026-11-27T17:26:01.408878+00:00",
+    "stop": "user_requested_stop"
+  }
+}

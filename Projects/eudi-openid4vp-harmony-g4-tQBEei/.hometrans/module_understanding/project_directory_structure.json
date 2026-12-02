@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "hometrans_directory": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans",
+  "module_types": {
+    "products/bench": "HAP",
+    "features/apiexercise": "HAR",
+    "features/presentation": "HAR",
+    "common/securetransport": "HAR"
+  },
+  "project_structure_tree": "common/\n└── securetransport/  # HAR\n    └── src/\n        └── main/\n            └── ets/\n                ├── components/\n                ├── cryptography/\n                └── network/\nfeatures/\n├── apiexercise/  # HAR\n│   └── src/\n│       └── main/\n│           └── ets/\n│               ├── catalog/\n│               ├── components/\n│               ├── invocation/\n│               ├── pages/\n│               └── viewmodel/\n└── presentation/  # HAR\n    └── src/\n        └── main/\n            └── ets/\n                ├── authorization/\n                ├── components/\n                ├── configuration/\n                ├── query/\n                └── response/\nproducts/\n└── bench/  # HAP\n    └── src/\n        └── main/\n            └── ets/\n                ├── applicationability/\n                ├── entryability/\n                └── pages/",
+  "directory_semantic_targets": [
+    {
+      "path": ".",
+      "type": "transitive_structural"
+    },
+    {
+      "path": "common",
+      "type": "transitive_structural",
+      "module_design_path": "common/module_design.md"
+    },
+    {
+      "path": "common/securetransport",
+      "type": "module",
+      "module_design_path": "common/securetransport/module_design.md"
+    },
+    {
+      "path": "common/securetransport/src",
+      "type": "transitive_structural",
+      "module_design_path": "common/securetransport/src/module_design.md"
+    },
+    {
+      "path": "common/securetransport/src/main",
+      "type": "transitive_structural",
+      "module_design_path": "common/securetransport/src/main/module_design.md"
+    },
+    {
+      "path": "common/securetransport/src/main/ets",
+      "type": "transitive_structural",
+      "module_design_path": "common/securetransport/src/main/ets/module_design.md"
+    },
+    {
+      "path": "common/securetransport/src/main/ets/components",
+      "type": "module",
+      "module_design_path": "common/securetransport/src/main/ets/components/module_design.md"
+    },
+    {
+      "path": "common/securetransport/src/main/ets/cryptography",
+      "type": "structural"
+    },
+    {
+      "path": "common/securetransport/src/main/ets/network",
+      "type": "structural"
+    },
+    {
+      "path": "features",
+      "type": "transitive_structural",
+      "module_design_path": "features/module_design.md"
+    },
+    {
+      "path": "features/apiexercise",
+      "type": "module",
+      "module_design_path": "features/apiexercise/module_design.md"
+    },
+    {
+      "path": "features/apiexercise/src",
+      "type": "transitive_structural",
+      "module_design_path": "features/apiexercise/src/module_design.md"
+    },
+    {
+      "path": "features/apiexercise/src/main",
+      "type": "transitive_structural",
+      "module_design_path": "features/apiexercise/src/main/module_design.md"
+    },
+    {
+      "path": "features/apiexercise/src/main/ets",
+      "type": "transitive_structural",
+      "module_design_path": "features/apiexercise/src/main/ets/module_design.md"
+    },
+    {
+      "path": "features/apiexercise/src/main/ets/catalog",
+      "type": "structural"
+    },
+    {
+      "path": "features/apiexercise/src/main/ets/components",
+      "type": "module",
+      "module_design_path": "features/apiexercise/src/main/ets/components/module_design.md"
+    },
+    {
+      "path": "features/apiexercise/src/main/ets/invocation",
+      "type": "structural"
+    },
+    {
+      "path": "features/apiexercise/src/main/ets/pages",
+      "type": "structural"
+    },
+    {
+      "path": "features/apiexercise/src/main/ets/viewmodel",
+      "type": "structural"
+    },
+    {
+      "path": "features/presentation",
+      "type": "module",
+      "module_design_path": "features/presentation/module_design.md"
+    },
+    {
+      "path": "features/presentation/src",
+      "type": "transitive_structural",
+      "module_design_path": "features/presentation/src/module_design.md"
+    },
+    {
+      "path": "features/presentation/src/main",
+      "type": "transitive_structural",
+      "module_design_path": "features/presentation/src/main/module_design.md"
+    },
+    {
+      "path": "features/presentation/src/main/ets",
+      "type": "transitive_structural",
+      "module_design_path": "features/presentation/src/main/ets/module_design.md"
+    },
+    {
+      "path": "features/presentation/src/main/ets/authorization",
+      "type": "structural"
+    },
+    {
+      "path": "features/presentation/src/main/ets/components",
+      "type": "module",
+      "module_design_path": "features/presentation/src/main/ets/components/module_design.md"
+    },
+    {
+      "path": "features/presentation/src/main/ets/configuration",
+      "type": "structural"
+    },
+    {
+      "path": "features/presentation/src/main/ets/query",
+      "type": "structural"
+    },
+    {
+      "path": "features/presentation/src/main/ets/response",
+      "type": "structural"
+    },
+    {
+      "path": "products",
+      "type": "transitive_structural",
+      "module_design_path": "products/module_design.md"
+    },
+    {
+      "path": "products/bench",
+      "type": "transitive_structural",
+      "module_design_path": "products/bench/module_design.md"
+    },
+    {
+      "path": "products/bench/src",
+      "type": "transitive_structural",
+      "module_design_path": "products/bench/src/module_design.md"
+    },
+    {
+      "path": "products/bench/src/main",
+      "type": "transitive_structural",
+      "module_design_path": "products/bench/src/main/module_design.md"
+    },
+    {
+      "path": "products/bench/src/main/ets",
+      "type": "transitive_structural",
+      "module_design_path": "products/bench/src/main/ets/module_design.md"
+    },
+    {
+      "path": "products/bench/src/main/ets/applicationability",
+      "type": "module",
+      "module_design_path": "products/bench/src/main/ets/applicationability/module_design.md"
+    },
+    {
+      "path": "products/bench/src/main/ets/entryability",
+      "type": "structural"
+    },
+    {
+      "path": "products/bench/src/main/ets/pages",
+      "type": "module",
+      "module_design_path": "products/bench/src/main/ets/pages/module_design.md"
+    }
+  ],
+  "existing_generated_docs": [
+    {
+      "path": "project_design.md",
+      "associated_directory": ".",
+      "type": "project_design"
+    },
+    {
+      "path": "common/module_design.md",
+      "associated_directory": "common",
+      "type": "module_design"
+    },
+    {
+      "path": "common/securetransport/module_design.md",
+      "associated_directory": "common/securetransport",
+      "type": "module_design"
+    },
+    {
+      "path": "common/securetransport/src/module_design.md",
+      "associated_directory": "common/securetransport/src",
+      "type": "module_design"
+    },
+    {
+      "path": "common/securetransport/src/main/module_design.md",
+      "associated_directory": "common/securetransport/src/main",
+      "type": "module_design"
+    },
+    {
+      "path": "common/securetransport/src/main/ets/module_design.md",
+      "associated_directory": "common/securetransport/src/main/ets",
+      "type": "module_design"
+    },
+    {
+      "path": "common/securetransport/src/main/ets/components/module_design.md",
+      "associated_directory": "common/securetransport/src/main/ets/components",
+      "type": "module_design"
+    },
+    {
+      "path": "features/module_design.md",
+      "associated_directory": "features",
+      "type": "module_design"
+    },
+    {
+      "path": "features/apiexercise/module_design.md",
+      "associated_directory": "features/apiexercise",
+      "type": "module_design"
+    },
+    {
+      "path": "features/apiexercise/src/module_design.md",
+      "associated_directory": "features/apiexercise/src",
+      "type": "module_design"
+    },
+    {
+      "path": "features/apiexercise/src/main/module_design.md",
+      "associated_directory": "features/apiexercise/src/main",
+      "type": "module_design"
+    },
+    {
+      "path": "features/apiexercise/src/main/ets/module_design.md",
+      "associated_directory": "features/apiexercise/src/main/ets",
+      "type": "module_design"
+    },
+    {
+      "path": "features/apiexercise/src/main/ets/components/module_design.md",
+      "associated_directory": "features/apiexercise/src/main/ets/components",
+      "type": "module_design"
+    },
+    {
+      "path": "features/presentation/module_design.md",
+      "associated_directory": "features/presentation",
+      "type": "module_design"
+    },
+    {
+      "path": "features/presentation/src/module_design.md",
+      "associated_directory": "features/presentation/src",
+      "type": "module_design"
+    },
+    {
+      "path": "features/presentation/src/main/module_design.md",
+      "associated_directory": "features/presentation/src/main",
+      "type": "module_design"
+    },
+    {
+      "path": "features/presentation/src/main/ets/module_design.md",
+      "associated_directory": "features/presentation/src/main/ets",
+      "type": "module_design"
+    },
+    {
+      "path": "features/presentation/src/main/ets/components/module_design.md",
+      "associated_directory": "features/presentation/src/main/ets/components",
+      "type": "module_design"
+    },
+    {
+      "path": "products/module_design.md",
+      "associated_directory": "products",
+      "type": "module_design"
+    },
+    {
+      "path": "products/bench/module_design.md",
+      "associated_directory": "products/bench",
+      "type": "module_design"
+    },
+    {
+      "path": "products/bench/src/module_design.md",
+      "associated_directory": "products/bench/src",
+      "type": "module_design"
+    },
+    {
+      "path": "products/bench/src/main/module_design.md",
+      "associated_directory": "products/bench/src/main",
+      "type": "module_design"
+    },
+    {
+      "path": "products/bench/src/main/ets/module_design.md",
+      "associated_directory": "products/bench/src/main/ets",
+      "type": "module_design"
+    },
+    {
+      "path": "products/bench/src/main/ets/applicationability/module_design.md",
+      "associated_directory": "products/bench/src/main/ets/applicationability",
+      "type": "module_design"
+    },
+    {
+      "path": "products/bench/src/main/ets/pages/module_design.md",
+      "associated_directory": "products/bench/src/main/ets/pages",
+      "type": "module_design"
+    }
+  ],
+  "content_scan_resolution": {
+    "requires_user_input": false,
+    "target_directory": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei",
+    "build_profile_path": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/build-profile.json5",
+    "content_scan_directories": [
+      "products/bench",
+      "features/apiexercise",
+      "features/presentation",
+      "common/securetransport"
+    ],
+    "resolution": "build_profile_modules"
+  },
+  "scope_mode": "project-source",
+  "module_update_plan_path": "module_update_plan.json"
+}

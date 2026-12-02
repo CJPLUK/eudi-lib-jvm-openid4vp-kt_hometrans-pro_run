@@ -1,0 +1,97 @@
+Ensure the project source is trustworthy before proceeding.
+
+[ohpm install] Skipped (configurations unchanged)
+
+[hvigor sync] Skipped (configurations unchanged)
+
+[hvigor build] Running...
+> hvigor [32mFinished :vpworkbench:default@PreBuild... after 6 ms [39m
+> hvigor [32mFinished :apiworkbench:default@PreBuild... after 21 ms [39m
+> hvigor [32mFinished :runtimeservices:default@PreBuild... after 8 ms [39m
+> hvigor [32mFinished :presentationprotocol:default@PreBuild... after 2 ms [39m
+> hvigor [32mFinished :vpworkbench:default@CreateModuleInfo... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@GenerateMetadata... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@PreCheckSyscap... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :vpworkbench:default@GeneratePkgContextInfo...  [39m
+> hvigor [32mFinished :vpworkbench:default@GeneratePkgSdkInfo... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@ProcessIntegratedHsp... after 1 ms [39m
+> hvigor [32mFinished :runtimeservices:default@CreateHarBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :runtimeservices:default@ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :runtimeservices:default@MergeProfile... after 2 ms [39m
+> hvigor [32mFinished :vpworkbench:default@SyscapTransform... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@ProcessRouterMap... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@ProcessShareConfig... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@ProcessStartupConfig... after 1 ms [39m
+> hvigor [32mFinished :apiworkbench:default@CreateHarBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :presentationprotocol:default@CreateHarBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :runtimeservices:default@BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :apiworkbench:default@MergeProfile... after 1 ms [39m
+> hvigor [32mFinished :presentationprotocol:default@MergeProfile... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@GenerateLoaderJson... after 3 ms [39m
+> hvigor [32mFinished :vpworkbench:default@CreateBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :apiworkbench:default@ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :presentationprotocol:default@ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :runtimeservices:default@BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@MergeProfile... after 2 ms [39m
+> hvigor [32mFinished :apiworkbench:default@BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :presentationprotocol:default@BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :runtimeservices:default@ProcessLibs...  [39m
+> hvigor [32mFinished :vpworkbench:default@MakePackInfo... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@ProcessProfile... after 53 ms [39m
+> hvigor [32mFinished :vpworkbench:default@ConfigureCmake... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :runtimeservices:default@DoNativeStrip...  [39m
+> hvigor [32mUP-TO-DATE :vpworkbench:default@ProcessResource...  [39m
+> hvigor [32mFinished :vpworkbench:default@BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :apiworkbench:default@BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mFinished :presentationprotocol:default@BuildNativeWithNinja... after 1 ms [39m
+> hvigor [33mWARN: Warning: 'app_name' conflict, first declared.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/AppScope/resources/base/element/string.json
+but declared again.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/products/vpworkbench/src/main/resources/base/element/string.json
+Warning: 'page_text_font_size' conflict, first declared.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/products/vpworkbench/src/main/resources/base/element/float.json
+but declared again.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/features/apiworkbench/src/main/resources/base/element/float.json
+Warning: 'page_text_font_size' conflict, first declared.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/products/vpworkbench/src/main/resources/base/element/float.json
+but declared again.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/features/presentationprotocol/src/main/resources/base/element/float.json
+Warning: 'page_show' conflict, first declared.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/features/apiworkbench/src/main/resources/base/element/string.json
+but declared again.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/features/presentationprotocol/src/main/resources/base/element/string.json
+Warning: 'page_text_font_size' conflict, first declared.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/products/vpworkbench/src/main/resources/base/element/float.json
+but declared again.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/common/runtimeservices/src/main/resources/base/element/float.json
+Warning: 'page_show' conflict, first declared.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/features/apiworkbench/src/main/resources/base/element/string.json
+but declared again.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/common/runtimeservices/src/main/resources/base/element/string.json
+[39m
+> hvigor [32mFinished :vpworkbench:default@CompileResource... after 107 ms [39m
+> hvigor [32mUP-TO-DATE :apiworkbench:default@ProcessLibs...  [39m
+> hvigor [32mUP-TO-DATE :presentationprotocol:default@ProcessLibs...  [39m
+> hvigor [32mFinished :vpworkbench:default@BuildJS... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :apiworkbench:default@DoNativeStrip...  [39m
+> hvigor [32mUP-TO-DATE :presentationprotocol:default@DoNativeStrip...  [39m
+> hvigor [32mFinished :vpworkbench:default@BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :vpworkbench:default@ProcessLibs...  [39m
+> hvigor [32mUP-TO-DATE :vpworkbench:default@DoNativeStrip...  [39m
+> hvigor [32mUP-TO-DATE :vpworkbench:default@CacheNativeLibs...  [39m
+> hvigor [91mERROR: Failed :vpworkbench:default@CompileArkTS... [39m
+> hvigor [91mERROR: ArkTS Compiler Error
+[31m1 ERROR: [31m10905210 ArkTS Compiler Error
+Error Message: In an '@Entry' decorated component, the 'build' method can have only one root node, which must be a container component. At File: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/products/vpworkbench/src/main/ets/pages/MainPage.ets:7:12
+[39m
+[39m
+[31mCOMPILE RESULT:FAIL {ERROR:2}[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+[39m
+> hvigor [91mERROR: BUILD FAILED in 1 s 455 ms [39m
+hvigor build failed
+Command failed with exit code 255: /Applications/DevEco-Studio.app/Contents/tools/node/bin/node /Applications/DevEco-Studio.app/Contents/tools/hvigor/bin/hvigorw.js assembleHap --mode module -p 'module=vpworkbench@default' -p 'product=default' -p 'buildMode=debug'
+hvigor build failed

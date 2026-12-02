@@ -1,0 +1,12 @@
+{
+  "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:discover.utg_static:1",
+  "ok": true,
+  "set_vars": {},
+  "nodes": 2,
+  "edges": 1,
+  "view_interactions_answered": 2,
+  "nl_hints_answered": 1,
+  "state_guard_answered": 0,
+  "state_guard_abstained": 0,
+  "note": "sanity: []. Phase B complete; hints_checked=1 hints_bad=0. Audit: activity=2, startActivity-explicit=1; non-entry orphans=0; raw unlabelled edge=1 resolved by executable nl_hint Tap the first row. Interactions navigation=1 action=1 unresolved=0 ownerless=0. XML/onClick and setOnClickListener inventory cannot prove every runtime event; code-built widgets not extracted (widgets=0)."
+}

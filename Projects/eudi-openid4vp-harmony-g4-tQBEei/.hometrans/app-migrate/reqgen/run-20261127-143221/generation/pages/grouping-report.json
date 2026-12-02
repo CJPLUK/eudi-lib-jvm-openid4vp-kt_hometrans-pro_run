@@ -1,0 +1,22 @@
+{
+  "specs": [
+    {
+      "so-id": 1,
+      "path": "./g01-vpapp/公开调用目录与搜索-SPEC.md",
+      "deps": [],
+      "page_id": "activity:MainActivity",
+      "spec_id": "activity:MainActivity",
+      "scenarios": 6,
+      "deps_reason": []
+    },
+    {
+      "so-id": 2,
+      "path": "./g01-vpapp/公开调用参数与结果-SPEC.md",
+      "deps": [],
+      "page_id": "activity:ApiActivity",
+      "spec_id": "activity:ApiActivity",
+      "scenarios": 18,
+      "deps_reason": []
+    }
+  ]
+}

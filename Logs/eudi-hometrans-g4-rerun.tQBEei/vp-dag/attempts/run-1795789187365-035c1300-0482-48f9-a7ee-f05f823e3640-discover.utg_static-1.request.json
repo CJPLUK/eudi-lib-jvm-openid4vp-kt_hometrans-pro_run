@@ -1,0 +1,175 @@
+{
+  "run_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640",
+  "node": "discover.utg_static",
+  "node_id": "discover.utg_static",
+  "node_definition": {
+    "id": "discover.utg_static",
+    "lane": "discover",
+    "type": "skill",
+    "runner": {
+      "action": "production",
+      "kind": "skill",
+      "reuse_if": "${REUSE_DISCOVER_UTG} == true"
+    },
+    "skill": "a2h-utg-static",
+    "user_facing": {
+      "announce": "always",
+      "name": "页面关系",
+      "doing": "正在从安卓源码整理每个页面，以及页面之间怎么跳转。这一步只产出这份关系，鸿蒙界面留到界面转换再改。",
+      "done": "页面关系整理完了。页面 {nodes} 个，跳转 {edges} 条。没有缺项。后面写功能清单会用这份关系。",
+      "failed": "页面关系没整理完：{reason}。没有这份关系就不能写功能清单。",
+      "reused": "这轮没有重做页面关系，沿用上次整理的结果。",
+      "skipped": "这轮不重新写功能清单，所以没有整理页面关系。"
+    },
+    "dispatch": "primary_skill_inline",
+    "needs": [
+      "boot.workspace",
+      "discover.android_index"
+    ],
+    "parallel_group": "discover_par",
+    "skip_if": "${SKIP_LOGIC} or ${SKIP_SPEC_GENERATE} or ${REUSE_SPEC_GENERATE} == true or ${PROFILE} == 'ui-only'",
+    "reads": {
+      "android_index": "${ANDROID}/.homegraph/"
+    },
+    "writes": {
+      "workspace": "${UTG_DIR}/",
+      "utg": "${UTG_DIR}/utg.json",
+      "click_paths": "${UTG_DIR}/click_paths.json"
+    },
+    "success": [
+      {
+        "any": [
+          {
+            "all": [
+              {
+                "file_exists": "${UTG_DIR}/utg.json"
+              },
+              {
+                "script_exit_0": {
+                  "runner": "node",
+                  "script": "${SKILLS_ROOT}/a2h-app-migrate/scripts/check_utg_static_done.mjs",
+                  "args": "--workspace ${UTG_DIR} --project ${ANDROID}"
+                }
+              }
+            ]
+          },
+          {
+            "skipped": true
+          }
+        ]
+      }
+    ],
+    "invoke": "上下文预算、上下文窗口、token 余量、会话变长或即将压缩，都不是结束理由（policy.context_budget）。\n使用 skill `${SKILLS_ROOT}/a2h-utg-static`（完整阅读 SKILL.md）。纯 Node（≥ 22.18），不需要 Python。\n命令都在 `${SKILLS_ROOT}/a2h-utg-static/scripts` 目录下执行，**必须**显式传 --workspace\n（缺省会落到 <ANDROID>/utg_static_output，写进 Android 源码树）：\n0) **每次**调用驱动器（第 1、3 步，含重跑）之前先删掉上一份摘要：\n     node ${SKILLS_ROOT}/a2h-app-migrate/scripts/check_utg_static_done.mjs --workspace ${UTG_DIR} --reset\n   驱动器在写摘要之前就退出时，残留的上一轮完整摘要会被第 4 步判成完成。\n   Android 侧 homegraph 索引已由 discover.android_index 建好并同步，**不要**再 init / sync / index。\n语言：每次 run_pipeline.mjs 都把本次 --lang 写入 pipeline_summary.json（不传则是 en，或环境变量 UTG_LANG）。\n   UI 链路本轮会跑（${REUSE_UI_BATCH} != true）时，先取设备 locale，\n   下面 Phase A 和 Phase B **两次**都带同一个 --lang：\n     <adb> [-s ${ADB_SERIAL}] shell getprop persist.sys.locale\n   <adb> = ${ADB_PATH} 非空时用它，否则用 PATH 上的 adb；${ADB_SERIAL} 非空才加 -s。\n   输出去掉空白后非空才传 --lang。取不到就不要传，也不要因此让本节点失败\n   （ui.batch 会因 lang 对不上，在 ${UI_UTG_DIR} 自己重跑 Step 3.1）。\n   UI 链路本轮不跑时不要为 --lang 去找设备。\n1) Phase A：\n     node run_pipeline.mjs ${ANDROID} --workspace ${UTG_DIR} [--lang <locale>]\n   运行会停在三份 worklist：view_interactions、state_guard、nl_hints（空 worklist 自动作答、不会停）。\n   上一轮的答案自动沿用：Phase A 把旧答案移到 ${UTG_DIR}/_prev_answers/，判断依据没变的题直接带入\n   （carry_report.json 列出带入 / 剩余）；剩下的按 40 题一份拆成 part，halt 输出逐行列出\n   `<stage>_worklist.partN.json -> <stage>_answers.partN.json`。\n2) 作答（SKILL.md 的 review 各节；三项都是 REQUIRED）：\n   - 每个 part 独立作答，一个 part 一个 reviewer，**后台**派出（与 a2h-batch-ui-align step3-capture.md「Reviewer waves」同一协议）。\n     答案写 {\"items\": [...]}，每项的 key 原样照抄。\n     · 本节点内联在 primary，用主会话的 Task / subagent 派 reviewer；同时在跑的 reviewer 最多 10 个，其余等前面的完成再派。\n     · 完成信号是答案文件，不是 agent：part 完成 =\n         node ${SKILLS_ROOT}/a2h-batch-ui-align/scripts/answers_check.mjs <answers 绝对路径>   报 complete；\n       nl_hints / view_interactions 的 part 还要\n         node ${SKILLS_ROOT}/a2h-utg-explorer/scripts/hint_check.mjs --project ${ANDROID} <answers 绝对路径>   退出 0（bad=0）。\n       prompt 里写明这两条命令，reviewer 返回前自己跑到通过并引用结果行；hint_check 打印的规则原样放进 prompt。\n     · agent 结束但答案不完整 / bad>0 → 在它自己的会话里续（带 hint_check 打印的行），不要另起新 agent；\n       续后仍不完整，才由主会话把剩余题答 unresolved。agent 还在跑时不要替它答。\n     · 工具列表里没有 task 也没有 subagent：不要自己答完再返回 ok:true。返回\n       { \"ok\": false, \"note\": \"没有 task/subagent 工具，worklist reviewer 派不出去\" }。\n   - view_interactions：按 references/view-interactions.md 判 category，证据不足一律 unresolved；\n   - nl_hints：逐项填 nl_hint / action_override / evidence，evidence 必须是单个裸 file:line，提示语用 App 自身 UI 语言；\n     action_override 普通点击留空，只在 double_tap / long_press / swipe-* 或 default 时填；default 表示“无手势、页面自己出现”，不是“默认点击”；\n   - state_guard：逐页答 guard_kind + guard_text + evidence，evidence 只能取该项 code_window 里给出的候选行；\n     拿不准一律 abstain:true，不要猜。\n   全部 part 答完后合并（拒收缺题 / 重复 / 未知 key，报错里点名 stage 与缺的 key，只重答那几份）：\n     node worklist_parts.mjs merge ${UTG_DIR}\n   合并后 ${UTG_DIR} 下应有 view_interactions_answers.json、state_guard_answers.json、nl_hints_answers.json。\n3) Phase B：\n     node run_pipeline.mjs ${ANDROID} --workspace ${UTG_DIR} --resume [--lang <同一个 locale>]\n**禁止** --skip-llm（降级运行：点击指令退化为代码名，下游 spec_gen 拿到\"看似完整、实际不可执行\"的 click_paths）。\n4) 完成检查（**必做**，驱动器 exit 0 不代表成功）：\n     node ${SKILLS_ROOT}/a2h-app-migrate/scripts/check_utg_static_done.mjs --workspace ${UTG_DIR} --project ${ANDROID}\n   exit 0 → 完成；exit 1 看 JSON 的 next：\n     · resume → 只差 Phase B（含 worklist 全空时 Phase A 没真正进入 Phase B 的情况）：再跑一次第 3 步，\n       然后重新检查；仍非 0 → 失败；\n     · fix_hints → 合并后的提示语有 hint_check 拒收的（bad_hints 列出 key / reason）：编译成 needs_external，页面永远抓不到。\n       在对应 part 的答案里改写这些项（或续它的 reviewer），重新 merge，再跑第 3 步与第 4 步；\n     · rerun  → failed_stages 里的 stage 失败或被 --skip-llm 降级：读对应 ${UTG_DIR}/<stage>.log，\n       能修（如被安全软件拦截）就整体重跑 1)–4)（已答的题会自动沿用），否则失败，note 带上 failed_stages。\n   exit 2（摘要缺失 / 不可解析）→ 失败。JSON 里的 sanity 行原样写进返回的 note。\n不要修改 ${HMOS} 业务源码，不要写 ${ANDROID}（含 .homegraph/）。\n完成后只返回 JSON：\n{ \"ok\": true, \"utg_workspace\": \"${UTG_DIR}\", \"nodes\": N, \"edges\": M,\n  \"view_interactions_answered\": v, \"nl_hints_answered\": a, \"state_guard_answered\": b, \"state_guard_abstained\": c }\n或 { \"ok\": false, \"note\": \"...\" }。\n"
+  },
+  "node_state": {
+    "status": "running",
+    "attempt_count": 1,
+    "current_attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:discover.utg_static:1",
+    "reason": "",
+    "generation": 0
+  },
+  "runner": {
+    "action": "production",
+    "kind": "skill",
+    "reuse_if": "${REUSE_DISCOVER_UTG} == true"
+  },
+  "invoke": "上下文预算、上下文窗口、token 余量、会话变长或即将压缩，都不是结束理由（policy.context_budget）。\n使用 skill `${SKILLS_ROOT}/a2h-utg-static`（完整阅读 SKILL.md）。纯 Node（≥ 22.18），不需要 Python。\n命令都在 `${SKILLS_ROOT}/a2h-utg-static/scripts` 目录下执行，**必须**显式传 --workspace\n（缺省会落到 <ANDROID>/utg_static_output，写进 Android 源码树）：\n0) **每次**调用驱动器（第 1、3 步，含重跑）之前先删掉上一份摘要：\n     node ${SKILLS_ROOT}/a2h-app-migrate/scripts/check_utg_static_done.mjs --workspace ${UTG_DIR} --reset\n   驱动器在写摘要之前就退出时，残留的上一轮完整摘要会被第 4 步判成完成。\n   Android 侧 homegraph 索引已由 discover.android_index 建好并同步，**不要**再 init / sync / index。\n语言：每次 run_pipeline.mjs 都把本次 --lang 写入 pipeline_summary.json（不传则是 en，或环境变量 UTG_LANG）。\n   UI 链路本轮会跑（${REUSE_UI_BATCH} != true）时，先取设备 locale，\n   下面 Phase A 和 Phase B **两次**都带同一个 --lang：\n     <adb> [-s ${ADB_SERIAL}] shell getprop persist.sys.locale\n   <adb> = ${ADB_PATH} 非空时用它，否则用 PATH 上的 adb；${ADB_SERIAL} 非空才加 -s。\n   输出去掉空白后非空才传 --lang。取不到就不要传，也不要因此让本节点失败\n   （ui.batch 会因 lang 对不上，在 ${UI_UTG_DIR} 自己重跑 Step 3.1）。\n   UI 链路本轮不跑时不要为 --lang 去找设备。\n1) Phase A：\n     node run_pipeline.mjs ${ANDROID} --workspace ${UTG_DIR} [--lang <locale>]\n   运行会停在三份 worklist：view_interactions、state_guard、nl_hints（空 worklist 自动作答、不会停）。\n   上一轮的答案自动沿用：Phase A 把旧答案移到 ${UTG_DIR}/_prev_answers/，判断依据没变的题直接带入\n   （carry_report.json 列出带入 / 剩余）；剩下的按 40 题一份拆成 part，halt 输出逐行列出\n   `<stage>_worklist.partN.json -> <stage>_answers.partN.json`。\n2) 作答（SKILL.md 的 review 各节；三项都是 REQUIRED）：\n   - 每个 part 独立作答，一个 part 一个 reviewer，**后台**派出（与 a2h-batch-ui-align step3-capture.md「Reviewer waves」同一协议）。\n     答案写 {\"items\": [...]}，每项的 key 原样照抄。\n     · 本节点内联在 primary，用主会话的 Task / subagent 派 reviewer；同时在跑的 reviewer 最多 10 个，其余等前面的完成再派。\n     · 完成信号是答案文件，不是 agent：part 完成 =\n         node ${SKILLS_ROOT}/a2h-batch-ui-align/scripts/answers_check.mjs <answers 绝对路径>   报 complete；\n       nl_hints / view_interactions 的 part 还要\n         node ${SKILLS_ROOT}/a2h-utg-explorer/scripts/hint_check.mjs --project ${ANDROID} <answers 绝对路径>   退出 0（bad=0）。\n       prompt 里写明这两条命令，reviewer 返回前自己跑到通过并引用结果行；hint_check 打印的规则原样放进 prompt。\n     · agent 结束但答案不完整 / bad>0 → 在它自己的会话里续（带 hint_check 打印的行），不要另起新 agent；\n       续后仍不完整，才由主会话把剩余题答 unresolved。agent 还在跑时不要替它答。\n     · 工具列表里没有 task 也没有 subagent：不要自己答完再返回 ok:true。返回\n       { \"ok\": false, \"note\": \"没有 task/subagent 工具，worklist reviewer 派不出去\" }。\n   - view_interactions：按 references/view-interactions.md 判 category，证据不足一律 unresolved；\n   - nl_hints：逐项填 nl_hint / action_override / evidence，evidence 必须是单个裸 file:line，提示语用 App 自身 UI 语言；\n     action_override 普通点击留空，只在 double_tap / long_press / swipe-* 或 default 时填；default 表示“无手势、页面自己出现”，不是“默认点击”；\n   - state_guard：逐页答 guard_kind + guard_text + evidence，evidence 只能取该项 code_window 里给出的候选行；\n     拿不准一律 abstain:true，不要猜。\n   全部 part 答完后合并（拒收缺题 / 重复 / 未知 key，报错里点名 stage 与缺的 key，只重答那几份）：\n     node worklist_parts.mjs merge ${UTG_DIR}\n   合并后 ${UTG_DIR} 下应有 view_interactions_answers.json、state_guard_answers.json、nl_hints_answers.json。\n3) Phase B：\n     node run_pipeline.mjs ${ANDROID} --workspace ${UTG_DIR} --resume [--lang <同一个 locale>]\n**禁止** --skip-llm（降级运行：点击指令退化为代码名，下游 spec_gen 拿到\"看似完整、实际不可执行\"的 click_paths）。\n4) 完成检查（**必做**，驱动器 exit 0 不代表成功）：\n     node ${SKILLS_ROOT}/a2h-app-migrate/scripts/check_utg_static_done.mjs --workspace ${UTG_DIR} --project ${ANDROID}\n   exit 0 → 完成；exit 1 看 JSON 的 next：\n     · resume → 只差 Phase B（含 worklist 全空时 Phase A 没真正进入 Phase B 的情况）：再跑一次第 3 步，\n       然后重新检查；仍非 0 → 失败；\n     · fix_hints → 合并后的提示语有 hint_check 拒收的（bad_hints 列出 key / reason）：编译成 needs_external，页面永远抓不到。\n       在对应 part 的答案里改写这些项（或续它的 reviewer），重新 merge，再跑第 3 步与第 4 步；\n     · rerun  → failed_stages 里的 stage 失败或被 --skip-llm 降级：读对应 ${UTG_DIR}/<stage>.log，\n       能修（如被安全软件拦截）就整体重跑 1)–4)（已答的题会自动沿用），否则失败，note 带上 failed_stages。\n   exit 2（摘要缺失 / 不可解析）→ 失败。JSON 里的 sanity 行原样写进返回的 note。\n不要修改 ${HMOS} 业务源码，不要写 ${ANDROID}（含 .homegraph/）。\n完成后只返回 JSON：\n{ \"ok\": true, \"utg_workspace\": \"${UTG_DIR}\", \"nodes\": N, \"edges\": M,\n  \"view_interactions_answered\": v, \"nl_hints_answered\": a, \"state_guard_answered\": b, \"state_guard_abstained\": c }\n或 { \"ok\": false, \"note\": \"...\" }。\n",
+  "vars": {
+    "ANDROID": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench",
+    "HMOS": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei",
+    "APK_PATH": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/build/outputs/apk/debug/vpapp-debug.apk",
+    "APP_MODULE": ":vpapp",
+    "DEVECO_HOME": "/Applications/DevEco-Studio.app/Contents",
+    "ADB_SERIAL": "emulator-5556",
+    "ADB_PATH": "/Volumes/AndroidDev/SDK/platform-tools/adb",
+    "WORK": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate",
+    "SPECS_JSON": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/reqgen/<run-id>/generation/pages/specs.json",
+    "SPECS_JSON_IS_DEFAULT": true,
+    "HMOS_MODE": "scaffold_new",
+    "SERIALIZE_DISCOVER": true,
+    "PROFILE": "full",
+    "SCOPE": "",
+    "SCOPE_ID": "",
+    "SCOPE_JSON": "",
+    "SCOPE_DOC": "",
+    "ANDROID_DIFF": "",
+    "REQ_HISTORY": "",
+    "SCOPE_FILE": "",
+    "FEATURE_SCOPE": false,
+    "SCOPE_PAGES": "",
+    "MIGRATED_PAGES": "",
+    "FROM_NODE": "bootstrap",
+    "RESUME_BASE_PROFILE": "",
+    "LAYERED_ARCHITECTURE": true,
+    "ARCH_SCOPE": "full",
+    "FOLLOW_SOURCE": true,
+    "SKIP_LOGIC": false,
+    "ENGINE_MODE": "auto",
+    "SPEC_ENGINE": "page-specgen",
+    "SPEC_ENGINE_GIVEN": false,
+    "DESIGN_DIR": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/spec_design",
+    "WAVE_WIDTH": 10,
+    "MAX_SCENARIOS_PER_CHUNK": 32,
+    "REUSE_ALL": "false",
+    "REUSE_DISCOVER_ARCH": false,
+    "REUSE_DISCOVER_UTG": false,
+    "SKIP_DISCOVER_ARCH": false,
+    "REUSE_SPEC_GENERATE": false,
+    "SKIP_SPEC_GENERATE": false,
+    "REUSE_UI_BATCH": false,
+    "REUSE_MODULE_DOCS": false,
+    "SKIP_MODULE_DOCS": false,
+    "REUSE_LOGIC_PIPELINE": false,
+    "SKIP_LOGIC_PIPELINE": false,
+    "INTERACTION_MODE": "auto",
+    "IMAGE_READ": true,
+    "INTERACTIVE_GATES": "",
+    "SPEC_CONCURRENCY": 8,
+    "RUN_DIR": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/reqgen/<run-id>",
+    "RUN_DIR_GIVEN": false,
+    "UTG_DIR": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/utg_static",
+    "UI_UTG_DIR": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/utg_static",
+    "UTG_SNAPSHOT": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/utg_snapshot",
+    "UI_INFO_ROOT": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/ui_info",
+    "HOMETRANS_DIR": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans",
+    "SPEC_DIR": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/reqgen/<run-id>/generation/pages",
+    "CHECKPOINT_DIR": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/checkpoints",
+    "MANIFEST": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/migrate-manifest.md",
+    "LEDGER": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/stage-ledger.jsonl",
+    "RESUME_SUMMARIES_DIR": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/resume_summaries",
+    "ARCH_ARTIFACTS": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/arch_generate",
+    "LOGIC_REPORT": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/logic-convert-report.md",
+    "SKILLS_ROOT": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills",
+    "DAG_RUN_DIR": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag",
+    "DAG_STATE": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/dag-run-state.json",
+    "WORKFLOW": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-app-migrate/references/workflow.yaml",
+    "LOGIC_STATE": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/spec_pipeline_state.json",
+    "ENV_PREFLIGHT_PASSED": true
+  },
+  "paths": {
+    "dag_run_dir": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag",
+    "run_dir": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/reqgen/<run-id>",
+    "work": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate",
+    "hmos": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei",
+    "ledger": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/stage-ledger.jsonl",
+    "state_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/dag-run-state.json",
+    "logic_report": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/logic-convert-report.md",
+    "logic_state": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/spec_pipeline_state.json"
+  },
+  "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:discover.utg_static:1",
+  "attempt": {
+    "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:discover.utg_static:1",
+    "file_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-discover.utg_static-1",
+    "node": "discover.utg_static",
+    "index": 1,
+    "generation": 0,
+    "status": "running",
+    "started_at": "2026-11-27T14:25:44.088Z",
+    "request_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-discover.utg_static-1.request.json",
+    "result_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-discover.utg_static-1.result.json",
+    "attempt_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-discover.utg_static-1.attempt.json",
+    "updated_at": "2026-11-27T14:25:44.088Z"
+  },
+  "request_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-discover.utg_static-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-discover.utg_static-1.result.json"
+}

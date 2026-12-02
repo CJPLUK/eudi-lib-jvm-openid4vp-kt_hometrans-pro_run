@@ -1,0 +1,12 @@
+{
+  "workflow_boundary": {
+    "basis": "native DAG terminal"
+  },
+  "workflow_run_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a",
+  "status": "completed_with_failures",
+  "dag": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag/dag-run-state.json",
+  "hap": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/final_build/apitest-default-unsigned.hap",
+  "sha256": "70324a9b1f00026ba73ad46c7e27db3bb76d491ede9af296d493d5173c26ef79",
+  "bundle": "com.example.vpharmonyhiagurr04",
+  "note": "Foreground process matched by device PID and focused window. HAP path, manifest and hash are host-side provenance."
+}

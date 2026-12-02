@@ -1,0 +1,6 @@
+[1m
+Callees of "DCQL" (1):
+[0m
+[36mmethod      [0m[37mensureKnownIds[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:96[0m
+

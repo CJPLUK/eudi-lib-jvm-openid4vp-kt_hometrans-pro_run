@@ -1,0 +1,10 @@
+{
+  "gate": "ui_batch",
+  "hmos": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY",
+  "ui_status": "failed",
+  "reason": "stage failed: d_prereqs.mjs snapshot --config /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/utg_explore/config.json\nAdapterError: snapshot_app_data failed: eu.eudi.bench.openid4vp has no app data",
+  "artifact_digest": "5276e950d2700fa831f96fe8e5fc6227a40494a81519c406c9beb36f13e4c2df",
+  "digest_scheme": 2,
+  "confirmed_by": "auto",
+  "confirmed_at": "2026-11-27T17:22:26Z"
+}

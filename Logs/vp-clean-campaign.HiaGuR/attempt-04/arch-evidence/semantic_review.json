@@ -1,0 +1,44 @@
+{
+  "mode": "generate",
+  "conversion": "direct",
+  "source_scope": [
+    ":vpapp",
+    ":openid4vp"
+  ],
+  "source_components": 625,
+  "coverage": {
+    "ui_entries": "products/apitest + features/apiconsole",
+    "public_api_binding": "features/apiconsole invocation/session -> features/presentation",
+    "http_and_dc_api": "features/presentation request/response -> common/platform transport/security",
+    "dcql": "features/presentation query/model",
+    "preferences": "common/platform preferences: catalog/search_query",
+    "background": "none in inspection",
+    "database": "none in inspection"
+  },
+  "boundaries": {
+    "products/apitest": "Entry HAP: UIAbility lifecycle and product assembly",
+    "features/apiconsole": "HAR: catalog and typed invocation harness, no independent deployment",
+    "features/presentation": "HAR: reusable protocol library, request/query/response/model remain cohesive",
+    "common/platform": "HAR: transport, cryptography and key-value platform adapters"
+  },
+  "dependencies": [
+    "products/apitest -> features/apiconsole",
+    "features/apiconsole -> features/presentation (API test harness directly invokes protocol contract)",
+    "features/apiconsole -> common/platform",
+    "features/presentation -> common/platform"
+  ],
+  "dynamic_candidates": {
+    "ResultOps:FeatureFlag": "Kotlin opt-in marker; preserve result error propagation, no runtime switch introduced",
+    "Runtime:FeatureFlag": "ExperimentalStdlibApi opt-in, not runtime feature toggle",
+    "Activities:Reflection": "exception class presentation",
+    "Runtime:Reflection": "replace Kotlin reflection with explicit typed binding factories; preserve defaults, references, callbacks and validation",
+    "TypeCatalog:Reflection": "preserve all registered concrete public types through explicit registry"
+  },
+  "semantic_review": {
+    "shared": "inspection findings represented, source implementation unchanged",
+    "direct": "retained complete API-test host and protocol responsibilities; separated lifecycle composition and platform adapters for Stage and ArkTS, not class-by-class modules",
+    "packaging": "no independent update or multi-app runtime sharing requirement; no HSP/Feature HAP",
+    "storage": "only source established catalog/search_query, String, empty default; object handles remain process memory"
+  },
+  "acceptance": "Architecture/static analysis only; no UI or protocol device acceptance claimed."
+}

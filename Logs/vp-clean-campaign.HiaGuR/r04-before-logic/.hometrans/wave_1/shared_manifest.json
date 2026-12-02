@@ -1,0 +1,12 @@
+{
+  "schema": "spec_shared_manifest/v1",
+  "campaign_id": "7bfc093a-c962-4bac-93c0-7c52b841b086",
+  "wave": 1,
+  "status": "skipped",
+  "reason": "members<2",
+  "commit": null,
+  "base": "12e0fc05bcfeebb7680a100e09f7b0dcde2f8849",
+  "modules": [],
+  "candidates": [],
+  "notes": "原生scan_shared exit0 skip:true；单组wave不派发F0。"
+}

@@ -1,0 +1,3 @@
+Source: /Volumes/AndroidDev/Projects/eudi-bench
+Standalone modules: :openid4vp, :vpapp
+Public API inventory copied unchanged; generation tools and sibling protocol excluded from migration input.

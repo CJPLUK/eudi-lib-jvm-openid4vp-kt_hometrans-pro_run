@@ -1,0 +1,22 @@
+HomeGraph project root: `/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony`
+Paths below are repo-relative to that root. Pass them to Read/Grep as-is, or join as `<root>/<relative>` (use `/`). Do not invent experiment/result directory prefixes.
+
+**ArkTS evidence packs**
+
+> **Partial locator** — explicit gaps below.
+
+Complete declarations preserve internal branches. Enclosing callers and runtime order/value flow are not proven. Retrieval is not task completion.
+
+Path goal: structure; search direction: either; stop: no_path_in_scope. Static paths do not prove runtime behavior.
+
+**Gaps — inspect only the missing evidence needed for the task**
+
+- unindexed_connection: structure path: ApiViewModel @ features/apibench/src/main/ets/viewmodel/ApiViewModel.ets:3 → ApiPage @ products/entry/src/main/ets/pages/ApiPage.ets:9. Next anchor: products/entry/src/main/ets/pages/ApiPage.ets:9.
+
+- stale: ApiViewModel @ features/apibench/src/main/ets/viewmodel/ApiViewModel.ets:3. Next anchor: features/apibench/src/main/ets/viewmodel/ApiViewModel.ets:3.
+
+- stale: ApiPage @ products/entry/src/main/ets/pages/ApiPage.ets:9. Next anchor: products/entry/src/main/ets/pages/ApiPage.ets:9.
+
+- stale: ApiPage::build @ products/entry/src/main/ets/pages/ApiPage.ets:46. Next anchor: products/entry/src/main/ets/pages/ApiPage.ets:46.
+
+HomeGraph status=full — complete and up to date.

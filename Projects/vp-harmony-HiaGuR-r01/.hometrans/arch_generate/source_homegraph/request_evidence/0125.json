@@ -1,0 +1,25 @@
+{
+  "component": "eu.europa.ec.eudi.openid4vp.internal::Signature",
+  "queries": {
+    "explore": {
+      "exit_code": 0,
+      "stdout": "HomeGraph project root: `/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01`\nPaths below are repo-relative to that root. Pass them to Read/Grep as-is, or join as `<root>/<relative>` (use `/`). Do not invent experiment/result directory prefixes.\n\n**Exploration: eu.europa.ec.eudi.openid4vp.internal::Signature**\n\n> **Coarse locate complete.** Treat Source + trail as already Read for these symbols. Answer from them; Avoid duplicate reads of unchanged ranges; ONE narrow Grep is OK only for residual literals / unindexed wiring — not a repo-wide storm.\n\nLocal-symbol focus: **1** seed(s) — compact explore (definition + edge trail, no related-file dump).\n\n**Blast radius — what depends on these (update/verify before editing)**\n\n- `Signature` (openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt:56) — 1 caller; tests: `openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/SignedRequestOps.kt`\n\n**Call / use trail**\n\n- `Signature` (class) — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt:56\n  ← used by `multiSigned` (method) — openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/SignedRequestOps.kt:36\n\n> Prefer these call/use sites + Source below. Avoid duplicate reads of unchanged ranges; ONE narrow Grep only for residual unindexed wiring.\n\n**Text usage sites** (no call-edge indexed for these names — scanned in-repo)\n\n- `internal` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt:16  `package eu.europa.ec.eudi.openid4vp.internal.request`\n- `internal` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt:37  `import eu.europa.ec.eudi.openid4vp.internal.*`\n- `internal` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt:38  `import eu.europa.ec.eudi.openid4vp.internal.JwsJson.Companion.flatten`\n- `internal` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt:54  `internal sealed interface AuthenticatedClient {`\n- `internal` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt:88  `internal data class AuthenticatedRequest(`\n- `internal` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt:93  `internal class RequestAuthenticator private constructor(`\n- `internal` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt:154  `internal class ClientAuthenticator(`\n- `internal` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt:514  `internal fun SignedJWT.requestObject(): UnvalidatedRequestObject =`\n- `internal` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt:528  `internal data class VerifierAttestationClaims(`\n- `europa` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt:16  `package eu.europa.ec.eudi.openid4vp.internal.request`\n\n> These lines are the in-repo **call/filter sites** for the named member. use the evidence shown from them + Source — Avoid duplicate reads of unchanged ranges;\n\n**Source digests**\n\n> The displayed source ranges are available as evidence. Inspect omitted ranges or changed files when needed; avoid repeating unchanged ranges.\n\n**`openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt`** — Signature(class)\n```kotlin\n\n54\t}\n55\t\n56\t@Serializable\n57\tinternal data class Signature(\n58\t    val header: JsonObject? = null,\n59\t    val protected: Base64UrlNoPadding? = null,\n60\t    val signature: Base64UrlNoPadding,\n61\t) {\n62\t    init {\n63\t        require(header != null || protected != null) {\n64\t            \"At least one of protected or un protected headers must be set.\"\n65\t        }\n66\t    }\n67\t}\n68\t\n69\t@Serializable(with = JwsJsonSerializer::class)\n```\n\n---\n> **Compact local explore complete — use the evidence shown.** Avoid duplicate reads of unchanged ranges;\n\n\nHomeGraph status=full — complete and up to date.\n",
+      "stderr": ""
+    },
+    "callers": {
+      "exit_code": 0,
+      "stdout": "\u001b[34mℹ\u001b[0m No callers found for \"eu.europa.ec.eudi.openid4vp.internal::Signature\"\n",
+      "stderr": ""
+    },
+    "callees": {
+      "exit_code": 0,
+      "stdout": "\u001b[34mℹ\u001b[0m No callees found for \"eu.europa.ec.eudi.openid4vp.internal::Signature\"\n",
+      "stderr": ""
+    },
+    "impact": {
+      "exit_code": 0,
+      "stdout": "\u001b[1m\nImpact of changing \"eu.europa.ec.eudi.openid4vp.internal::Signature\" — 1 affected symbols:\n\u001b[0m\n\u001b[36mopenid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/OpenId4Vp.kt\u001b[0m\n  \u001b[2mimport      \u001b[0meu.europa.ec.eudi.openid4vp.internal.request.DefaultRequestResolverOverDCApi\u001b[2m:18\u001b[0m\n\n",
+      "stderr": ""
+    }
+  }
+}

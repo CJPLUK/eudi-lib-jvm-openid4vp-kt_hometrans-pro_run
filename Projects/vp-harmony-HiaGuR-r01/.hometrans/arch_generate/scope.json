@@ -1,0 +1,419 @@
+{
+  "schema_version": "1.0",
+  "input_repository": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01",
+  "effective_android_repo": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01",
+  "source_kind": "android",
+  "build_system": "gradle",
+  "requested_build_system": "auto",
+  "build_resolution_mode": "static",
+  "build_confidence": "high",
+  "requested_app_module": ":vpapp",
+  "project_kind": "application",
+  "selected_modules": [
+    ":openid4vp",
+    ":vpapp"
+  ],
+  "associated_dynamic_features": [],
+  "module_dependency_graph": {
+    ":openid4vp": [],
+    ":vpapp": [
+      ":openid4vp"
+    ]
+  },
+  "requested_variant": "auto",
+  "build_configuration": {
+    "kind": "variant",
+    "requested": "auto"
+  },
+  "selected_source_sets": {
+    ":openid4vp": [
+      "main"
+    ],
+    ":vpapp": [
+      "main",
+      "main"
+    ]
+  },
+  "selected_source_roots": {
+    ":openid4vp": [
+      "openid4vp/src/main"
+    ],
+    ":vpapp": [
+      "api/openid4vp",
+      "vpapp/src/main"
+    ]
+  },
+  "modules": [
+    {
+      "id": ":openid4vp",
+      "directory": "openid4vp",
+      "kind": "unknown",
+      "build_system": "gradle",
+      "build_type": "",
+      "build_file": "openid4vp/build.gradle",
+      "gradle_path": ":openid4vp"
+    },
+    {
+      "id": ":vpapp",
+      "directory": "vpapp",
+      "kind": "application",
+      "build_system": "gradle",
+      "build_type": "com.android.application",
+      "build_file": "vpapp/build.gradle",
+      "gradle_path": ":vpapp"
+    }
+  ],
+  "output_dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01",
+  "artifacts_dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate",
+  "target_project_dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01",
+  "formal_documents": {
+    "project_design": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/project_design.md",
+    "database_design": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/database_design.md",
+    "preferences_design": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/preferences_design.md"
+  },
+  "conversion_mode": "direct",
+  "packaging_mode": "layered",
+  "native_inspection": "automatic",
+  "warnings": [
+    {
+      "code": "gradle_declared_source_sets",
+      "message": "The module declares sourceSets.main directories in its build script; those were scanned instead of the src/<set> convention.",
+      "module": ":vpapp",
+      "source_dirs": [
+        "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/api/openid4vp"
+      ]
+    }
+  ],
+  "admitted_files": [
+    {
+      "path": "api/openid4vp/bindings.json",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "api/openid4vp/inventory.json",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "build.gradle",
+      "module": "@project",
+      "source_set": "@project"
+    },
+    {
+      "path": "gradle.properties",
+      "module": "@project",
+      "source_set": "@project"
+    },
+    {
+      "path": "openid4vp/build.gradle",
+      "module": ":openid4vp",
+      "source_set": "@module"
+    },
+    {
+      "path": "openid4vp/build.gradle.kts",
+      "module": ":openid4vp",
+      "source_set": "@module"
+    },
+    {
+      "path": "openid4vp/gradle.properties",
+      "module": ":openid4vp",
+      "source_set": "@module"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ErrorDispatcher.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/OpenId4Vp.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Util.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/DID.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/JWSAlgorithmSerializer.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Json.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/ResultOps.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/X509SubjectAlternativeName.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/AuthorizationRequest.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RegistrationCertificatePolicyEvaluator.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/UriSupport.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ValidatedClientMetaData.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/WalletMetaData.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationRequestErrorCode.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDCApiResponseBuilder.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ErrorResponse.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+      "module": ":openid4vp",
+      "source_set": "main"
+    },
+    {
+      "path": "settings.gradle",
+      "module": "@project",
+      "source_set": "@project"
+    },
+    {
+      "path": "vpapp/build.gradle",
+      "module": ":vpapp",
+      "source_set": "@module"
+    },
+    {
+      "path": "vpapp/src/main/AndroidManifest.xml",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "vpapp/src/main/kotlin/Activities.kt",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "vpapp/src/main/kotlin/BenchBindings0.kt",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "vpapp/src/main/kotlin/BenchBindings1.kt",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "vpapp/src/main/kotlin/BenchBindings10.kt",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "vpapp/src/main/kotlin/BenchBindings11.kt",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "vpapp/src/main/kotlin/BenchBindings2.kt",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "vpapp/src/main/kotlin/BenchBindings3.kt",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "vpapp/src/main/kotlin/BenchBindings4.kt",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "vpapp/src/main/kotlin/BenchBindings5.kt",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "vpapp/src/main/kotlin/BenchBindings6.kt",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "vpapp/src/main/kotlin/BenchBindings7.kt",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "vpapp/src/main/kotlin/BenchBindings8.kt",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "vpapp/src/main/kotlin/BenchBindings9.kt",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "vpapp/src/main/kotlin/Catalog.kt",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "vpapp/src/main/kotlin/Runtime.kt",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "vpapp/src/main/kotlin/TypeCatalog.kt",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "vpapp/src/main/res/drawable/ic_bench_foreground.xml",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "vpapp/src/main/res/drawable/ic_bench_launcher.xml",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "vpapp/src/main/res/values/colors.xml",
+      "module": ":vpapp",
+      "source_set": "main"
+    },
+    {
+      "path": "vpapp/src/main/res/values/strings.xml",
+      "module": ":vpapp",
+      "source_set": "main"
+    }
+  ],
+  "source_kind_evidence": {
+    "matched_at": "root",
+    "path": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01"
+  },
+  "scope": "full"
+}

@@ -1,0 +1,21 @@
+{
+  "environment": {
+    "ADB_SERVER_SOCKET": "tcp:localhost:5099",
+    "ANDROID_ADB_SERVER_PORT": "5099",
+    "ADB_LOCAL_TRANSPORT_MAX_PORT": "1",
+    "ANDROID_SERIAL": "emulator-5680",
+    "ANDROID_HOME": "/Volumes/AndroidDev/SDK",
+    "ANDROID_SDK_ROOT": "/Volumes/AndroidDev/SDK",
+    "ANDROID_USER_HOME": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/device-user",
+    "ANDROID_AVD_HOME": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/device-avds",
+    "ANDROID_EMULATOR_HOME": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/device-user",
+    "DEVECO_HOME": "/Applications/DevEco-Studio.app/Contents",
+    "GRADLE_USER_HOME": "/Volumes/AndroidDev/Gradle",
+    "JAVA_HOME": "/Volumes/AndroidDev/JDKs/temurin17/Contents/Home",
+    "PATH": "/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains:/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/device-bin:/Volumes/AndroidDev/SDK/emulator:/Volumes/AndroidDev/SDK/cmdline-tools/latest/bin:/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains:/Volumes/AndroidDev/Tooling/global/bin:/Volumes/AndroidDev/JDKs/temurin17/Contents/Home/bin:/Volumes/AndroidDev/SDK/cmdline-tools/latest/bin:/Volumes/AndroidDev/SDK/platform-tools:/Volumes/AndroidDev/SDK/emulator:/Volumes/AndroidDev/Tooling/global/bin:/Volumes/AndroidDev/JDKs/temurin17/Contents/Home/bin:/Volumes/AndroidDev/SDK/cmdline-tools/latest/bin:/Volumes/AndroidDev/SDK/platform-tools:/Volumes/AndroidDev/SDK/emulator:/opt/homebrew/opt/openjdk@17/libexec/openjdk.jdk/Contents/Home/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Library/Apple/usr/bin:/opt/homebrew/bin:/Applications/ChatGPT.app/Contents/Resources/codex-cli/codex-path:/Users/local-user/.codex/tmp/arg0-macos/codex-arg0q0UIuA:/Users/local-user/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override:/Volumes/AndroidDev/Tooling/global/bin:/Volumes/AndroidDev/JDKs/temurin17/Contents/Home/bin:/Volumes/AndroidDev/SDK/cmdline-tools/latest/bin:/Volumes/AndroidDev/SDK/platform-tools:/Volumes/AndroidDev/SDK/emulator:/opt/homebrew/opt/openjdk@17/libexec/openjdk.jdk/Contents/Home/bin:/Users/local-user/.local/bin:/opt/homebrew/sbin:/Users/local-user/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback:/Applications/ChatGPT.app/Contents/Resources:/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS"
+  },
+  "online_android": [
+    "emulator-5680"
+  ],
+  "tool": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC"
+}

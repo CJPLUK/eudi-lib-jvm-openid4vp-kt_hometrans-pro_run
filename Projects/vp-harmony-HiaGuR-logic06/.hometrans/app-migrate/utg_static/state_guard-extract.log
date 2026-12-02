@@ -1,0 +1,3 @@
+state_guard extract: 0 undecided page(s) with candidate tests -> /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/utg_static/state_guard_worklist.json
+  already decided declaratively: 0 (not re-asked)
+Fill each item, save as state_guard_answers.json, then run apply.

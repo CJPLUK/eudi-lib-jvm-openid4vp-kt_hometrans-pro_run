@@ -1,0 +1,3 @@
+VP 原生 run 仍在 `waiting_external`，当前为 `logic.spec_pipeline`。编码任务与原生 waker 已启动；收到完成通知后继续同一 run。
+
+界面抓取和签名缺失已由 Runner 记录为软失败。四项外部开发签发继续暂停，未启动 VCI。

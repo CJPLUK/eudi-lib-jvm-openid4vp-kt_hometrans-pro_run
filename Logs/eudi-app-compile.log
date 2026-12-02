@@ -1,0 +1,105 @@
+
+> Configure project :api-tools
+w: ⚠️ Deprecated Gradle Version
+The used Gradle version (Gradle 8.14.3) is deprecated and will not be supported in future Kotlin Gradle Plugin releases.
+The minimum supported Gradle version will become Gradle 8.14.4 in Kotlin 2.5.0.
+
+This warning can be suppressed in 'gradle.properties':
+    kotlin.suppressGradlePluginWarnings=DeprecatedGradleVersionWarning
+Solution: Please update the Gradle version to at least Gradle 8.14.4.
+
+
+> Task :openid4vp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :openid4vp:compileKotlin UP-TO-DATE
+> Task :openid4vp:compileJava NO-SOURCE
+> Task :openid4vp:processResources NO-SOURCE
+> Task :openid4vp:classes UP-TO-DATE
+> Task :openid4vp:jar UP-TO-DATE
+> Task :vpapp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :vpapp:preBuild UP-TO-DATE
+> Task :vpapp:preDebugBuild UP-TO-DATE
+> Task :vpapp:checkDebugAarMetadata UP-TO-DATE
+> Task :vpapp:generateDebugResValues UP-TO-DATE
+> Task :vpapp:mapDebugSourceSetPaths UP-TO-DATE
+> Task :vpapp:generateDebugResources UP-TO-DATE
+> Task :vpapp:mergeDebugResources UP-TO-DATE
+> Task :vpapp:packageDebugResources UP-TO-DATE
+> Task :vpapp:parseDebugLocalResources UP-TO-DATE
+> Task :vpapp:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :vpapp:extractDeepLinksDebug UP-TO-DATE
+> Task :vpapp:processDebugMainManifest UP-TO-DATE
+> Task :vpapp:processDebugManifest UP-TO-DATE
+> Task :vpapp:processDebugManifestForPackage UP-TO-DATE
+> Task :vpapp:processDebugResources UP-TO-DATE
+> Task :openid4vci:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :openid4vci:compileKotlin UP-TO-DATE
+> Task :openid4vci:compileJava NO-SOURCE
+> Task :openid4vci:processResources NO-SOURCE
+> Task :openid4vci:classes UP-TO-DATE
+> Task :openid4vci:jar UP-TO-DATE
+> Task :vciapp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :vciapp:preBuild UP-TO-DATE
+> Task :vciapp:preDebugBuild UP-TO-DATE
+> Task :vciapp:checkDebugAarMetadata UP-TO-DATE
+> Task :vciapp:generateDebugResValues UP-TO-DATE
+> Task :vciapp:mapDebugSourceSetPaths UP-TO-DATE
+> Task :vciapp:generateDebugResources UP-TO-DATE
+> Task :vciapp:mergeDebugResources UP-TO-DATE
+> Task :vciapp:packageDebugResources UP-TO-DATE
+> Task :vciapp:parseDebugLocalResources UP-TO-DATE
+> Task :vciapp:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :vciapp:extractDeepLinksDebug UP-TO-DATE
+> Task :vciapp:processDebugMainManifest UP-TO-DATE
+> Task :vciapp:processDebugManifest UP-TO-DATE
+> Task :vciapp:processDebugManifestForPackage UP-TO-DATE
+> Task :vciapp:processDebugResources UP-TO-DATE
+
+> Task :vpapp:compileDebugKotlin FAILED
+e: file:///Volumes/AndroidDev/Projects/eudi-bench/vpapp/src/main/kotlin/BenchBindings0.kt:211:563 Suspend functional types are not supported in 'typeOf'.
+
+> Task :vciapp:compileDebugKotlin FAILED
+e: file:///Volumes/AndroidDev/Projects/eudi-bench/vciapp/src/main/kotlin/BenchBindings11.kt:50:502 Suspend functional types are not supported in 'typeOf'.
+e: file:///Volumes/AndroidDev/Projects/eudi-bench/vciapp/src/main/kotlin/BenchBindings11.kt:52:632 Suspend functional types are not supported in 'typeOf'.
+e: file:///Volumes/AndroidDev/Projects/eudi-bench/vciapp/src/main/kotlin/BenchBindings11.kt:58:456 Suspend functional types are not supported in 'typeOf'.
+e: file:///Volumes/AndroidDev/Projects/eudi-bench/vciapp/src/main/kotlin/BenchBindings11.kt:60:576 Suspend functional types are not supported in 'typeOf'.
+
+[Incubating] Problems report is available at: file:///Volumes/AndroidDev/Projects/eudi-bench/build/reports/problems/problems-report.html
+
+FAILURE: Build completed with 2 failures.
+
+1: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':vpapp:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+2: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':vciapp:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 2s
+32 actionable tasks: 2 executed, 30 up-to-date

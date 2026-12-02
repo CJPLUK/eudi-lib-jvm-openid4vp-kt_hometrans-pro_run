@@ -1,0 +1,12 @@
+{
+  "as_passed": {
+    "rc": 0,
+    "stdout": "sh: echo VP_QUOTE_CHECK: inaccessible or not found",
+    "stderr": ""
+  },
+  "plain_arg": {
+    "rc": 0,
+    "stdout": "VP_QUOTE_CHECK",
+    "stderr": ""
+  }
+}

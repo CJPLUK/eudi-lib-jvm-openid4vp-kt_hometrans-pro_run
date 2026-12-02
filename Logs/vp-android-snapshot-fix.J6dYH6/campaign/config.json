@@ -1,0 +1,16 @@
+{
+  "serial": "emulator-5680",
+  "adb": "/Volumes/AndroidDev/SDK/platform-tools/adb",
+  "package": "eu.eudi.bench.openid4vp",
+  "launch_component": "eu.eudi.bench.openid4vp/bench.openid4vp.ui.MainActivity",
+  "page_rules": [],
+  "state_rules": [],
+  "fixtures": {
+    "p0-fresh": []
+  },
+  "reset_between_tasks": [
+    "p0-fresh"
+  ],
+  "snapshot_dir": "/Volumes/AndroidDev/Logs/vp-android-snapshot-fix.J6dYH6/campaign/snapshots",
+  "fixture_server_dir": "/Volumes/AndroidDev/Logs/vp-android-snapshot-fix.J6dYH6/campaign/fixtures"
+}

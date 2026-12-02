@@ -1,0 +1,12 @@
+I2 android sync ok durationMs=1338 lastIndexed=2026-11-26T18:25:19.765Z
+I2 hmos sync ok durationMs=980 lastIndexed=2026-11-27T14:41:21.583Z
+W0 hmos sync ok durationMs=1309 lastIndexed=2026-11-27T14:41:21.583Z
+Plan G1 g01-vpapp: 2 specs, 24 scenarios, 1 chunk. engine=auto wave_width=10 max_scen=32 MVVM=true review_rounds=2 shared_layer=auto source_kind=android. Docs probes both available. Baseline f27d335125e00325aa867f7e954e322947a3f394 (94 files). Wiring resolver: 0 exact paths; categorical rules remain binding. F0 skipped: members<2. Homecheck preflight skipped: OS SDK environment not provided.
+B1 chunk:g1c1 attempt 2 evidence failed: issues; contentAttempts exhausted; close content-exhausted + group-fail 1; no merge. All 24 scenarios incomplete.
+B2 default entry discovery exit 2: [ERROR] no module.json5 found under the project root: /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei; resolving explicit supported --entry from build-profile modules products/bench (type entry). No tool changes.
+B2 audit audited 0, no landed group. permissions: required 0, added 0, missing 0, held 0; supported explicit entry check passed. No winning artifacts/wiring rows; wiring commit skipped.
+B3 build SUCCESS, commit null, fixes 0; report wave_1/build/build-fix-report.md.
+{"trigger": "b4-step0", "action": "sync", "ok": true, "lastIndexed": "2026-11-27T14:41:21.583Z", "durationMs": 1225}
+B4 round 1 review set empty: no merged members; no reviewer/fixer dispatched. Failed G1 remains failed.
+B5 {"ok": true, "modules_updated": 0, "modules_total": 24}; docs only, no b5 code index sync.
+C G1 failed: skip done status/marker commit. No changes landed.

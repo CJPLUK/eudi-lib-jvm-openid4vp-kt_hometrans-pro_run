@@ -1,0 +1,18 @@
+{
+  "gate": "spec_gen",
+  "specs_json": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/run-20261130-140127/generation/pages/specs.json",
+  "req_dir": null,
+  "artifacts": [
+    "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/run-20261130-140127/generation/pages/specs.json"
+  ],
+  "quality": {
+    "total": 2,
+    "error_specs": [],
+    "partial": false,
+    "completeness": "complete"
+  },
+  "artifact_digest": "4dd61fd3f474dcb99c00715ffdb8e3abe248456b254125978abae73716d2dda3",
+  "digest_scheme": 2,
+  "confirmed_by": "auto",
+  "confirmed_at": "2026-12-02T12:09:41Z"
+}

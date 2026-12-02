@@ -1,0 +1,49 @@
+<!-- doc id=harmonyos-references/harmonyos-references/API参考/系统/安全/Crypto_Architecture_Kit_加解密算法框架服务/ArkTS_API/ohos_security_cryptoFramework_加解密算法库框架/js-apis-cryptoframework section=createRandom -->
+## cryptoFramework.createRandom
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 18+
+
+createRandom(): Random
+
+创建随机数实例。
+
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
+
+**模型约束：**
+
+* API版本12+：此接口可在Stage模型和FA模型下使用。
+* API版本9-11：此接口仅可在Stage模型下使用。
+
+**系统能力：**
+
+* API版本12+：SystemCapability.Security.CryptoFramework.Rand
+* API版本9-11：SystemCapability.Security.CryptoFramework
+
+**返回值**：
+
+|类型|说明|
+|:----------------|:----------|
+|[Random](#random)|返回Random实例。|
+
+**错误码：**
+
+以下错误码的详细介绍请参见[cryptoFramework错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-crypto-framework.md)。
+
+|错误码ID|错误信息|
+|:-------|:-----------------------|
+|17620001|Memory operation failed.|
+
+**示例：**
+
+```ts
+import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+import { BusinessError } from '@kit.BasicServicesKit';
+
+try {
+  let rand = cryptoFramework.createRandom();
+} catch (error) {
+  let e: BusinessError = error as BusinessError;
+  console.error(`sync failed: errCode: ${e.code}, errMsg: ${e.message}`);
+}
+```
+

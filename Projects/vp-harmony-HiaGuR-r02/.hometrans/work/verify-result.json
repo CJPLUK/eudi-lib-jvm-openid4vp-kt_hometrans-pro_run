@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "static_gate": 0,
+  "static_candidates": 0,
+  "build_status": "SUCCESS",
+  "build_iterations": 2,
+  "compiler_diagnostics_fixed": 1,
+  "build_type": "unsigned",
+  "hap": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/products/vpworkbench/build/default/outputs/default/vpworkbench-default-unsigned.hap",
+  "smoke": {
+    "verdict": "PASS",
+    "rounds": 1,
+    "evidence": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/work/verify-smoke.log"
+  },
+  "ui_interactions": {
+    "search": true,
+    "source": "pages/MainPage",
+    "trigger": "click id=openid4vp_144",
+    "target": "pages/ApiPage",
+    "api_id": "openid4vp_144",
+    "json_edit": true,
+    "back": true,
+    "execution_result": "Error: 公开 API 执行器尚未接入"
+  },
+  "protocol_acceptance": "not-passed-pending-native-business-stage",
+  "visual_fidelity": "not-fully-calibrated",
+  "edited_files": [
+    "products/vpworkbench/src/main/ets/pages/MainPage.ets",
+    "local.properties"
+  ]
+}

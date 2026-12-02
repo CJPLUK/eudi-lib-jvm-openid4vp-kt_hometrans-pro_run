@@ -1,0 +1,6 @@
+openid4vp fresh inventory matches packaged inventory and passing JUnit IDs: 1210/1210
+  1154 app JVM cases, 0 skipped; upstream {'tests': 162, 'failures': 0, 'errors': 0, 'skipped': 0}
+  JaCoCo library coverage: line 86.19%, branch 61.25%
+openid4vci fresh inventory matches packaged inventory and passing JUnit IDs: 1931/1931
+  1833 app JVM cases, 0 skipped; upstream {'tests': 216, 'failures': 0, 'errors': 0, 'skipped': 4}
+  JaCoCo library coverage: line 88.95%, branch 55.23%

@@ -1,0 +1,251 @@
+{
+  "run_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab",
+  "node": "bootstrap",
+  "attempt_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab:bootstrap:1",
+  "status": "waiting_external",
+  "wait": {
+    "kind": "config",
+    "prompt": "【a2h-app-migrate 启动配置】\n细则见 policy.human_interaction。不要向用户说明调度，也不要问串行或并行（无 SCHEDULE_MODE）。\n禁止把人工检查闸门和运行方式放在同一次提问。\n1) 运行方式 INTERACTION_MODE（必答，单选；这一次不要带人工检查选项）：\n   - `auto` — 全流程自动。选了 auto 后不要再展示需要人工 check 的闸门，INTERACTIVE_GATES 记空串。\n   - `interactive` — 主动式：运行方式答完后，再单独问要停等的检查点\n   命令行已传入 INTERACTION_MODE 时跳过本项。\n2) 仅当运行方式为 interactive，且命令行未传入 INTERACTIVE_GATES 时，另起一次提问。\n   选了 auto 后不要再展示需要人工 check 的闸门，本项整段省略。\n   INTERACTIVE_GATES（多选；不答则默认全选）\n   调用提问工具时必须 optional=true 且 multiple=true。\n   选项只有下面 3 项，按此顺序，禁止省略，禁止再加 all、none 或 skip：\n   - `review.arch` — 看一遍架构说明（工程结构、数据库、偏好设置）\n   - `review.spec_gen` — 看一遍功能清单（没写完的功能会列出来）\n   - `review.ui_batch` — 看一遍转好的界面\n   不答则默认全选这三项。勾选 / 未勾选语义见 policy.human_interaction。\n3) 已探测到的产物是否复用（REUSE_* / 全部复用 / 全部重跑）\n   可与第 1 项同一次提问；不要把第 2 项并进去。\n4) 若 UI 链路会运行且未传 apk_path：Android APK 的绝对路径（资源转换的唯一来源）\n5) 若 PROFILE=incremental 且未传 scope：这次要迁哪些页面（页面名 / 模块 / UTG 节点 id 均可；\n   具体页面清单会在界面转换开始时列出来请你确认）\n（告知，无需回复）本次会在 Android 工程与鸿蒙工程目录下建立 .homegraph 代码索引\n（arch / spec 生成 / 语义文档都依赖它）。\n只连鸿蒙模拟器（hdc 目标均为 127.0.0.1:）时不检查 devecocli 登录，也不要求 devecocli auth login。\n有真机且工程未签名，或本轮逻辑链路要跑且不是「仅模拟器」时，预检会检查是否已登录；\n未登录直接失败，请先执行 devecocli auth login。\n在线目标含模拟器（127.0.0.1:）时，预检经 hdc shell ping 探测模拟器的公网连通性，不通只 WARN；真机不查。\n若已在命令行传入 INTERACTION_MODE，跳过第 1 项；\n若已传入 INTERACTIVE_GATES（且 mode=interactive），跳过第 2 项。\nmode=auto 时第 2 项不得出现。\n",
+    "interaction": {
+      "mode_var": "INTERACTION_MODE",
+      "choices": [
+        "auto",
+        "interactive"
+      ],
+      "prompt_default": "interactive",
+      "skip_if_already_set": true,
+      "meaning": {
+        "auto": "见 policy.human_interaction（auto）。",
+        "interactive": "见 policy.human_interaction（interactive）。"
+      }
+    },
+    "interactive_gates": {
+      "var": "INTERACTIVE_GATES",
+      "multiple": true,
+      "optional": true,
+      "choices": [
+        "review.arch",
+        "review.spec_gen",
+        "review.ui_batch"
+      ],
+      "prompt_default": "review.arch,review.spec_gen,review.ui_batch",
+      "ask_only_when": "${INTERACTION_MODE} == interactive",
+      "skip_if_already_set": true,
+      "force_empty_when": "${INTERACTION_MODE} == auto",
+      "unanswered": {
+        "auto": "",
+        "interactive": "review.arch,review.spec_gen,review.ui_batch"
+      },
+      "meaning": "见 policy.human_interaction（INTERACTIVE_GATES）。"
+    },
+    "reuse": {
+      "map": {
+        "REUSE_DISCOVER_UTG": [
+          1
+        ],
+        "REUSE_DISCOVER_ARCH": [
+          2
+        ],
+        "REUSE_SPEC_GENERATE": [
+          3
+        ],
+        "REUSE_UI_BATCH": [
+          4
+        ],
+        "REUSE_MODULE_DOCS": [
+          5
+        ],
+        "REUSE_LOGIC_PIPELINE": [
+          7
+        ]
+      },
+      "mode": "ask"
+    },
+    "ask_if_missing": {
+      "APK_PATH": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r04/vpapp/build/outputs/apk/debug/vpapp-debug.apk == null and true != true",
+      "SCOPE": "full == incremental and  == '' and  == '' and  == '' and  == ''"
+    },
+    "probes": {
+      "1": {
+        "node": "discover.utg_static",
+        "complete": true,
+        "files": [
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/utg_static/utg.json",
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/utg_static/click_paths.json"
+        ],
+        "check": {
+          "exit_code": 0,
+          "json": {
+            "workspace": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/utg_static",
+            "done": true,
+            "phase": "complete",
+            "llm_stages": "applied",
+            "stages_run": 10,
+            "failed_stages": [],
+            "phase_b_stages_missing": [],
+            "missing": [],
+            "stale": [],
+            "sanity": [],
+            "next": null,
+            "hints_checked": 1,
+            "hints_bad": 0
+          },
+          "stderr": ""
+        }
+      },
+      "2": {
+        "node": "discover.arch",
+        "complete": true,
+        "files": [
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/project_design.md",
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/database_design.md",
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/preferences_design.md"
+        ],
+        "check": {
+          "exit_code": 0,
+          "json": {
+            "hmos": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04",
+            "done": true,
+            "missing": [],
+            "generate_stage": null,
+            "reason": null
+          },
+          "stderr": ""
+        }
+      },
+      "3": {
+        "node": "enrich.spec_gen",
+        "complete": true,
+        "files": [
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/run-20261130-140127/generation/pages/specs.json"
+        ],
+        "check": {
+          "exit_code": 0,
+          "json": {
+            "done": true,
+            "run_dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/run-20261130-140127",
+            "specs_json": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/run-20261130-140127/generation/pages/specs.json",
+            "completeness": "complete",
+            "planned_units": 2,
+            "delivery_status": "delivered-complete",
+            "unresolved_evidence_areas": 0
+          },
+          "stderr": ""
+        }
+      },
+      "4": {
+        "node": "ui.batch",
+        "complete": true,
+        "files": [
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/batch_report.md"
+        ],
+        "check": {
+          "exit_code": 0,
+          "json": {
+            "hmos": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04",
+            "done": true,
+            "mode": "full",
+            "pages_total": 2,
+            "pages_done": 2,
+            "pages_failed": 0
+          },
+          "stderr": ""
+        }
+      },
+      "5": {
+        "node": "enrich.module_docs",
+        "complete": true,
+        "files": [
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/module_understanding/.module_semantic_docs_state.json"
+        ],
+        "check": {
+          "exit_code": 0,
+          "json": {
+            "done": true,
+            "state_mtime": "2026-11-30T15:10:58.314Z"
+          },
+          "stderr": ""
+        }
+      },
+      "6": {
+        "node": "adopt.specs_json",
+        "complete": true,
+        "files": [
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/run-20261130-140127/generation/pages/specs.json",
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/run-20261130-140127/generation/pages/specs.json"
+        ],
+        "check": null
+      },
+      "7": {
+        "node": "logic.spec_pipeline",
+        "complete": false,
+        "files": [
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/spec_pipeline_state.json"
+        ],
+        "check": {
+          "exit_code": 3,
+          "json": {
+            "state": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/spec_pipeline_state.json",
+            "done": false,
+            "groups_terminal": true,
+            "finalized": true,
+            "flags": {
+              "homecheck": "pass",
+              "smoke": "PASS"
+            },
+            "final_build": "SUCCESS",
+            "smoke": "PASS",
+            "groups_total": 1,
+            "groups_done": 0,
+            "groups_failed": 1,
+            "open_chunks": 0,
+            "specs_total": 2,
+            "specs_done": 0,
+            "specs_failed": 2,
+            "unfinished": [],
+            "reason": "all 1 groups failed; no code landed"
+          },
+          "stderr": ""
+        }
+      },
+      "8": {
+        "node": "logic.finalize",
+        "complete": true,
+        "files": [
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/logic-convert-report.md"
+        ],
+        "check": null
+      }
+    },
+    "answer_schema": {
+      "attempt_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab:bootstrap:1",
+      "set_vars": {
+        "INTERACTION_MODE": "auto|interactive",
+        "INTERACTIVE_GATES": "comma separated",
+        "APK_PATH": "absolute path",
+        "REUSE_ALL": "all|none",
+        "REUSE_*": true
+      }
+    },
+    "answer": {
+      "command": "/opt/homebrew/Cellar/node@24/24.19.0/bin/node",
+      "args": [
+        "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-app-migrate/scripts/dag_production_executor.mjs",
+        "answer",
+        "--request",
+        "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-05/vp-dag/attempts/run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab-bootstrap-1.request.json",
+        "--answer",
+        "<answer.json>"
+      ],
+      "then": "dag_runner.mjs complete --state <DAG_STATE> --attempt-id <attempt_id> --result-file <result_path>"
+    },
+    "node": "bootstrap",
+    "attempt_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab:bootstrap:1",
+    "request_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-05/vp-dag/attempts/run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab-bootstrap-1.request.json",
+    "executor": "/opt/homebrew/Cellar/node@24/24.19.0/bin/node",
+    "executor_script": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-app-migrate/scripts/dag_production_executor.mjs",
+    "result_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-05/vp-dag/attempts/run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab-bootstrap-1.result.json"
+  },
+  "request_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-05/vp-dag/attempts/run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab-bootstrap-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-05/vp-dag/attempts/run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab-bootstrap-1.result.json"
+}

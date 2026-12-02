@@ -1,0 +1,12 @@
+artifacts {'apk_sha256': 'a648d2af794907916b3485793604a190a1a46e2c71c53e115f27fbbf5092120d', 'androidtest_sha256': '3a96ba7f0462617f0a1b0bc48acdabc73e49988b2907a410a5ee8ee746ae8494'}
+installed {'serial': 'emulator-5680', 'model': '35'}
+fresh {'snapshot': '/Volumes/AndroidDev/Logs/vp-android-snapshot-fix.J6dYH6/campaign/snapshots/fresh.tar', 'created': True, 'mode': 'tar', 'bytes': 2560}
+archive {'file': '/Volumes/AndroidDev/Logs/vp-android-snapshot-fix.J6dYH6/campaign/snapshots/fresh.tar', 'entries': ['shared_prefs', 'shared_prefs/catalog.xml'], 'query': '', 'sha256': 'ebd32c8a9186e6c125718d8f37e25ed54544bdf99afead3342fb02534e00e66e'}
+ui {'label': 'fresh-screen', 'stats': '公开可调用项：1210；当前显示：1210', 'query': ''}
+ui {'label': 'selected-screen', 'stats': '公开可调用项：1210；当前显示：1', 'query': 'openid4vp_1210'}
+archive {'file': '/Volumes/AndroidDev/Logs/vp-android-snapshot-fix.J6dYH6/campaign/snapshots/selected.tar', 'entries': ['shared_prefs', 'shared_prefs/catalog.xml'], 'query': 'openid4vp_1210', 'sha256': 'eee15e05d283e93db5b953536a57d5ccffb9f6b05683329e8418b63d1bf61ad1'}
+original_restore_failed {'preexisting_query_preserved': 'openid4vp_1210', 'error': ' restore_app_data failed before any app data was removed: tar did not finish the unpack\n    at DeviceAdapter.act (file:///Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/utg_explorer/adapters.mjs:1487:15)\n '}
+ui {'label': 'restored-selected-screen', 'stats': '公开可调用项：1210；当前显示：1', 'query': 'openid4vp_1210'}
+ui {'label': 'restored-fresh-screen', 'stats': '公开可调用项：1210；当前显示：1210', 'query': ''}
+patched_restore_passed {}
+instrumentation {'result': 'OK (5 tests)'}

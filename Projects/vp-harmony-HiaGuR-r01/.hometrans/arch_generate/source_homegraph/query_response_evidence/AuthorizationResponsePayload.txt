@@ -1,0 +1,16 @@
+HomeGraph project root: `/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01`
+Paths below are repo-relative to that root. Pass them to Read/Grep as-is, or join as `<root>/<relative>` (use `/`). Do not invent experiment/result directory prefixes.
+
+**Exploration: AuthorizationResponsePayload**
+
+Inheritance survey above lists all direct subtypes found. use the evidence shown — Avoid duplicate reads of unchanged ranges;
+**Inheritance survey**
+
+### Subtypes of `AuthorizationResponsePayload` (`openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt`)
+- `Failed` (`openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt:51`)
+- `Success` (`openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt:43`)
+
+> Inheritance survey complete — answer from this list; no read/grep needed for the subtype set.
+
+
+HomeGraph status=full — complete and up to date.

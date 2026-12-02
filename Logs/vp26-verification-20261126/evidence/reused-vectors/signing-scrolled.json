@@ -1,0 +1,103 @@
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "Scroll",
+        "bounds": [
+          0,
+          137,
+          1280,
+          2734
+        ],
+        "scrollable": true,
+        "children": [
+          {
+            "type": "Text",
+            "text": "参数与类型：\nclientId: OriginalClientId\nlegalName: String\njarConfig: Pair<JWSAlgorithm, JWKSet>? (optional in library)",
+            "bounds": [
+              32,
+              137,
+              1248,
+              429
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "id": "api-arguments",
+            "type": "TextArea",
+            "text": "{\"clientId\": \"client_id\", \"legalName\": \"verifierExample\", \"jarConfig\": [{}, {\"keys\": [{\"kty\": \"EC\", \"use\": \"sig\", \"crv\": \"P-256\", \"kid\": \"21e323f3-1a4a-4adb-81e2-46a2b3cb3156\", \"x\": \"HcSNKU8SuaXXzRmBv5vb592oNKsh0dTO50DIa9Km5_w\", \"y\": \"LKRnfe51FnXqb5KNISBj8VBsmUetk-_sfj4QfQMHxqg\", \"iat\": 1792569340}]}]}",
+            "bounds": [
+              32,
+              429,
+              1248,
+              1229
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Text",
+            "text": "复杂参数可填构造器字段；接口可填 {\"$type\":\"完整具体类型名\", ...字段} 或现有对象引用。省略的可选构造参数使用库默认值。HTTP 客户端默认使用真实网络；填写 responses 可指定可复现的模拟响应。",
+            "bounds": [
+              32,
+              1228,
+              1248,
+              1584
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Button",
+            "bounds": [
+              32,
+              1584,
+              1248,
+              1752
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "type": "Text",
+                "text": "运行 PreregisteredClient()",
+                "bounds": [
+                  60,
+                  1640,
+                  1220,
+                  1697
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "Text",
+            "text": "调用完成\n@4 : eu.europa.ec.eudi.openid4vp.PreregisteredClient\nPreregisteredClient(clientId=client_id, legalName=verifierExample, jarConfig=(ES256, JWKSet(keys=[ECKey(kty=EC, use=sig, crv=P-256, kid=21e323f3-1a4a-4adb-81e2-46a2b3cb3156, x=HcSNKU8SuaXXzRmBv5vb592oNKsh0dTO50DIa9Km5_w, y=LKRnfe51FnXqb5KNISBj8VBsmUetk-_sfj4QfQMHxqg, iat=1792569340)])))",
+            "bounds": [
+              32,
+              1752,
+              1248,
+              2702
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+]
+
+New cli version 1.3.13-alpha available, run `devecocli update` to update
+New docs version 1.3.13-alpha available, run `devecocli docs update` to upgrade

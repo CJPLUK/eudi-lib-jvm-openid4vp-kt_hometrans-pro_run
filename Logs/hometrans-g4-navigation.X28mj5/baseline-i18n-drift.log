@@ -1,0 +1,14 @@
+[i18n-drift] 23 code mirror(s) differ in declarations; 7 known stale in the baseline
+DRIFT skills/a2h-app-migrate/test/test_resume_plan.mjs
+   only zh: binding out
+   only en: -
+DRIFT skills/a2h-spec-generate/scripts/check_spec.ts
+   only zh: binding CATCH_ALL, binding MERGED_STATE, binding NOT_APPLICABLE, binding NO_CHANGE, binding STATE_KEYS, binding STATE_LIST_NAME, binding STATE_ROW, binding catchAll, binding end, binding inOverview, binding label, binding labels, binding reason, binding row, binding rows, binding start, function checkStateList, function checkStateSpace
+   only en: binding addContract
+DRIFT skills/a2h-spec-generate/test/check-fused-spec.test.mjs
+   only zh: function pageFlowSpec
+   only en: -
+DRIFT skills/a2h-spec-generate/test/check-spec.test.ts
+   only zh: binding ALL_STATES, binding DATA_SPEC, binding beforeUi, binding catchAll, binding dataFindings, binding dup, binding merged, binding missingKey, binding mixed, binding noReason, binding overview, binding reordered, binding stateFindings, binding stateListFindings, binding without, function stateListSpec, function stateSpec
+   only en: -
+[i18n-drift] sync the English mirror (or, for an intended language difference, add it to i18n/mirror-drift-baseline.json as kind "language")

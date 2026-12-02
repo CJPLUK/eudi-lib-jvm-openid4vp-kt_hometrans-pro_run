@@ -1,0 +1,17 @@
+{
+  "attempt_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8:ui.batch:1",
+  "status": "failed",
+  "reason": "stage failed: d_prereqs.mjs snapshot --config /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/utg_explore/config.json\nAdapterError: snapshot_app_data failed: eu.eudi.bench.openid4vp has no app data",
+  "details": {
+    "attempt_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8:ui.batch:1",
+    "ok": false,
+    "set_vars": {},
+    "reason": "stage failed: d_prereqs.mjs snapshot --config /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/utg_explore/config.json\nAdapterError: snapshot_app_data failed: eu.eudi.bench.openid4vp has no app data",
+    "note": "stage failed: d_prereqs.mjs snapshot --config /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/utg_explore/config.json\nAdapterError: snapshot_app_data failed: eu.eudi.bench.openid4vp has no app data",
+    "pages_processed": 0,
+    "pages_failed": 2,
+    "build_status": "FAILED",
+    "smoke_verdict": "NOT_RUN",
+    "batch_report": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/batch_report.md"
+  }
+}

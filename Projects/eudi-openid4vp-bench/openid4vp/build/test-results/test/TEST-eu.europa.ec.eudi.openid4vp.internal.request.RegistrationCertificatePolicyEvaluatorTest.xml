@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="eu.europa.ec.eudi.openid4vp.internal.request.RegistrationCertificatePolicyEvaluatorTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-30T12:36:07.444Z" hostname="local-user" time="0.01">
+  <properties/>
+  <testcase name="evaluate throws MultipleRegistrationCertificates when more than one registration certificates are provided()" classname="eu.europa.ec.eudi.openid4vp.internal.request.RegistrationCertificatePolicyEvaluatorTest" time="0.001"/>
+  <testcase name="evaluate returns Granted when client is not X509Hash()" classname="eu.europa.ec.eudi.openid4vp.internal.request.RegistrationCertificatePolicyEvaluatorTest" time="0.0"/>
+  <testcase name="evaluate throws MissingRequiredRegistrationCertificate when client is X509Hash and verifierInfo is null()" classname="eu.europa.ec.eudi.openid4vp.internal.request.RegistrationCertificatePolicyEvaluatorTest" time="0.002"/>
+  <testcase name="evaluate calls policy and returns its result when everything is valid()" classname="eu.europa.ec.eudi.openid4vp.internal.request.RegistrationCertificatePolicyEvaluatorTest" time="0.002"/>
+  <testcase name="evaluate throws MalformedRegistrationCertificate when WRPRC is passed as Attestation with credentialIds not null()" classname="eu.europa.ec.eudi.openid4vp.internal.request.RegistrationCertificatePolicyEvaluatorTest" time="0.001"/>
+  <testcase name="evaluate throws MissingRequiredRegistrationCertificate when client is X509Hash and WRPRC is missing()" classname="eu.europa.ec.eudi.openid4vp.internal.request.RegistrationCertificatePolicyEvaluatorTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,32 @@
+{
+  "project": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04",
+  "registered_modules": [
+    {
+      "name": "apitest",
+      "srcPath": "./products/apitest",
+      "exists": true,
+      "type": "entry"
+    },
+    {
+      "name": "apiconsole",
+      "srcPath": "./features/apiconsole",
+      "exists": true,
+      "type": "har"
+    },
+    {
+      "name": "presentation",
+      "srcPath": "./features/presentation",
+      "exists": true,
+      "type": "har"
+    },
+    {
+      "name": "platform",
+      "srcPath": "./common/platform",
+      "exists": true,
+      "type": "har"
+    }
+  ],
+  "build_mode": "unsigned",
+  "build_profile_sha256_before": "f28980bb819f8ae9864962051ac9df56dee160a289d5ee19087881d738319403",
+  "git_status_before": ""
+}

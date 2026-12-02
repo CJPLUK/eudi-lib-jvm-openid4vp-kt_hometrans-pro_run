@@ -1,0 +1,11 @@
+{
+  "items": [
+    {
+      "key": "Api|activity:ApiActivity",
+      "nl_hint": "点击任意一个 API 条目",
+      "action_override": "",
+      "not_clickable": false,
+      "evidence": "vpapp/src/main/kotlin/Activities.kt:59"
+    }
+  ]
+}

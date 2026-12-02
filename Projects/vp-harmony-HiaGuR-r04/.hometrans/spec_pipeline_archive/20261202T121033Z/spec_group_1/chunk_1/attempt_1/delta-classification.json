@@ -1,0 +1,8 @@
+{
+  "change-type": "code",
+  "files": [
+    "features/apiconsole/src/main/ets/pages/MainPage.ets",
+    "features/apiconsole/src/main/ets/viewmodel/MainViewModel.ets"
+  ],
+  "noncomment_delta_lines": 20
+}

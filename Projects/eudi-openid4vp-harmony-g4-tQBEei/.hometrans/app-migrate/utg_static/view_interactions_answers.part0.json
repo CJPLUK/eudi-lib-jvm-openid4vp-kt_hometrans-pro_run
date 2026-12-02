@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "key": "bd6b4b09c806018367c7",
+      "category": "navigation",
+      "reason": "The catalog button directly starts ApiActivity and passes the selected api_id (Activities.kt:49-50). The offered covered_by transition already represents this navigation, so no duplicate transition is added.",
+      "evidence": [
+        "vpapp/src/main/kotlin/Activities.kt:49",
+        "vpapp/src/main/kotlin/Activities.kt:50"
+      ]
+    },
+    {
+      "key": "cec319be65c5b9f58d32",
+      "category": "action",
+      "reason": "The run listener parses the input and executes the selected API in an IO coroutine with a 30-second timeout (Activities.kt:96-99). It renders a serializer round trip or stores the returned object as text (Activities.kt:100-105; Runtime.kt:29-40), then writes success or failure into the existing output label and re-enables the same button (Activities.kt:108-112). Temporary disabling and progress text are an in-flight operation, not a bounded new interactive surface or mode. No navigation or panel is mounted by this callback.",
+      "evidence": [
+        "vpapp/src/main/kotlin/Activities.kt:93",
+        "vpapp/src/main/kotlin/Activities.kt:96",
+        "vpapp/src/main/kotlin/Activities.kt:98",
+        "vpapp/src/main/kotlin/Activities.kt:99",
+        "vpapp/src/main/kotlin/Activities.kt:102",
+        "vpapp/src/main/kotlin/Activities.kt:104",
+        "vpapp/src/main/kotlin/Activities.kt:108",
+        "vpapp/src/main/kotlin/Activities.kt:111",
+        "vpapp/src/main/kotlin/Activities.kt:112",
+        "vpapp/src/main/kotlin/Runtime.kt:29",
+        "vpapp/src/main/kotlin/Runtime.kt:40"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "root": "activity:MainActivity",
+  "paths": {
+    "activity:MainActivity": {
+      "clicks": 0,
+      "labels": [],
+      "steps": [
+        {
+          "action": "launch",
+          "label": null,
+          "target_id": "activity:MainActivity",
+          "target_kind": "activity",
+          "guard": null,
+          "launch": {
+            "type": "component",
+            "component_fqn": "bench.openid4vci.ui.MainActivity"
+          }
+        }
+      ],
+      "kind": "activity",
+      "path_text": "启动应用，进入首页(Main Activity)"
+    },
+    "activity:ApiActivity": {
+      "clicks": 1,
+      "labels": [
+        "Api"
+      ],
+      "labels_alt": [
+        "Api"
+      ],
+      "steps": [
+        {
+          "action": "launch",
+          "label": null,
+          "target_id": "activity:MainActivity",
+          "target_kind": "activity",
+          "guard": null,
+          "launch": {
+            "type": "component",
+            "component_fqn": "bench.openid4vci.ui.MainActivity"
+          }
+        },
+        {
+          "action": "tap",
+          "label": "Api",
+          "target_id": "activity:ApiActivity",
+          "target_kind": "activity",
+          "guard": null,
+          "label_source": "code-name"
+        }
+      ],
+      "kind": "activity",
+      "path_text": "启动应用，进入首页(Main Activity) → 点击[Api]，进入 Api Activity 页面"
+    },
+    "activity:bench.openid4vp.ui.MainActivity": {
+      "clicks": 0,
+      "labels": [],
+      "steps": [
+        {
+          "action": "launch",
+          "label": null,
+          "target_id": "activity:bench.openid4vp.ui.MainActivity",
+          "target_kind": "activity",
+          "guard": null,
+          "launch": {
+            "type": "component",
+            "component_fqn": "bench.openid4vp.ui.MainActivity"
+          }
+        }
+      ],
+      "kind": "activity",
+      "path_text": "启动应用，进入首页(bench.openid4vp.ui.Main Activity)"
+    }
+  },
+  "unreachable": [
+    "activity:bench.openid4vp.ui.ApiActivity"
+  ],
+  "entry_roots": [
+    "activity:bench.openid4vp.ui.MainActivity"
+  ],
+  "entries": {
+    "activity:MainActivity": {
+      "type": "component",
+      "component_fqn": "bench.openid4vci.ui.MainActivity"
+    },
+    "activity:bench.openid4vp.ui.MainActivity": {
+      "type": "component",
+      "component_fqn": "bench.openid4vp.ui.MainActivity"
+    }
+  }
+}

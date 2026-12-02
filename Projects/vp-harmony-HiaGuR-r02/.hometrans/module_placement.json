@@ -1,0 +1,20 @@
+{
+  "schema": "module-placement/1",
+  "groups": {
+    "activity:MainActivity": {
+      "module": "features/apiworkbench",
+      "reason": "project_design.md 模块语义 pages 明确覆盖目录检索与 API 调用详情；产品 Ability、路由及窗口留在 products/vpworkbench。"
+    },
+    "activity:ApiActivity": {
+      "module": "features/apiworkbench",
+      "reason": "project_design.md 模块语义 pages 明确覆盖目录检索与 API 调用详情；产品 Ability、路由及窗口留在 products/vpworkbench。"
+    }
+  },
+  "unassigned": {
+    "products/vpworkbench": "只承载 UIAbility、路由和产品装配，不接收独立页面组。",
+    "features/presentationprotocol": "协议业务实现，无页面组。",
+    "common/runtimeservices": "平台公共能力，无独立页面组。"
+  },
+  "design": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/project_design.md",
+  "ui_module": "products/vpworkbench"
+}

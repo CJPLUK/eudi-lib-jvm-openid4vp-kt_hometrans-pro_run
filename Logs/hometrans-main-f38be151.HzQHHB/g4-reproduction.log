@@ -1,0 +1,2 @@
+{"side":"vp","group":"g01-vpapp","edgeFailure":{"gate":"G4","spec_id":"activity:MainActivity","message":"edge activity:ApiActivity: No Chinese claim token derivable for edge \"activity:ApiActivity\" (label: \"ApiActivity\", stem: \"Api\")"}}
+{"side":"vci","group":"g01-vciapp","edgeFailure":{"gate":"G4","spec_id":"activity:MainActivity","message":"edge activity:ApiActivity: No Chinese claim token derivable for edge \"activity:ApiActivity\" (label: \"ApiActivity\", stem: \"Api\")"}}

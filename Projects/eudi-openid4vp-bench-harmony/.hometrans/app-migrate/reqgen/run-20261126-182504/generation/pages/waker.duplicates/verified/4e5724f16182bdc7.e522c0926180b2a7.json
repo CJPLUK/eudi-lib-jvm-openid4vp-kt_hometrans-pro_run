@@ -1,0 +1,9 @@
+{
+  "event_id": "4e5724f16182bdc7",
+  "plan_version": "p-b75daf04",
+  "kind": "relay",
+  "at": "2026-11-26T18:30:28.385Z",
+  "source": "waker",
+  "nonce": "f01d56451064ad3e",
+  "detail": "healthy relay"
+}

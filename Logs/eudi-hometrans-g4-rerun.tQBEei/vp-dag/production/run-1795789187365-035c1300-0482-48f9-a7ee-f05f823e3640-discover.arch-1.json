@@ -1,0 +1,37 @@
+{
+  "schema": "a2h-production-attempt/v1",
+  "run_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640",
+  "node": "discover.arch",
+  "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:discover.arch:1",
+  "cursor": 0,
+  "vars": {},
+  "history": [
+    {
+      "action": "before_run:clear_gate_checkpoint",
+      "index": 0,
+      "output": {
+        "script": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-app-migrate/scripts/human_review_gate.mjs",
+        "args": [
+          "--gate",
+          "arch",
+          "--hmos",
+          "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei",
+          "--checkpoint",
+          "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/checkpoints/arch-reviewed.ok",
+          "--clear-checkpoint",
+          "--archive-stale-report"
+        ],
+        "exit_code": 0,
+        "stdout": "no existing architecture docs, nothing to archive: /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans\ncheckpoint does not exist, nothing to delete: /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/checkpoints/arch-reviewed.ok\n",
+        "stderr": "",
+        "json": null
+      }
+    }
+  ],
+  "wait": null,
+  "phase": "actions",
+  "preflight_passed": false,
+  "updated_at": "2026-11-27T14:25:38.917Z",
+  "before_run_cursor": 1,
+  "before_run_done": true
+}

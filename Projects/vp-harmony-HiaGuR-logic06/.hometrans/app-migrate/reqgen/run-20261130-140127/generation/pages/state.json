@@ -1,0 +1,26 @@
+{
+  "plan_version": "p-b510f250",
+  "groups": [
+    [
+      "g01-vpapp",
+      {
+        "state": "submitted",
+        "attempt": 2,
+        "retryBudgetBase": 0,
+        "token": "ac785e",
+        "expectedSpecIds": [
+          "activity:MainActivity",
+          "activity:ApiActivity"
+        ],
+        "publishedSpecIds": [
+          "activity:MainActivity",
+          "activity:ApiActivity"
+        ],
+        "orphanReason": null,
+        "orphanAt": null,
+        "lastProofAt": "2026-11-30T14:27:40.791Z",
+        "claimedAt": "2026-11-30T14:20:21.594Z"
+      }
+    ]
+  ]
+}

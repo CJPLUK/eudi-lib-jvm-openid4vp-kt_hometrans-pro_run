@@ -1,0 +1,26 @@
+{
+  "catalogCount": 1210,
+  "uniqueIds": 1210,
+  "orderAndMetadataMatch": true,
+  "apkAssetsByteEqual": true,
+  "filterCases": [
+    {
+      "query": "OPENID4VP_144",
+      "count": 1
+    },
+    {
+      "query": "impossible vp empty result r02",
+      "count": 0
+    },
+    {
+      "query": " openid4vp_144 ",
+      "count": 0
+    },
+    {
+      "query": "",
+      "count": 1210
+    }
+  ],
+  "runtime": "not run in coder worktree; B3/build and post-merge device acceptance owned by orchestrator",
+  "verificationNote": "Initial unzip exec exceeded Node default maxBuffer; repeated with explicit 32MiB buffer and completed."
+}

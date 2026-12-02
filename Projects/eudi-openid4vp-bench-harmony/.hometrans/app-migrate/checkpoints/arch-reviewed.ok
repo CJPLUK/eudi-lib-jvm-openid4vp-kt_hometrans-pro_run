@@ -1,0 +1,13 @@
+{
+  "gate": "arch",
+  "hmos": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony",
+  "artifacts": [
+    "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/project_design.md",
+    "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/database_design.md",
+    "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/preferences_design.md"
+  ],
+  "artifact_digest": "e152db0b04d2f204c72e152fff37e8d3ceaec609c8c7e82b0fad1fbb7b16d26b",
+  "digest_scheme": 2,
+  "confirmed_by": "auto",
+  "confirmed_at": "2026-11-26T18:23:43Z"
+}

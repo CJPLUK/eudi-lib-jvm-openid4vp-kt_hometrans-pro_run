@@ -1,0 +1,31 @@
+{
+  "schema": "shell-requests/1",
+  "requests": [
+    {
+      "id": "G001#1",
+      "group": "G001",
+      "text": "{\"kind\":\"route\",\"route\":\"pages/ApiPage\",\"module\":\"products/apitest\",\"component\":\"features/apiconsole ApiPage\",\"params\":{\"api_id\":\"string\"},\"reason\":\"Activities.kt:58-59; G002建立目标组件，Entry仅承载容器\"}"
+    },
+    {
+      "id": "G001#2",
+      "group": "G001",
+      "text": "{\"kind\":\"deferred:logic\",\"interface\":\"ApiExecutor.execute(api: ApiCall, input: string): Promise<string>\",\"implementation\":\"DeferredApiExecutor throws explicit deferred:logic; inject real migrated public API implementation in native logic stage\",\"source\":\"Runtime.kt:25; Activities.kt:119-140\"}"
+    },
+    {
+      "id": "G002#1",
+      "group": "G002",
+      "text": "products/apitest/src/main/ets/pages/ApiPage.ets创建@Entry容器，从router参数api_id取string | undefined传features/apiconsole ApiPage.apiId（缺失保留undefined，不归一为空串）；HAR Index导出ApiPage，不反向依赖产品。"
+    },
+    {
+      "id": "G002#2",
+      "group": "G002",
+      "text": "deferred:logic — 为ApiPage.executor注入真实ApiExecutor，保持全部1210公开API实现链、对象引用库、参数解码、serializer json样本编码往返与真实网络/显式responses。默认DeferredApiExecutor只显示真实失败，不能视为协议完成。"
+    },
+    {
+      "id": "G002#3",
+      "group": "G002",
+      "text": "deferred:logic — ApiExecutor扩展真实cancel能力；销毁和30秒超时取消底层任务。目前令牌只阻止UI更新，不宣称底层取消。"
+    }
+  ],
+  "unreadable": []
+}

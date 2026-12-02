@@ -1,0 +1,10 @@
+调用失败：java.lang.IllegalArgumentException
+JWKSet cannot be empty
+eu.europa.ec.eudi.openid4vp.PreregisteredClient.<init>(Config.kt:51)
+eu.europa.ec.eudi.openid4vp.BenchBindings1$calls$1.invokeSuspend(BenchBindings1.kt:21)
+eu.europa.ec.eudi.openid4vp.BenchBindings1$calls$1.invoke(Unknown Source:8)
+eu.europa.ec.eudi.openid4vp.BenchBindings1$calls$1.invoke(Unknown Source:4)
+bench.openid4vp.ui.ApiActivity$onCreate$2$1$result$1$1.invokeSuspend(Activities.kt:115)
+bench.openid4vp.ui.ApiActivity$onCreate$2$1$result$1$1.invoke(Unknown Source:8)
+bench.openid4vp.ui.ApiActivity$onCreate$2$1$result$1$1.invoke(Unknown Source:4)
+kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatched(Undispatched.kt:66)

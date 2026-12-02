@@ -1,0 +1,22 @@
+{
+  "attempt_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a:discover.android_index:1",
+  "file_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a-discover.android_index-1",
+  "node": "discover.android_index",
+  "index": 1,
+  "generation": 0,
+  "status": "done",
+  "started_at": "2026-11-30T13:06:30.730Z",
+  "request_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag/attempts/run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a-discover.android_index-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag/attempts/run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a-discover.android_index-1.result.json",
+  "attempt_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag/attempts/run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a-discover.android_index-1.attempt.json",
+  "updated_at": "2026-11-30T13:06:33.404Z",
+  "stdout": "",
+  "stderr": "",
+  "result": {
+    "attempt_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a:discover.android_index:1",
+    "status": "done",
+    "evidence": {
+      "kind": "script"
+    }
+  }
+}

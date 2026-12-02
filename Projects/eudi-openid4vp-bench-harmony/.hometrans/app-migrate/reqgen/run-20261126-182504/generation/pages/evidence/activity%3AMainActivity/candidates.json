@@ -1,0 +1,32 @@
+[
+  {
+    "candidate_id": "cand_d91c2e67dc66ce29321d77b3375b7cb86e16a931f41b156178a97bd85beaeee2",
+    "subject": {
+      "page_id": "activity:MainActivity"
+    },
+    "trigger": {
+      "kind": "interaction-signal",
+      "signal": "listener",
+      "registration": "addTextChangedListener",
+      "claim_token": "输入搜索",
+      "gesture_param": null,
+      "at": "vpapp/src/main/kotlin/Activities.kt:55"
+    },
+    "evidence_refs": [
+      {
+        "uri": "vpapp/src/main/kotlin/Activities.kt",
+        "span": {
+          "start": 55,
+          "end": 55
+        },
+        "snapshot_digest": "c410d1649d53be5eced2ec8c26eb2355da11502c0d09fcf1c5d60f9f669075ca",
+        "profile_id": "static-source-v2"
+      }
+    ],
+    "review_status": "pending",
+    "provenance": {
+      "method": "structural",
+      "profile": "static-source-v2"
+    }
+  }
+]

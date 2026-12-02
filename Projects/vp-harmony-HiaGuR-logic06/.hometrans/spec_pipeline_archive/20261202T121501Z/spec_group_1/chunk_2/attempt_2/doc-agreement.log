@@ -1,0 +1,46 @@
+<!-- doc id=harmonyos-references/harmonyos-references/API参考/系统/安全/Crypto_Architecture_Kit_加解密算法框架服务/ArkTS_API/ohos_security_cryptoFramework_加解密算法库框架/js-apis-cryptoframework section=createKeyAgreement -->
+## cryptoFramework.createKeyAgreement
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+createKeyAgreement(algName: string): KeyAgreement
+
+创建密钥协商实例。
+
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+
+**系统能力：**
+
+* API版本12+：SystemCapability.Security.CryptoFramework.KeyAgreement
+* API版本9-11：SystemCapability.Security.CryptoFramework
+
+**参数：**
+
+|参数名|类型|必填|说明|
+|:------|:-----|:-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|algName|string|是|指定密钥协商算法：目前仅支持ECDH，从API version 11开始，增加支持X25519和DH。 支持的规格详见[密钥协商规格](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/crypto-key-agreement-overview.md)。|
+
+**返回值**：
+
+|类型|说明|
+|:-----------|:---------------------|
+|KeyAgreement|返回对应算法的KeyAgreement实例。|
+
+**错误码：**
+
+以下错误码的详细介绍请参见[cryptoFramework错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-crypto-framework.md)。
+
+|错误码ID|错误信息|
+|:-------|:-------------------------------------------------------------------------------------------------------------------------------------------------|
+|401|Invalid parameters. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.|
+|801|This operation is not supported.|
+|17620001|Memory operation failed.|
+
+**示例：**
+
+```ts
+import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+
+let keyAgreement = cryptoFramework.createKeyAgreement('ECC256');
+```
+

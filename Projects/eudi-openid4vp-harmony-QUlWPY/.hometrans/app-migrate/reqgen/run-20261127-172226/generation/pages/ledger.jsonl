@@ -1,0 +1,4 @@
+{"ev":"plan","ledger_version":2,"plan_version":"p-2aeb486c","groups":[{"group_id":"g01-vpapp","kind":"page","pages":["activity:ApiActivity","activity:MainActivity"],"spec_ids":["activity:MainActivity","activity:ApiActivity"]}],"t":"2026-11-27T17:22:44.740Z"}
+{"ev":"claim","group":"g01-vpapp","attempt":1,"token":"532b7c","t":"2026-11-27T17:22:59.723Z"}
+{"ev":"confirm","group":"g01-vpapp","attempt":1,"token":"532b7c","agent_id":"/root/page_spec_g01","t":"2026-11-27T17:23:40.120Z"}
+{"ev":"start","group":"g01-vpapp","attempt":1,"token":"532b7c","t":"2026-11-27T17:23:48.561Z"}

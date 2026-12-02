@@ -1,0 +1,17 @@
+{
+  "serial": "emulator-5680",
+  "adb": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/device-bin/adb",
+  "package": "eu.eudi.bench.openid4vp",
+  "launch_component": "eu.eudi.bench.openid4vp/bench.openid4vp.ui.MainActivity",
+  "page_rules": [],
+  "state_rules": [],
+  "fixtures": {
+    "p0-fresh": []
+  },
+  "reset_between_tasks": [
+    "p0-fresh"
+  ],
+  "snapshot_dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/utg_explore/snapshots",
+  "fixture_server_dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/utg_explore/fixtures",
+  "fixture_server_url": "http://10.0.2.2:59521/"
+}

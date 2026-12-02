@@ -1,0 +1,174 @@
+
+> Configure project :openid4vp
+w: ⚠️ Deprecated Gradle Version
+The used Gradle version (Gradle 8.14.3) is deprecated and will not be supported in future Kotlin Gradle Plugin releases.
+The minimum supported Gradle version will become Gradle 8.14.4 in Kotlin 2.5.0.
+
+This warning can be suppressed in 'gradle.properties':
+    kotlin.suppressGradlePluginWarnings=DeprecatedGradleVersionWarning
+Solution: Please update the Gradle version to at least Gradle 8.14.4.
+
+
+> Task :openid4vp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :openid4vp:compileKotlin UP-TO-DATE
+> Task :openid4vp:compileJava NO-SOURCE
+> Task :openid4vp:processResources NO-SOURCE
+> Task :openid4vp:classes UP-TO-DATE
+> Task :openid4vp:jar UP-TO-DATE
+> Task :vpapp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :vpapp:preBuild UP-TO-DATE
+> Task :vpapp:preDebugBuild UP-TO-DATE
+> Task :vpapp:checkDebugAarMetadata UP-TO-DATE
+> Task :vpapp:generateDebugResValues UP-TO-DATE
+> Task :vpapp:mapDebugSourceSetPaths UP-TO-DATE
+> Task :vpapp:generateDebugResources UP-TO-DATE
+> Task :vpapp:mergeDebugResources UP-TO-DATE
+> Task :vpapp:packageDebugResources UP-TO-DATE
+> Task :vpapp:parseDebugLocalResources UP-TO-DATE
+> Task :vpapp:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :vpapp:extractDeepLinksDebug UP-TO-DATE
+> Task :vpapp:processDebugMainManifest UP-TO-DATE
+> Task :vpapp:processDebugManifest UP-TO-DATE
+> Task :vpapp:processDebugManifestForPackage UP-TO-DATE
+> Task :vpapp:processDebugResources UP-TO-DATE
+> Task :vpapp:javaPreCompileDebug UP-TO-DATE
+> Task :vpapp:preDebugUnitTestBuild UP-TO-DATE
+> Task :vpapp:javaPreCompileDebugUnitTest UP-TO-DATE
+
+> Task :vpapp:compileDebugKotlin
+w: file:///Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/src/main/kotlin/Runtime.kt:117:38 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Array<(out) CapturedType(*)!>?'.
+w: file:///Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/src/main/kotlin/Runtime.kt:117:107 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Array<(out) CapturedType(*)!>?'.
+w: file:///Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/src/main/kotlin/Runtime.kt:117:38 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Array<(out) CapturedType(*)!>?'.
+w: file:///Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/src/main/kotlin/Runtime.kt:117:107 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Array<(out) CapturedType(*)!>?'.
+
+> Task :vpapp:compileDebugJavaWithJavac NO-SOURCE
+> Task :vpapp:processDebugJavaRes UP-TO-DATE
+> Task :vpapp:bundleDebugClassesToCompileJar
+> Task :vpapp:bundleDebugClassesToRuntimeJar
+
+> Task :vpapp:compileDebugUnitTestKotlin
+w: file:///Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/src/test/kotlin/bench/FixtureContracts.kt:87:49 Java type mismatch: inferred type is 'Any?', but 'Any' was expected.
+w: file:///Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/src/test/kotlin/bench/FixtureContracts.kt:87:72 Java type mismatch: inferred type is 'Any?', but 'Any' was expected.
+
+> Task :vpapp:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :vpapp:processDebugUnitTestJavaRes
+
+> Task :vpapp:testDebugUnitTest
+
+FixtureContracts > verifiesBinding[openid4vp_38] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_39] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_40] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_41] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_46] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_47] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_48] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_49] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_50] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_51] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_52] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_55] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_56] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_57] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_58] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_59] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_285] FAILED
+    java.lang.reflect.InvocationTargetException at FixtureContracts.kt:72
+        Caused by: java.lang.IllegalArgumentException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_286] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_287] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_288] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_289] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_290] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_818] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_819] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_820] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_846] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_847] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_848] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_1007] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_1008] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+FixtureContracts > verifiesBinding[openid4vp_1009] FAILED
+    java.lang.IllegalStateException at FixtureContracts.kt:72
+
+695 tests completed, 31 failed
+
+> Task :vpapp:testDebugUnitTest FAILED
+
+[Incubating] Problems report is available at: file:///Volumes/AndroidDev/Projects/eudi-openid4vp-bench/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':vpapp:testDebugUnitTest'.
+> There were failing tests. See the report at: file:///Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/build/reports/tests/testDebugUnitTest/index.html
+
+* Try:
+> Run with --scan to get full insights.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 11s
+24 actionable tasks: 6 executed, 18 up-to-date

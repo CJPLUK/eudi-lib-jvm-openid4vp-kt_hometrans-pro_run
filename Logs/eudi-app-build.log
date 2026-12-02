@@ -1,0 +1,21 @@
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+A problem occurred configuring root project 'eudi-bench'.
+> Could not resolve all artifacts for configuration 'classpath'.
+   > Could not find com.android.tools:r8:9.1.29.
+     Searched in the following locations:
+       - https://dl.google.com/dl/android/maven2/com/android/tools/r8/9.1.29/r8-9.1.29.pom
+       - https://repo.maven.apache.org/maven2/com/android/tools/r8/9.1.29/r8-9.1.29.pom
+       - https://plugins.gradle.org/m2/com/android/tools/r8/9.1.29/r8-9.1.29.pom
+     Required by:
+         root project :
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 1s

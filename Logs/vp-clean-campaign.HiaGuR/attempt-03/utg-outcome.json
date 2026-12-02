@@ -1,0 +1,8 @@
+{
+  "attempt_id": "run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b:discover.utg_static:1",
+  "ok": true,
+  "set_vars": {},
+  "note": "sanity: []; hints_checked=1 hints_bad=0; 2 activity nodes, 1 startActivity-explicit edge; audit: non-entry orphan=0, unknown=0, unlabelled_edges=1 (executable any-row nl_hint supplied); activity_widgets no_source=2, widgets=0; dynamic inputs/parameter combinations and runtime-only widget coverage not statically verified; ui_elements reports 2 gaps. Structural completion is not runtime coverage.",
+  "nodes": 2,
+  "edges": 1
+}

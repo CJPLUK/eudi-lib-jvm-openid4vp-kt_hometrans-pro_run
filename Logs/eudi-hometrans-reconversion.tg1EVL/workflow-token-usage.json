@@ -1,0 +1,541 @@
+{
+  "at": "2026-11-26T19:40:14.938188+00:00",
+  "protocols": {
+    "vp": {
+      "launcher_event": {
+        "time": "2026-11-26T19:00:55.709727+00:00",
+        "type": "workflow_process_exited",
+        "protocol": "vp",
+        "exit_code": 0
+      },
+      "thread_id": "01a21910-1176-7373-b75f-5a63e27b212c",
+      "cli_turn_status": "turn.completed",
+      "log_events": 469,
+      "stage_events": 18,
+      "last_stage_events": [
+        {
+          "event": "node",
+          "node": "adopt.specs_json",
+          "status": "done",
+          "at": "2026-11-26T18:42:25.279Z"
+        },
+        {
+          "event": "node",
+          "node": "logic.spec_pipeline",
+          "status": "failed",
+          "reason": "check_spec_pipeline_done exit 3: all 1 groups failed; no code landed; groups_terminal=true finalized=true groups_done=0 groups_failed=1 specs_done=0 specs_failed=2 open_chunks=0 final_build=SUCCESS homecheck=pass smoke=PASS; coding missing_proof: UI catalog/search/count/detail anchors absent",
+          "at": "2026-11-26T18:56:20.530Z"
+        },
+        {
+          "event": "node",
+          "node": "logic.finalize",
+          "status": "done",
+          "reason": "报告已写；原生兜底构建 SUCCESS，仅模板壳；迁移验收未通过，UI failed，业务 0/2，全部 soft failures 与 SPEC incomplete-known 已列明",
+          "at": "2026-11-26T18:59:03.202Z"
+        }
+      ],
+      "target_exists": true,
+      "final_result_exists": false,
+      "usage_from_codex_sessions": {
+        "input_tokens": 98998450,
+        "cached_input_tokens": 97962752,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 138768,
+        "reasoning_output_tokens": 33378,
+        "total_tokens": 99137218
+      },
+      "session_usage": [
+        {
+          "id": "01a21910-1176-7373-b75f-5a63e27b212c",
+          "parent_id": null,
+          "usage": {
+            "input_tokens": 55711166,
+            "cached_input_tokens": 55287552,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 72819,
+            "reasoning_output_tokens": 20489,
+            "total_tokens": 55783985
+          }
+        },
+        {
+          "id": "01a21911-1c6a-7013-955d-079bc09dba8a",
+          "parent_id": "01a21910-1176-7373-b75f-5a63e27b212c",
+          "usage": {
+            "input_tokens": 132776,
+            "cached_input_tokens": 131200,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 58,
+            "reasoning_output_tokens": 0,
+            "total_tokens": 132834
+          }
+        },
+        {
+          "id": "01a21912-240e-7603-b8a7-ce7bea9d7da8",
+          "parent_id": "01a21910-1176-7373-b75f-5a63e27b212c",
+          "usage": {
+            "input_tokens": 2984090,
+            "cached_input_tokens": 2917888,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 7139,
+            "reasoning_output_tokens": 1563,
+            "total_tokens": 2991229
+          }
+        },
+        {
+          "id": "01a21912-3a4a-7602-a71d-19d14c2f8a5f",
+          "parent_id": "01a21910-1176-7373-b75f-5a63e27b212c",
+          "usage": {
+            "input_tokens": 2619527,
+            "cached_input_tokens": 2571904,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 5893,
+            "reasoning_output_tokens": 1017,
+            "total_tokens": 2625420
+          }
+        },
+        {
+          "id": "01a21912-4f89-7e70-8d80-dbe21a5a4957",
+          "parent_id": "01a21910-1176-7373-b75f-5a63e27b212c",
+          "usage": {
+            "input_tokens": 3092502,
+            "cached_input_tokens": 3025792,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 7984,
+            "reasoning_output_tokens": 1246,
+            "total_tokens": 3100486
+          }
+        },
+        {
+          "id": "01a21918-7011-7c91-9bda-687eed4542e0",
+          "parent_id": "01a21910-1176-7373-b75f-5a63e27b212c",
+          "usage": {
+            "input_tokens": 609402,
+            "cached_input_tokens": 600192,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 817,
+            "reasoning_output_tokens": 45,
+            "total_tokens": 610219
+          }
+        },
+        {
+          "id": "01a21918-9131-7862-ba9b-6667c9d05ca0",
+          "parent_id": "01a21910-1176-7373-b75f-5a63e27b212c",
+          "usage": {
+            "input_tokens": 831061,
+            "cached_input_tokens": 816256,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 594,
+            "reasoning_output_tokens": 48,
+            "total_tokens": 831655
+          }
+        },
+        {
+          "id": "01a21919-db9a-7d53-90b1-ecd993394fcc",
+          "parent_id": "01a21910-1176-7373-b75f-5a63e27b212c",
+          "usage": {
+            "input_tokens": 448050,
+            "cached_input_tokens": 446592,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 60,
+            "reasoning_output_tokens": 0,
+            "total_tokens": 448110
+          }
+        },
+        {
+          "id": "01a2191b-629a-78f3-aaaa-1f173d061d05",
+          "parent_id": "01a21910-1176-7373-b75f-5a63e27b212c",
+          "usage": {
+            "input_tokens": 11727217,
+            "cached_input_tokens": 11463808,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 28253,
+            "reasoning_output_tokens": 5895,
+            "total_tokens": 11755470
+          }
+        },
+        {
+          "id": "01a2192c-b9cb-7462-9419-9f33ffe0cf10",
+          "parent_id": "01a21910-1176-7373-b75f-5a63e27b212c",
+          "usage": {
+            "input_tokens": 3780008,
+            "cached_input_tokens": 3754112,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 3916,
+            "reasoning_output_tokens": 1316,
+            "total_tokens": 3783924
+          }
+        },
+        {
+          "id": "01a2192d-372f-7451-b989-5ccc048b8278",
+          "parent_id": "01a21910-1176-7373-b75f-5a63e27b212c",
+          "usage": {
+            "input_tokens": 2422143,
+            "cached_input_tokens": 2419840,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 455,
+            "reasoning_output_tokens": 194,
+            "total_tokens": 2422598
+          }
+        },
+        {
+          "id": "01a2192e-e150-7bc2-b5c8-67c251203922",
+          "parent_id": "01a21910-1176-7373-b75f-5a63e27b212c",
+          "usage": {
+            "input_tokens": 2143081,
+            "cached_input_tokens": 2125184,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2457,
+            "reasoning_output_tokens": 348,
+            "total_tokens": 2145538
+          }
+        },
+        {
+          "id": "01a2192f-0a31-7041-8549-1f234bbab6e0",
+          "parent_id": "01a21910-1176-7373-b75f-5a63e27b212c",
+          "usage": {
+            "input_tokens": 836734,
+            "cached_input_tokens": 835456,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 93,
+            "reasoning_output_tokens": 0,
+            "total_tokens": 836827
+          }
+        },
+        {
+          "id": "01a2192f-82b1-7561-9b42-317d952a41a8",
+          "parent_id": "01a21910-1176-7373-b75f-5a63e27b212c",
+          "usage": {
+            "input_tokens": 1680280,
+            "cached_input_tokens": 1678592,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 173,
+            "reasoning_output_tokens": 0,
+            "total_tokens": 1680453
+          }
+        },
+        {
+          "id": "01a21930-f8ae-7c13-8412-788f7afc8290",
+          "parent_id": "01a21910-1176-7373-b75f-5a63e27b212c",
+          "usage": {
+            "input_tokens": 2189835,
+            "cached_input_tokens": 2172032,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1409,
+            "reasoning_output_tokens": 241,
+            "total_tokens": 2191244
+          }
+        },
+        {
+          "id": "01a21931-e706-7cb2-8e0b-e8fc8e040068",
+          "parent_id": "01a21910-1176-7373-b75f-5a63e27b212c",
+          "usage": {
+            "input_tokens": 2180862,
+            "cached_input_tokens": 2164608,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1843,
+            "reasoning_output_tokens": 364,
+            "total_tokens": 2182705
+          }
+        },
+        {
+          "id": "01a21933-44fa-75b2-bd90-fea069d2bd26",
+          "parent_id": "01a21910-1176-7373-b75f-5a63e27b212c",
+          "usage": {
+            "input_tokens": 3523386,
+            "cached_input_tokens": 3512448,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2076,
+            "reasoning_output_tokens": 554,
+            "total_tokens": 3525462
+          }
+        },
+        {
+          "id": "01a21934-e347-7901-ad07-e690fa19f163",
+          "parent_id": "01a21910-1176-7373-b75f-5a63e27b212c",
+          "usage": {
+            "input_tokens": 1430417,
+            "cached_input_tokens": 1401344,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1367,
+            "reasoning_output_tokens": 40,
+            "total_tokens": 1431784
+          }
+        },
+        {
+          "id": "01a21937-66c4-7da2-afa7-fa38f54fc8c3",
+          "parent_id": "01a21910-1176-7373-b75f-5a63e27b212c",
+          "usage": {
+            "input_tokens": 655913,
+            "cached_input_tokens": 637952,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1362,
+            "reasoning_output_tokens": 18,
+            "total_tokens": 657275
+          }
+        }
+      ]
+    },
+    "vci": {
+      "launcher_event": {
+        "time": "2026-11-26T19:39:37.849471+00:00",
+        "type": "workflow_process_exited",
+        "protocol": "vci",
+        "exit_code": 0
+      },
+      "thread_id": "01a2193b-7223-7832-9628-3a14593298b8",
+      "cli_turn_status": "turn.completed",
+      "log_events": 401,
+      "stage_events": 18,
+      "last_stage_events": [
+        {
+          "event": "node",
+          "node": "adopt.specs_json",
+          "status": "done",
+          "at": "2026-11-26T19:23:23.317Z"
+        },
+        {
+          "event": "node",
+          "node": "logic.spec_pipeline",
+          "status": "failed",
+          "reason": "Native completion check exit3: all 1 groups failed; no code landed. groups_total=1 done=0 failed=1; specs_total=2 done=0 failed=2; open_chunks=0 unfinished=[]; Finalization present, final_build=SUCCESS, homecheck=pass, smoke=PASS on scaffold only. G1 two native content attempts: design_gap_blocked, actual UI missing and logic scope excludes layout migration.",
+          "at": "2026-11-26T19:36:59.561Z"
+        },
+        {
+          "event": "node",
+          "node": "logic.finalize",
+          "status": "done",
+          "reason": "Report written, final fallback build SUCCESS unsigned; migration/business acceptance failed, UI not converted and no business code landed; all soft failures and SPEC gaps recorded.",
+          "at": "2026-11-26T19:39:02.916Z"
+        }
+      ],
+      "target_exists": true,
+      "final_result_exists": false,
+      "usage_from_codex_sessions": {
+        "input_tokens": 108977078,
+        "cached_input_tokens": 108033152,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 118519,
+        "reasoning_output_tokens": 25203,
+        "total_tokens": 109095597
+      },
+      "session_usage": [
+        {
+          "id": "01a2193b-7223-7832-9628-3a14593298b8",
+          "parent_id": null,
+          "usage": {
+            "input_tokens": 57634401,
+            "cached_input_tokens": 57251712,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 62360,
+            "reasoning_output_tokens": 12270,
+            "total_tokens": 57696761
+          }
+        },
+        {
+          "id": "01a2193c-6e13-7991-bca2-7c0acf0fe76a",
+          "parent_id": "01a2193b-7223-7832-9628-3a14593298b8",
+          "usage": {
+            "input_tokens": 40787,
+            "cached_input_tokens": 20096,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 59,
+            "reasoning_output_tokens": 0,
+            "total_tokens": 40846
+          }
+        },
+        {
+          "id": "01a2193d-7bb4-75e1-941c-1c19ffe2c5a0",
+          "parent_id": "01a2193b-7223-7832-9628-3a14593298b8",
+          "usage": {
+            "input_tokens": 2191042,
+            "cached_input_tokens": 2141568,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 5224,
+            "reasoning_output_tokens": 539,
+            "total_tokens": 2196266
+          }
+        },
+        {
+          "id": "01a2193d-91b4-73f2-99ad-f371851c46d9",
+          "parent_id": "01a2193b-7223-7832-9628-3a14593298b8",
+          "usage": {
+            "input_tokens": 2786620,
+            "cached_input_tokens": 2758272,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 4768,
+            "reasoning_output_tokens": 653,
+            "total_tokens": 2791388
+          }
+        },
+        {
+          "id": "01a2193d-a6af-7f80-9b83-14dba86c5eeb",
+          "parent_id": "01a2193b-7223-7832-9628-3a14593298b8",
+          "usage": {
+            "input_tokens": 3042287,
+            "cached_input_tokens": 3001472,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 5619,
+            "reasoning_output_tokens": 968,
+            "total_tokens": 3047906
+          }
+        },
+        {
+          "id": "01a21943-69a7-72f3-8649-6dfa5ba98eaf",
+          "parent_id": "01a2193b-7223-7832-9628-3a14593298b8",
+          "usage": {
+            "input_tokens": 779961,
+            "cached_input_tokens": 764672,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 825,
+            "reasoning_output_tokens": 56,
+            "total_tokens": 780786
+          }
+        },
+        {
+          "id": "01a21943-83a7-7bf0-87df-96066a513a9e",
+          "parent_id": "01a2193b-7223-7832-9628-3a14593298b8",
+          "usage": {
+            "input_tokens": 959394,
+            "cached_input_tokens": 949632,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 768,
+            "reasoning_output_tokens": 97,
+            "total_tokens": 960162
+          }
+        },
+        {
+          "id": "01a21944-bba3-71a3-8027-e69147aa38dc",
+          "parent_id": "01a2193b-7223-7832-9628-3a14593298b8",
+          "usage": {
+            "input_tokens": 40797,
+            "cached_input_tokens": 40064,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 61,
+            "reasoning_output_tokens": 0,
+            "total_tokens": 40858
+          }
+        },
+        {
+          "id": "01a21945-e882-7e91-a097-5ed0dbe00654",
+          "parent_id": "01a2193b-7223-7832-9628-3a14593298b8",
+          "usage": {
+            "input_tokens": 14249969,
+            "cached_input_tokens": 14138624,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 19972,
+            "reasoning_output_tokens": 5060,
+            "total_tokens": 14269941
+          }
+        },
+        {
+          "id": "01a21952-1645-70f3-bc71-bea7b5316c62",
+          "parent_id": "01a2193b-7223-7832-9628-3a14593298b8",
+          "usage": {
+            "input_tokens": 5134205,
+            "cached_input_tokens": 5097216,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 7372,
+            "reasoning_output_tokens": 3829,
+            "total_tokens": 5141577
+          }
+        },
+        {
+          "id": "01a21952-5ed4-7973-a574-9aaf416ba315",
+          "parent_id": "01a2193b-7223-7832-9628-3a14593298b8",
+          "usage": {
+            "input_tokens": 3324083,
+            "cached_input_tokens": 3321088,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 422,
+            "reasoning_output_tokens": 55,
+            "total_tokens": 3324505
+          }
+        },
+        {
+          "id": "01a21955-80ec-76d3-b1bb-469c8f4b336a",
+          "parent_id": "01a2193b-7223-7832-9628-3a14593298b8",
+          "usage": {
+            "input_tokens": 3158091,
+            "cached_input_tokens": 3126912,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 3540,
+            "reasoning_output_tokens": 432,
+            "total_tokens": 3161631
+          }
+        },
+        {
+          "id": "01a21955-aa0c-73b1-bf47-5048baf0ed5b",
+          "parent_id": "01a2193b-7223-7832-9628-3a14593298b8",
+          "usage": {
+            "input_tokens": 3027965,
+            "cached_input_tokens": 3018496,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 346,
+            "reasoning_output_tokens": 12,
+            "total_tokens": 3028311
+          }
+        },
+        {
+          "id": "01a21957-9367-7e90-962d-8cfc862aead9",
+          "parent_id": "01a2193b-7223-7832-9628-3a14593298b8",
+          "usage": {
+            "input_tokens": 2809498,
+            "cached_input_tokens": 2774784,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1303,
+            "reasoning_output_tokens": 107,
+            "total_tokens": 2810801
+          }
+        },
+        {
+          "id": "01a21958-79d8-7ed1-acca-1dcc188ebf61",
+          "parent_id": "01a2193b-7223-7832-9628-3a14593298b8",
+          "usage": {
+            "input_tokens": 2423240,
+            "cached_input_tokens": 2383744,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1950,
+            "reasoning_output_tokens": 668,
+            "total_tokens": 2425190
+          }
+        },
+        {
+          "id": "01a21959-b879-7770-8518-c2ea2f5f2652",
+          "parent_id": "01a2193b-7223-7832-9628-3a14593298b8",
+          "usage": {
+            "input_tokens": 2821011,
+            "cached_input_tokens": 2784384,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1690,
+            "reasoning_output_tokens": 389,
+            "total_tokens": 2822701
+          }
+        },
+        {
+          "id": "01a2195b-0c94-7853-94b5-9577f81aef3e",
+          "parent_id": "01a2193b-7223-7832-9628-3a14593298b8",
+          "usage": {
+            "input_tokens": 2467212,
+            "cached_input_tokens": 2424192,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1028,
+            "reasoning_output_tokens": 29,
+            "total_tokens": 2468240
+          }
+        },
+        {
+          "id": "01a2195c-9ed2-75a0-a9d0-8a20eafb487d",
+          "parent_id": "01a2193b-7223-7832-9628-3a14593298b8",
+          "usage": {
+            "input_tokens": 2086515,
+            "cached_input_tokens": 2036224,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1212,
+            "reasoning_output_tokens": 39,
+            "total_tokens": 2087727
+          }
+        }
+      ]
+    }
+  }
+}

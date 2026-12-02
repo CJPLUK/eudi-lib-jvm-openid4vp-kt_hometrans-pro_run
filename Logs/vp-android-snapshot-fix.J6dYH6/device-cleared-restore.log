@@ -1,0 +1,6 @@
+archive {'file': '/Volumes/AndroidDev/Logs/vp-android-snapshot-fix.J6dYH6/campaign/snapshots/selected.tar', 'entries': ['shared_prefs', 'shared_prefs/catalog.xml'], 'query': 'openid4vp_1210', 'sha256': 'eee15e05d283e93db5b953536a57d5ccffb9f6b05683329e8418b63d1bf61ad1'}
+pm_clear_confirmed {'query_file_exists': False, 'app_pid': None}
+restored_before_launch {'query': 'openid4vp_1210'}
+ui {'label': 'restored-from-empty', 'stats': '公开可调用项：1210；当前显示：1', 'query': 'openid4vp_1210'}
+ui {'label': 'fresh-after-cleared-restore', 'stats': '公开可调用项：1210；当前显示：1210', 'query': ''}
+verified_suite_count {'tests': 5}

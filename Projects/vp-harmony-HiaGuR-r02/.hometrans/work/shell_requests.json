@@ -1,0 +1,31 @@
+{
+  "schema": "shell-requests/1",
+  "requests": [
+    {
+      "id": "G001#1",
+      "group": "G001",
+      "text": "在products/vpworkbench创建pages/MainPage HAP @Entry wrapper，实例化features/apiworkbench导出的MainCatalogView；入口loadContent('pages/MainPage')，窗口保持默认安全区。"
+    },
+    {
+      "id": "G001#2",
+      "group": "G001",
+      "text": "在products/vpworkbench创建pages/ApiPage wrapper，读取route params.api并实例化G002 ApiDetailView；保留params.api_id的真实ID。features/apiworkbench Index导出MainCatalogView、ApiCatalogModel（目录供逻辑阶段复用），依赖与注册由wiring统一处理。"
+    },
+    {
+      "id": "G001#3",
+      "group": "G001",
+      "text": "协议阶段安装G002 ApiExecutionBinding真实执行port，完整覆盖本目录1210项；禁止以本次目录metadata替代执行链。原始inventory/bindings随本feature rawfile保留。"
+    },
+    {
+      "id": "G002#1",
+      "group": "G002",
+      "text": "产品HAP注册pages/Api的Entry薄wrapper并导入ApiDetailView({api})。router.params.api为ApiDetailDescriptor，含id/title/signature/source/parameters数组{name,type}；目录必须携带真实项，不以采集144作默认。feature ApiPage支持同一参数契约；wiring选择唯一产品入口。"
+    },
+    {
+      "id": "G002#2",
+      "group": "G002",
+      "text": "业务阶段以真实公开API链实现ApiExecutionPort，在启动ApiExecutionBinding.install(port)。execute(apiId,jsonInput)完成参数转换、引用、网络、serializer往返与结果渲染；cancel(apiId)响应离页/30秒超时。未绑定会诚实显示执行器未接入错误，无固定成功值。"
+    }
+  ],
+  "unreadable": []
+}

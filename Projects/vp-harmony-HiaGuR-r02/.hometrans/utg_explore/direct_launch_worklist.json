@@ -1,0 +1,16 @@
+{
+ "schema": "utg-recovery/1",
+ "class": "direct-launch",
+ "question": "Each item is a page no in-app route has reached. If the page can be opened by starting one of `entries` (exported Activities) with extras that Activity's own code reads, answer verdict 'launch' with component_fqn, extras (keys from that entry's reads_extras; values from source, e.g. a fragment TAG constant), at most 5 class-B steps from the launched screen to the page, the configured phase whose data state the page needs, and a reason citing the source line that dispatches on the extra. Otherwise 'skip' with the reason. Never invent a key.",
+ "entries": {
+  "bench.openid4vp.ui.MainActivity": {
+   "node": "activity:MainActivity",
+   "declared_at": "vpapp/src/main/AndroidManifest.xml",
+   "reads_extras": []
+  }
+ },
+ "count": 0,
+ "items": [],
+ "auto_skipped": [],
+ "auto_routes": []
+}

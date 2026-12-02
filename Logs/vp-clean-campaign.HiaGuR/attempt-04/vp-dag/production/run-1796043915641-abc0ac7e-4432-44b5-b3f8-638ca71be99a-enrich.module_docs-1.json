@@ -1,0 +1,37 @@
+{
+  "schema": "a2h-production-attempt/v1",
+  "run_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a",
+  "node": "enrich.module_docs",
+  "attempt_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a:enrich.module_docs:1",
+  "cursor": 0,
+  "vars": {},
+  "history": [
+    {
+      "action": "before_run:mark_module_docs_start",
+      "index": 0,
+      "output": {
+        "script": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-app-migrate/scripts/check_module_docs_done.mjs",
+        "args": [
+          "--hmos",
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04",
+          "--marker",
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/checkpoints/module-docs-started.json",
+          "--mark"
+        ],
+        "exit_code": 0,
+        "stdout": "{\"marker\":\"/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/checkpoints/module-docs-started.json\",\"marked\":true}\n",
+        "stderr": "",
+        "json": {
+          "marker": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/checkpoints/module-docs-started.json",
+          "marked": true
+        }
+      }
+    }
+  ],
+  "wait": null,
+  "phase": "actions",
+  "preflight_passed": false,
+  "updated_at": "2026-11-30T14:30:22.214Z",
+  "before_run_cursor": 1,
+  "before_run_done": true
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="eu.europa.ec.eudi.openid4vp.internal.request.WalletMetaDataTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-30T12:36:07.572Z" hostname="local-user" time="0.008">
+  <properties/>
+  <testcase name="test with jar encryption()" classname="eu.europa.ec.eudi.openid4vp.internal.request.WalletMetaDataTest" time="0.006"/>
+  <testcase name="test without jar encryption()" classname="eu.europa.ec.eudi.openid4vp.internal.request.WalletMetaDataTest" time="0.001"/>
+  <testcase name="when clientId permits signed Request Objects, request_object_signing_alg_values_supported MUST be included()" classname="eu.europa.ec.eudi.openid4vp.internal.request.WalletMetaDataTest" time="0.0"/>
+  <testcase name="when clientId does not permit signed Request Objects, request_object_signing_alg_values_supported MUST NOT be included()" classname="eu.europa.ec.eudi.openid4vp.internal.request.WalletMetaDataTest" time="0.001"/>
+  <system-out><![CDATA[{"issuer":"https://self-issued.me/v2","request_object_signing_alg_values_supported":["ES256","ES384","ES512"],"jwks":{"keys":[{"kty":"EC","use":"enc","crv":"P-521","x":"ADPX2opxIHTp9gusJF0-z-F_DYLIHAjnDRyT7x1TqhKF7KZLR8ell3hhWt59sOimClOPsqzsyntV_PN01l-aR7jM","y":"ASkL4yJeALuk7378wl9eloKBTGu8rFwUWpyaCZw4OXxLU3YWdIdjRDmTlvB_XL_Oy05g-LCg8PsQutQJKKFsSKoL"}]},"request_object_encryption_alg_values_supported":["ECDH-ES","ECDH-ES+A128KW","ECDH-ES+A192KW","ECDH-ES+A256KW"],"request_object_encryption_enc_values_supported":["A128CBC-HS256","A192CBC-HS384","A256CBC-HS512","A128GCM","A192GCM","A256GCM","A128CBC+HS256","A256CBC+HS512","XC20P"],"vp_formats_supported":{"dc+sd-jwt":{"sd-jwt_alg_values":["ES256"],"kb-jwt_alg_values":["ES256"]},"mso_mdoc":{"issuerauth_alg_values":[-7],"deviceauth_alg_values":[-7]}},"client_id_prefixes_supported":["x509_san_dns"],"response_types_supported":["vp_token"],"response_modes_supported":["direct_post","direct_post.jwt"]}
+{"issuer":"https://self-issued.me/v2","request_object_signing_alg_values_supported":["ES256","ES384","ES512"],"vp_formats_supported":{"dc+sd-jwt":{"sd-jwt_alg_values":["ES256"],"kb-jwt_alg_values":["ES256"]},"mso_mdoc":{"issuerauth_alg_values":[-7],"deviceauth_alg_values":[-7]}},"client_id_prefixes_supported":["x509_san_dns"],"response_types_supported":["vp_token"],"response_modes_supported":["direct_post","direct_post.jwt"]}
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

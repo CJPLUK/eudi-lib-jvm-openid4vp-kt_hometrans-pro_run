@@ -1,0 +1,20 @@
+read vpapp-debug.apk ...
+  56 entries
+[WARNING] res1 must be zero!
+[WARNING] res1 must be zero!
+[WARNING] res1 must be zero!
+decode AndroidManifest.xml ...
+[ERROR] 16844146 seems not appear in resourceIDs known
+[ERROR] 16844147 seems not appear in resourceIDs known
+reconstruct res/ file tree ...
+  2 files, 1 qualifier dirs, 2 XML decoded, 0 9-patches restored
+generate res/values ...
+  2 value files: {"color":1,"string":1}
+convert VectorDrawables to SVG ...
+  1 SVGs, 0 shrunk <x/> stubs skipped
+
+Done in 75 ms -> /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/work/resource_convert/decoded/
+  package : eu.eudi.bench.openid4vp
+  res     : 2 files in 1 dirs (2 xml, 0 9-patch)
+  values  : 2 files {"color":1,"string":1}
+  svg     : 1

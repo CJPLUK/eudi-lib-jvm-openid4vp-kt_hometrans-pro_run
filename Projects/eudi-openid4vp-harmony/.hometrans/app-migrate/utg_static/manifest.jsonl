@@ -1,0 +1,4 @@
+{"type": "activity", "name": "bench.openid4vci.ui.MainActivity", "exported": true, "actions": [], "deep_links": [], "is_launcher": true, "manifest_path": "vciapp/src/main/AndroidManifest.xml"}
+{"type": "activity", "name": "bench.openid4vci.ui.ApiActivity", "exported": false, "actions": [], "deep_links": [], "is_launcher": false, "manifest_path": "vciapp/src/main/AndroidManifest.xml"}
+{"type": "activity", "name": "bench.openid4vp.ui.MainActivity", "exported": true, "actions": [], "deep_links": [], "is_launcher": true, "manifest_path": "vpapp/src/main/AndroidManifest.xml", "node_id": "activity:bench.openid4vp.ui.MainActivity"}
+{"type": "activity", "name": "bench.openid4vp.ui.ApiActivity", "exported": false, "actions": [], "deep_links": [], "is_launcher": false, "manifest_path": "vpapp/src/main/AndroidManifest.xml", "node_id": "activity:bench.openid4vp.ui.ApiActivity"}

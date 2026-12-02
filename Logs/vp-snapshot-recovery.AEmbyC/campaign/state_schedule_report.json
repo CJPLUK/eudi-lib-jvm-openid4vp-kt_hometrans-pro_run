@@ -1,0 +1,18 @@
+{
+  "live": "initial",
+  "states": [
+    {
+      "id": "initial",
+      "restorable": true,
+      "landing": "activity:MainActivity",
+      "pages": 1
+    },
+    {
+      "id": "fresh",
+      "restorable": true,
+      "landing": "activity:MainActivity",
+      "pages": 1
+    }
+  ],
+  "report": []
+}

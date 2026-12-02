@@ -1,0 +1,133 @@
+# proto-message: google.testing.platform.proto.api.core.TestSuiteResult
+# 2026-11-20T17:18:19.068846Z:
+test_suite_meta_data {
+  scheduled_test_case_count: 2
+  device {
+    id: "emulator-5556"
+    friendly_name: "primary"
+  }
+}
+test_status: PASSED
+test_result {
+  test_case {
+    test_class: "ButtonInstrumentedTest"
+    test_package: "bench.tests"
+    test_method: "runButtonInvokesLibraryConstructor"
+    start_time {
+      seconds: 1795195095
+      nanos: 558000000
+    }
+    end_time {
+      seconds: 1795195096
+      nanos: 513000000
+    }
+    device {
+      id: "emulator-5556"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Volumes/AndroidDev/Projects/eudi-bench/vpapp/build/outputs/androidTest-results/connected/debug/EUDI_API_35(AVD) - 15/logcat-bench.tests.ButtonInstrumentedTest-runButtonInvokesLibraryConstructor.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Volumes/AndroidDev/Projects/eudi-bench/vpapp/build/outputs/androidTest-results/connected/debug/EUDI_API_35(AVD) - 15/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Volumes/AndroidDev/Projects/eudi-bench/vpapp/build/outputs/androidTest-results/connected/debug/EUDI_API_35(AVD) - 15/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Volumes/AndroidDev/Projects/eudi-bench/vpapp/build/outputs/androidTest-results/connected/debug/EUDI_API_35(AVD) - 15/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "ButtonInstrumentedTest"
+    test_package: "bench.tests"
+    test_method: "everyCatalogEntryAppearsAsButton"
+    start_time {
+      seconds: 1795195097
+      nanos: 178000000
+    }
+    end_time {
+      seconds: 1795195097
+      nanos: 917000000
+    }
+    device {
+      id: "emulator-5556"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Volumes/AndroidDev/Projects/eudi-bench/vpapp/build/outputs/androidTest-results/connected/debug/EUDI_API_35(AVD) - 15/logcat-bench.tests.ButtonInstrumentedTest-everyCatalogEntryAppearsAsButton.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Volumes/AndroidDev/Projects/eudi-bench/vpapp/build/outputs/androidTest-results/connected/debug/EUDI_API_35(AVD) - 15/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Volumes/AndroidDev/Projects/eudi-bench/vpapp/build/outputs/androidTest-results/connected/debug/EUDI_API_35(AVD) - 15/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Volumes/AndroidDev/Projects/eudi-bench/vpapp/build/outputs/androidTest-results/connected/debug/EUDI_API_35(AVD) - 15/cpuinfo"
+    }
+  }
+}
+output_artifact {
+  label {
+    label: "test-results.log"
+    namespace: "com.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriver"
+  }
+  source_path {
+    path: "/Volumes/AndroidDev/Projects/eudi-bench/vpapp/build/outputs/androidTest-results/connected/debug/EUDI_API_35(AVD) - 15/testlog/test-results.log"
+  }
+  type: TEST_DATA
+  mime_type: "text/plain"
+}

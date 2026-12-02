@@ -1,0 +1,16 @@
+{
+  "projectName": "HomeTransPostLoop",
+  "projectPath": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06",
+  "checkPath": "",
+  "fix": false,
+  "fixSelected": false,
+  "npmPath": "npm",
+  "npmInstallDir": "/var/folders/local/temp/T/hometrans-homecheck/661d481472a4/round_1/ext",
+  "reportDir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/homecheck/round_1/report",
+  "product": "default",
+  "language": "en",
+  "checkProject": true,
+  "sdksThirdParty": [],
+  "ohosSdkPath": "/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/ets",
+  "hmsSdkPath": "/Applications/DevEco-Studio.app/Contents/sdk/default/hms/ets"
+}

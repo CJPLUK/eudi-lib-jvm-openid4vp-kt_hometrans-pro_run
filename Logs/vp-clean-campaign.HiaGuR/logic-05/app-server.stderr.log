@@ -1,0 +1,5 @@
+{"timestamp":"2026-12-02T12:08:30.844685Z","level":"WARN","fields":{"message":"ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/"},"target":"codex_skills::interface"}
+{"timestamp":"2026-12-02T12:08:30.844732Z","level":"WARN","fields":{"message":"ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/"},"target":"codex_skills::interface"}
+{"timestamp":"2026-12-02T12:08:30.981538Z","level":"ERROR","fields":{"message":"failed to load skill /Users/local-user/.codex/skills/a2h-app-migrate/SKILL.md: invalid YAML: did not find expected key at line 2 column 592, while parsing a block mapping"},"target":"codex_core::session::session"}
+{"timestamp":"2026-12-02T12:08:33.463409Z","level":"WARN","fields":{"message":"ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/"},"target":"codex_skills::interface"}
+{"timestamp":"2026-12-02T12:08:33.480360Z","level":"WARN","fields":{"message":"ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/"},"target":"codex_skills::interface"}

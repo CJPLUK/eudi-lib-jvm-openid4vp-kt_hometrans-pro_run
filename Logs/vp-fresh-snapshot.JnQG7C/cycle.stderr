@@ -1,0 +1,29 @@
+run_cycle: restore-initial after the failure did not run (stage failed: d_prereqs.mjs restore-initial --config /Volumes/AndroidDev/Logs/vp-fresh-snapshot.JnQG7C/campaign/config.json
+ei/tool/skills/a2h-utg-explorer/scripts/utg_explorer/adapters.mjs:1487
+        throw new AdapterError('restore_app_data failed before any app data was removed: '
+              …ans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/d_prereqs.mjs:802:97
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at async node:internal/modules/esm/loader:643:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.19.0
+); run `node d_prereqs.mjs restore-initial --config /Volumes/AndroidDev/Logs/vp-fresh-snapshot.JnQG7C/campaign/config.json` before handing the device back
+stage failed: d_prereqs.mjs restore-initial --config /Volumes/AndroidDev/Logs/vp-fresh-snapshot.JnQG7C/campaign/config.json
+ei/tool/skills/a2h-utg-explorer/scripts/utg_explorer/adapters.mjs:1487
+        throw new AdapterError('restore_app_data failed before any app data was removed: '
+              ^
+
+AdapterError: restore_app_data failed before any app data was removed: tar did not finish the unpack
+    at DeviceAdapter.act (file:///Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/utg_explorer/adapters.mjs:1487:15)
+    at file:///Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/d_prereqs.mjs:313:16
+    at deviceLock (file:///Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/utg_explorer/task_runner.mjs:157:16)
+    at restoreInitial (file:///Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/d_prereqs.mjs:309:12)
+    at main (file:///Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/d_prereqs.mjs:790:62)
+    at runMain (file:///Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/utg_explorer/_py.mjs:2036:9)
+    at file:///Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/d_prereqs.mjs:802:97
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at async node:internal/modules/esm/loader:643:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.19.0
+

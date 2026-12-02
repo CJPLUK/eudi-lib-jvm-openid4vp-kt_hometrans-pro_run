@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "validation_status": "complete",
+  "blocking_errors": [],
+  "warnings": [],
+  "terminate_workflow": false,
+  "next_action": null,
+  "homegraph_dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/arch_generate/source_homegraph",
+  "homegraph_required": false,
+  "homegraph_status": "generated",
+  "effective_android_repo": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r04",
+  "usable_documents": [
+    "docs/BenchConsole.md",
+    "docs/PresentationProtocol.md",
+    "docs/RequestResolution.md"
+  ],
+  "unusable_documents": [],
+  "module_map_present": true,
+  "artifact_sha256": {
+    "status.json": "cf21bd77a546ae818ba2c48de9d76c2d8016f5ed75d013fe7713b3bc398d5a5c",
+    "docs/BenchConsole.md": "ad580e3a016a1c9f7adee614961336154f2499c0b8df82efef2cf667e3bf121d",
+    "docs/PresentationProtocol.md": "66bdfcd0c261441633f7dad75a12ddf7f649cd7eb3010cb1a082b8044d4c6221",
+    "docs/RequestResolution.md": "268dff16436dfa4bcbe440dfff5a184a94eddb3be1665d085dd21cb4e7757e7a",
+    "core_facts.json": "a921103ad7820632f5ef1c894b1107719effafa9074bbbd73a4188a0c9340148",
+    "processing_order.json": "1e610471ae30e85ebfdd13bb6cb88172dc1dd051a41cabd02f628dd682f34998",
+    "module_map.json": "9109faf76305758dc62bea36557b99aaea187b9c0f913107cf83406a7a04b24e"
+  },
+  "semantic_review": {
+    "performed_by_script": false,
+    "note": "This validator checks persistence, minimal usability, path safety, and failure policy only."
+  }
+}

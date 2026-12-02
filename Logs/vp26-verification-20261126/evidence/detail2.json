@@ -1,0 +1,129 @@
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "Text",
+        "text": "Client.Preregistered.legalName",
+        "bounds": [
+          32,
+          157,
+          1248,
+          260
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "type": "Text",
+        "text": "val legalName: String",
+        "bounds": [
+          32,
+          260,
+          1248,
+          363
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "type": "Text",
+        "text": "源码：openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt:41",
+        "bounds": [
+          32,
+          362,
+          1248,
+          586
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "type": "Text",
+        "text": "参数与类型：\n_receiver: eu.europa.ec.eudi.openid4vp.Client.Preregistered",
+        "bounds": [
+          32,
+          586,
+          1248,
+          876
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "id": "api-arguments",
+        "type": "TextArea",
+        "text": "{\n    \"_receiver\": {\"$ref\":\"@1\"}\n}",
+        "bounds": [
+          32,
+          876,
+          1248,
+          1328
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "type": "Text",
+        "text": "复杂参数可填构造器字段；接口可填 {\"$type\":\"完整具体类型名\", ...字段} 或现有对象引用。省略的可选构造参数使用库默认值。HTTP 客户端默认使用真实网络；填写 responses 可指定可复现的模拟响应。",
+        "bounds": [
+          32,
+          1328,
+          1248,
+          1684
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "type": "Button",
+        "bounds": [
+          32,
+          1684,
+          1248,
+          1852
+        ],
+        "clickable": true,
+        "children": [
+          {
+            "type": "Text",
+            "text": "运行 Client.Preregistered.legalName",
+            "bounds": [
+              60,
+              1740,
+              1220,
+              1797
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "type": "Text",
+        "bounds": [
+          32,
+          1852,
+          1248,
+          1955
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      }
+    ]
+  }
+]
+
+New cli version 1.3.13-alpha available, run `devecocli update` to update
+New docs version 1.3.13-alpha available, run `devecocli docs update` to upgrade

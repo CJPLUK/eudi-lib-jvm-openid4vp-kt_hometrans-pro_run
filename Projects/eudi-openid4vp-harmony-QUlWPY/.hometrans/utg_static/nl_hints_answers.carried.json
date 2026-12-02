@@ -1,0 +1,13 @@
+{
+ "items": [
+  {
+   "key": "Api|activity:ApiActivity",
+   "nl_hint": "Tap the first row.",
+   "action_override": "",
+   "not_clickable": false,
+   "evidence": "vpapp/src/main/kotlin/Activities.kt:50",
+   "carried_from": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/app-migrate/utg_static"
+  }
+ ],
+ "generated_by": "carry_answers.mjs"
+}

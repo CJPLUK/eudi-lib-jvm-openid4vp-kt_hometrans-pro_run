@@ -1,0 +1,21 @@
+from pathlib import Path
+import subprocess,hashlib,json,re,time,sys
+d=Path(__file__).resolve().parent
+app,test=map(Path,sys.argv[1:])
+adb=str(d/'device-bin/adb')
+serial='emulator-5680';pkg='eu.eudi.bench.openid4vp'
+def call(*args,timeout=90):
+ cp=subprocess.run([adb,'-s',serial,*args],capture_output=True,text=True,timeout=timeout)
+ assert cp.returncode==0,(args,cp.returncode,cp.stderr)
+ return cp.stdout.strip()
+assert call('emu','avd','name').splitlines()[0]=='VP_HiaGuR_r01'
+assert not call('shell','pm','list','packages',pkg)
+assert 'Success' in call('install','-t',str(app))
+assert 'Success' in call('install','-t',str(test))
+runner=call('shell','pm','list','instrumentation')
+component=next(row.split()[0].split(':',1)[1] for row in runner.splitlines() if '(target='+pkg+')' in row)
+out=call('shell','am','instrument','-w',component,timeout=300)
+(d/'device-button-tests.log').write_text(out+'\n')
+assert re.search(r'^OK \(5 tests\)\s*$',out,re.M),out[-1500:]
+(d/'device-regression.json').write_text(json.dumps({'test_result':'5/5','serial':serial,'apk_sha256':hashlib.sha256(app.read_bytes()).hexdigest(),'test_apk_sha256':hashlib.sha256(test.read_bytes()).hexdigest()},indent=2)+'\n')
+print(out)

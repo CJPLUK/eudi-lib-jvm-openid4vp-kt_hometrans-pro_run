@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "build": "SUCCESS",
+  "commit": null,
+  "fixes": 0,
+  "report": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/wave_1/build/build-fix-report.md",
+  "note": "本次主工程devecocli build exit0，1轮0修复；unsigned HAP复制核验，build-profile未改；G1未合并，非协议或设备验收。"
+}

@@ -1,0 +1,177 @@
+diff --git a/features/apibench/src/main/ets/arguments/PublicTypeDecoder.ets b/features/apibench/src/main/ets/arguments/PublicTypeDecoder.ets
+index 1f33543..538875f 100644
+--- a/features/apibench/src/main/ets/arguments/PublicTypeDecoder.ets
++++ b/features/apibench/src/main/ets/arguments/PublicTypeDecoder.ets
+@@ -88,7 +88,8 @@ export class PublicTypeDecoder {
+     if (['Map', 'kotlin.collections.Map'].includes(base)) { return value.typeName === 'java.util.LinkedHashMap'; }
+     return false;
+   }
+-  decode(type: string, json: V, label: string, depth: number = 0, owner: string = '', packageName: string = ROOT.substring(0, ROOT.length - 1)): V {
++  decode(type: string, rawJson: V | undefined, label: string, depth: number = 0, owner: string = '', packageName: string = ROOT.substring(0, ROOT.length - 1)): V {
++    const json: V = rawJson ?? V.nullValue();
+     if (depth >= 16) { throw new Error(`Input nesting too deep at ${label}. Use an object reference from an earlier API call.`); }
+     if (json.has('$ref')) {
+       const id = json.get('$ref').content(); const value = processObjectPool.find(id) as V;
+@@ -123,7 +124,7 @@ export class PublicTypeDecoder {
+       case 'Any': case 'kotlin.Any': case 'JsonElement': return json;
+       case 'JsonObject': return json.kind === 'object' ? json : V.object('kotlinx.serialization.json.JsonObject');
+       case 'JsonArray': return json.kind === 'array' ? json : V.array([], 'kotlinx.serialization.json.JsonArray');
+-      case 'JsonPrimitive': return ['string', 'integer', 'number', 'boolean', 'null'].includes(json.kind) ? json : V.string('');
++      case 'JsonPrimitive': return rawJson === undefined ? V.string('') : ['string', 'integer', 'number', 'boolean', 'null'].includes(json.kind) ? json : V.string('');
+       case 'URI': case 'URL': return V.string(checkUri(text ?? 'https://issuer.example'), base === 'URI' ? 'java.net.URI' : 'java.net.URL');
+       case 'Instant': return instant(text ?? new Date().toISOString());
+       case 'Duration': return parseDuration(text ?? 'PT5M');
+@@ -163,11 +164,13 @@ export class PublicTypeDecoder {
+         return result;
+       }
+       case 'List': case 'Collection': case 'Iterable': case 'Set': {
+-        const values = json.kind === 'array' ? json.items.map((item: V) => this.decode(parameters[0] ?? 'String', item, label, depth + 1, owner, packageName)) : [];
++        if (json.kind !== 'array') { throw new Error(`${label} expects an array for ${base}`); }
++        const values = json.items.map((item: V) => this.decode(parameters[0] ?? 'String', item, label, depth + 1, owner, packageName));
+         return V.array(base === 'Set' ? values.filter((item: V, i: number) => values.findIndex((candidate: V) => item.equal(candidate)) === i) : values,
+           base === 'Set' ? 'java.util.LinkedHashSet' : 'java.util.ArrayList');
+       }
+       case 'Map': {
++        if (json.kind !== 'object') { throw new Error(`${label} expects an object for Map`); }
+         const result = V.object('java.util.LinkedHashMap');
+         json.fields.forEach((value: V, key: string) => {
+           const decodedKey = this.decode(parameters[0] ?? 'String', V.string(key), label, depth + 1, owner, packageName);
+@@ -176,7 +179,7 @@ export class PublicTypeDecoder {
+       }
+       case 'Pair':
+         if (json.kind !== 'array') { throw new Error(`${label} expects [first, second]`); }
+-        if (json.items.length < 2) { throw new Error(`${label}: index out of bounds`); }
++        if (json.items.length !== 2) { throw new Error(`${label} expects exactly two elements`); }
+         return V.pair(this.decode(parameters[0], json.items[0], label, depth + 1, owner, packageName),
+           this.decode(parameters[1], json.items[1], label, depth + 1, owner, packageName));
+     }
+@@ -214,7 +217,7 @@ export class PublicTypeDecoder {
+     const constructor = constructors[0]; const fields = new Map<string, V>();
+     constructor.parameters.forEach((parameter: ParameterSchema) => {
+       fields.set(parameter.name, parameter.optional && !json.has(parameter.name) ? defaultConstructorField(schema.qualifiedName, parameter.name) :
+-        this.decode(parameter.type, json.get(parameter.name), `${label}.${parameter.name}`, depth + 1, schema.name, constructor.packageName));
++        this.decode(parameter.type, json.fields.get(parameter.name), `${label}.${parameter.name}`, depth + 1, schema.name, constructor.packageName));
+     });
+     return model(schema.qualifiedName, fields);
+   }
+diff --git a/features/apibench/src/main/ets/invocation/ModelInvocation.ets b/features/apibench/src/main/ets/invocation/ModelInvocation.ets
+index 9e6f47c..efb4aab 100644
+--- a/features/apibench/src/main/ets/invocation/ModelInvocation.ets
++++ b/features/apibench/src/main/ets/invocation/ModelInvocation.ets
+@@ -18,10 +18,12 @@ export class ModelInvocation {
+         const value = V.object(parameter?.type ?? callback); value.kind = 'callback'; value.fields.set('$return', input.get(name).get('$return'));
+         value.fields.set('returnType', V.string(callback)); decoded.set(name, value);
+       } else if (parameter?.vararg) {
+-        const values = input.get(name).kind === 'array' ? input.get(name).items : [];
++        const collection = input.get(name);
++        if (collection.kind !== 'array') { throw new Error(`${name} expects an array for vararg`); }
++        const values = collection.items;
+         decoded.set(name, V.array(values.map((value: V) => this.decoder.decode(parameter.type, value, name, 0, call.owner, call.packageName))));
+       } else {
+-        decoded.set(name, this.decoder.decode(parameter?.type ?? type.content(), input.get(name), name, 0, call.owner, call.packageName));
++        decoded.set(name, this.decoder.decode(parameter?.type ?? type.content(), input.fields.get(name), name, 0, call.owner, call.packageName));
+       }
+     });
+     return decoded;
+diff --git a/features/apibench/src/main/ets/invocation/PublicInvocation.ets b/features/apibench/src/main/ets/invocation/PublicInvocation.ets
+index a91b9be..06b97ed 100644
+--- a/features/apibench/src/main/ets/invocation/PublicInvocation.ets
++++ b/features/apibench/src/main/ets/invocation/PublicInvocation.ets
+@@ -67,7 +67,7 @@ export class PublicInvocation {
+       return model((mdoc ? 'dcql.DCQLMetaMsoMdocExtensions' : 'dcql.DCQLMetaSdJwtVcExtensions'), namedFields([mdoc ? 'doctypeValue' : 'vctValues'],
+         [mdoc ? wrapped('dcql.MsoMdocDocType', meta.get('doctype_value')) : meta.get('vct_values')]));
+     }
+-    if (call.name === 'legalName') {
++    if (call.name === 'legalName' && call.kind === 'function' && call.owner === '' && bound.has('_extension')) {
+       if (extension.typeName.endsWith('.Preregistered')) { return extension.get('legalName'); }
+       const cert = extension.typeName === 'java.security.cert.X509Certificate' ? extension : extension.get('cert');
+       if (cert.isNull()) { return V.nullValue(); }
+diff --git a/features/openidpresentation/src/main/ets/dcql/ModelOperations.ets b/features/openidpresentation/src/main/ets/dcql/ModelOperations.ets
+index 1135a9f..f07726e 100644
+--- a/features/openidpresentation/src/main/ets/dcql/ModelOperations.ets
++++ b/features/openidpresentation/src/main/ets/dcql/ModelOperations.ets
+@@ -67,7 +67,7 @@ export function modelOperation(owner: string, name: string, receiver: V, args: M
+     }
+     if (name === 'mergeOrNull') {
+       if (extension.items.length === 0) { return V.nullValue(); }
+-      return wrapped('Scope', V.string(extension.items.reduce((text: string, item: V) => text + ' ' + item.scalar(), '')));
++      return wrapped('Scope', V.string(extension.items.map((item: V) => item.scalar()).join(' ')));
+     }
+   }
+   if (owner === 'ClientIdPrefix.Companion' && name === 'make') {
+diff --git a/products/entry/src/main/ets/pages/MainPage.ets b/products/entry/src/main/ets/pages/MainPage.ets
+index 366651e..4211220 100644
+--- a/products/entry/src/main/ets/pages/MainPage.ets
++++ b/products/entry/src/main/ets/pages/MainPage.ets
+@@ -1,5 +1,25 @@
+ import { ApiEntry, MainViewModel } from 'apibench';
+ 
++/** Immutable catalog rows; filtering replaces membership and notifies LazyForEach. */
++class ApiDirectoryDataSource implements IDataSource {
++  private entries: ApiEntry[] = [];
++  private listeners: DataChangeListener[] = [];
++
++  totalCount(): number { return this.entries.length; }
++  getData(index: number): ApiEntry { return this.entries[index]; }
++  registerDataChangeListener(listener: DataChangeListener): void {
++    if (!this.listeners.includes(listener)) { this.listeners.push(listener); }
++  }
++  unregisterDataChangeListener(listener: DataChangeListener): void {
++    const index = this.listeners.indexOf(listener);
++    if (index >= 0) { this.listeners.splice(index, 1); }
++  }
++  replace(entries: ApiEntry[]): void {
++    this.entries = entries;
++    this.listeners.forEach((listener: DataChangeListener) => listener.onDataReloaded());
++  }
++}
++
+ // Activities.kt:25–55: fixed header + single-line filter + weighted directory.
+ // EVIDENCE(窗口模式证据): 默认安全区布局，无系统栏高度读取 —— 推导见报告。
+ // EVIDENCE(位置锚点证据): 顺序 Column，无 position/offset，按钮由父宽居中 —— 推导见报告。
+@@ -10,6 +30,11 @@ import { ApiEntry, MainViewModel } from 'apibench';
+ export struct MainPage {
+   @Local vm: MainViewModel = new MainViewModel();
+   private directoryScroller: Scroller = new Scroller();
++  private directory: ApiDirectoryDataSource = new ApiDirectoryDataSource();
++
++  aboutToAppear(): void {
++    this.directory.replace(this.vm.visibleEntries);
++  }
+ 
+   private openApi(api: ApiEntry): void {
+     // Activities.kt:48: Intent extra is api_id, also consumed by ApiPage.
+@@ -78,7 +103,8 @@ export struct MainPage {
+         .cancelButton({ style: CancelButtonStyle.INVISIBLE })
+         .onChange((value: string) => {
+           this.vm.query = value;
+-          this.directoryScroller.scrollTo({ xOffset: 0, yOffset: 0 });
++          this.directory.replace(this.vm.visibleEntries);
++          if (this.directory.totalCount() > 0) { this.directoryScroller.scrollToIndex(0); }
+         })
+       Text(this.vm.countLabel)
+         .fontSize(16)
+@@ -87,16 +113,15 @@ export struct MainPage {
+         .width('100%')
+         .padding({ top: 3.809524, bottom: 3.809524 })
+         .copyOption(CopyOptions.InApp)
+-      Scroll(this.directoryScroller) {
+-        Column() {
+-          ForEach(this.vm.visibleEntries, (api: ApiEntry) => {
++      List({ scroller: this.directoryScroller }) {
++        LazyForEach(this.directory, (api: ApiEntry) => {
++          ListItem() {
+             this.apiButton(api)
+-          }, (api: ApiEntry) => api.id)
+-        }
+-        .width('100%')
+-        .alignItems(HorizontalAlign.Start)
+-        .padding({ left: 9.142857, right: 9.142857, top: 6.095238, bottom: 9.142857 })
++          }
++          .width('100%')
++        }, (api: ApiEntry) => api.id)
+       }
++      .padding({ left: 9.142857, right: 9.142857, top: 6.095238, bottom: 9.142857 })
+       .width('100%')
+       .layoutWeight(1)
+       .align(Alignment.TopStart)

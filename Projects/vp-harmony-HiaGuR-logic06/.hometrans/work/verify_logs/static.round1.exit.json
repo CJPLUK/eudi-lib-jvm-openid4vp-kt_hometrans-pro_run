@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "node",
+    "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-batch-ui-align/scripts/arkts_static_check.ts",
+    "--ets",
+    "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/entry/src/main/ets",
+    "--ets",
+    "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/features/*/src/main/ets",
+    "--ets",
+    "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/common/*/src/main/ets",
+    "--ets",
+    "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/products/*/src/main/ets",
+    "--resources",
+    "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/entry/src/main/resources",
+    "--resources",
+    "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/features/*/src/main/resources",
+    "--resources",
+    "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/common/*/src/main/resources",
+    "--resources",
+    "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/products/*/src/main/resources",
+    "--android",
+    "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r04",
+    "--sdk",
+    "/Applications/DevEco-Studio.app/Contents/sdk/default"
+  ],
+  "exit_code": 0
+}

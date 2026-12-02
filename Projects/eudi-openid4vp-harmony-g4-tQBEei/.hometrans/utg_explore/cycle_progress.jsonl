@@ -1,0 +1,17 @@
+{"at": 1795789819.8026187, "event": "call-start", "round": 1}
+{"at": 1795789819.8172743, "event": "stage-start", "stage": "d_prereqs.mjs initial", "round": 1}
+{"at": 1795789828.8174634, "event": "stage-end", "stage": "d_prereqs.mjs initial", "ok": true}
+{"at": 1795789828.8346977, "event": "phase-start", "scope": "", "phase": "p0-fresh"}
+{"at": 1795789828.850428, "event": "stage-start", "stage": "device_health.mjs ensure", "round": 1}
+{"at": 1795789828.898076, "event": "stage-end", "stage": "device_health.mjs ensure", "ok": true}
+{"at": 1795789828.919115, "event": "stage-start", "stage": "run_device.mjs /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/utg_explore", "round": 1}
+{"at": 1795789895.946249, "event": "stage-end", "stage": "run_device.mjs /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/utg_explore", "ok": true}
+{"at": 1795789895.9540055, "event": "phase-end", "scope": "", "phase": "p0-fresh", "result": "ok"}
+{"at": 1795789895.971345, "event": "stage-start", "stage": "report.mjs /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/utg_explore", "round": 1}
+{"at": 1795789896.2002554, "event": "stage-end", "stage": "report.mjs /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/utg_explore", "ok": true}
+{"at": 1795789896.2155333, "event": "stage-start", "stage": "d_prereqs.mjs snapshot", "round": 1}
+{"at": 1795789903.5908775, "event": "stage-end", "stage": "d_prereqs.mjs snapshot", "ok": false}
+{"at": 1795789903.5910041, "event": "call-failed", "error": "stage failed: d_prereqs.mjs snapshot --config /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/utg_explore/config.json\npshot_app_data failed: ${pkg} has ${Array.isArray(given) ? 'none of ' + wanted.join(', ') : 'no app data'}`); }\n                                ^\n\nAdapterErr…ipts/utg_explorer/_py.mjs:2036:9)\n    at file:///Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-utg-explorer/scripts/d_prereqs.mjs:802:97\n    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)\n    at async node:internal/modules/esm/loader:643:26\n\nNode.js v24.19.0\n"}
+{"at": 1795789903.6057208, "event": "stage-start", "stage": "d_prereqs.mjs restore-initial", "round": 1}
+{"at": 1795789904.8176765, "event": "stage-end", "stage": "d_prereqs.mjs restore-initial", "ok": true}
+{"at": 1795789904.8177516, "event": "restore-initial-after-failure"}

@@ -1,0 +1,5 @@
+stage failed: view_interactions-apply; see /Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/utg_static/view_interactions-apply.log
+[detect] package=eu.eudi.bench.openid4vp
+[detect]   registry: openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt:75
+[run] view_interactions-apply exit=1
+      [view_interactions] ERROR: source changed; extract and answer again

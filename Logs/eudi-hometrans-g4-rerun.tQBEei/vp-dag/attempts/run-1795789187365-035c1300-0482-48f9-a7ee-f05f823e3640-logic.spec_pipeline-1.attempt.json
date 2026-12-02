@@ -1,0 +1,28 @@
+{
+  "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:logic.spec_pipeline:1",
+  "file_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-logic.spec_pipeline-1",
+  "node": "logic.spec_pipeline",
+  "index": 1,
+  "generation": 0,
+  "status": "failed",
+  "started_at": "2026-11-27T14:42:57.309Z",
+  "request_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-logic.spec_pipeline-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-logic.spec_pipeline-1.result.json",
+  "attempt_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-logic.spec_pipeline-1.attempt.json",
+  "updated_at": "2026-11-27T15:09:49.948Z",
+  "stdout": "",
+  "stderr": "",
+  "result": {
+    "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:logic.spec_pipeline:1",
+    "status": "failed",
+    "reason": "all 1 groups failed; no code landed; specs_total=2 specs_done=0 specs_failed=2; groups_total=1 groups_done=0 groups_failed=1; final_build=SUCCESS; smoke=PASS; Finalization complete. check_spec_pipeline_done exit 3; unfinished=[]; report=/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/spec_pipeline_report.md",
+    "details": {
+      "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:logic.spec_pipeline:1",
+      "ok": false,
+      "set_vars": {},
+      "reason": "all 1 groups failed; no code landed; specs_total=2 specs_done=0 specs_failed=2; groups_total=1 groups_done=0 groups_failed=1; final_build=SUCCESS; smoke=PASS; Finalization complete. check_spec_pipeline_done exit 3; unfinished=[]; report=/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/spec_pipeline_report.md"
+    }
+  },
+  "outbox_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/outbox/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-logic.spec_pipeline-1.json",
+  "reason": "all 1 groups failed; no code landed; specs_total=2 specs_done=0 specs_failed=2; groups_total=1 groups_done=0 groups_failed=1; final_build=SUCCESS; smoke=PASS; Finalization complete. check_spec_pipeline_done exit 3; unfinished=[]; report=/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/spec_pipeline_report.md"
+}

@@ -1,0 +1,21 @@
+✔ logic.finalize records the source/target/trigger check from this run's coverage report (1.377958ms)
+✔ logic.finalize skips the build when the pipeline already built green (0.648125ms)
+✔ logic.finalize never leaves uncommitted build fixes behind (0.41475ms)
+✔ logic.finalize does not report a previous round's pipeline state when the logic lane was skipped (0.358ms)
+✔ logic.finalize does not build-fix or commit while pipeline groups are unfinished (M4) (0.341042ms)
+✔ check_spec_pipeline_done: exit 1 has one meaning, handled by when it is called (17.590708ms)
+✔ logic.finalize reports the feature list without describing its gaps (0.342292ms)
+✔ the incremental scope section is the one exception: scope pages with no SPEC are still listed (2.821542ms)
+✔ the page-specgen leaf keeps its gaps out of the app-migrate report (5.472292ms)
+✔ logic.finalize leaves terminal recording and DAG certification to the Runner (1.062833ms)
+✔ review.spec_gen: 重跑 says plainly that it does not refreeze the UTG snapshot (N12) (0.165916ms)
+✔ gates: rewind clears the producer's runner.reuse_if instead of conflating reuse with skip_if (L5) (0.197583ms)
+✔ ui-only keeps logic.finalize so soft_continue failures still get a report (L5) (0.278583ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 147.169292

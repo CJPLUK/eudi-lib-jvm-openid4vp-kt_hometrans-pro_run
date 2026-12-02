@@ -1,0 +1,9 @@
+{
+  "event_id": "4cd30bc1cd64a76b",
+  "plan_version": "p-2aeb486c",
+  "kind": "ledger",
+  "at": "2026-11-27T14:33:19.043Z",
+  "source": "waker",
+  "nonce": "03a5044992d94d62",
+  "detail": "startup reconcile changed the snapshot"
+}

@@ -1,0 +1,10 @@
+{
+  "attempt_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab:adopt.signing:1",
+  "status": "failed",
+  "reason": "仅模拟器，不要求 devecocli auth login；签名未生成",
+  "details": {
+    "attempt_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab:adopt.signing:1",
+    "ok": false,
+    "reason": "仅模拟器，不要求 devecocli auth login；签名未生成"
+  }
+}

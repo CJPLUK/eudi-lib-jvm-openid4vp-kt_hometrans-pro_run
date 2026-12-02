@@ -1,0 +1,13 @@
+{
+  "attempt_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8:discover.arch:1",
+  "status": "done",
+  "evidence": {
+    "host": {
+      "attempt_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8:discover.arch:1",
+      "ok": true,
+      "set_vars": {},
+      "project_design": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/project_design.md",
+      "note": "Generate scaffold validated; cold-start Smoke: PASS. G11 cleaned analysis intermediates; data/homegraph revalidation no longer possible, incremental baseline retained. PresentationProtocol broad symbol matches supplemented read-only source evidence."
+    }
+  }
+}

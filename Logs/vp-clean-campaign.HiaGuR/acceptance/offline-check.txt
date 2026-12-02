@@ -1,0 +1,1 @@
+OFFLINE PASS: source DCQL, real Android and recorded ArkUI public-key results, typed signed-chain references, ES256 vectors, historical closure, 16 negative controls. Device cases executed: 0.

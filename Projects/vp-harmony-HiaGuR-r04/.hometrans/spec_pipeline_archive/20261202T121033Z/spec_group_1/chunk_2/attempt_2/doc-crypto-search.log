@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "catalog": "harmonyos-references",
+ "query": "@ohos.security.cryptoFramework",
+ "hits": [
+  {
+   "title": "@ohos.security.cryptoFramework (加解密算法库框架)",
+   "documentId": "harmonyos-references/harmonyos-references/API参考/系统/安全/Crypto_Architecture_Kit_加解密算法框架服务/ArkTS_API/ohos_security_cryptoFramework_加解密算法库框架/js-apis-cryptoframework",
+   "section": "CipherSpecItem^10+^",
+   "snippet": "phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ 表示加解密参数的枚举。这些参数支持通过 setCipherSpec 接口设置，通过 getCipherSpec 接口获取。 当前只支持RSA算法和SM2算法，详细规格请参考 加解密规格 。 元服务API： 从API version 12开始，该接口支持在元服务中使用。 名称 值..."
+  },
+  {
+   "title": "@ohos.security.cert (证书模块)",
+   "documentId": "harmonyos-references/harmonyos-references/API参考/系统/安全/Device_Certificate_Kit_设备证书服务/ArkTS_API/ohos_security_cert_证书模块/js-apis-cert",
+   "section": null,
+   "snippet": "@ohos.security.cert (证书模块) phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ 证书算法库框架提供证书相关接口。其中，依赖加解密算法库框架的基础算法能力的部分，详细接口说明可参考 @ohos.security.cryptoFramework (加解密算法库框架) 。 说明 本模块首批接口从API..."
+  },
+  {
+   "title": "ArkTS API",
+   "documentId": "harmonyos-references/harmonyos-references/API参考/系统/安全/Crypto_Architecture_Kit_加解密算法框架服务/ArkTS_API/crypto-architecture-arkts",
+   "section": null,
+   "snippet": "@ohos.security.cryptoFramework (加解密算法库框架) 已停止维护的接口"
+  }
+ ]
+}

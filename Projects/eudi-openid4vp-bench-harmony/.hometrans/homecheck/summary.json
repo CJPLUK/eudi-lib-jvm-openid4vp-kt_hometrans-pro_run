@@ -1,0 +1,24 @@
+{
+  "schema": "homecheck_postloop/v1",
+  "mode": "gate",
+  "runId": "579817ba-c9b3-47d3-8d28-4d083c39c789",
+  "homecheckVersion": "2.0.0-next.0",
+  "ruleSets": [
+    "plugin:@arkui-semantic-correctness/all",
+    "plugin:@correctness/all",
+    "plugin:@hometrans/all"
+  ],
+  "rounds": 1,
+  "errorsBefore": 0,
+  "errorsAfter": 0,
+  "warningsBefore": 0,
+  "warningsAfter": 0,
+  "warningsAccepted": 0,
+  "fixed": 0,
+  "suppressed": 0,
+  "remaining": 0,
+  "remainingWarnings": 0,
+  "build": "SUCCESS",
+  "status": "pass",
+  "note": "Native scan exit 0 with scan.outcome=success. Round 1 is the closing verification; no repairs or source changes. Build was not rerun: unchanged clean tree is the B3 built SUCCESS scaffold. This gate does not establish migrated feature delivery."
+}

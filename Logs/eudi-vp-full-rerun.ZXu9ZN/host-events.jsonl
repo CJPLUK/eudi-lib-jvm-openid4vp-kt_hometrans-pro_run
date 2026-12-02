@@ -1,0 +1,1 @@
+{"time": "2026-11-27T15:27:38.151Z", "event": "runner/stopped", "run_id": "run-1795793256158-4fb9fef5-edac-409a-8e92-c12148968722", "node": "bootstrap", "status": "failed", "code": "HARD_STOP", "exit_code": 4, "ledger_started": false, "semantic_host_started": false}

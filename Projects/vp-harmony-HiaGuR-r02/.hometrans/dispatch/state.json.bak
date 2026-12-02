@@ -1,0 +1,132 @@
+{
+  "runId": "r-e1eab1",
+  "concurrency": 10,
+  "plan": {
+    "wave": 1,
+    "concurrency": 10,
+    "groups": [
+      "1"
+    ],
+    "units": [
+      "chunk:g1c1",
+      "chunk:g1c2"
+    ]
+  },
+  "units": {
+    "resolver:g1": {
+      "unitId": "resolver:g1",
+      "group": "1",
+      "phase": "resolver",
+      "chunkIndex": null,
+      "planned": false,
+      "state": "closed",
+      "attempt": 0,
+      "claimGen": null,
+      "token": null,
+      "wtGen": 0,
+      "intent": false,
+      "session": null,
+      "claimedAt": null,
+      "lastBeat": null,
+      "lastProgress": null,
+      "submittedAt": null,
+      "lastOrphan": null,
+      "lastEventAt": "2026-11-30T12:43:14.394Z",
+      "contentAttempts": 0,
+      "dispatchAttempts": 0,
+      "baseHead": null,
+      "baseDirty": [],
+      "hasArtifact": false,
+      "lastArtifact": null,
+      "lateEvents": [],
+      "runId": null,
+      "closeReason": "group-failed",
+      "lastSubmitKey": null
+    },
+    "chunk:g1c1": {
+      "unitId": "chunk:g1c1",
+      "group": "1",
+      "phase": "chunk",
+      "chunkIndex": 1,
+      "planned": true,
+      "state": "done",
+      "attempt": 1,
+      "claimGen": "2026-11-30T12:20:29.606Z-58d0",
+      "token": "e857c1",
+      "wtGen": 0,
+      "intent": true,
+      "session": "/root/logic_g1c1",
+      "claimedAt": "2026-11-30T12:20:29.606Z",
+      "lastBeat": "2026-11-30T12:25:46.304Z",
+      "lastProgress": "2026-11-30T12:25:46.632Z",
+      "submittedAt": "2026-11-30T12:25:46.632Z",
+      "lastOrphan": null,
+      "lastEventAt": "2026-11-30T12:25:46.794Z",
+      "contentAttempts": 0,
+      "dispatchAttempts": 0,
+      "baseHead": "1c5e0878162f698291ef5b78c1312c93d33c09db",
+      "baseDirty": [],
+      "hasArtifact": true,
+      "lastArtifact": "2026-11-30T12:25:46.460Z",
+      "lateEvents": [],
+      "runId": "r-e1eab1",
+      "closeReason": null,
+      "lastSubmitKey": "1|2026-11-30T12:20:29.606Z-58d0|e857c1|completed"
+    },
+    "chunk:g1c2": {
+      "unitId": "chunk:g1c2",
+      "group": "1",
+      "phase": "chunk",
+      "chunkIndex": 2,
+      "planned": true,
+      "state": "closed",
+      "attempt": 2,
+      "claimGen": "2026-11-30T12:32:31.516Z-8175",
+      "token": "ad5b90",
+      "wtGen": 0,
+      "intent": true,
+      "session": "/root/logic_g1c2_retry",
+      "claimedAt": "2026-11-30T12:32:31.516Z",
+      "lastBeat": "2026-11-30T12:42:34.677Z",
+      "lastProgress": "2026-11-30T12:43:14.080Z",
+      "submittedAt": null,
+      "lastOrphan": null,
+      "lastEventAt": "2026-11-30T12:43:14.230Z",
+      "contentAttempts": 2,
+      "dispatchAttempts": 0,
+      "baseHead": "62575a0fa12f1f8ead1662184ec4ef59cb29c13c",
+      "baseDirty": [
+        "features/presentationprotocol/src/main/ets/queries/ClaimPath.ets",
+        "features/presentationprotocol/src/main/ets/queries/Dcql.ets"
+      ],
+      "hasArtifact": false,
+      "lastArtifact": null,
+      "lateEvents": [],
+      "runId": "r-e1eab1",
+      "closeReason": "content-exhausted",
+      "lastSubmitKey": "2|2026-11-30T12:32:31.516Z-8175|ad5b90|failed"
+    }
+  },
+  "groups": {
+    "1": {
+      "id": "1",
+      "wtGen": 0,
+      "status": "failed",
+      "mergeQueued": false,
+      "landed": null,
+      "noop": false,
+      "provisioned": true,
+      "base": "1c5e0878162f698291ef5b78c1312c93d33c09db",
+      "worktree": "/Volumes/AndroidDev/Projects/wt/vp-harmony-HiaGuR-r02/g1r0",
+      "branch": "specpipe/g1r0",
+      "history": [
+        {
+          "wtGen": 0,
+          "base": "1c5e0878162f698291ef5b78c1312c93d33c09db",
+          "worktree": "/Volumes/AndroidDev/Projects/wt/vp-harmony-HiaGuR-r02/g1r0",
+          "branch": "specpipe/g1r0"
+        }
+      ]
+    }
+  }
+}

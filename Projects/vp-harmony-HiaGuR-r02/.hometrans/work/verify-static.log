@@ -1,0 +1,7 @@
+arkts_static_check — 扫描 8 个 .ets 文件(4 个模块: products/vpworkbench, features/apiworkbench, features/presentationprotocol, common/runtimeservices)
+
+[GATE] 零歧义缺陷,必须清零 —— 0 条
+  (none)
+
+[CANDIDATES] 仅供人工核对,不判定对错 —— 0 条
+  (none)

@@ -1,0 +1,139 @@
+{
+  "page_id": "page_0002_ApiActivity",
+  "static_node": "activity:ApiActivity",
+  "kind": "activity",
+  "label": "ApiActivity",
+  "declared_at": "vpapp/src/main/AndroidManifest.xml",
+  "activity_info": {
+    "activity": "bench.openid4vp.ui.ApiActivity",
+    "window": "main"
+  },
+  "screenshot": "page_0002_ApiActivity/screenshot.png",
+  "view_xml": "page_0002_ApiActivity/view.xml",
+  "screenshots": [
+    "page_0002_ApiActivity/screenshot.png"
+  ],
+  "view_xmls": [
+    "page_0002_ApiActivity/view.xml"
+  ],
+  "clickable_count": 2,
+  "clickable_elements": [
+    {
+      "class": "android.widget.EditText",
+      "resource-id": "",
+      "text": "{}",
+      "content-desc": "",
+      "bounds": "[24,611][1056,949]",
+      "long-clickable": true,
+      "scroll_index": 0
+    },
+    {
+      "class": "android.widget.Button",
+      "resource-id": "",
+      "text": "运行 RequestValidationError.UnsupportedClientIdPrefix",
+      "content-desc": "",
+      "bounds": "[24,1213][1056,1339]",
+      "long-clickable": false,
+      "scroll_index": 0
+    }
+  ],
+  "click_path": [
+    {
+      "action": "launch",
+      "label": null,
+      "target_id": "activity:MainActivity",
+      "target_kind": "activity",
+      "guard": null,
+      "launch": {
+        "type": "component",
+        "component_fqn": "bench.openid4vp.ui.MainActivity"
+      }
+    },
+    {
+      "action": "tap",
+      "label": "Api",
+      "target_id": "activity:ApiActivity",
+      "target_kind": "activity",
+      "guard": null,
+      "label_source": "code-name",
+      "nl_hint": "点击任意一个 API 条目"
+    }
+  ],
+  "breadcrumb": "Api",
+  "click_path_text": "点击任意一个 API 条目",
+  "came_from": {
+    "type": "click_point",
+    "x": 540,
+    "y": 719,
+    "row": {
+      "class": "android.widget.Button",
+      "resource_id": "",
+      "text": "RequestValidationError.UnsupportedClientIdPrefix\nopenid4vp_144",
+      "content_desc": "",
+      "bounds": [
+        48,
+        654,
+        1032,
+        784
+      ]
+    }
+  },
+  "identity": {
+    "status": "verified",
+    "static_id": "activity:ApiActivity",
+    "reason": "exact-activity",
+    "anchors": [
+      "bench.openid4vp.ui.ApiActivity"
+    ]
+  },
+  "environment_id": "default",
+  "scroll_completeness": "no-container",
+  "source": {
+    "backend": "a2h-utg-explorer",
+    "observation_ids": [
+      "fd36a53b431740c2b1eb4b68e030e8cf"
+    ],
+    "scroll_completeness": "no-container"
+  },
+  "scroll": {
+    "outcome": "no-container",
+    "frames": 0,
+    "container": null,
+    "unswept_containers": [],
+    "abort_reason": null
+  },
+  "device_info": {
+    "dpi": 420,
+    "density": 2.625,
+    "density_source": "wm density (physical)",
+    "width_px": 1080,
+    "height_px": 2400,
+    "raw": {
+      "wm_density": "Physical density: 420\n",
+      "wm_size": "Physical size: 1080x2400\n"
+    },
+    "status_bar_px": 128
+  },
+  "capture_quality": {
+    "page_id": "page_0002_ApiActivity",
+    "verdict": "accepted",
+    "level": "rich",
+    "reasons": [],
+    "frame": "screenshot.png",
+    "ink_ratio": 0.16908,
+    "bg_ratio": 0.82352,
+    "frames": [
+      {
+        "file": "screenshot.png",
+        "verdict": "accepted",
+        "level": "rich",
+        "ink_ratio": 0.16908,
+        "dhash": "000000100100d100"
+      }
+    ],
+    "usable_frames": [
+      "screenshot.png"
+    ],
+    "written_at": "2026-11-30T11:29:02.638Z"
+  }
+}

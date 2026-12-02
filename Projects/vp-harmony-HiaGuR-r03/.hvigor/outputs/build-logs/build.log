@@ -1,0 +1,1441 @@
+[2026-11-30T12:54:59.320] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-11-30T12:54:59.331] [DEBUG] debug-file - env: daemon=true
+[2026-11-30T12:54:59.321] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  modelVersion: '6.1.1',
+  dependencies: {},
+  execution: {},
+  logging: {},
+  debugging: {},
+  nodeOptions: {}
+}
+[2026-11-30T12:54:59.494] [DEBUG] debug-file - hvigor java daemon: Starting java daemon. jvmXmxValue=512m, jarPath=/Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/lib/hvigor-java-daemon.jar
+[2026-11-30T12:54:59.494] [DEBUG] debug-file - hvigor java daemon: Read cache file, 
+    port=45050, pid=65007, sessionId exists=true
+[2026-11-30T12:54:59.494] [DEBUG] debug-file - hvigor java daemon: Killing existing java daemon by pid=65007
+[2026-11-30T12:54:59.543] [DEBUG] debug-file - session manager: set active socket. socketId=ewHpt0qpUKjQBQqpAAAB
+[2026-11-30T12:54:59.678] [DEBUG] debug-file - hvigor java daemon: tryConnect success
+[2026-11-30T12:54:59.718] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-11-30T12:54:59.721] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-11-30T12:54:59.721] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-11-30T12:54:59.721] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-11-30T12:54:59.723] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-11-30T12:54:59.724] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-11-30T12:54:59.728] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-11-30T12:54:59.728] [DEBUG] debug-file - Since current hvigor version 6.24.4 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-11-30T12:54:59.728] [DEBUG] debug-file - Cache service initialization finished in 1 ms 
+[2026-11-30T12:54:59.729] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/hvigorfile.ts
+[2026-11-30T12:55:00.368] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-30T12:55:00.368] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-30T12:55:00.368] [DEBUG] debug-file - Starting plugin build process
+[2026-11-30T12:55:00.368] [DEBUG] debug-file - App plugin prepare start...
+[2026-11-30T12:55:00.368] [DEBUG] debug-file - App plugin prepare end...
+[2026-11-30T12:55:00.368] [DEBUG] debug-file - App plugin creating...
+[2026-11-30T12:55:00.447] [DEBUG] debug-file - App plugin register hook start...
+[2026-11-30T12:55:00.447] [DEBUG] debug-file - App plugin register hook end...
+[2026-11-30T12:55:00.447] [DEBUG] debug-file - Plugin build process completed
+[2026-11-30T12:55:00.447] [DEBUG] debug-file - Start initialize project's product build option map with build mode debug.
+[2026-11-30T12:55:00.447] [DEBUG] debug-file - Picking option from product 'default' with build mode 'debug'.
+[2026-11-30T12:55:00.448] [DEBUG] debug-file - Product 'default' build option initialized
+[2026-11-30T12:55:00.448] [DEBUG] debug-file - End initialize project's product build option map with build mode 'debug'.
+[2026-11-30T12:55:00.448] [DEBUG] debug-file - Obtain build option for product 'default'in this build.
+[2026-11-30T12:55:00.457] [DEBUG] debug-file - No signingConfig found, initRemoteHspCache failed.
+[2026-11-30T12:55:00.458] [DEBUG] debug-file - Local scan or download HarmonyOS sdk components toolchains,ets,js,native,previewer
+[2026-11-30T12:55:00.462] [DEBUG] debug-file - Local scan or download hmscore sdk components toolchains,ets,native
+[2026-11-30T12:55:00.464] [DEBUG] debug-file - Start recording SDK configuration permission data.
+[2026-11-30T12:55:00.480] [DEBUG] debug-file - Sdk init in 23 ms 
+[2026-11-30T12:55:00.482] [DEBUG] debug-file - Project task initialization takes 2 ms 
+[2026-11-30T12:55:00.482] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-30T12:55:00.482] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/hvigorfile.ts
+[2026-11-30T12:55:00.482] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/hvigorfile.ts
+[2026-11-30T12:55:00.483] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/hvigorfile.ts
+[2026-11-30T12:55:00.487] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-30T12:55:00.487] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-30T12:55:00.487] [DEBUG] debug-file - Starting plugin build process
+[2026-11-30T12:55:00.488] [DEBUG] debug-file - Hap plugin creating...
+[2026-11-30T12:55:00.488] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-30T12:55:00.494] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=workbench, buildMode=debug
+[2026-11-30T12:55:00.494] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-30T12:55:00.494] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-30T12:55:00.494] [DEBUG] debug-file - Module 'workbench' target 'default' build option initialized
+[2026-11-30T12:55:00.494] [DEBUG] debug-file - Module 'workbench' target 'ohosTest' build option initialized
+[2026-11-30T12:55:00.495] [DEBUG] debug-file - End initialize module-target build option map, moduleName=workbench
+[2026-11-30T12:55:00.495] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=workbench, buildMode=release
+[2026-11-30T12:55:00.495] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-30T12:55:00.495] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-30T12:55:00.495] [DEBUG] debug-file - Module 'workbench' target 'default' build option initialized
+[2026-11-30T12:55:00.495] [DEBUG] debug-file - Module 'workbench' target 'ohosTest' build option initialized
+[2026-11-30T12:55:00.495] [DEBUG] debug-file - End initialize module-target build option map, moduleName=workbench
+[2026-11-30T12:55:00.495] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=workbench, buildMode=debug
+[2026-11-30T12:55:00.495] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-30T12:55:00.495] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-30T12:55:00.495] [DEBUG] debug-file - Module 'workbench' target 'default' build option initialized
+[2026-11-30T12:55:00.495] [DEBUG] debug-file - Module 'workbench' target 'ohosTest' build option initialized
+[2026-11-30T12:55:00.495] [DEBUG] debug-file - End initialize module-target build option map, moduleName=workbench
+[2026-11-30T12:55:00.495] [DEBUG] debug-file - Obtain build option for module 'workbench' target 'default'in this build.
+[2026-11-30T12:55:00.497] [DEBUG] debug-file - Module workbench task initialization takes 2 ms 
+[2026-11-30T12:55:00.497] [DEBUG] debug-file - Hap plugin register hook start...
+[2026-11-30T12:55:00.497] [DEBUG] debug-file - Hap plugin register hook end...
+[2026-11-30T12:55:00.497] [DEBUG] debug-file - Plugin build process completed
+[2026-11-30T12:55:00.497] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-30T12:55:00.497] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/hvigorfile.ts
+[2026-11-30T12:55:00.497] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/hvigorfile.ts
+[2026-11-30T12:55:00.498] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/hvigorfile.ts
+[2026-11-30T12:55:00.500] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-30T12:55:00.500] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-30T12:55:00.500] [DEBUG] debug-file - Starting plugin build process
+[2026-11-30T12:55:00.500] [DEBUG] debug-file - Har plugin creating...
+[2026-11-30T12:55:00.500] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-30T12:55:00.515] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=presentation, buildMode=debug
+[2026-11-30T12:55:00.515] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-30T12:55:00.515] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-30T12:55:00.515] [DEBUG] debug-file - Module 'presentation' target 'default' build option initialized
+[2026-11-30T12:55:00.515] [DEBUG] debug-file - Module 'presentation' target 'ohosTest' build option initialized
+[2026-11-30T12:55:00.515] [DEBUG] debug-file - End initialize module-target build option map, moduleName=presentation
+[2026-11-30T12:55:00.515] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=presentation, buildMode=release
+[2026-11-30T12:55:00.515] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-30T12:55:00.515] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-30T12:55:00.515] [DEBUG] debug-file - Module 'presentation' target 'default' build option initialized
+[2026-11-30T12:55:00.515] [DEBUG] debug-file - Module 'presentation' target 'ohosTest' build option initialized
+[2026-11-30T12:55:00.515] [DEBUG] debug-file - End initialize module-target build option map, moduleName=presentation
+[2026-11-30T12:55:00.515] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=presentation, buildMode=debug
+[2026-11-30T12:55:00.515] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-30T12:55:00.515] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-30T12:55:00.515] [DEBUG] debug-file - Module 'presentation' target 'default' build option initialized
+[2026-11-30T12:55:00.515] [DEBUG] debug-file - Module 'presentation' target 'ohosTest' build option initialized
+[2026-11-30T12:55:00.515] [DEBUG] debug-file - End initialize module-target build option map, moduleName=presentation
+[2026-11-30T12:55:00.515] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-30T12:55:00.516] [DEBUG] debug-file - Module presentation task initialization takes 1 ms 
+[2026-11-30T12:55:00.516] [DEBUG] debug-file - Har plugin register hook start...
+[2026-11-30T12:55:00.516] [DEBUG] debug-file - Har plugin register hook end...
+[2026-11-30T12:55:00.516] [DEBUG] debug-file - Plugin build process completed
+[2026-11-30T12:55:00.516] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-30T12:55:00.516] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/hvigorfile.ts
+[2026-11-30T12:55:00.516] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/hvigorfile.ts
+[2026-11-30T12:55:00.516] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/hvigorfile.ts
+[2026-11-30T12:55:00.518] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-30T12:55:00.518] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-30T12:55:00.518] [DEBUG] debug-file - Starting plugin build process
+[2026-11-30T12:55:00.518] [DEBUG] debug-file - Har plugin creating...
+[2026-11-30T12:55:00.518] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-30T12:55:00.519] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=platform, buildMode=debug
+[2026-11-30T12:55:00.519] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-30T12:55:00.519] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-30T12:55:00.519] [DEBUG] debug-file - Module 'platform' target 'default' build option initialized
+[2026-11-30T12:55:00.519] [DEBUG] debug-file - Module 'platform' target 'ohosTest' build option initialized
+[2026-11-30T12:55:00.519] [DEBUG] debug-file - End initialize module-target build option map, moduleName=platform
+[2026-11-30T12:55:00.519] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=platform, buildMode=release
+[2026-11-30T12:55:00.519] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-30T12:55:00.519] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-30T12:55:00.519] [DEBUG] debug-file - Module 'platform' target 'default' build option initialized
+[2026-11-30T12:55:00.519] [DEBUG] debug-file - Module 'platform' target 'ohosTest' build option initialized
+[2026-11-30T12:55:00.519] [DEBUG] debug-file - End initialize module-target build option map, moduleName=platform
+[2026-11-30T12:55:00.519] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=platform, buildMode=debug
+[2026-11-30T12:55:00.519] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-30T12:55:00.519] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-30T12:55:00.520] [DEBUG] debug-file - Module 'platform' target 'default' build option initialized
+[2026-11-30T12:55:00.520] [DEBUG] debug-file - Module 'platform' target 'ohosTest' build option initialized
+[2026-11-30T12:55:00.520] [DEBUG] debug-file - End initialize module-target build option map, moduleName=platform
+[2026-11-30T12:55:00.520] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-30T12:55:00.520] [DEBUG] debug-file - Module platform task initialization takes 1 ms 
+[2026-11-30T12:55:00.520] [DEBUG] debug-file - Har plugin register hook start...
+[2026-11-30T12:55:00.520] [DEBUG] debug-file - Har plugin register hook end...
+[2026-11-30T12:55:00.520] [DEBUG] debug-file - Plugin build process completed
+[2026-11-30T12:55:00.520] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-30T12:55:00.520] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/hvigorfile.ts
+[2026-11-30T12:55:00.520] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/hvigorfile.ts
+[2026-11-30T12:55:00.555] [DEBUG] debug-file - hvigorfile, resolve hvigorfile dependencies in 36 ms 
+[2026-11-30T12:55:00.556] [DEBUG] debug-file - project has submodules:workbench,presentation,platform
+[2026-11-30T12:55:00.556] [DEBUG] debug-file - module:presentation no need to execute packageHap
+[2026-11-30T12:55:00.556] [DEBUG] debug-file - module:platform no need to execute packageHap
+[2026-11-30T12:55:00.556] [DEBUG] debug-file - start to load updatedOhPackageInfo to the disk
+[2026-11-30T12:55:00.557] [DEBUG] debug-file - load to the disk finished
+[2026-11-30T12:55:00.557] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-30T12:55:00.559] [DEBUG] debug-file - Module vp-harmony-HiaGuR-r03 Collected Dependency: 
+[2026-11-30T12:55:00.559] [DEBUG] debug-file - Module vp-harmony-HiaGuR-r03's total dependency: 0
+[2026-11-30T12:55:00.560] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-30T12:55:00.561] [DEBUG] debug-file - Module workbench Collected Dependency: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation,/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform
+[2026-11-30T12:55:00.561] [DEBUG] debug-file - Module workbench's total dependency: 2
+[2026-11-30T12:55:00.562] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-30T12:55:00.562] [DEBUG] debug-file - Module presentation Collected Dependency: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform
+[2026-11-30T12:55:00.562] [DEBUG] debug-file - Module presentation's total dependency: 1
+[2026-11-30T12:55:00.563] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-30T12:55:00.563] [DEBUG] debug-file - Module platform Collected Dependency: 
+[2026-11-30T12:55:00.563] [DEBUG] debug-file - Module platform's total dependency: 0
+[2026-11-30T12:55:00.563] [DEBUG] debug-file - Configuration phase cost:835 ms 
+[2026-11-30T12:55:00.564] [DEBUG] debug-file - Configuration task cost before running: 841 ms 
+[2026-11-30T12:55:00.565] [DEBUG] debug-file - Executing task :workbench:clean
+[2026-11-30T12:55:00.565] [DEBUG] debug-file - clean: Worker pool is inactive.
+[2026-11-30T12:55:00.565] [DEBUG] debug-file - workbench : clean cost memory 0.081695556640625
+[2026-11-30T12:55:00.565] [DEBUG] debug-file - runTaskFromQueue task cost before running: 842 ms 
+[2026-11-30T12:55:00.565] [INFO] debug-file - Finished :workbench:clean... after 1 ms 
+[2026-11-30T12:55:00.565] [DEBUG] debug-file - Executing task :presentation:clean
+[2026-11-30T12:55:00.565] [DEBUG] debug-file - clean: Worker pool is inactive.
+[2026-11-30T12:55:00.565] [DEBUG] debug-file - presentation : clean cost memory 0.03144073486328125
+[2026-11-30T12:55:00.565] [DEBUG] debug-file - runTaskFromQueue task cost before running: 842 ms 
+[2026-11-30T12:55:00.565] [INFO] debug-file - Finished :presentation:clean... after 1 ms 
+[2026-11-30T12:55:00.565] [DEBUG] debug-file - Executing task :platform:clean
+[2026-11-30T12:55:00.565] [DEBUG] debug-file - clean: Worker pool is inactive.
+[2026-11-30T12:55:00.565] [DEBUG] debug-file - platform : clean cost memory 0.03125762939453125
+[2026-11-30T12:55:00.565] [DEBUG] debug-file - runTaskFromQueue task cost before running: 842 ms 
+[2026-11-30T12:55:00.565] [INFO] debug-file - Finished :platform:clean... after 1 ms 
+[2026-11-30T12:55:00.565] [DEBUG] debug-file - Executing task ::clean
+[2026-11-30T12:55:00.565] [DEBUG] debug-file - clean: Worker pool is inactive.
+[2026-11-30T12:55:00.565] [DEBUG] debug-file - vp-harmony-HiaGuR-r03 : clean cost memory 0.02564239501953125
+[2026-11-30T12:55:00.565] [DEBUG] debug-file - runTaskFromQueue task cost before running: 842 ms 
+[2026-11-30T12:55:00.566] [INFO] debug-file - Finished ::clean... after 1 ms 
+[2026-11-30T12:55:00.566] [DEBUG] debug-file - Executing task :workbench:init
+[2026-11-30T12:55:00.566] [DEBUG] debug-file - workbench : init cost memory 0.01506805419921875
+[2026-11-30T12:55:00.566] [DEBUG] debug-file - runTaskFromQueue task cost before running: 842 ms 
+[2026-11-30T12:55:00.566] [INFO] debug-file - Finished :workbench:init... after 1 ms 
+[2026-11-30T12:55:00.566] [DEBUG] debug-file - Executing task :presentation:init
+[2026-11-30T12:55:00.566] [DEBUG] debug-file - presentation : init cost memory 0.013031005859375
+[2026-11-30T12:55:00.566] [DEBUG] debug-file - runTaskFromQueue task cost before running: 842 ms 
+[2026-11-30T12:55:00.566] [INFO] debug-file - Finished :presentation:init... after 1 ms 
+[2026-11-30T12:55:00.566] [DEBUG] debug-file - Executing task :platform:init
+[2026-11-30T12:55:00.566] [DEBUG] debug-file - platform : init cost memory 0.01284027099609375
+[2026-11-30T12:55:00.566] [DEBUG] debug-file - runTaskFromQueue task cost before running: 843 ms 
+[2026-11-30T12:55:00.566] [INFO] debug-file - Finished :platform:init... after 1 ms 
+[2026-11-30T12:55:00.566] [DEBUG] debug-file - Executing task ::init
+[2026-11-30T12:55:00.566] [DEBUG] debug-file - vp-harmony-HiaGuR-r03 : init cost memory 0.0142364501953125
+[2026-11-30T12:55:00.566] [DEBUG] debug-file - runTaskFromQueue task cost before running: 843 ms 
+[2026-11-30T12:55:00.566] [INFO] debug-file - Finished ::init... after 1 ms 
+[2026-11-30T12:55:00.567] [DEBUG] debug-file - Obtain build option for module 'workbench' target 'default'in this build.
+[2026-11-30T12:55:00.567] [DEBUG] debug-file - Obtain build option for module 'workbench' target 'ohosTest'in this build.
+[2026-11-30T12:55:00.567] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-30T12:55:00.567] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'ohosTest'in this build.
+[2026-11-30T12:55:00.567] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-30T12:55:00.567] [DEBUG] debug-file - Obtain build option for module 'platform' target 'ohosTest'in this build.
+[2026-11-30T12:55:00.569] [DEBUG] debug-file - Cleanup worker 0.
+[2026-11-30T12:55:00.569] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-11-30T12:55:00.569] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-11-30T12:55:00.569] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-11-30T12:55:00.569] [DEBUG] debug-file - Cleanup worker 1.
+[2026-11-30T12:55:00.569] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-11-30T12:55:00.569] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-11-30T12:55:00.569] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-11-30T12:55:00.569] [DEBUG] debug-file - hvigor build process will be closed.
+[2026-11-30T12:55:00.625] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-11-30T12:55:00.625] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-11-30T12:55:00.635] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-11-30T12:55:00.635] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-11-30T12:55:00.635] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-11-30T12:55:00.635] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-11-30T12:55:00.829] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-11-30T12:55:00.835] [DEBUG] debug-file - env: daemon=true
+[2026-11-30T12:55:00.829] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  modelVersion: '6.1.1',
+  dependencies: {},
+  execution: {},
+  logging: {},
+  debugging: {},
+  nodeOptions: {}
+}
+[2026-11-30T12:55:00.957] [DEBUG] debug-file - session manager: set active socket. socketId=a7m67CV8EDnHxynuAAAD
+[2026-11-30T12:55:00.958] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-11-30T12:55:00.959] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-11-30T12:55:00.960] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-11-30T12:55:00.960] [DEBUG] debug-file - Cache service initialization finished in 1 ms 
+[2026-11-30T12:55:00.960] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/hvigorfile.ts
+[2026-11-30T12:55:00.963] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-30T12:55:00.963] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-30T12:55:00.963] [DEBUG] debug-file - Starting plugin build process
+[2026-11-30T12:55:00.963] [DEBUG] debug-file - App plugin prepare start...
+[2026-11-30T12:55:00.963] [DEBUG] debug-file - App plugin prepare end...
+[2026-11-30T12:55:00.963] [DEBUG] debug-file - App plugin creating...
+[2026-11-30T12:55:00.964] [DEBUG] debug-file - App plugin register hook start...
+[2026-11-30T12:55:00.964] [DEBUG] debug-file - App plugin register hook end...
+[2026-11-30T12:55:00.964] [DEBUG] debug-file - Plugin build process completed
+[2026-11-30T12:55:00.964] [DEBUG] debug-file - Start initialize project's product build option map with build mode debug.
+[2026-11-30T12:55:00.964] [DEBUG] debug-file - Picking option from product 'default' with build mode 'debug'.
+[2026-11-30T12:55:00.964] [DEBUG] debug-file - Product 'default' build option initialized
+[2026-11-30T12:55:00.964] [DEBUG] debug-file - End initialize project's product build option map with build mode 'debug'.
+[2026-11-30T12:55:00.965] [DEBUG] debug-file - Obtain build option for product 'default'in this build.
+[2026-11-30T12:55:00.967] [DEBUG] debug-file - No signingConfig found, initRemoteHspCache failed.
+[2026-11-30T12:55:00.967] [DEBUG] debug-file - Start recording SDK configuration permission data.
+[2026-11-30T12:55:00.980] [DEBUG] debug-file - Sdk init in 13 ms 
+[2026-11-30T12:55:00.981] [DEBUG] debug-file - Project task initialization takes 1 ms 
+[2026-11-30T12:55:00.981] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-30T12:55:00.981] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/hvigorfile.ts
+[2026-11-30T12:55:00.981] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/hvigorfile.ts
+[2026-11-30T12:55:00.981] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/hvigorfile.ts
+[2026-11-30T12:55:00.982] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-30T12:55:00.982] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-30T12:55:00.982] [DEBUG] debug-file - Starting plugin build process
+[2026-11-30T12:55:00.982] [DEBUG] debug-file - Hap plugin creating...
+[2026-11-30T12:55:00.983] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-30T12:55:00.983] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=workbench, buildMode=debug
+[2026-11-30T12:55:00.983] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-30T12:55:00.983] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-30T12:55:00.983] [DEBUG] debug-file - Module 'workbench' target 'default' build option initialized
+[2026-11-30T12:55:00.983] [DEBUG] debug-file - Module 'workbench' target 'ohosTest' build option initialized
+[2026-11-30T12:55:00.983] [DEBUG] debug-file - End initialize module-target build option map, moduleName=workbench
+[2026-11-30T12:55:00.983] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=workbench, buildMode=release
+[2026-11-30T12:55:00.983] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-30T12:55:00.984] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-30T12:55:00.984] [DEBUG] debug-file - Module 'workbench' target 'default' build option initialized
+[2026-11-30T12:55:00.984] [DEBUG] debug-file - Module 'workbench' target 'ohosTest' build option initialized
+[2026-11-30T12:55:00.984] [DEBUG] debug-file - End initialize module-target build option map, moduleName=workbench
+[2026-11-30T12:55:00.984] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=workbench, buildMode=debug
+[2026-11-30T12:55:00.984] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-30T12:55:00.984] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-30T12:55:00.984] [DEBUG] debug-file - Module 'workbench' target 'default' build option initialized
+[2026-11-30T12:55:00.984] [DEBUG] debug-file - Module 'workbench' target 'ohosTest' build option initialized
+[2026-11-30T12:55:00.984] [DEBUG] debug-file - End initialize module-target build option map, moduleName=workbench
+[2026-11-30T12:55:00.984] [DEBUG] debug-file - Obtain build option for module 'workbench' target 'default'in this build.
+[2026-11-30T12:55:00.984] [DEBUG] debug-file - Module workbench task initialization takes 1 ms 
+[2026-11-30T12:55:00.984] [DEBUG] debug-file - Hap plugin register hook start...
+[2026-11-30T12:55:00.984] [DEBUG] debug-file - Hap plugin register hook end...
+[2026-11-30T12:55:00.984] [DEBUG] debug-file - Plugin build process completed
+[2026-11-30T12:55:00.984] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-30T12:55:00.984] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/hvigorfile.ts
+[2026-11-30T12:55:00.984] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/hvigorfile.ts
+[2026-11-30T12:55:00.984] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/hvigorfile.ts
+[2026-11-30T12:55:00.986] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-30T12:55:00.986] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-30T12:55:00.986] [DEBUG] debug-file - Starting plugin build process
+[2026-11-30T12:55:00.986] [DEBUG] debug-file - Har plugin creating...
+[2026-11-30T12:55:00.986] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-30T12:55:00.986] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=presentation, buildMode=debug
+[2026-11-30T12:55:00.986] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-30T12:55:00.986] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-30T12:55:00.987] [DEBUG] debug-file - Module 'presentation' target 'default' build option initialized
+[2026-11-30T12:55:00.987] [DEBUG] debug-file - Module 'presentation' target 'ohosTest' build option initialized
+[2026-11-30T12:55:00.987] [DEBUG] debug-file - End initialize module-target build option map, moduleName=presentation
+[2026-11-30T12:55:00.987] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=presentation, buildMode=release
+[2026-11-30T12:55:00.987] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-30T12:55:00.987] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-30T12:55:00.987] [DEBUG] debug-file - Module 'presentation' target 'default' build option initialized
+[2026-11-30T12:55:00.987] [DEBUG] debug-file - Module 'presentation' target 'ohosTest' build option initialized
+[2026-11-30T12:55:00.987] [DEBUG] debug-file - End initialize module-target build option map, moduleName=presentation
+[2026-11-30T12:55:00.987] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=presentation, buildMode=debug
+[2026-11-30T12:55:00.988] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-30T12:55:00.988] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-30T12:55:00.988] [DEBUG] debug-file - Module 'presentation' target 'default' build option initialized
+[2026-11-30T12:55:00.988] [DEBUG] debug-file - Module 'presentation' target 'ohosTest' build option initialized
+[2026-11-30T12:55:00.988] [DEBUG] debug-file - End initialize module-target build option map, moduleName=presentation
+[2026-11-30T12:55:00.988] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-30T12:55:00.988] [DEBUG] debug-file - Module presentation task initialization takes 1 ms 
+[2026-11-30T12:55:00.988] [DEBUG] debug-file - Har plugin register hook start...
+[2026-11-30T12:55:00.988] [DEBUG] debug-file - Har plugin register hook end...
+[2026-11-30T12:55:00.988] [DEBUG] debug-file - Plugin build process completed
+[2026-11-30T12:55:00.989] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-30T12:55:00.989] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/hvigorfile.ts
+[2026-11-30T12:55:00.989] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/hvigorfile.ts
+[2026-11-30T12:55:00.989] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/hvigorfile.ts
+[2026-11-30T12:55:00.990] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-30T12:55:00.990] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-30T12:55:00.990] [DEBUG] debug-file - Starting plugin build process
+[2026-11-30T12:55:00.990] [DEBUG] debug-file - Har plugin creating...
+[2026-11-30T12:55:00.990] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-30T12:55:00.991] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=platform, buildMode=debug
+[2026-11-30T12:55:00.991] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-30T12:55:00.991] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-30T12:55:00.991] [DEBUG] debug-file - Module 'platform' target 'default' build option initialized
+[2026-11-30T12:55:00.991] [DEBUG] debug-file - Module 'platform' target 'ohosTest' build option initialized
+[2026-11-30T12:55:00.991] [DEBUG] debug-file - End initialize module-target build option map, moduleName=platform
+[2026-11-30T12:55:00.991] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=platform, buildMode=release
+[2026-11-30T12:55:00.991] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-30T12:55:00.991] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-30T12:55:00.991] [DEBUG] debug-file - Module 'platform' target 'default' build option initialized
+[2026-11-30T12:55:00.991] [DEBUG] debug-file - Module 'platform' target 'ohosTest' build option initialized
+[2026-11-30T12:55:00.991] [DEBUG] debug-file - End initialize module-target build option map, moduleName=platform
+[2026-11-30T12:55:00.991] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=platform, buildMode=debug
+[2026-11-30T12:55:00.991] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-30T12:55:00.991] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-30T12:55:00.991] [DEBUG] debug-file - Module 'platform' target 'default' build option initialized
+[2026-11-30T12:55:00.991] [DEBUG] debug-file - Module 'platform' target 'ohosTest' build option initialized
+[2026-11-30T12:55:00.991] [DEBUG] debug-file - End initialize module-target build option map, moduleName=platform
+[2026-11-30T12:55:00.991] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-30T12:55:00.992] [DEBUG] debug-file - Module platform task initialization takes 1 ms 
+[2026-11-30T12:55:00.992] [DEBUG] debug-file - Har plugin register hook start...
+[2026-11-30T12:55:00.992] [DEBUG] debug-file - Har plugin register hook end...
+[2026-11-30T12:55:00.992] [DEBUG] debug-file - Plugin build process completed
+[2026-11-30T12:55:00.992] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-30T12:55:00.992] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/hvigorfile.ts
+[2026-11-30T12:55:00.992] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/hvigorfile.ts
+[2026-11-30T12:55:01.021] [DEBUG] debug-file - hvigorfile, resolve hvigorfile dependencies in 30 ms 
+[2026-11-30T12:55:01.021] [DEBUG] debug-file - project has submodules:workbench,presentation,platform
+[2026-11-30T12:55:01.021] [DEBUG] debug-file - module:presentation no need to execute packageHap
+[2026-11-30T12:55:01.021] [DEBUG] debug-file - module:platform no need to execute packageHap
+[2026-11-30T12:55:01.021] [DEBUG] debug-file - start to load updatedOhPackageInfo to the disk
+[2026-11-30T12:55:01.022] [DEBUG] debug-file - load to the disk finished
+[2026-11-30T12:55:01.022] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-30T12:55:01.022] [DEBUG] debug-file - Module vp-harmony-HiaGuR-r03 Collected Dependency: 
+[2026-11-30T12:55:01.022] [DEBUG] debug-file - Module vp-harmony-HiaGuR-r03's total dependency: 0
+[2026-11-30T12:55:01.023] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-30T12:55:01.023] [DEBUG] debug-file - Module workbench Collected Dependency: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation,/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform
+[2026-11-30T12:55:01.023] [DEBUG] debug-file - Module workbench's total dependency: 2
+[2026-11-30T12:55:01.023] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-30T12:55:01.024] [DEBUG] debug-file - Module presentation Collected Dependency: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform
+[2026-11-30T12:55:01.024] [DEBUG] debug-file - Module presentation's total dependency: 1
+[2026-11-30T12:55:01.024] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-30T12:55:01.024] [DEBUG] debug-file - Module platform Collected Dependency: 
+[2026-11-30T12:55:01.024] [DEBUG] debug-file - Module platform's total dependency: 0
+[2026-11-30T12:55:01.024] [DEBUG] debug-file - Configuration phase cost:65 ms 
+[2026-11-30T12:55:01.025] [DEBUG] debug-file - Configuration task cost before running: 66 ms 
+[2026-11-30T12:55:01.027] [DEBUG] debug-file - Executing task :workbench:default@PreBuild
+[2026-11-30T12:55:01.029] [DEBUG] debug-file - Task 'workbench:default@PreBuild' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.098] [DEBUG] debug-file - current product is not Atomic service.
+[2026-11-30T12:55:01.099] [DEBUG] debug-file - Use tool [darwin: JAVA_HOME, CLASSPATH]
+ [
+  { JAVA_HOME: '/Volumes/AndroidDev/JDKs/temurin17/Contents/Home' },
+  { CLASSPATH: undefined }
+]
+[2026-11-30T12:55:01.099] [DEBUG] debug-file - Use tool [darwin: NODE_HOME]
+ [ { NODE_HOME: undefined } ]
+[2026-11-30T12:55:01.099] [DEBUG] debug-file - workbench : default@PreBuild cost memory -14.041801452636719
+[2026-11-30T12:55:01.099] [DEBUG] debug-file - runTaskFromQueue task cost before running: 140 ms 
+[2026-11-30T12:55:01.099] [INFO] debug-file - Finished :workbench:default@PreBuild... after 73 ms 
+[2026-11-30T12:55:01.100] [DEBUG] debug-file - Executing task :presentation:default@PreBuild
+[2026-11-30T12:55:01.101] [DEBUG] debug-file - Task 'presentation:default@PreBuild' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.112] [DEBUG] debug-file - current product is not Atomic service.
+[2026-11-30T12:55:01.112] [DEBUG] debug-file - Use tool [darwin: JAVA_HOME, CLASSPATH]
+ [
+  { JAVA_HOME: '/Volumes/AndroidDev/JDKs/temurin17/Contents/Home' },
+  { CLASSPATH: undefined }
+]
+[2026-11-30T12:55:01.112] [DEBUG] debug-file - Use tool [darwin: NODE_HOME]
+ [ { NODE_HOME: undefined } ]
+[2026-11-30T12:55:01.121] [DEBUG] debug-file - presentation : default@PreBuild cost memory -3.4518814086914062
+[2026-11-30T12:55:01.122] [DEBUG] debug-file - runTaskFromQueue task cost before running: 163 ms 
+[2026-11-30T12:55:01.122] [INFO] debug-file - Finished :presentation:default@PreBuild... after 22 ms 
+[2026-11-30T12:55:01.122] [DEBUG] debug-file - Executing task :platform:default@PreBuild
+[2026-11-30T12:55:01.123] [DEBUG] debug-file - Task 'platform:default@PreBuild' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.124] [DEBUG] debug-file - current product is not Atomic service.
+[2026-11-30T12:55:01.124] [DEBUG] debug-file - Use tool [darwin: JAVA_HOME, CLASSPATH]
+ [
+  { JAVA_HOME: '/Volumes/AndroidDev/JDKs/temurin17/Contents/Home' },
+  { CLASSPATH: undefined }
+]
+[2026-11-30T12:55:01.124] [DEBUG] debug-file - Use tool [darwin: NODE_HOME]
+ [ { NODE_HOME: undefined } ]
+[2026-11-30T12:55:01.124] [DEBUG] debug-file - platform : default@PreBuild cost memory 0.8452072143554688
+[2026-11-30T12:55:01.124] [DEBUG] debug-file - runTaskFromQueue task cost before running: 166 ms 
+[2026-11-30T12:55:01.125] [INFO] debug-file - Finished :platform:default@PreBuild... after 3 ms 
+[2026-11-30T12:55:01.125] [DEBUG] debug-file - Executing task :workbench:default@CreateModuleInfo
+[2026-11-30T12:55:01.125] [DEBUG] debug-file - Task 'workbench:default@CreateModuleInfo' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.125] [DEBUG] debug-file - workbench : default@CreateModuleInfo cost memory 0.043609619140625
+[2026-11-30T12:55:01.125] [DEBUG] debug-file - runTaskFromQueue task cost before running: 167 ms 
+[2026-11-30T12:55:01.125] [INFO] debug-file - Finished :workbench:default@CreateModuleInfo... after 1 ms 
+[2026-11-30T12:55:01.126] [DEBUG] debug-file - Executing task :workbench:default@GenerateMetadata
+[2026-11-30T12:55:01.126] [DEBUG] debug-file - Task 'workbench:default@GenerateMetadata' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.126] [DEBUG] debug-file - workbench : default@GenerateMetadata cost memory 0.07125091552734375
+[2026-11-30T12:55:01.126] [DEBUG] debug-file - runTaskFromQueue task cost before running: 168 ms 
+[2026-11-30T12:55:01.126] [INFO] debug-file - Finished :workbench:default@GenerateMetadata... after 1 ms 
+[2026-11-30T12:55:01.127] [DEBUG] debug-file - Executing task :workbench:default@PreCheckSyscap
+[2026-11-30T12:55:01.127] [DEBUG] debug-file - workbench : default@PreCheckSyscap cost memory 0.22052001953125
+[2026-11-30T12:55:01.127] [DEBUG] debug-file - runTaskFromQueue task cost before running: 168 ms 
+[2026-11-30T12:55:01.127] [INFO] debug-file - Finished :workbench:default@PreCheckSyscap... after 1 ms 
+[2026-11-30T12:55:01.127] [DEBUG] debug-file - Executing task :workbench:default@GeneratePkgContextInfo
+[2026-11-30T12:55:01.129] [DEBUG] debug-file - Task 'workbench:default@GeneratePkgContextInfo' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.129] [DEBUG] debug-file - workbench : default@GeneratePkgContextInfo cost memory 0.405120849609375
+[2026-11-30T12:55:01.129] [DEBUG] debug-file - runTaskFromQueue task cost before running: 170 ms 
+[2026-11-30T12:55:01.129] [INFO] debug-file - Finished :workbench:default@GeneratePkgContextInfo... after 2 ms 
+[2026-11-30T12:55:01.129] [DEBUG] debug-file - Executing task :workbench:default@GeneratePkgSdkInfo
+[2026-11-30T12:55:01.130] [DEBUG] debug-file - Task 'workbench:default@GeneratePkgSdkInfo' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.130] [DEBUG] debug-file - workbench : default@GeneratePkgSdkInfo cost memory 0.1448516845703125
+[2026-11-30T12:55:01.130] [DEBUG] debug-file - runTaskFromQueue task cost before running: 171 ms 
+[2026-11-30T12:55:01.130] [INFO] debug-file - Finished :workbench:default@GeneratePkgSdkInfo... after 1 ms 
+[2026-11-30T12:55:01.130] [DEBUG] debug-file - Executing task :workbench:default@ProcessIntegratedHsp
+[2026-11-30T12:55:01.131] [DEBUG] debug-file - workbench : default@ProcessIntegratedHsp cost memory 0.03437042236328125
+[2026-11-30T12:55:01.131] [DEBUG] debug-file - runTaskFromQueue task cost before running: 172 ms 
+[2026-11-30T12:55:01.131] [INFO] debug-file - Finished :workbench:default@ProcessIntegratedHsp... after 1 ms 
+[2026-11-30T12:55:01.131] [DEBUG] debug-file - Executing task :platform:default@CreateHarBuildProfile
+[2026-11-30T12:55:01.131] [DEBUG] debug-file - Task 'platform:default@CreateHarBuildProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.131] [DEBUG] debug-file - platform : default@CreateHarBuildProfile cost memory 0.060699462890625
+[2026-11-30T12:55:01.131] [DEBUG] debug-file - runTaskFromQueue task cost before running: 173 ms 
+[2026-11-30T12:55:01.131] [INFO] debug-file - Finished :platform:default@CreateHarBuildProfile... after 1 ms 
+[2026-11-30T12:55:01.132] [DEBUG] debug-file - Executing task :platform:default@ConfigureCmake
+[2026-11-30T12:55:01.132] [DEBUG] debug-file - platform : default@ConfigureCmake cost memory 0.01561737060546875
+[2026-11-30T12:55:01.132] [DEBUG] debug-file - runTaskFromQueue task cost before running: 173 ms 
+[2026-11-30T12:55:01.132] [INFO] debug-file - Finished :platform:default@ConfigureCmake... after 1 ms 
+[2026-11-30T12:55:01.132] [DEBUG] debug-file - Executing task :platform:default@MergeProfile
+[2026-11-30T12:55:01.132] [DEBUG] debug-file - Task 'platform:default@MergeProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.132] [DEBUG] debug-file - Change app api release type with 'Release'
+[2026-11-30T12:55:01.132] [DEBUG] debug-file - Change app compile API version with '6.1.1.125'
+[2026-11-30T12:55:01.132] [DEBUG] debug-file - Change app target API version with '60101024'
+[2026-11-30T12:55:01.132] [DEBUG] debug-file - Change app minimum API version with '60101024'
+[2026-11-30T12:55:01.132] [DEBUG] debug-file - Use cli appEnvironment
+[2026-11-30T12:55:01.133] [DEBUG] debug-file - platform : default@MergeProfile cost memory 0.1577606201171875
+[2026-11-30T12:55:01.133] [DEBUG] debug-file - runTaskFromQueue task cost before running: 174 ms 
+[2026-11-30T12:55:01.133] [INFO] debug-file - Finished :platform:default@MergeProfile... after 1 ms 
+[2026-11-30T12:55:01.133] [DEBUG] debug-file - Executing task :workbench:default@SyscapTransform
+[2026-11-30T12:55:01.133] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/main/syscap.json' from 'sysCapJsonPath' is not exists, just ignore.
+[2026-11-30T12:55:01.134] [DEBUG] debug-file - Task 'workbench:default@SyscapTransform' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.134] [DEBUG] debug-file - workbench : default@SyscapTransform cost memory 0.065093994140625
+[2026-11-30T12:55:01.134] [DEBUG] debug-file - runTaskFromQueue task cost before running: 175 ms 
+[2026-11-30T12:55:01.134] [INFO] debug-file - Finished :workbench:default@SyscapTransform... after 1 ms 
+[2026-11-30T12:55:01.134] [DEBUG] debug-file - Executing task :workbench:default@ProcessRouterMap
+[2026-11-30T12:55:01.135] [DEBUG] debug-file - workbench : default@ProcessRouterMap cost memory 0.121063232421875
+[2026-11-30T12:55:01.135] [DEBUG] debug-file - runTaskFromQueue task cost before running: 176 ms 
+[2026-11-30T12:55:01.135] [INFO] debug-file - Finished :workbench:default@ProcessRouterMap... after 1 ms 
+[2026-11-30T12:55:01.135] [DEBUG] debug-file - Executing task :workbench:default@ProcessShareConfig
+[2026-11-30T12:55:01.135] [DEBUG] debug-file - workbench : default@ProcessShareConfig cost memory 0.098968505859375
+[2026-11-30T12:55:01.135] [DEBUG] debug-file - runTaskFromQueue task cost before running: 177 ms 
+[2026-11-30T12:55:01.136] [INFO] debug-file - Finished :workbench:default@ProcessShareConfig... after 1 ms 
+[2026-11-30T12:55:01.136] [DEBUG] debug-file - Executing task :workbench:default@ProcessStartupConfig
+[2026-11-30T12:55:01.136] [DEBUG] debug-file - Task 'workbench:default@ProcessStartupConfig' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.136] [DEBUG] debug-file - workbench : default@ProcessStartupConfig cost memory 0.1204833984375
+[2026-11-30T12:55:01.136] [DEBUG] debug-file - runTaskFromQueue task cost before running: 178 ms 
+[2026-11-30T12:55:01.136] [INFO] debug-file - Finished :workbench:default@ProcessStartupConfig... after 1 ms 
+[2026-11-30T12:55:01.136] [DEBUG] debug-file - Executing task :presentation:default@CreateHarBuildProfile
+[2026-11-30T12:55:01.136] [DEBUG] debug-file - Task 'presentation:default@CreateHarBuildProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.139] [DEBUG] debug-file - presentation : default@CreateHarBuildProfile cost memory 0.0500946044921875
+[2026-11-30T12:55:01.139] [DEBUG] debug-file - runTaskFromQueue task cost before running: 180 ms 
+[2026-11-30T12:55:01.139] [INFO] debug-file - Finished :presentation:default@CreateHarBuildProfile... after 3 ms 
+[2026-11-30T12:55:01.139] [DEBUG] debug-file - Executing task :platform:default@BuildNativeWithCmake
+[2026-11-30T12:55:01.139] [DEBUG] debug-file - platform : default@BuildNativeWithCmake cost memory 0.01563262939453125
+[2026-11-30T12:55:01.139] [DEBUG] debug-file - runTaskFromQueue task cost before running: 180 ms 
+[2026-11-30T12:55:01.139] [INFO] debug-file - Finished :platform:default@BuildNativeWithCmake... after 1 ms 
+[2026-11-30T12:55:01.139] [DEBUG] debug-file - Executing task :presentation:default@MergeProfile
+[2026-11-30T12:55:01.139] [DEBUG] debug-file - Task 'presentation:default@MergeProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.139] [DEBUG] debug-file - Change app api release type with 'Release'
+[2026-11-30T12:55:01.139] [DEBUG] debug-file - Change app compile API version with '6.1.1.125'
+[2026-11-30T12:55:01.139] [DEBUG] debug-file - Change app target API version with '60101024'
+[2026-11-30T12:55:01.139] [DEBUG] debug-file - Change app minimum API version with '60101024'
+[2026-11-30T12:55:01.139] [DEBUG] debug-file - Use cli appEnvironment
+[2026-11-30T12:55:01.140] [DEBUG] debug-file - presentation : default@MergeProfile cost memory 0.13190460205078125
+[2026-11-30T12:55:01.140] [DEBUG] debug-file - runTaskFromQueue task cost before running: 181 ms 
+[2026-11-30T12:55:01.140] [INFO] debug-file - Finished :presentation:default@MergeProfile... after 1 ms 
+[2026-11-30T12:55:01.140] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-30T12:55:01.140] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-30T12:55:01.140] [DEBUG] debug-file - Executing task :workbench:default@GenerateLoaderJson
+[2026-11-30T12:55:01.141] [DEBUG] debug-file - Task 'workbench:default@GenerateLoaderJson' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.141] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-30T12:55:01.141] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-30T12:55:01.141] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-30T12:55:01.141] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-30T12:55:01.141] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-30T12:55:01.142] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-30T12:55:01.142] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-30T12:55:01.142] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-30T12:55:01.142] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-30T12:55:01.142] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-30T12:55:01.144] [DEBUG] debug-file - workbench : default@GenerateLoaderJson cost memory 0.5557098388671875
+[2026-11-30T12:55:01.144] [DEBUG] debug-file - runTaskFromQueue task cost before running: 186 ms 
+[2026-11-30T12:55:01.144] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-30T12:55:01.144] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-30T12:55:01.144] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-30T12:55:01.144] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-30T12:55:01.145] [INFO] debug-file - Finished :workbench:default@GenerateLoaderJson... after 4 ms 
+[2026-11-30T12:55:01.145] [DEBUG] debug-file - Executing task :workbench:default@CreateBuildProfile
+[2026-11-30T12:55:01.145] [DEBUG] debug-file - Task 'workbench:default@CreateBuildProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.145] [DEBUG] debug-file - workbench : default@CreateBuildProfile cost memory 0.0744171142578125
+[2026-11-30T12:55:01.145] [DEBUG] debug-file - runTaskFromQueue task cost before running: 187 ms 
+[2026-11-30T12:55:01.145] [INFO] debug-file - Finished :workbench:default@CreateBuildProfile... after 1 ms 
+[2026-11-30T12:55:01.145] [DEBUG] debug-file - Executing task :presentation:default@ConfigureCmake
+[2026-11-30T12:55:01.145] [DEBUG] debug-file - presentation : default@ConfigureCmake cost memory 0.01561737060546875
+[2026-11-30T12:55:01.145] [DEBUG] debug-file - runTaskFromQueue task cost before running: 187 ms 
+[2026-11-30T12:55:01.145] [INFO] debug-file - Finished :presentation:default@ConfigureCmake... after 1 ms 
+[2026-11-30T12:55:01.146] [DEBUG] debug-file - Executing task :platform:default@BuildNativeWithNinja
+[2026-11-30T12:55:01.146] [DEBUG] debug-file - platform : default@BuildNativeWithNinja cost memory 0.02606201171875
+[2026-11-30T12:55:01.146] [DEBUG] debug-file - runTaskFromQueue task cost before running: 187 ms 
+[2026-11-30T12:55:01.146] [INFO] debug-file - Finished :platform:default@BuildNativeWithNinja... after 1 ms 
+[2026-11-30T12:55:01.146] [DEBUG] debug-file - Executing task :workbench:default@MergeProfile
+[2026-11-30T12:55:01.146] [DEBUG] debug-file - Task 'workbench:default@MergeProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.146] [DEBUG] debug-file - Change app api release type with 'Release'
+[2026-11-30T12:55:01.146] [DEBUG] debug-file - Change app compile API version with '6.1.1.125'
+[2026-11-30T12:55:01.146] [DEBUG] debug-file - Change app target API version with '60101024'
+[2026-11-30T12:55:01.146] [DEBUG] debug-file - Change app minimum API version with '60101024'
+[2026-11-30T12:55:01.146] [DEBUG] debug-file - Use cli appEnvironment
+[2026-11-30T12:55:01.147] [DEBUG] debug-file - workbench : default@MergeProfile cost memory 0.23421478271484375
+[2026-11-30T12:55:01.147] [DEBUG] debug-file - runTaskFromQueue task cost before running: 188 ms 
+[2026-11-30T12:55:01.147] [INFO] debug-file - Finished :workbench:default@MergeProfile... after 1 ms 
+[2026-11-30T12:55:01.147] [DEBUG] debug-file - Executing task :presentation:default@BuildNativeWithCmake
+[2026-11-30T12:55:01.147] [DEBUG] debug-file - presentation : default@BuildNativeWithCmake cost memory 0.0156402587890625
+[2026-11-30T12:55:01.147] [DEBUG] debug-file - runTaskFromQueue task cost before running: 188 ms 
+[2026-11-30T12:55:01.147] [INFO] debug-file - Finished :presentation:default@BuildNativeWithCmake... after 1 ms 
+[2026-11-30T12:55:01.147] [DEBUG] debug-file - Executing task :platform:default@ProcessLibs
+[2026-11-30T12:55:01.148] [DEBUG] debug-file - Worker dispatch failed, running processLibs on main thread.
+[2026-11-30T12:55:01.148] [DEBUG] debug-file - platform : default@ProcessLibs cost memory 0.29773712158203125
+[2026-11-30T12:55:01.148] [DEBUG] debug-file - runTaskFromQueue task cost before running: 190 ms 
+[2026-11-30T12:55:01.148] [INFO] debug-file - Finished :platform:default@ProcessLibs... after 2 ms 
+[2026-11-30T12:55:01.149] [DEBUG] debug-file - Executing task :workbench:default@MakePackInfo
+[2026-11-30T12:55:01.149] [DEBUG] debug-file - Module Pack Info:  {
+  summary: {
+    app: { bundleName: 'c***3', bundleType: 'app', version: [Object] },
+    modules: [ [Object] ]
+  },
+  packages: [
+    {
+      deviceType: [Array],
+      moduleType: 'entry',
+      deliveryWithInstall: true,
+      name: 'workbench-default'
+    }
+  ]
+}
+[2026-11-30T12:55:01.149] [DEBUG] debug-file - workbench : default@MakePackInfo cost memory 0.12242889404296875
+[2026-11-30T12:55:01.149] [DEBUG] debug-file - runTaskFromQueue task cost before running: 191 ms 
+[2026-11-30T12:55:01.149] [INFO] debug-file - Finished :workbench:default@MakePackInfo... after 1 ms 
+[2026-11-30T12:55:01.150] [DEBUG] debug-file - Executing task :workbench:default@ProcessProfile
+[2026-11-30T12:55:01.150] [DEBUG] debug-file - Task 'workbench:default@ProcessProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.151] [DEBUG] debug-file - [
+  '/Applications/DevEco-Studio.app/Contents/tools/node/bin/node',
+  '/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/ets/build-tools/ets-loader/bin/ark/ts2abc.js',
+  '--target-api-version',
+  '24'
+]
+[2026-11-30T12:55:01.197] [DEBUG] debug-file - 24.0.0.0
+[2026-11-30T12:55:01.198] [DEBUG] debug-file - No need to add fake ui ability because of not in preview process.
+[2026-11-30T12:55:01.198] [DEBUG] debug-file - workbench : default@ProcessProfile cost memory 0.35935211181640625
+[2026-11-30T12:55:01.198] [DEBUG] debug-file - runTaskFromQueue task cost before running: 239 ms 
+[2026-11-30T12:55:01.198] [INFO] debug-file - Finished :workbench:default@ProcessProfile... after 49 ms 
+[2026-11-30T12:55:01.198] [DEBUG] debug-file - Executing task :workbench:default@ConfigureCmake
+[2026-11-30T12:55:01.198] [DEBUG] debug-file - workbench : default@ConfigureCmake cost memory 0.01564788818359375
+[2026-11-30T12:55:01.198] [DEBUG] debug-file - runTaskFromQueue task cost before running: 240 ms 
+[2026-11-30T12:55:01.198] [INFO] debug-file - Finished :workbench:default@ConfigureCmake... after 1 ms 
+[2026-11-30T12:55:01.199] [DEBUG] debug-file - Executing task :platform:default@DoNativeStrip
+[2026-11-30T12:55:01.199] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/build/default/intermediates/binxo/default' from 'doBinxoNativeLibs' is not exists, just ignore.
+[2026-11-30T12:55:01.199] [DEBUG] debug-file - Task 'platform:default@DoNativeStrip' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.199] [DEBUG] debug-file - platform : default@DoNativeStrip cost memory 0.069732666015625
+[2026-11-30T12:55:01.199] [DEBUG] debug-file - runTaskFromQueue task cost before running: 241 ms 
+[2026-11-30T12:55:01.199] [INFO] debug-file - Finished :platform:default@DoNativeStrip... after 1 ms 
+[2026-11-30T12:55:01.200] [DEBUG] debug-file - restool module names: workbench,presentation,platform; moduleName=workbench, taskName=default@ProcessResource
+[2026-11-30T12:55:01.201] [DEBUG] debug-file - Executing task :workbench:default@ProcessResource
+[2026-11-30T12:55:01.201] [DEBUG] debug-file - Task 'workbench:default@ProcessResource' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.201] [DEBUG] debug-file - workbench : default@ProcessResource cost memory 0.13330841064453125
+[2026-11-30T12:55:01.201] [DEBUG] debug-file - runTaskFromQueue task cost before running: 243 ms 
+[2026-11-30T12:55:01.201] [INFO] debug-file - Finished :workbench:default@ProcessResource... after 1 ms 
+[2026-11-30T12:55:01.201] [DEBUG] debug-file - Executing task :workbench:default@BuildNativeWithCmake
+[2026-11-30T12:55:01.201] [DEBUG] debug-file - workbench : default@BuildNativeWithCmake cost memory 0.01567840576171875
+[2026-11-30T12:55:01.201] [DEBUG] debug-file - runTaskFromQueue task cost before running: 243 ms 
+[2026-11-30T12:55:01.201] [INFO] debug-file - Finished :workbench:default@BuildNativeWithCmake... after 1 ms 
+[2026-11-30T12:55:01.202] [DEBUG] debug-file - Executing task :presentation:default@BuildNativeWithNinja
+[2026-11-30T12:55:01.202] [DEBUG] debug-file - presentation : default@BuildNativeWithNinja cost memory 0.0266571044921875
+[2026-11-30T12:55:01.202] [DEBUG] debug-file - runTaskFromQueue task cost before running: 243 ms 
+[2026-11-30T12:55:01.202] [INFO] debug-file - Finished :presentation:default@BuildNativeWithNinja... after 1 ms 
+[2026-11-30T12:55:01.202] [DEBUG] debug-file - restool module names: workbench,presentation,platform; moduleName=workbench, taskName=default@CompileResource
+[2026-11-30T12:55:01.202] [DEBUG] debug-file - Executing task :workbench:default@CompileResource
+[2026-11-30T12:55:01.203] [DEBUG] debug-file - Use tool [/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains/restool]
+ [
+  '/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains/restool',
+  '-l',
+  '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/resConfig.json'
+]
+[2026-11-30T12:55:01.203] [DEBUG] debug-file - current process  memoryUsage: {
+  rss: 314294272,
+  heapTotal: 201490432,
+  heapUsed: 155997104,
+  external: 3516180,
+  arrayBuffers: 1559253
+} os memoryUsage :15.846466064453125
+[2026-11-30T12:55:01.224] [DEBUG] debug-file - Info: Pack: normal pack mode
+
+[2026-11-30T12:55:01.376] [DEBUG] debug-file - Info: hardware concurrency count is : 10
+Info: thread count is : 10
+
+[2026-11-30T12:55:01.376] [DEBUG] debug-file - Info: thread pool is started
+
+[2026-11-30T12:55:01.377] [DEBUG] debug-file - Info: GenericCompiler::CompileFiles
+
+[2026-11-30T12:55:01.385] [DEBUG] debug-file - Info: GenericCompiler::CompileFiles
+
+[2026-11-30T12:55:01.385] [DEBUG] debug-file - Warning: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/main/resources/base/media/background.png' is defined repeatedly.
+Warning: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/main/resources/base/media/foreground.png' is defined repeatedly.
+Warning: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/main/resources/base/media/layered_image.json' is defined repeatedly.
+
+[2026-11-30T12:55:01.388] [DEBUG] debug-file - Info: GenericCompiler::CompileFiles
+
+[2026-11-30T12:55:01.393] [DEBUG] debug-file - 11-30 12:55:01.392 37726 46403741 E C01400/ImageTranscoderUtils: DecodeToRGBA IN
+11-30 12:55:01.393 37726 46403741 E C01400/ImageTranscoderUtils: ImageFilter IN /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/AppScope/resources/base/media/background.png
+
+[2026-11-30T12:55:01.415] [DEBUG] debug-file - 11-30 12:55:01.415 37726 46403741 E C01400/ImageTranscoderUtils: DecodeToRGBA IN
+11-30 12:55:01.415 37726 46403741 E C01400/ImageTranscoderUtils: ImageFilter IN /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/AppScope/resources/base/media/foreground.png
+
+[2026-11-30T12:55:01.429] [DEBUG] debug-file - Info: can't scale media json file.
+
+[2026-11-30T12:55:01.429] [DEBUG] debug-file - Warning: The width or height of the png file referenced by the icon exceeds the limit (41 pixels)
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/AppScope/resources/base/media/background.png
+
+[2026-11-30T12:55:01.429] [DEBUG] debug-file - Warning: The width or height of the png file referenced by the icon exceeds the limit (41 pixels)
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/AppScope/resources/base/media/foreground.png
+Warning: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/AppScope/resources/base/media/layered_image.json is not png format
+
+[2026-11-30T12:55:01.430] [DEBUG] debug-file - Info: restool resources compile success.
+
+[2026-11-30T12:55:01.430] [DEBUG] debug-file - Info: thread pool is stopped
+
+[2026-11-30T12:55:01.432] [WARN] debug-file - Warning: 'page_text_font_size' conflict, first declared.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/main/resources/base/element/float.json
+but declared again.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/src/main/resources/base/element/float.json
+Warning: 'page_text_font_size' conflict, first declared.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/main/resources/base/element/float.json
+but declared again.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/src/main/resources/base/element/float.json
+Warning: 'page_show' conflict, first declared.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/src/main/resources/base/element/string.json
+but declared again.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/src/main/resources/base/element/string.json
+
+[2026-11-30T12:55:01.432] [DEBUG] debug-file - workbench : default@CompileResource cost memory 0.8929519653320312
+[2026-11-30T12:55:01.432] [DEBUG] debug-file - runTaskFromQueue task cost before running: 473 ms 
+[2026-11-30T12:55:01.432] [INFO] debug-file - Finished :workbench:default@CompileResource... after 230 ms 
+[2026-11-30T12:55:01.432] [DEBUG] debug-file - Executing task :presentation:default@ProcessLibs
+[2026-11-30T12:55:01.433] [DEBUG] debug-file - Worker dispatch failed, running processLibs on main thread.
+[2026-11-30T12:55:01.433] [DEBUG] debug-file - presentation : default@ProcessLibs cost memory 0.264862060546875
+[2026-11-30T12:55:01.433] [DEBUG] debug-file - runTaskFromQueue task cost before running: 475 ms 
+[2026-11-30T12:55:01.433] [INFO] debug-file - Finished :presentation:default@ProcessLibs... after 1 ms 
+[2026-11-30T12:55:01.434] [DEBUG] debug-file - Executing task :workbench:default@CompileArkTS
+[2026-11-30T12:55:01.434] [DEBUG] debug-file - obfuscationOptions: undefined
+[2026-11-30T12:55:01.435] [DEBUG] debug-file - Task 'workbench:default@CompileArkTS' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.438] [DEBUG] debug-file - build config:
+[2026-11-30T12:55:01.438] [DEBUG] debug-file - {
+  moduleType: 'entry',
+  perf: 0,
+  targetName: '.default',
+  packageManagerType: 'ohpm',
+  localPropertiesPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/local.properties',
+  isPreview: false,
+  isOhosTest: false,
+  isLocalTest: false,
+  buildMode: 'Debug',
+  hotReloadBuild: undefined,
+  watchMode: 'false',
+  aceProfilePath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/resources/base/profile',
+  etsLoaderPath: '/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/ets/build-tools/ets-loader',
+  modulePath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench',
+  testFrameworkPar: {
+    testMode: undefined,
+    coveragePathFilter: undefined,
+    coverageMode: undefined
+  },
+  needCoverageInsert: false,
+  debugLine: false,
+  projectTopDir: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03',
+  compileSdkVersion: 24,
+  compatibleSdkVersion: 24,
+  originCompatibleSdkVersion: '6.1.1(24)',
+  compatibleSdkVersionStage: undefined,
+  bundleName: 'c***3',
+  etsLoaderVersion: '6.1.1.125',
+  etsLoaderReleaseType: 'Release',
+  aotCompileMode: 'type',
+  apPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/modules.ap',
+  entryModuleName: 'workbench',
+  entryModuleVersion: '1.0.0',
+  entryPackageName: 'workbench',
+  allModuleNameHash: 'af6f33d55b329f502b3ce045eeb28ebabce8117c9a1dfad2194b16298902d2de',
+  externalApiPaths: [ '/Applications/DevEco-Studio.app/Contents/sdk/default/hms/ets' ],
+  compilerTypes: [],
+  isCrossplatform: false,
+  hvigorPluginFile: undefined,
+  compilePluginPath: undefined,
+  buildGeneratedProfilePath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/generated/profile/default',
+  bundleType: 'app',
+  arkTSVersion: undefined,
+  apiVersion: 24,
+  needCompleteSourcesMap: false,
+  isFaMode: false,
+  buildDir: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build',
+  deviceTypes: [ 'phone' ],
+  pkgContextInfo: {
+    presentation: {
+      packageName: 'presentation',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.0',
+      entryPath: 'Index.ets',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    platform: {
+      packageName: 'platform',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.0',
+      entryPath: 'Index.ets',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    '@ohos/hypium': {
+      packageName: '@ohos/hypium',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.25',
+      entryPath: 'index.js',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    '@ohos/hamock': {
+      packageName: '@ohos/hamock',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.0',
+      entryPath: 'index.ets',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    workbench: {
+      packageName: 'workbench',
+      bundleName: '*****',
+      moduleName: '',
+      version: '',
+      entryPath: 'src/main/',
+      isSO: false,
+      dependencyAlias: ''
+    }
+  },
+  ohPackagePathMap: {},
+  dependencyAliasMap: {},
+  permission: { requestPermissions: undefined, definePermissions: undefined },
+  useGetCurrentBundleName: false,
+  projectArkOption: undefined,
+  sourceMapDir: undefined,
+  branchElimination: false,
+  transformLib: undefined,
+  tsImportSendable: false,
+  resolveConflictMode: true,
+  depName2RootPath: {},
+  depName2DepInfo: {},
+  depName2OhExports: {},
+  rootPathSet: [ '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03' ],
+  useNativeResolver: true,
+  shouldEmitJs: true,
+  useTscResolve: false,
+  singleFileEmit: false,
+  userProjectConfig: {
+    autoLazyImport: false,
+    allowEmptyBundleName: false,
+    reExportCheckMode: 'noCheck',
+    executionMode: 'memory',
+    usePathPlaceholder: false,
+    writeRollupCache: true,
+    isExpandImportEnabled: false,
+    expandImportExclude: '',
+    lazyImportExclude: '',
+    lazyImportInclude: '',
+    ignoreCrossplatformCheck: false,
+    isHarDeduplicateEnabled: false,
+    skipOhModulesLint: false,
+    enableStrictCheckOHModule: false,
+    disableSendableCheckRules: [],
+    useDeclarationFileSignature: false,
+    customizedOptions: undefined,
+    integratedHsp: false,
+    isPreloadSoEnabled: false
+  },
+  executionMode: 'memory',
+  arkCompileCachePath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/cache/default/default@CompileArkTS/esmodule',
+  autoLazyFilter: undefined,
+  isHarDeduplicateEnabled: false,
+  intermediateHarDuplicateDirPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/har_duplicate/default',
+  autoLazyImport: false,
+  allowEmptyBundleName: false,
+  reExportCheckMode: 'noCheck',
+  usePathPlaceholder: false,
+  writeRollupCache: true,
+  isExpandImportEnabled: false,
+  expandImportExclude: '',
+  lazyImportExclude: '',
+  lazyImportInclude: '',
+  ignoreCrossplatformCheck: false,
+  skipOhModulesLint: false,
+  enableStrictCheckOHModule: false,
+  disableSendableCheckRules: [],
+  useDeclarationFileSignature: false,
+  customizedOptions: undefined,
+  integratedHsp: false,
+  isPreloadSoEnabled: false,
+  strictMode: {
+    caseSensitiveCheck: true,
+    useNormalizedOHMUrl: true,
+    noExternalImportByPath: true
+  },
+  useNormalizedOHMUrl: true,
+  caseSensitiveCheck: true,
+  strictCheckerOnly: false,
+  aceModuleJsonPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/ark_module.json',
+  appResource: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/ResourceTable.txt',
+  rawFileResource: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/resources/rawfile',
+  resourceTableHash: 'be1f7ef899ef0cf4ba0b60391be5619488f06675611a51b167a5295eaa1cd4f2',
+  runtimeOS: 'HarmonyOS',
+  sdkInfo: 'false:24:6.1.1.125:Release',
+  aceModuleRoot: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/main/ets',
+  compileMode: 'esmodule',
+  aceSuperVisualPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/main/supervisual',
+  aceBuildJson: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/loader/default/loader.json',
+  cachePath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/cache/default/default@CompileArkTS/esmodule/debug',
+  aceModuleBuild: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/loader_out/default/ets',
+  supportChunks: true,
+  declaredFilesPath: undefined,
+  shouldCollectDirectImportees: false,
+  isByteCodeHarOptimize: false,
+  expandImportPath: undefined,
+  resourceTableTs: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/generated/r/default/ResourceTable.ts',
+  moduleMetaInfoFiles: [
+    {
+      filePath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/generated/r/default/ResourceTable.ts',
+      ohmurl: '&workbench/build/generated/r/ResourceTable&'
+    }
+  ],
+  pkgNameToPkgBriefInfo: {
+    presentation: {
+      pkgRoot: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation',
+      pkgName: 'presentation',
+      sourceRoots: [Array],
+      originalSourceRoots: undefined
+    },
+    platform: {
+      pkgRoot: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform',
+      pkgName: 'platform',
+      sourceRoots: [Array],
+      originalSourceRoots: undefined
+    },
+    workbench: {
+      pkgRoot: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench',
+      originalSourceRoots: undefined,
+      sourceRoots: [Array],
+      pkgName: 'workbench'
+    }
+  },
+  projectModel: {
+    '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/main': {
+      moduleName: 'workbench',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03'
+    },
+    '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/.test/default/intermediates/src/ohosTest/ets': {
+      moduleName: 'workbench_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03'
+    },
+    '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/ohosTest': {
+      moduleName: 'workbench_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03'
+    },
+    '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench': {
+      moduleName: 'workbench',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03'
+    },
+    '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/src/main': {
+      moduleName: 'presentation',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03'
+    },
+    '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/.test/default/intermediates/src/ohosTest/ets': {
+      moduleName: 'presentation_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03'
+    },
+    '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/src/ohosTest': {
+      moduleName: 'presentation_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03'
+    },
+    '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation': {
+      moduleName: 'presentation',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03'
+    },
+    '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/src/main': {
+      moduleName: 'platform',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03'
+    },
+    '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/.test/default/intermediates/src/ohosTest/ets': {
+      moduleName: 'platform_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03'
+    },
+    '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/src/ohosTest': {
+      moduleName: 'platform_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03'
+    },
+    '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform': {
+      moduleName: 'platform',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03'
+    },
+    '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03': {
+      moduleName: 'vp-harmony-HiaGuR-r03',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03'
+    }
+  },
+  pkgJsonFileHash: '9b4b5fb9d7364145b97b2642f25ef6ad790a2b18f3db117012ab160ea0e572a6',
+  allModulePaths: [
+    '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench',
+    '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation',
+    '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform'
+  ],
+  routerMap: {},
+  obfuscationOptions: undefined,
+  byteCodeHarToDependencyKeys: undefined,
+  compileBlockPkg: [],
+  mockParams: {
+    decorator: '@MockSetup',
+    packageName: '@ohos/hamock',
+    etsSourceRootPath: 'src/main/ets',
+    mockConfigPath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/mock/mock-config.json5',
+    mockConfigKey2ModuleInfo: {},
+    source2ModuleIdMap: {}
+  },
+  copyCodeResourceEnable: false,
+  copyCodeResourceExcludes: [],
+  copyCodeResourceIncludes: undefined,
+  uiTransformOptimization: false,
+  sdkPath: '/Applications/DevEco-Studio.app/Contents/sdk',
+  needPreloadSoFileSet: {},
+  preloadSoFilePath: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/preload/default/preload.json',
+  useSourceHash: false,
+  localModuleParamMap: {},
+  otherPaths: {
+    'presentation/*': [
+      '../../../../../features/presentation/src/main/*',
+      '../../../../../features/presentation/build/default/generated/profile/default/*'
+    ],
+    'platform/*': [
+      '../../../../../common/platform/src/main/*',
+      '../../../../../common/platform/build/default/generated/profile/default/*'
+    ],
+    'workbench/*': [ '../*', '../../../build/default/generated/profile/default/*' ]
+  },
+  collectImportersConfig: undefined
+}
+[2026-11-30T12:55:01.439] [DEBUG] debug-file - Compile arkts with external api path: /Applications/DevEco-Studio.app/Contents/sdk/default/hms/ets
+[2026-11-30T12:55:01.439] [DEBUG] debug-file - default@CompileArkTS work[0] is submitted.
+[2026-11-30T12:55:01.439] [DEBUG] debug-file - default@CompileArkTS work[0] is pushed to ready queue.
+[2026-11-30T12:55:01.439] [DEBUG] debug-file - A work dispatched to worker[9] failed because unable to get work from ready queue.
+[2026-11-30T12:55:01.439] [DEBUG] debug-file - A work dispatched to worker[8] failed because unable to get work from ready queue.
+[2026-11-30T12:55:01.439] [DEBUG] debug-file - A work dispatched to worker[7] failed because unable to get work from ready queue.
+[2026-11-30T12:55:01.439] [DEBUG] debug-file - A work dispatched to worker[6] failed because unable to get work from ready queue.
+[2026-11-30T12:55:01.439] [DEBUG] debug-file - A work dispatched to worker[5] failed because unable to get work from ready queue.
+[2026-11-30T12:55:01.439] [DEBUG] debug-file - Create  resident worker with id: 4.
+[2026-11-30T12:55:01.440] [DEBUG] debug-file - default@CompileArkTS work[0] has been dispatched to worker[4].
+[2026-11-30T12:55:01.440] [DEBUG] debug-file - default@CompileArkTS work[0] is dispatched.
+[2026-11-30T12:55:01.440] [DEBUG] debug-file - workbench : default@CompileArkTS cost memory 2.1794509887695312
+[2026-11-30T12:55:01.440] [DEBUG] debug-file - Executing task :workbench:default@BuildJS
+[2026-11-30T12:55:01.440] [DEBUG] debug-file - Task 'workbench:default@BuildJS' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.440] [DEBUG] debug-file - workbench : default@BuildJS cost memory 0.14835357666015625
+[2026-11-30T12:55:01.441] [DEBUG] debug-file - runTaskFromQueue task cost before running: 482 ms 
+[2026-11-30T12:55:01.441] [INFO] debug-file - Finished :workbench:default@BuildJS... after 1 ms 
+[2026-11-30T12:55:01.441] [DEBUG] debug-file - Executing task :presentation:default@DoNativeStrip
+[2026-11-30T12:55:01.441] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/build/default/intermediates/binxo/default' from 'doBinxoNativeLibs' is not exists, just ignore.
+[2026-11-30T12:55:01.441] [DEBUG] debug-file - Task 'presentation:default@DoNativeStrip' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.442] [DEBUG] debug-file - presentation : default@DoNativeStrip cost memory -9.902168273925781
+[2026-11-30T12:55:01.442] [DEBUG] debug-file - runTaskFromQueue task cost before running: 483 ms 
+[2026-11-30T12:55:01.442] [INFO] debug-file - Finished :presentation:default@DoNativeStrip... after 2 ms 
+[2026-11-30T12:55:01.442] [DEBUG] debug-file - Executing task :workbench:default@BuildNativeWithNinja
+[2026-11-30T12:55:01.442] [DEBUG] debug-file - workbench : default@BuildNativeWithNinja cost memory 0.02698516845703125
+[2026-11-30T12:55:01.442] [DEBUG] debug-file - runTaskFromQueue task cost before running: 484 ms 
+[2026-11-30T12:55:01.442] [INFO] debug-file - Finished :workbench:default@BuildNativeWithNinja... after 1 ms 
+[2026-11-30T12:55:01.443] [DEBUG] debug-file - Executing task :workbench:default@ProcessLibs
+[2026-11-30T12:55:01.444] [DEBUG] debug-file - Worker dispatch failed, running processLibs on main thread.
+[2026-11-30T12:55:01.444] [DEBUG] debug-file - workbench : default@ProcessLibs cost memory 0.7279205322265625
+[2026-11-30T12:55:01.444] [DEBUG] debug-file - runTaskFromQueue task cost before running: 485 ms 
+[2026-11-30T12:55:01.444] [INFO] debug-file - Finished :workbench:default@ProcessLibs... after 2 ms 
+[2026-11-30T12:55:01.444] [DEBUG] debug-file - Executing task :workbench:default@DoNativeStrip
+[2026-11-30T12:55:01.444] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/binxo/default' from 'doBinxoNativeLibs' is not exists, just ignore.
+[2026-11-30T12:55:01.444] [DEBUG] debug-file - Task 'workbench:default@DoNativeStrip' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.444] [DEBUG] debug-file - workbench : default@DoNativeStrip cost memory 0.05959320068359375
+[2026-11-30T12:55:01.444] [DEBUG] debug-file - runTaskFromQueue task cost before running: 486 ms 
+[2026-11-30T12:55:01.444] [INFO] debug-file - Finished :workbench:default@DoNativeStrip... after 1 ms 
+[2026-11-30T12:55:01.445] [DEBUG] debug-file - Executing task :workbench:default@CacheNativeLibs
+[2026-11-30T12:55:01.445] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/binxo/default' from 'cacheBinxoNativeLibs' is not exists, just ignore.
+[2026-11-30T12:55:01.445] [DEBUG] debug-file - Task 'workbench:default@CacheNativeLibs' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:01.445] [DEBUG] debug-file - default@CacheNativeLibs work[1] is submitted.
+[2026-11-30T12:55:01.445] [DEBUG] debug-file - default@CacheNativeLibs work[1] is pushed to ready queue.
+[2026-11-30T12:55:01.445] [DEBUG] debug-file - A work dispatched to worker[9] failed because unable to get work from ready queue.
+[2026-11-30T12:55:01.445] [DEBUG] debug-file - Create  resident worker with id: 8.
+[2026-11-30T12:55:01.445] [DEBUG] debug-file - default@CacheNativeLibs work[1] has been dispatched to worker[8].
+[2026-11-30T12:55:01.445] [DEBUG] debug-file - default@CacheNativeLibs work[1] is dispatched.
+[2026-11-30T12:55:01.445] [DEBUG] debug-file - workbench : default@CacheNativeLibs cost memory 0.2037811279296875
+[2026-11-30T12:55:01.680] [DEBUG] debug-file - worker[8] has one work done.
+[2026-11-30T12:55:01.680] [DEBUG] debug-file - default@CacheNativeLibs work[1] done.
+[2026-11-30T12:55:01.680] [DEBUG] debug-file - A work dispatched to worker[8] failed because unable to get work from ready queue.
+[2026-11-30T12:55:01.680] [INFO] debug-file - Finished :workbench:default@CacheNativeLibs... after 3 ms 
+[2026-11-30T12:55:03.630] [DEBUG] debug-file - worker[4] has one work done.
+[2026-11-30T12:55:03.631] [DEBUG] debug-file - Ark compile task finished.finished time is 2768866995012625
+[2026-11-30T12:55:03.631] [DEBUG] debug-file - default@CompileArkTS work[0] done.
+[2026-11-30T12:55:03.631] [DEBUG] debug-file - A work dispatched to worker[4] failed because unable to get work from ready queue.
+[2026-11-30T12:55:03.631] [INFO] debug-file - Finished :workbench:default@CompileArkTS... after 1 s 608 ms 
+[2026-11-30T12:55:03.632] [DEBUG] debug-file - Executing task :workbench:default@GeneratePkgModuleJson
+[2026-11-30T12:55:03.632] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/preload/default/preload.json' from 'preloadSoJsonPath' is not exists, just ignore.
+[2026-11-30T12:55:03.632] [DEBUG] debug-file - Error occurs while handling @Input 'shouldDeduplicateHar': The "data" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received undefined
+[2026-11-30T12:55:03.632] [DEBUG] debug-file - Task 'workbench:default@GeneratePkgModuleJson' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:03.632] [DEBUG] debug-file - workbench : default@GeneratePkgModuleJson cost memory 0.29802703857421875
+[2026-11-30T12:55:03.632] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 674 ms 
+[2026-11-30T12:55:03.633] [INFO] debug-file - Finished :workbench:default@GeneratePkgModuleJson... after 1 ms 
+[2026-11-30T12:55:03.633] [DEBUG] debug-file - Executing task :workbench:default@ProcessCompiledResources
+[2026-11-30T12:55:03.633] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/preload/default/preload.json' from 'preloadSoJsonPath' is not exists, just ignore.
+[2026-11-30T12:55:03.633] [DEBUG] debug-file - Task 'workbench:default@ProcessCompiledResources' cost while wrapping incremental declarations: 1 ms 
+[2026-11-30T12:55:03.633] [DEBUG] debug-file - workbench : default@ProcessCompiledResources cost memory 0.06308746337890625
+[2026-11-30T12:55:03.633] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 674 ms 
+[2026-11-30T12:55:03.633] [INFO] debug-file - Finished :workbench:default@ProcessCompiledResources... after 1 ms 
+[2026-11-30T12:55:03.633] [DEBUG] debug-file - Executing task :workbench:default@PackageHap
+[2026-11-30T12:55:03.634] [DEBUG] debug-file - Use tool [/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains/lib/app_packing_tool.jar]
+ [
+  'java',
+  '-Dfile.encoding=utf-8',
+  '-jar',
+  '/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains/lib/app_packing_tool.jar',
+  '--mode',
+  'hap',
+  '--force',
+  'true',
+  '--lib-path',
+  '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/stripped_native_libs/default',
+  '--json-path',
+  '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/package/default/module.json',
+  '--resources-path',
+  '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/resources',
+  '--index-path',
+  '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/resources.index',
+  '--pack-info-path',
+  '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/outputs/default/pack.info',
+  '--out-path',
+  '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/outputs/default/workbench-default-unsigned.hap',
+  '--ets-path',
+  '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/loader_out/default/ets',
+  '--pkg-context-path',
+  '/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/loader/default/pkgContextInfo.json'
+]
+[2026-11-30T12:55:03.634] [DEBUG] debug-file - default@PackageHap work[2] is submitted.
+[2026-11-30T12:55:03.634] [DEBUG] debug-file - default@PackageHap work[2] is pushed to ready queue.
+[2026-11-30T12:55:03.634] [DEBUG] debug-file - A work dispatched to worker[9] failed because unable to get work from ready queue.
+[2026-11-30T12:55:03.634] [DEBUG] debug-file - default@PackageHap work[2] has been dispatched to worker[8].
+[2026-11-30T12:55:03.634] [DEBUG] debug-file - default@PackageHap work[2] is dispatched.
+[2026-11-30T12:55:03.635] [DEBUG] debug-file - workbench : default@PackageHap cost memory 0.3423004150390625
+[2026-11-30T12:55:03.651] [DEBUG] debug-file - current process  memoryUsage: {
+  rss: 721534976,
+  heapTotal: 81821696,
+  heapUsed: 50305584,
+  external: 2211032,
+  arrayBuffers: 57578
+} os memoryUsage :15.819534301757812
+[2026-11-30T12:55:03.930] [DEBUG] debug-file - worker[8] has one work done.
+[2026-11-30T12:55:03.930] [DEBUG] debug-file - default@PackageHap work[2] done.
+[2026-11-30T12:55:03.931] [DEBUG] debug-file - A work dispatched to worker[8] failed because unable to get work from ready queue.
+[2026-11-30T12:55:03.931] [INFO] debug-file - Finished :workbench:default@PackageHap... after 282 ms 
+[2026-11-30T12:55:03.931] [DEBUG] debug-file - Executing task :workbench:default@PackingCheck
+[2026-11-30T12:55:03.933] [DEBUG] debug-file - workbench : default@PackingCheck cost memory 0.3154754638671875
+[2026-11-30T12:55:03.933] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 974 ms 
+[2026-11-30T12:55:03.933] [INFO] debug-file - Finished :workbench:default@PackingCheck... after 2 ms 
+[2026-11-30T12:55:03.933] [DEBUG] debug-file - Executing task :workbench:default@SignHap
+[2026-11-30T12:55:03.933] [WARN] debug-file - Will skip sign 'hos_hap'. No signingConfigs profile is configured in current project.
+             If needed, configure the signingConfigs in /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/build-profile.json5.
+[2026-11-30T12:55:03.934] [DEBUG] debug-file - workbench : default@SignHap cost memory 0.06597137451171875
+[2026-11-30T12:55:03.934] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 975 ms 
+[2026-11-30T12:55:03.934] [INFO] debug-file - Finished :workbench:default@SignHap... after 1 ms 
+[2026-11-30T12:55:03.934] [DEBUG] debug-file - Executing task :workbench:default@CollectDebugSymbol
+[2026-11-30T12:55:03.934] [DEBUG] debug-file - workbench : default@CollectDebugSymbol cost memory 0.096954345703125
+[2026-11-30T12:55:03.934] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 975 ms 
+[2026-11-30T12:55:03.934] [INFO] debug-file - Finished :workbench:default@CollectDebugSymbol... after 1 ms 
+[2026-11-30T12:55:03.934] [DEBUG] debug-file - Executing task :workbench:assembleHap
+[2026-11-30T12:55:03.934] [DEBUG] debug-file - workbench : assembleHap cost memory 0.0137176513671875
+[2026-11-30T12:55:03.934] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 976 ms 
+[2026-11-30T12:55:03.934] [INFO] debug-file - Finished :workbench:assembleHap... after 1 ms 
+[2026-11-30T12:55:03.935] [INFO] debug-file - BUILD SUCCESSFUL in 2 s 976 ms 
+[2026-11-30T12:55:03.935] [DEBUG] debug-file - Update task workbench:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/AppScope/app.json5 cache by regenerate.
+[2026-11-30T12:55:03.935] [DEBUG] debug-file - Update task workbench:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/main/module.json5 cache by regenerate.
+[2026-11-30T12:55:03.935] [DEBUG] debug-file - Update task workbench:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/build-profile.json5 cache by regenerate.
+[2026-11-30T12:55:03.935] [DEBUG] debug-file - Update task workbench:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build-profile.json5 cache by regenerate.
+[2026-11-30T12:55:03.935] [DEBUG] debug-file - Update task workbench:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/main/resources/base/profile/main_pages.json cache by regenerate.
+[2026-11-30T12:55:03.935] [DEBUG] debug-file - Update task workbench:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/hvigor/hvigor-config.json5 cache by regenerate.
+[2026-11-30T12:55:03.935] [DEBUG] debug-file - Update task workbench:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/mock/mock-config.json5 cache by regenerate.
+[2026-11-30T12:55:03.935] [DEBUG] debug-file - Update task workbench:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/oh-package.json5 cache by regenerate.
+[2026-11-30T12:55:03.935] [DEBUG] debug-file - Update task workbench:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/oh-package.json5 cache by regenerate.
+[2026-11-30T12:55:03.935] [DEBUG] debug-file - Incremental task workbench:default@PreBuild post-execution cost:1 ms .
+[2026-11-30T12:55:03.935] [DEBUG] debug-file - Update task presentation:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/AppScope/app.json5 cache by regenerate.
+[2026-11-30T12:55:03.935] [DEBUG] debug-file - Update task presentation:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/src/main/module.json5 cache by regenerate.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task presentation:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/build-profile.json5 cache by regenerate.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task presentation:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/build-profile.json5 cache by regenerate.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task presentation:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/hvigor/hvigor-config.json5 cache by regenerate.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task presentation:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/oh-package.json5 cache by regenerate.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task presentation:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/oh-package.json5 cache by regenerate.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Incremental task presentation:default@PreBuild post-execution cost:1 ms .
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task platform:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/AppScope/app.json5 cache by regenerate.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task platform:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/src/main/module.json5 cache by regenerate.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task platform:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/build-profile.json5 cache by regenerate.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task platform:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/build-profile.json5 cache by regenerate.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task platform:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/hvigor/hvigor-config.json5 cache by regenerate.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task platform:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/oh-package.json5 cache by regenerate.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task platform:default@PreBuild input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/oh-package.json5 cache by regenerate.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Incremental task platform:default@PreBuild post-execution cost:1 ms .
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task workbench:default@CreateModuleInfo output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/generated/profile/default/ModuleInfo.ts cache.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Incremental task workbench:default@CreateModuleInfo post-execution cost:1 ms .
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task workbench:default@GenerateMetadata input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/main/module.json5 cache by regenerate.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task workbench:default@GenerateMetadata output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/hap_metadata/default/output_metadata.json cache.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Incremental task workbench:default@GenerateMetadata post-execution cost:1 ms .
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task workbench:default@GeneratePkgContextInfo output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/loader/default/pkgContextInfo.json cache.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Incremental task workbench:default@GeneratePkgContextInfo post-execution cost:1 ms .
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task workbench:default@GeneratePkgSdkInfo output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/loader/default/pkgSdkInfo.json cache.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Incremental task workbench:default@GeneratePkgSdkInfo post-execution cost:1 ms .
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task workbench:default@ProcessIntegratedHsp output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/build/cache/default/integrated_hsp/integratedHspCache.json cache.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Incremental task workbench:default@ProcessIntegratedHsp post-execution cost:1 ms .
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task platform:default@CreateHarBuildProfile input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/AppScope/app.json5 cache by regenerate.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task platform:default@CreateHarBuildProfile input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/build-profile.json5 cache by regenerate.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task platform:default@CreateHarBuildProfile output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/BuildProfile.ets cache.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Incremental task platform:default@CreateHarBuildProfile post-execution cost:1 ms .
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task platform:default@MergeProfile input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/AppScope/app.json5 cache by regenerate.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task platform:default@MergeProfile input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/build-profile.json5 cache by regenerate.
+[2026-11-30T12:55:03.936] [DEBUG] debug-file - Update task platform:default@MergeProfile input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/src/main/module.json5 cache by regenerate.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task platform:default@MergeProfile output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/build/default/intermediates/merge_profile/default/module.json cache.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Incremental task platform:default@MergeProfile post-execution cost:1 ms .
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task workbench:default@SyscapTransform input file:/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains/syscap_tool cache by regenerate.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task workbench:default@SyscapTransform input file:/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/ets/api/device-define cache by regenerate.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task workbench:default@SyscapTransform output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/syscap/default/rpcid.sc cache.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Incremental task workbench:default@SyscapTransform post-execution cost:1 ms .
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task workbench:default@ProcessRouterMap input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/oh-package.json5 cache by regenerate.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task workbench:default@ProcessRouterMap input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/oh-package.json5 cache by regenerate.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task workbench:default@ProcessRouterMap input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/main/module.json5 cache by regenerate.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task workbench:default@ProcessRouterMap input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/loader/default/pkgContextInfo.json cache by regenerate.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task workbench:default@ProcessRouterMap output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/router_map/default/temp-router-map.json cache.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task workbench:default@ProcessRouterMap output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/router_map/default/loader-router-map.json cache.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Incremental task workbench:default@ProcessRouterMap post-execution cost:1 ms .
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task workbench:default@ProcessShareConfig input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/oh-package.json5 cache by regenerate.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task workbench:default@ProcessShareConfig input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/oh-package.json5 cache by regenerate.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task workbench:default@ProcessShareConfig input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/main/module.json5 cache by regenerate.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task workbench:default@ProcessShareConfig input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/loader/default/pkgContextInfo.json cache by regenerate.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task workbench:default@ProcessShareConfig output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/share_config/default/temp-share-config.json cache.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Incremental task workbench:default@ProcessShareConfig post-execution cost:1 ms .
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task workbench:default@ProcessStartupConfig input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/loader/default/pkgContextInfo.json cache by regenerate.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task workbench:default@ProcessStartupConfig output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/startup/default/startup_config.json cache.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Incremental task workbench:default@ProcessStartupConfig post-execution cost:1 ms .
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task presentation:default@CreateHarBuildProfile input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/AppScope/app.json5 cache by regenerate.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task presentation:default@CreateHarBuildProfile input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/build-profile.json5 cache by regenerate.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task presentation:default@CreateHarBuildProfile output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/BuildProfile.ets cache.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Incremental task presentation:default@CreateHarBuildProfile post-execution cost:1 ms .
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task presentation:default@MergeProfile input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/AppScope/app.json5 cache by regenerate.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task presentation:default@MergeProfile input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/build-profile.json5 cache by regenerate.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task presentation:default@MergeProfile input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/src/main/module.json5 cache by regenerate.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task presentation:default@MergeProfile input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/build/default/intermediates/merge_profile/default/module.json cache by regenerate.
+[2026-11-30T12:55:03.937] [DEBUG] debug-file - Update task presentation:default@MergeProfile output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/build/default/intermediates/merge_profile/default/module.json cache.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Incremental task presentation:default@MergeProfile post-execution cost:1 ms .
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Obtain build option for module 'platform' target 'default'in this build.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task workbench:default@GenerateLoaderJson input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/mock/mock-config.json5 cache by regenerate.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task workbench:default@GenerateLoaderJson input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/loader/default/pkgContextInfo.json cache by regenerate.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task workbench:default@GenerateLoaderJson input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/router_map/default/temp-router-map.json cache by regenerate.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task workbench:default@GenerateLoaderJson output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/loader/default/loader.json cache.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Incremental task workbench:default@GenerateLoaderJson post-execution cost:1 ms .
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task workbench:default@CreateBuildProfile input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/AppScope/app.json5 cache by regenerate.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task workbench:default@CreateBuildProfile input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/build-profile.json5 cache by regenerate.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task workbench:default@CreateBuildProfile output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/generated/profile/default/BuildProfile.ets cache.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Incremental task workbench:default@CreateBuildProfile post-execution cost:1 ms .
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task workbench:default@MergeProfile input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/AppScope/app.json5 cache by regenerate.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task workbench:default@MergeProfile input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/build-profile.json5 cache by regenerate.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task workbench:default@MergeProfile input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/main/module.json5 cache by regenerate.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task workbench:default@MergeProfile input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/build/default/intermediates/merge_profile/default/module.json cache by regenerate.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task workbench:default@MergeProfile input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/build/default/intermediates/merge_profile/default/module.json cache by regenerate.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task workbench:default@MergeProfile output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/merge_profile/default/module.json cache.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Incremental task workbench:default@MergeProfile post-execution cost:1 ms .
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task platform:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/build-profile.json5 cache by regenerate.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task platform:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/build-profile.json5 cache by regenerate.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task platform:default@ProcessLibs output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/build/default/intermediates/libs/default cache.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Incremental task platform:default@ProcessLibs post-execution cost:1 ms .
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task workbench:default@MakePackInfo input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/AppScope/app.json5 cache by regenerate.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task workbench:default@MakePackInfo input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/main/module.json5 cache by regenerate.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task workbench:default@MakePackInfo input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/build-profile.json5 cache by regenerate.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task workbench:default@MakePackInfo output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/outputs/default/pack.info cache.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Incremental task workbench:default@MakePackInfo post-execution cost:1 ms .
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task workbench:default@ProcessProfile input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/merge_profile/default/module.json cache by regenerate.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Update task workbench:default@ProcessProfile output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/process_profile/default/module.json cache.
+[2026-11-30T12:55:03.938] [DEBUG] debug-file - Incremental task workbench:default@ProcessProfile post-execution cost:1 ms .
+[2026-11-30T12:55:03.939] [DEBUG] debug-file - Update task platform:default@DoNativeStrip input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-30T12:55:03.939] [DEBUG] debug-file - Update task platform:default@DoNativeStrip output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/build/default/intermediates/stripped_native_libs/default cache.
+[2026-11-30T12:55:03.939] [DEBUG] debug-file - Incremental task platform:default@DoNativeStrip post-execution cost:1 ms .
+[2026-11-30T12:55:03.939] [DEBUG] debug-file - Update task workbench:default@ProcessResource output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/resConfig.json cache.
+[2026-11-30T12:55:03.939] [DEBUG] debug-file - Update task workbench:default@ProcessResource output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/opt-compression.json cache.
+[2026-11-30T12:55:03.939] [DEBUG] debug-file - Incremental task workbench:default@ProcessResource post-execution cost:1 ms .
+[2026-11-30T12:55:03.939] [DEBUG] debug-file - Update task workbench:default@CompileResource input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/main/resources cache by regenerate.
+[2026-11-30T12:55:03.939] [DEBUG] debug-file - Update task workbench:default@CompileResource input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/src/main/resources cache by regenerate.
+[2026-11-30T12:55:03.939] [DEBUG] debug-file - Update task workbench:default@CompileResource input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/src/main/resources cache by regenerate.
+[2026-11-30T12:55:03.939] [DEBUG] debug-file - Update task workbench:default@CompileResource input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/AppScope/resources cache by regenerate.
+[2026-11-30T12:55:03.939] [DEBUG] debug-file - Update task workbench:default@CompileResource input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/process_profile/default/module.json cache by regenerate.
+[2026-11-30T12:55:03.939] [DEBUG] debug-file - Update task workbench:default@CompileResource input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/resConfig.json cache by regenerate.
+[2026-11-30T12:55:03.939] [DEBUG] debug-file - Update task workbench:default@CompileResource output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default cache.
+[2026-11-30T12:55:03.940] [DEBUG] debug-file - Update task workbench:default@CompileResource output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/generated/r/default/ResourceTable.h cache.
+[2026-11-30T12:55:03.940] [DEBUG] debug-file - Update task workbench:default@CompileResource output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/generated/r/default/ResourceTable.ts cache.
+[2026-11-30T12:55:03.940] [DEBUG] debug-file - Update task workbench:default@CompileResource output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/generated/r/default cache.
+[2026-11-30T12:55:03.940] [DEBUG] debug-file - Incremental task workbench:default@CompileResource post-execution cost:2 ms .
+[2026-11-30T12:55:03.940] [DEBUG] debug-file - Update task presentation:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/build-profile.json5 cache by regenerate.
+[2026-11-30T12:55:03.940] [DEBUG] debug-file - Update task presentation:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/build-profile.json5 cache by regenerate.
+[2026-11-30T12:55:03.940] [DEBUG] debug-file - Update task presentation:default@ProcessLibs output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/build/default/intermediates/libs/default cache.
+[2026-11-30T12:55:03.940] [DEBUG] debug-file - Incremental task presentation:default@ProcessLibs post-execution cost:1 ms .
+[2026-11-30T12:55:03.940] [DEBUG] debug-file - Update task workbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/loader/default cache by regenerate.
+[2026-11-30T12:55:03.940] [DEBUG] debug-file - Update task workbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/Index.ets cache by regenerate.
+[2026-11-30T12:55:03.940] [DEBUG] debug-file - Update task workbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/Index.ets cache by regenerate.
+[2026-11-30T12:55:03.940] [DEBUG] debug-file - Update task workbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/src/main/ets cache by regenerate.
+[2026-11-30T12:55:03.941] [DEBUG] debug-file - Update task workbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/src/main/ets cache by regenerate.
+[2026-11-30T12:55:03.941] [DEBUG] debug-file - Update task workbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/resources/rawfile cache by regenerate.
+[2026-11-30T12:55:03.941] [DEBUG] debug-file - Update task workbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/ResourceTable.txt cache by regenerate.
+[2026-11-30T12:55:03.941] [DEBUG] debug-file - Update task workbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/ark_module.json cache by regenerate.
+[2026-11-30T12:55:03.941] [DEBUG] debug-file - Update task workbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/resources/base/profile cache by regenerate.
+[2026-11-30T12:55:03.941] [DEBUG] debug-file - Update task workbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/main/ets cache by regenerate.
+[2026-11-30T12:55:03.941] [DEBUG] debug-file - Update task workbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/loader/default/pkgContextInfo.json cache by regenerate.
+[2026-11-30T12:55:03.941] [DEBUG] debug-file - Update task workbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/generated/profile/default/BuildProfile.ets cache by regenerate.
+[2026-11-30T12:55:03.941] [DEBUG] debug-file - Update task workbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/BuildProfile.ets cache by regenerate.
+[2026-11-30T12:55:03.941] [DEBUG] debug-file - Update task workbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/BuildProfile.ets cache by regenerate.
+[2026-11-30T12:55:03.941] [DEBUG] debug-file - Update task workbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/src/mock/mock-config.json5 cache by regenerate.
+[2026-11-30T12:55:03.941] [DEBUG] debug-file - Update task workbench:default@CompileArkTS output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/loader_out/default/ets cache.
+[2026-11-30T12:55:03.941] [DEBUG] debug-file - Incremental task workbench:default@CompileArkTS post-execution cost:2 ms .
+[2026-11-30T12:55:03.941] [DEBUG] debug-file - Update task workbench:default@BuildJS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/loader/default cache by regenerate.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@BuildJS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/Index.ets cache by regenerate.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@BuildJS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/Index.ets cache by regenerate.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@BuildJS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/resources/rawfile cache by regenerate.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@BuildJS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/ResourceTable.txt cache by regenerate.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@BuildJS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/ark_module.json cache by regenerate.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@BuildJS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/resources/base/profile cache by regenerate.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@BuildJS input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/loader/default/pkgContextInfo.json cache by regenerate.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@BuildJS output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/loader_out/default/js cache.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Incremental task workbench:default@BuildJS post-execution cost:1 ms .
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task presentation:default@DoNativeStrip input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task presentation:default@DoNativeStrip output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/build/default/intermediates/stripped_native_libs/default cache.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Incremental task presentation:default@DoNativeStrip post-execution cost:1 ms .
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/features/presentation/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/common/platform/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/build-profile.json5 cache by regenerate.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build-profile.json5 cache by regenerate.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@ProcessLibs output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/libs/default cache.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Incremental task workbench:default@ProcessLibs post-execution cost:1 ms .
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@DoNativeStrip input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@DoNativeStrip output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/stripped_native_libs/default cache.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Incremental task workbench:default@DoNativeStrip post-execution cost:1 ms .
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@CacheNativeLibs input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/stripped_native_libs/default cache by regenerate.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@CacheNativeLibs input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@CacheNativeLibs output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/patch/default/base_native_libs.json cache.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@CacheNativeLibs output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/patch/default/binxo_native_libs.json cache.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Incremental task workbench:default@CacheNativeLibs post-execution cost:1 ms .
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@GeneratePkgModuleJson input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/module.json cache by regenerate.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@GeneratePkgModuleJson output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/package/default/module.json cache.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Incremental task workbench:default@GeneratePkgModuleJson post-execution cost:1 ms .
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Incremental task workbench:default@ProcessCompiledResources post-execution cost:1 ms .
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@PackageHap input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/stripped_native_libs/default cache by regenerate.
+[2026-11-30T12:55:03.942] [DEBUG] debug-file - Update task workbench:default@PackageHap input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/module.json cache by regenerate.
+[2026-11-30T12:55:03.943] [DEBUG] debug-file - Update task workbench:default@PackageHap input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/resources cache by regenerate.
+[2026-11-30T12:55:03.943] [DEBUG] debug-file - Update task workbench:default@PackageHap input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/res/default/resources.index cache by regenerate.
+[2026-11-30T12:55:03.943] [DEBUG] debug-file - Update task workbench:default@PackageHap input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/outputs/default/pack.info cache by regenerate.
+[2026-11-30T12:55:03.943] [DEBUG] debug-file - Update task workbench:default@PackageHap input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/loader_out/default/ets cache by regenerate.
+[2026-11-30T12:55:03.943] [DEBUG] debug-file - Update task workbench:default@PackageHap input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/loader/default/pkgContextInfo.json cache by regenerate.
+[2026-11-30T12:55:03.943] [DEBUG] debug-file - Update task workbench:default@PackageHap input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/loader_out/default/ets/sourceMaps.map cache by regenerate.
+[2026-11-30T12:55:03.943] [DEBUG] debug-file - Update task workbench:default@PackageHap input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/generated/profile/default/BuildProfile.ets cache by regenerate.
+[2026-11-30T12:55:03.943] [DEBUG] debug-file - Update task workbench:default@PackageHap output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/outputs/default/workbench-default-unsigned.hap cache.
+[2026-11-30T12:55:03.943] [DEBUG] debug-file - Update task workbench:default@PackageHap output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/source_map/default/sourceMaps.map cache.
+[2026-11-30T12:55:03.943] [DEBUG] debug-file - Update task workbench:default@PackageHap output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/outputs/default/mapping/sourceMaps.map cache.
+[2026-11-30T12:55:03.943] [DEBUG] debug-file - Incremental task workbench:default@PackageHap post-execution cost:1 ms .
+[2026-11-30T12:55:03.943] [DEBUG] debug-file - Update task workbench:default@SignHap input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/outputs/default/workbench-default-unsigned.hap cache by regenerate.
+[2026-11-30T12:55:03.943] [DEBUG] debug-file - Update task workbench:default@SignHap output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/outputs/default/workbench-default-signed.hap cache.
+[2026-11-30T12:55:03.943] [DEBUG] debug-file - Incremental task workbench:default@SignHap post-execution cost:1 ms .
+[2026-11-30T12:55:03.943] [DEBUG] debug-file - Update task workbench:default@CollectDebugSymbol input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/loader_out/default/ets/sourceMaps.map cache by regenerate.
+[2026-11-30T12:55:03.943] [DEBUG] debug-file - Update task workbench:default@CollectDebugSymbol input file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-30T12:55:03.943] [DEBUG] debug-file - Update task workbench:default@CollectDebugSymbol output file:/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/products/workbench/build/default/outputs/default/symbol cache.
+[2026-11-30T12:55:03.943] [DEBUG] debug-file - Incremental task workbench:default@CollectDebugSymbol post-execution cost:1 ms .
+[2026-11-30T12:55:03.949] [DEBUG] debug-file - Cleanup worker 8.
+[2026-11-30T12:55:03.949] [DEBUG] debug-file - Worker 8 has been cleaned up.
+[2026-11-30T12:55:03.949] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-11-30T12:55:03.949] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-11-30T12:55:03.949] [DEBUG] debug-file - hvigor build process will be closed.
+[2026-11-30T12:55:03.951] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-11-30T12:55:03.951] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-11-30T12:55:03.951] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-11-30T12:55:03.951] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-11-30T12:55:03.952] [DEBUG] debug-file - worker[8] exits with exit code 1.

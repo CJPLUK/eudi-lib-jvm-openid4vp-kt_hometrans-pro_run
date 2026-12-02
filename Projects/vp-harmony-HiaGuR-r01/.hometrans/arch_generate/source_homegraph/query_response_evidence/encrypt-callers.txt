@@ -1,0 +1,12 @@
+[1m
+Callers of "encrypt" (3):
+[0m
+[36mmethod      [0m[37mencryptData[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDCApiResponseBuilder.kt:66[0m
+
+[36mfunction    [0m[37mparametersOf[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt:180[0m
+
+[36mfunction    [0m[37mcreateEncryptedRequestObject[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcherTest.kt:332[0m
+

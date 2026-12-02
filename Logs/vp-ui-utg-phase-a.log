@@ -1,0 +1,52 @@
+[detect] package=eu.eudi.bench.openid4vp
+[detect]   registry: openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt:75
+[run] manifest               ok
+      appended 2 nodes -> /Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/utg_static
+      [manifest] activities=2 starters=0 excluded=0
+[run] adapter_nav            ok
+      [adapter_nav] scanned 51 source files
+      [adapter_nav] appended 0 nodes, 0 edges -> /Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/utg_static
+      [adapter_nav] stats: {'adapters': 0, 'pattern1_navs': 0, 'pattern2_navs': 0, 'no_usage': 0, 'edges_emitted': 0}
+[run] viewpage_nav           ok
+      appended 0 nodes, 0 edges -> /Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/utg_static
+      [viewpage_nav] tables=0 pages=0 click_sites=0 tap_edges=0 default_edges=0
+[run] activity_nav           ok
+      # 1 launch site(s) with class-literal evidence -> 1 edge(s) (1 direct, 0 via 0 wrapper fn / 0 result contract)
+      [activity_nav] sites=1 edges=1 dropped=0 result_launch=0 dup_callee_names=0 ambiguous_hops=0
+[run] starter_nav            ok
+      appended 0 nodes, 0 edges -> /Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/utg_static
+      [starter_nav] starters_bridged=0 sites=0 nodes=0 edges=0
+[run] assemble               ok
+[run] preference_widgets     ok
+[run] activity_widgets       ok
+      [activity_widgets] nodes=0 widgets=0 planned=0 no_source=2 rejected=0
+[run] assemble               ok
+[run] view_interactions-extract ok
+      [view_interactions] interactions=2 prescreened_action=0 ownerless=0 unreachable=0 factory_expanded=0 review_required=2 covered_by_existing_edges=1
+[run] audit                  ok
+      [audit] nodes=2 edges=1 orphans=1 (non-entry 0) kind_unknown=0 unlabelled_edges=1
+      [audit] by_kind={'activity': 2}
+      [audit] by_mechanism={'startActivity-explicit': 1}
+      [audit] by_provenance={'static:homegraph': 1}
+      [audit] interactions=2 unresolved_interactions=2 ownerless_interactions=0 interaction_review=pending
+      [audit] WARN: 1/1 edges carry no on-screen label (100%). Dynamic exploration navigates by label, so these edges are not actionable. Check that label resolution covered this project's label sources (menu XML android:title, layout contentDescription/text, manifest android:label).
+      [audit] WARN: 2 View interactions remain unclassified; see interaction_audit.json. Graph structure is not UI coverage.
+[run] click_paths            ok
+[run] state_guard-extract    ok
+[run] nl_hints-extract       ok
+[halt] state_guard: worklist empty, nothing to ask (auto-answered)
+
+[halt] phase A complete. Review stages ASK questions that only a model can answer:
+[halt]   view_interactions 2 item(s)
+[halt]     read  /Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/utg_static/view_interactions_worklist.json
+[halt]     write /Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/utg_static/view_interactions_answers.json
+[halt]   nl_hints     1 item(s)
+[halt]     read  /Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/utg_static/nl_hints_worklist.json
+[halt]     write /Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/utg_static/nl_hints_answers.json
+[halt] 2 self-contained part(s) of <= 40 item(s): give each to its OWN reviewer, all in PARALLEL:
+[halt]   view_interactions    2  /Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/utg_static/view_interactions_worklist.part0.json  ->  /Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/utg_static/view_interactions_answers.part0.json
+[halt]   nl_hints             1  /Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/utg_static/nl_hints_worklist.part0.json  ->  /Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/utg_static/nl_hints_answers.part0.json
+[halt] then: worklist_parts.mjs merge /Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/utg_static
+[halt] Answer every item (view_interactions: category=unresolved; other stages: abstain=true when uncertain), then continue:
+[halt]   run_pipeline.mjs <project> --workspace /Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/utg_static --resume
+[halt] Nothing downstream has run yet: no phase_plan, no ui_elements.json, no utg.html.

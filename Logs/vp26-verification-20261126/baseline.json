@@ -1,0 +1,14 @@
+{
+  "purpose": "Read-only original HomeTransPro review of remaining26 runtime evidence gaps",
+  "head": "58f9653ce223ff83b8a093f3adc80ee886eef7b3",
+  "git_status": "",
+  "sha256": {
+    ".hometrans/spec_pipeline_state.json": "a4fc34cd1e5e37ce936d59bb8cbbdc9c160446e3ae6f7dc15183bec4b3d23e38",
+    ".hometrans/spec_group_1/merged_spec.md": "506f0548983f63bdb32f8148fe1250578237a2403ce54521e18c8cea7203f5bf",
+    ".hometrans/spec_group_1/review-round_1/code-review-report.md": "a4ee307b0cedba5295b098cac161f12b3f89aadf7dcd1165d207461f3751ef2e",
+    ".hometrans/spec_group_1/review-round_2/code-review-report.md": "f5e948b9b3f8903a18826b5a165d995efc957d36a68970d5845ae663544e7499",
+    "products/entry/build/default/outputs/default/entry-default-unsigned.hap": "4cbbf21f5924acf7ce037c60f88a463e8f9a2168ad65689ccb071213bfd862a4"
+  },
+  "original_runtime_unverified": 26,
+  "review_output": "/Volumes/AndroidDev/Logs/vp26-verification-20261126/code-review-report.md"
+}

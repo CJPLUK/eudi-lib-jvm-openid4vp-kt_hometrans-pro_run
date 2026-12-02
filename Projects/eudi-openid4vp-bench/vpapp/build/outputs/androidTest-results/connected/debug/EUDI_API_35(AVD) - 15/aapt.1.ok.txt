@@ -1,0 +1,32 @@
+EXECUTING: /Volumes/AndroidDev/SDK/build-tools/35.0.0/aapt dump badging /Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/build/outputs/apk/debug/vpapp-debug.apk
+CURRENT_WORKING_DIRECTORY: /Volumes/AndroidDev/Projects/eudi-openid4vp-bench
+START_TIME: 2026-11-26 17:58:32.900
+START_TIME-NANOS: 2026-11-26 17:58:32.900009000
+ENVIRONMENT:
+
+*****************************************
+STDOUT/STDERR BELOW
+===================
+package: name='eu.eudi.bench.openid4vp' versionCode='1' versionName='1.0' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+sdkVersion:'28'
+targetSdkVersion:'35'
+uses-permission: name='android.permission.INTERNET'
+application-label:'EUDI openid4vp Bench'
+application-icon-160:'res/drawable/ic_bench_launcher.xml'
+application: label='EUDI openid4vp Bench' icon='res/drawable/ic_bench_launcher.xml'
+application-debuggable
+launchable-activity: name='bench.openid4vp.ui.MainActivity'  label='' icon=''
+feature-group: label=''
+  uses-feature: name='android.hardware.faketouch'
+  uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+main
+other-activities
+supports-screens: 'small' 'normal' 'large' 'xlarge'
+supports-any-density: 'true'
+locales: '--_--'
+densities: '160'
+===================
+END_TIME: 2026-11-26 17:58:32.932
+END_TIME-NANOS: 2026-11-26 17:58:32.932901000
+DURATION: 32ms
+EXIT CODE: 0

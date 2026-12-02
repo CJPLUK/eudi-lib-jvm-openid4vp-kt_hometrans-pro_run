@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="bench.PublicApiTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-20T17:18:10.577Z" hostname="local-user" time="0.218">
+  <properties/>
+  <testcase name="eachButtonHasUniqueCallable" classname="bench.PublicApiTest" time="0.057"/>
+  <testcase name="publicObjectsAreUsableAsInterfaceInputs" classname="bench.PublicApiTest" time="0.132"/>
+  <testcase name="formatConstructorAndGetterInvokeLibrary" classname="bench.PublicApiTest" time="0.028"/>
+  <testcase name="queryIdValidatesRealInput" classname="bench.PublicApiTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

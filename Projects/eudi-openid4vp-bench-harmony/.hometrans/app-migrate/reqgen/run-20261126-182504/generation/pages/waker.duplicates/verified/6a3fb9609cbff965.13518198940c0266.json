@@ -1,0 +1,9 @@
+{
+  "event_id": "6a3fb9609cbff965",
+  "plan_version": "p-b75daf04",
+  "kind": "ledger",
+  "at": "2026-11-26T18:28:33.481Z",
+  "source": "waker",
+  "nonce": "60cc0c0ff7724f7b",
+  "detail": "ledger.jsonl"
+}

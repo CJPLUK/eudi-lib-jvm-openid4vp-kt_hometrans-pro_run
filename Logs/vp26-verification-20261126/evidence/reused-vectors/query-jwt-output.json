@@ -1,0 +1,128 @@
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "Scroll",
+        "bounds": [
+          0,
+          137,
+          1280,
+          2734
+        ],
+        "scrollable": true,
+        "children": [
+          {
+            "type": "Text",
+            "text": "/**\n     * Method forms a suitable authorization response, based on the [request] and the provided [consensus], and then\n     * encodes this response to a URI.\n     * To this URI, the wallet (caller) must redirect its authorization response\n     *\n     * This method is applicable when [request] contains a [ResolvedRequestObject.responseMode] which is one of\n     * [ResponseMode.Query], [ResponseMode.QueryJwt], [ResponseMode.Fragment] or [ResponseMode.FragmentJwt]\n     *\n     * @param request The request to reply to. It must contain a [ResolvedRequestObject.responseMode] which is one of\n     * [ResponseMode.Query], [ResponseMode.QueryJwt], [ResponseMode.Fragment] or [ResponseMode.FragmentJwt]\n     * @param consensus Holder's consensus (positive or negative) to this request\n     * @return a URI pointing to the verifier to which the wallet(caller) must redirect its response. This URI carries\n     * the authorization response\n     */\n    suspend fun encodeRedirectURI(\n        request: ResolvedRequestObject,\n        consensus: Consensus,\n        encryptionParameters: EncryptionParameters?",
+            "bounds": [
+              32,
+              137,
+              1248,
+              860
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Text",
+            "text": "源码：openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt:152",
+            "bounds": [
+              32,
+              860,
+              1248,
+              1018
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Text",
+            "text": "参数与类型：\n_receiver: eu.europa.ec.eudi.openid4vp.DispatcherOverHttp\nrequest: ResolvedRequestObject\nconsensus: Consensus\nencryptionParameters: EncryptionParameters? (optional in library)",
+            "bounds": [
+              32,
+              1018,
+              1248,
+              1572
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "id": "api-arguments",
+            "type": "TextArea",
+            "text": "{\n    \"_receiver\": {\"$ref\":\"@1\"},\n    \"request\": {},\n    \"consensus\": {},\n    \"encryptionParameters\": {}\n}",
+            "bounds": [
+              32,
+              1572,
+              1248,
+              2076
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Text",
+            "text": "复杂参数可填构造器字段；接口可填 {\"$type\":\"完整具体类型名\", ...字段} 或现有对象引用。省略的可选构造参数使用库默认值。HTTP 客户端默认使用真实网络；填写 responses 可指定可复现的模拟响应。",
+            "bounds": [
+              32,
+              2075,
+              1248,
+              2431
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Button",
+            "bounds": [
+              32,
+              2431,
+              1248,
+              2599
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "type": "Text",
+                "text": "运行 DispatcherOverHttp.encodeRedirectURI()",
+                "bounds": [
+                  60,
+                  2487,
+                  1220,
+                  2544
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "Text",
+            "bounds": [
+              32,
+              2599,
+              1248,
+              2702
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+]
+
+New cli version 1.3.13-alpha available, run `devecocli update` to update
+New docs version 1.3.13-alpha available, run `devecocli docs update` to upgrade

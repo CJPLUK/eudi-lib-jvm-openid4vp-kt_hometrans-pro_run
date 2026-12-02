@@ -1,0 +1,32 @@
+{
+  "registered_entry": "products/vpworkbench/src/main/module.json5",
+  "isolated_readonly_diagnosis": true,
+  "results": [
+    {
+      "command": [
+        "node",
+        "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-spec-design-pipeline/scripts/check_permissions.ts",
+        "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02",
+        "--wave",
+        "1"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "[ERROR] no module.json5 found under the project root: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02"
+    },
+    {
+      "command": [
+        "node",
+        "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-spec-design-pipeline/scripts/check_permissions.ts",
+        "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02",
+        "--wave",
+        "1",
+        "--entry",
+        "products/vpworkbench/src/main/module.json5"
+      ],
+      "exit": 0,
+      "stdout": "{\"ok\":true,\"wave\":1,\"entry\":\"products/vpworkbench/src/main/module.json5\",\"index\":\"/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-spec-design-pipeline/references/permission-index.json\",\"required\":[],\"declared\":[\"ohos.permission.INTERNET\"],\"toAdd\":[],\"held\":[],\"unknown\":[],\"unused\":[\"ohos.permission.INTERNET\"],\"declaredForbidden\":[],\"counts\":{\"required\":0,\"added\":0,\"missing\":0,\"held\":0,\"unused\":1,\"forbidden\":0},\"consent\":{\"callSites\":0,\"files\":[],\"ok\":true},\"note\":\"apply only toAdd[] (user_grant with reason + usedScene); held[] is judged by F0/index and never declared; unknown[] and unused[] are report-only; declaredForbidden[] goes to the final report manual follow-up\"}",
+      "stderr": ""
+    }
+  ]
+}

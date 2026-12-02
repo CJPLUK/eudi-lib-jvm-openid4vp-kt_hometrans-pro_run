@@ -1,0 +1,12 @@
+{
+  "schema": "spec_wave_plan/v2",
+  "wave_width": 10,
+  "waves": [
+    {
+      "wave": 1,
+      "groups": [
+        1
+      ]
+    }
+  ]
+}

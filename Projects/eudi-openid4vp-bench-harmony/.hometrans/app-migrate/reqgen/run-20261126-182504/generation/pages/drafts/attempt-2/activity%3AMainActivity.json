@@ -1,0 +1,151 @@
+{
+  "spec_id": "activity:MainActivity",
+  "page_id": "activity:MainActivity",
+  "title": "公开调用目录与实时搜索",
+  "summary": "应用首页展示从真实公开调用绑定汇集的完整测试目录，用户可以查看每项调用的名称与编号，通过搜索文字筛选条目，并实时读取目录总数和当前显示数量。选择条目后进入与编号对应的参数运行页面，首页本身只承担目录浏览、搜索筛选和导航，不主动发起协议网络请求。",
+  "discovery_digest": "9947dfb27fc7b759315e2bcb085e1beb021fb72e62c73946ff1e828e772c967d",
+  "scenarios": [
+    {
+      "title": "首次进入目录时展示真实公开调用目录",
+      "steps": [
+        "用户启动应用后进入公开 API 目录页面。",
+        "页面显示标题“EUDI OpenID4VP API 测试”和说明“每个按钮调用对应的真实公开 API。输入支持 JSON；前次调用产生的 @编号可通过 {\"$ref\":\"@1\"} 传入。网络请求只在点击相关 API 后执行。”。",
+        "按内置公开调用目录的顺序展示全部条目，每个按钮显示条目名称和 API 编号。",
+        "显示“公开可调用项：”后的目录总项数以及“当前显示：”后的当前条目数；搜索框提示“搜索类型、方法或 API 编号”。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "当前场景使用的数据",
+            "fields": [
+              {
+                "name": "$ref",
+                "type": "对象引用文本"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "输入搜索文字时展示名称或编号的匹配条目",
+      "steps": [
+        "用户在目录页面的搜索框中输入搜索文字。",
+        "对条目名称和 API 编号执行不区分大小写的包含匹配，不裁剪用户输入的首尾空白。",
+        "移除原有展示条目后按原目录顺序显示匹配按钮，并保持公开总数、更新当前显示数。"
+      ]
+    },
+    {
+      "title": "搜索文字没有匹配时展示空列表和零计数",
+      "steps": [
+        "用户在目录页面输入无法匹配名称或 API 编号的搜索文字。",
+        "名称和编号都不包含该文字时不展示任何条目按钮。",
+        "保留公开调用总数，并将“当前显示：”后的数量显示为 0。"
+      ]
+    },
+    {
+      "title": "清空搜索文字后恢复展示完整调用目录",
+      "steps": [
+        "用户在已有筛选文字的目录页面清空搜索框。",
+        "空文字能够匹配每个条目的名称或编号，按原目录顺序重新展示全部条目按钮。",
+        "当前显示数量恢复为公开调用总数量。"
+      ]
+    },
+    {
+      "title": "点击目录中的调用条目后打开对应参数页面",
+      "steps": [
+        "用户在目录页面点击一个公开 API 条目按钮。",
+        "将该条目的 API 编号作为 api_id 传给调用详情页面。",
+        "打开与所选编号对应的调用详情页面，目录点击本身不执行该公开调用。"
+      ],
+      "contracts": {
+        "entities": [
+          {
+            "name": "当前场景使用的数据",
+            "fields": [
+              {
+                "name": "api_id",
+                "type": "文本"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "coverage": {
+    "edges": [
+      {
+        "item": "activity:ApiActivity",
+        "by_scenario": 5
+      }
+    ],
+    "widgets": [],
+    "interactions": [
+      {
+        "item": "addTextChangedListener@vpapp/src/main/kotlin/Activities.kt:55",
+        "by_scenario": 2
+      }
+    ],
+    "excluded": [],
+    "behaviors": [
+      {
+        "assertion_id": "ba_017155d320d836efbcd1dab3e2ac56e897e20c937717f260cd3de2e79a6db687",
+        "status": "specified",
+        "scenario": 1,
+        "steps": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "assertion_id": "ba_48a8e4bf65de784af04fb32fc6ba809b4cf6c6a96ae92fdb8abafb52be997e61",
+        "status": "specified",
+        "scenario": 2,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_5fdbf5b96f427abbe69ad322e938d9bf1dc7a70a24f59532fd31df9f52c8bb3c",
+        "status": "specified",
+        "scenario": 3,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_6edef287e3e44c5671cd0223086bbac123e4874ec2566ee37275c8fbd252d07e",
+        "status": "specified",
+        "scenario": 4,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+        "status": "specified",
+        "scenario": 5,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "anchors": [
+    "vpapp/src/main/kotlin/Activities.kt:32",
+    "vpapp/src/main/kotlin/Catalog.kt:2",
+    "vpapp/src/main/kotlin/Activities.kt:40",
+    "vpapp/src/main/kotlin/Activities.kt:45"
+  ]
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "Scroll",
+        "bounds": [
+          0,
+          137,
+          1280,
+          1733
+        ],
+        "scrollable": true,
+        "children": [
+          {
+            "type": "Text",
+            "text": "fun eu.europa.ec.eudi.openid4vp.dcql.DCQL.Companion.serializer(): kotlinx.serialization.KSerializer<eu.europa.ec.eudi.openid4vp.dcql.DCQL>",
+            "bounds": [
+              32,
+              137,
+              1248,
+              566
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Text",
+            "text": "源码：openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:28",
+            "bounds": [
+              32,
+              566,
+              1248,
+              754
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Text",
+            "text": "参数与类型：\n",
+            "bounds": [
+              32,
+              754,
+              1248,
+              942
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "id": "api_arguments",
+            "type": "TextArea",
+            "text": "{\"json\":{\"credentials\":[{\"id\":\"residency\",\"format\":\"dc+sd-jwt\",\"meta\":{\"vct_values\":[\"urn:example:residency\"]},\"multiple\":true,\"claims\":[{\"id\":\"region\",\"path\":[\"addresses\",null,\"region\"],\"values\":[\"GB\",true]}],\"claim_sets\":[[\"region\"]]},{\"id\":\"licence\",\"format\":\"mso_mdoc\",\"meta\":{\"doctype_value\":\"org.iso.18013.5.1.mDL\"}}],\"credential_sets\":[{\"options\":[[\"unknown-document\"]]}]}}",
+            "bounds": [
+              32,
+              942,
+              1248,
+              1733
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+]
+
+New cli version 1.3.13-alpha available, run `devecocli update` to update
+New docs version 1.3.13-alpha available, run `devecocli docs update` to upgrade

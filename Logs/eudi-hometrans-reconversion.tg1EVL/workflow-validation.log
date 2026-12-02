@@ -1,0 +1,6 @@
+17 nodes | 53 variable expansions
+✅ ids unique / needs closed / no cycles
+✅ fail_matrix and schedule_hint cover every node
+✅ force_skip targets valid
+✅ no unregistered concurrent read/write races (1 registered exemption(s), all still valid)
+✅ INTERACTIVE_GATES is asked separately only in interactive mode, options fixed to review.arch, review.spec_gen, review.ui_batch, all selected when unanswered; no SCHEDULE_MODE

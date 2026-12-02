@@ -1,0 +1,34 @@
+{
+  "attempt_id": "run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d:discover.utg_static:1",
+  "file_id": "run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d-discover.utg_static-1",
+  "node": "discover.utg_static",
+  "index": 1,
+  "generation": 0,
+  "status": "done",
+  "started_at": "2026-11-30T11:22:29.067Z",
+  "request_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-02/vp-dag/attempts/run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d-discover.utg_static-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-02/vp-dag/attempts/run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d-discover.utg_static-1.result.json",
+  "attempt_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-02/vp-dag/attempts/run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d-discover.utg_static-1.attempt.json",
+  "updated_at": "2026-11-30T11:24:20.274Z",
+  "stdout": "",
+  "stderr": "",
+  "result": {
+    "attempt_id": "run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d:discover.utg_static:1",
+    "status": "done",
+    "evidence": {
+      "host": {
+        "attempt_id": "run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d:discover.utg_static:1",
+        "ok": true,
+        "set_vars": {},
+        "nodes": 2,
+        "edges": 1,
+        "view_interactions_answered": 2,
+        "nl_hints_answered": 1,
+        "state_guard_answered": 0,
+        "state_guard_abstained": 0,
+        "note": "sanity=[]; audit activity=2 startActivity-explicit=1; non-entry orphans=0, unknown=0; interactions navigation=1/action=1 unresolved=0. One structurally unlabelled dynamic row edge has reviewed any-row instruction, hints_checked=1 hints_bad=0. Device locale empty, final Phase A/B omitted --lang. UI language lint expected en but app source UI is Chinese. Code-built widgets not extracted (0); runtime verification remains for ui.batch."
+      }
+    }
+  },
+  "outbox_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-02/vp-dag/outbox/run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d-discover.utg_static-1.json"
+}

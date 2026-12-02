@@ -1,0 +1,214 @@
+{
+ "config": {
+  "hp": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02",
+  "prompts": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/work/prompts",
+  "stall_min": 20.0,
+  "batch_groups": 3,
+  "batch_pages": 8,
+  "provides": true,
+  "overlap_entry": true,
+  "stage_barrier": false,
+  "max_agents": 3,
+  "backfill": true,
+  "evidence_gate": true,
+  "scroll_gate": true,
+  "host": "unknown"
+ },
+ "width": 2,
+ "events": [
+  {
+   "seq": 1,
+   "at": 1796038229.653,
+   "group": "G001",
+   "text": "leased (attempt 1, evidence intake (new))"
+  },
+  {
+   "seq": 2,
+   "at": 1796038229.653,
+   "group": "G002",
+   "text": "leased (attempt 1, evidence intake (new))"
+  },
+  {
+   "seq": 3,
+   "at": 1796038264.298,
+   "group": "G002",
+   "text": "evidence intake accepted"
+  },
+  {
+   "seq": 4,
+   "at": 1796038264.51,
+   "group": "G002",
+   "text": "evidence intake accepted: conversion leased (attempt 1, resume /root/ui_g002)"
+  },
+  {
+   "seq": 5,
+   "at": 1796038432.618,
+   "group": "G001",
+   "text": "evidence intake accepted"
+  },
+  {
+   "seq": 6,
+   "at": 1796038432.76,
+   "group": "G001",
+   "text": "evidence intake accepted: conversion leased (attempt 1, resume /root/ui_g001)"
+  },
+  {
+   "seq": 7,
+   "at": 1796038683.85,
+   "group": "G002",
+   "text": "returned (complete; missing=[])"
+  },
+  {
+   "seq": 8,
+   "at": 1796038691.047,
+   "group": "G001",
+   "text": "returned (complete; missing=[])"
+  }
+ ],
+ "stopping": false,
+ "groups": {
+  "G001": {
+   "state": "verified",
+   "attempts": 1,
+   "session": "/root/ui_g001",
+   "history": [
+    {
+     "attempt": 1,
+     "stalled": false,
+     "action": "intake-accepted",
+     "outcome": "",
+     "unread": [],
+     "unit": [
+      "G001"
+     ]
+    },
+    {
+     "attempt": 1,
+     "stalled": false,
+     "action": "verify",
+     "outcome": "## REPORT G001\n\n### 文件\n- features/apiworkbench/src/main/ets/pages/MainPage.ets\n- features/apiworkbench/src/main/ets/viewmodel/MainViewModel.ets\n- features/apiworkbench/src/main/ets/model/ApiCatalogModel.ets\n- features/apiworkbench/src/main/resources/rawfile/catalog/inventory.json\n- features/apiworkb",
+     "written": [
+      "features/apiworkbench/src/main/ets/pages/MainPage.ets",
+      "features/apiworkbench/src/main/ets/viewmodel/MainViewModel.ets"
+     ],
+     "missing": [],
+     "unit": [
+      "G001"
+     ]
+    }
+   ],
+   "tier": "captured",
+   "evidence": {
+    "captured": [
+     "activity:MainActivity"
+    ],
+    "dirs": [
+     "page_0001_MainActivity"
+    ]
+   },
+   "intake": {
+    "state": "done",
+    "rounds": 0,
+    "leased_at": 1796038229.635,
+    "snapshot": {
+     "features/apiworkbench/src/main/ets/pages/MainPage.ets": null,
+     "features/apiworkbench/src/main/ets/viewmodel/MainViewModel.ets": null
+    },
+    "page_dirs": [
+     "page_0001_MainActivity"
+    ],
+    "accepted_at": 1796038432.617,
+    "touched": [],
+    "converting_at": 1796038432.759
+   },
+   "stalls": 0,
+   "started_at": 1796038432.759,
+   "unit": [
+    "G001"
+   ],
+   "leased_tier": "captured",
+   "message_file": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/work/dispatch/G001.a2.md",
+   "attempt_at": 1796038432.759,
+   "bound_at": 1796038444.904,
+   "released_at": 1796038691.047,
+   "written": [
+    "features/apiworkbench/src/main/ets/pages/MainPage.ets",
+    "features/apiworkbench/src/main/ets/viewmodel/MainViewModel.ets"
+   ],
+   "missing": [],
+   "last_text": "rkbench导出的MainCatalogView；入口loadContent('pages/MainPage')，窗口保持默认安全区。\n2. 在products/vpworkbench创建pages/ApiPage wrapper，读取route params.api并实例化G002 ApiDetailView；保留params.api_id的真实ID。features/apiworkbench Index导出MainCatalogView、ApiCatalogModel（目录供逻辑阶段复用），依赖与注册由wiring统一处理。\n3. 协议阶段安装G002 ApiExecutionBinding真实执行port，完整覆盖本目录1210项；禁止以本次目录metadata替代执行链。原始inventory/bindings随本feature rawfile保留。\n\n### 轮次\n第1轮: blocking 141，均由真实signature字符串里的源码注释符号触发词法block-comment-break；改为等值Unicode斜杠转义，运行时signature逐字不变，无工具修改。\n"
+  },
+  "G002": {
+   "state": "verified",
+   "attempts": 1,
+   "session": "/root/ui_g002",
+   "history": [
+    {
+     "attempt": 1,
+     "stalled": false,
+     "action": "intake-accepted",
+     "outcome": "",
+     "unread": [],
+     "unit": [
+      "G002"
+     ]
+    },
+    {
+     "attempt": 1,
+     "stalled": false,
+     "action": "verify",
+     "outcome": "## REPORT G002\n\n### 文件\n- features/apiworkbench/src/main/ets/pages/ApiPage.ets\n- features/apiworkbench/src/main/ets/viewmodel/ApiViewModel.ets\n\n### 参考输入证据\n- /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info/page_0002_ApiActivity/screenshot.png\n- /Volumes/AndroidDev/Projects/vp-har",
+     "written": [
+      "features/apiworkbench/src/main/ets/pages/ApiPage.ets",
+      "features/apiworkbench/src/main/ets/viewmodel/ApiViewModel.ets"
+     ],
+     "missing": [],
+     "unit": [
+      "G002"
+     ]
+    }
+   ],
+   "tier": "captured",
+   "evidence": {
+    "captured": [
+     "activity:ApiActivity"
+    ],
+    "dirs": [
+     "page_0002_ApiActivity"
+    ]
+   },
+   "intake": {
+    "state": "done",
+    "rounds": 0,
+    "leased_at": 1796038229.653,
+    "snapshot": {
+     "features/apiworkbench/src/main/ets/pages/ApiPage.ets": null,
+     "features/apiworkbench/src/main/ets/viewmodel/ApiViewModel.ets": null
+    },
+    "page_dirs": [
+     "page_0002_ApiActivity"
+    ],
+    "accepted_at": 1796038264.298,
+    "touched": [],
+    "converting_at": 1796038264.508
+   },
+   "stalls": 0,
+   "started_at": 1796038264.508,
+   "unit": [
+    "G002"
+   ],
+   "leased_tier": "captured",
+   "message_file": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/work/dispatch/G002.a2.md",
+   "attempt_at": 1796038264.508,
+   "bound_at": 1796038273.549,
+   "released_at": 1796038683.85,
+   "written": [
+    "features/apiworkbench/src/main/ets/pages/ApiPage.ets",
+    "features/apiworkbench/src/main/ets/viewmodel/ApiViewModel.ets"
+   ],
+   "missing": [],
+   "last_text": "ew({api})。router.params.api为ApiDetailDescriptor，含id/title/signature/source/parameters数组{name,type}；目录必须携带真实项，不以采集144作默认。feature ApiPage支持同一参数契约；wiring选择唯一产品入口。\n2. 业务阶段以真实公开API链实现ApiExecutionPort，在启动ApiExecutionBinding.install(port)。execute(apiId,jsonInput)完成参数转换、引用、网络、serializer往返与结果渲染；cancel(apiId)响应离页/30秒超时。未绑定会诚实显示执行器未接入错误，无固定成功值。\n\n### 轮次\n- 第1轮：初始blocking5，按值Builder改为Param ApiLabel；重查blocking0；补超时cancel。\n- 第2轮：blocking0，全部语义项复核，代码修改0，依规则无需第3轮修复。\n- 补充group复核：blocking0、icons0，无代码修改；无构建或设备运行结论。\n"
+  }
+ },
+ "exploring": false
+}

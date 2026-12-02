@@ -1,0 +1,40 @@
+export const PUBLIC_VARARGS: Map<string,string> = new Map<string,string>([
+  [
+    "openid4vp_260:clients",
+    "eu.europa.ec.eudi.openid4vp.PreregisteredClient"
+  ],
+  [
+    "openid4vp_405:supportedClientIdPrefixes",
+    "eu.europa.ec.eudi.openid4vp.SupportedClientIdPrefix"
+  ],
+  [
+    "openid4vp_406:supportedClientIdPrefixes",
+    "eu.europa.ec.eudi.openid4vp.SupportedClientIdPrefix"
+  ],
+  [
+    "openid4vp_671:value",
+    "eu.europa.ec.eudi.openid4vp.dcql.CredentialQuery"
+  ],
+  [
+    "openid4vp_677:value",
+    "eu.europa.ec.eudi.openid4vp.dcql.CredentialSetQuery"
+  ]
+]);
+export const PUBLIC_CALLBACK_RESULTS: Map<string,string> = new Map<string,string>([
+  [
+    "openid4vp_230:f",
+    "eu.europa.ec.eudi.openid4vp.Resolution"
+  ],
+  [
+    "openid4vp_655:ifAllArrayElements",
+    "String"
+  ],
+  [
+    "openid4vp_655:ifArrayElement",
+    "String"
+  ],
+  [
+    "openid4vp_655:ifClaim",
+    "String"
+  ]
+]);

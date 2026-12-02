@@ -1,0 +1,597 @@
+{
+  "openid4vp": {
+    "public_api": {
+      "total": 1210,
+      "passed": 1210,
+      "failed": 0,
+      "untested": 0
+    },
+    "app_jvm_passed": 1186,
+    "library_jvm_passed": 162,
+    "previous_p1_still_covered": 38,
+    "android_device_passed": 2,
+    "external_examples_paused": 0,
+    "coverage": {
+      "BRANCH": {
+        "covered": 1442,
+        "total": 2085,
+        "pct": 69.16
+      },
+      "LINE": {
+        "covered": 2528,
+        "total": 2882,
+        "pct": 87.72
+      }
+    },
+    "coverage_previous_run": {
+      "BRANCH": {
+        "covered": 1438,
+        "total": 2085,
+        "pct": 68.97
+      },
+      "LINE": {
+        "covered": 2526,
+        "total": 2882,
+        "pct": 87.65
+      }
+    },
+    "new_protocol_scenarios": {
+      "bench.SignedDcApiBindingTest": [
+        "openid4vp_245 openid4vp_421 signed DC API validates origins signature and validity"
+      ]
+    },
+    "serializer_factories": [
+      {
+        "id": "openid4vp_833",
+        "api": "VpFormatsSupported.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_833]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_867",
+        "api": "Format.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_867]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_884",
+        "api": "CoseAlgorithm.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_884]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_886",
+        "api": "VerifierInfo.Attestation.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_886]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_903",
+        "api": "QueryId.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_903]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_906",
+        "api": "TrustedAuthorityType.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_906]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_910",
+        "api": "TrustedAuthority.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_910]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_911",
+        "api": "CredentialQuery.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_911]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_924",
+        "api": "DCQLMetaMsoMdocExtensions.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_924]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_925",
+        "api": "Credentials.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_925]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_926",
+        "api": "CredentialSetQuery.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_926]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_930",
+        "api": "ClaimSet.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_930]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_939",
+        "api": "ClaimId.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_939]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_942",
+        "api": "ClaimsQuery.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_942]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_944",
+        "api": "DCQLMetaSdJwtVcExtensions.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_944]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_945",
+        "api": "ClaimPath.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_945]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_947",
+        "api": "DCQL.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_947]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_961",
+        "api": "MsoMdocDocType.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_961]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_962",
+        "api": "CredentialSets.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_962]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_963",
+        "api": "CredentialQueryIds.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_963]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_1079",
+        "api": "VpFormatsSupported.MsoMdoc.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_1079]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_1117",
+        "api": "VpFormatsSupported.SdJwtVc.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_1117]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_1154",
+        "api": "VerifierInfo.Attestation.Data.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_1154]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vp_1207",
+        "api": "VerifierInfo.Attestation.Format.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vp_1207]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      }
+    ]
+  },
+  "openid4vci": {
+    "public_api": {
+      "total": 1931,
+      "passed": 1931,
+      "failed": 0,
+      "untested": 0
+    },
+    "app_jvm_passed": 1884,
+    "library_jvm_passed": 212,
+    "previous_p1_still_covered": 80,
+    "android_device_passed": 2,
+    "external_examples_paused": 4,
+    "coverage": {
+      "BRANCH": {
+        "covered": 2047,
+        "total": 3346,
+        "pct": 61.18
+      },
+      "LINE": {
+        "covered": 4170,
+        "total": 4589,
+        "pct": 90.87
+      }
+    },
+    "coverage_previous_run": {
+      "BRANCH": {
+        "covered": 2040,
+        "total": 3346,
+        "pct": 60.97
+      },
+      "LINE": {
+        "covered": 4159,
+        "total": 4589,
+        "pct": 90.63
+      }
+    },
+    "new_protocol_scenarios": {
+      "bench.ReferencedOfferBindingTest": [
+        "openid4vci_648 openid4vci_649 referenced offer reports fetch failures before discovery",
+        "openid4vci_648 openid4vci_649 openid4vci_696 openid4vci_1007 obtains and resolves referenced offer",
+        "openid4vci_648 openid4vci_649 referenced offer rejects unknown configuration and malformed content",
+        "openid4vci_648 openid4vci_696 rejects invalid reference link without fetching"
+      ],
+      "bench.EncryptedDeferredBindingTest": [
+        "openid4vci_914 openid4vci_1003 openid4vci_855 resumes encrypted issuance after token expires",
+        "openid4vci_856 openid4vci_1109 rejects plaintext wrong key and wrong encrypted transaction",
+        "openid4vci_855_refusedRefreshDoesNotSendDeferredRequest"
+      ]
+    },
+    "serializer_factories": [
+      {
+        "id": "openid4vci_1448",
+        "api": "Claim.Display.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1448]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1461",
+        "api": "ClientAttestationPOPClaims.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1461]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1519",
+        "api": "StatusClaim.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1519]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1527",
+        "api": "Nonce.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1527]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1531",
+        "api": "ClientStatusClaim.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1531]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1547",
+        "api": "CredentialIdentifier.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1547]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1573",
+        "api": "ProofsTO.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1573]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1575",
+        "api": "CNonceResponse.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1575]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1618",
+        "api": "NonBlankString.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1618]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1653",
+        "api": "KeyAttestationJWTClaims.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1653]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1655",
+        "api": "CredentialConfigurationIdentifier.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1655]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1669",
+        "api": "ConfirmationClaim.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1669]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1674",
+        "api": "IssuerInfo.Attestation.Data.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1674]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1686",
+        "api": "IssuerInfo.Attestation.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1686]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1696",
+        "api": "ClaimPath.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1696]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1703",
+        "api": "ClientAttestationJWTClaims.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1703]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1744",
+        "api": "KeyStorageStatus.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1744]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1761",
+        "api": "JwtId.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1761]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1826",
+        "api": "StatusListTokenClaim.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1826]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1879",
+        "api": "IssuerInfo.Attestation.Format.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1879]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1890",
+        "api": "Claim.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1890]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1898",
+        "api": "AttestedKeys.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1898]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      },
+      {
+        "id": "openid4vci_1899",
+        "api": "AttackPotentialResistance.Companion.serializer",
+        "passing_junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1899]",
+        "assertions": [
+          "encoding against fixed JSON",
+          "decoding into independently constructed model",
+          "rejecting model-specific invalid JSON"
+        ]
+      }
+    ],
+    "authorization_state": {
+      "id": "openid4vci_921",
+      "passing_junit_case": "openid4vci_921_reportsExactStateErrorBeforeTokenExchange",
+      "message": "InvalidAuthorizationState",
+      "requests_on_mismatch": 0,
+      "requests_on_match": 1
+    },
+    "regional_locale_round_trip": [
+      {
+        "api_id": "openid4vci_1448",
+        "junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1448]",
+        "before_fix": "failed",
+        "after_fix": "passed",
+        "encode_tag": "en-GB",
+        "round_trip_country": "GB",
+        "accepted_legacy_tag": "en_GB",
+        "reencoded_legacy_tag": "en-GB"
+      },
+      {
+        "api_id": "openid4vci_1890",
+        "junit_case": "encodesDecodesAndRejectsInvalidInput[openid4vci_1890]",
+        "before_fix": "failed",
+        "after_fix": "passed",
+        "encode_tag": "en-GB",
+        "round_trip_country": "GB",
+        "accepted_legacy_tag": "en_GB",
+        "reencoded_legacy_tag": "en-GB"
+      }
+    ]
+  }
+}

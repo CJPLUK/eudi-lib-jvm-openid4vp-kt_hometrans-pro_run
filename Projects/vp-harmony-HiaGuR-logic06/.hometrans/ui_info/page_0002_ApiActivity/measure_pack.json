@@ -1,0 +1,360 @@
+{
+  "page_id": "page_0002_ApiActivity",
+  "generated_by": "measure_pack.ts",
+  "inputs": {
+    "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0002_ApiActivity/view.xml",
+    "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0002_ApiActivity/screenshot.png",
+    "screenshot_error": null
+  },
+  "image": {
+    "width": 1080,
+    "height": 2400
+  },
+  "density": {
+    "value": 2.625,
+    "source": "device",
+    "confident": true,
+    "rival": null,
+    "crosscheck": null,
+    "reason": "no square node in the view tree (13 in total), so the true value cannot be verified by back-substitution — the value itself is trustworthy, but this page has no density evidence row to cite",
+    "evidence": []
+  },
+  "app_content_bounds": {
+    "boundsPx": "[184,0][1080,2400]",
+    "wPx": 896,
+    "hPx": 2400,
+    "wVp": 341.33,
+    "hVp": 914.29
+  },
+  "nav_bar": null,
+  "coordinate_frame": {
+    "edge_to_edge": false,
+    "status_bar_px": 63,
+    "status_bar_vp": 24,
+    "status_bar_source": "device_info.status_bar_px",
+    "note": "region boundsPx are screen coordinates (status bar included). HarmonyOS content lives inside the safe area, so use safeTopVp for offsets/heights; take a control's position from its own bounds, never borrow a neighbouring control's margin"
+  },
+  "dialog_panel": {
+    "node": 2,
+    "boundsPx": "[21,0][1080,2400]",
+    "wVp": 403.43,
+    "hVp": 914.29,
+    "screenWidthRatio": 0.9806,
+    "windowWidthRatio": 0.8296,
+    "insetVp": -62.1,
+    "note": "the dialog backboard IS the panel: openCustomDialog / CustomDialogController options width(screenWidthRatio as a percentage), backgroundBlurStyle BlurStyle.NONE, backgroundColor = panel colour, cornerRadius = panel radius; the builder root is width('100%') with no padding / background. The window-to-panel inset (insetVp) is transparent on Android: do not turn it into a container. Do not write wVp as a constant (the reference device's screen width differs from the target's)"
+  },
+  "edge_colors": {
+    "top": [
+      250,
+      250,
+      250,
+      255
+    ],
+    "bottom": [
+      250,
+      250,
+      250,
+      255
+    ],
+    "left": [
+      250,
+      250,
+      250,
+      255
+    ],
+    "right": [
+      250,
+      250,
+      250,
+      255
+    ],
+    "center": [
+      250,
+      250,
+      250,
+      255
+    ]
+  },
+  "text_edges": {
+    "reference": "dialog_panel",
+    "note": "distance from the TextView box (not ink) to the left/right edge of the reference box, grouped within ±2px. right only lists boxes at least half as wide as the reference (a wrap_content box's right edge moves with the text length)",
+    "left": [
+      {
+        "px": 24,
+        "vp": 9.14,
+        "texts": [
+          "RequestValidationError.UnsupportedClientIdPrefix",
+          "data object UnsupportedClientIdPrefix : RequestValidationError ",
+          "源码：openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt:488",
+          "参数与类型：&#10;",
+          "{}",
+          "运行 RequestValidationError.UnsupportedClientIdPrefix"
+        ]
+      }
+    ],
+    "right": [
+      {
+        "px": 3,
+        "vp": 1.14,
+        "texts": [
+          "RequestValidationError.UnsupportedClientIdPrefix",
+          "data object UnsupportedClientIdPrefix : RequestValidationError ",
+          "源码：openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt:488",
+          "参数与类型：&#10;",
+          "{}",
+          "运行 RequestValidationError.UnsupportedClientIdPrefix"
+        ]
+      }
+    ]
+  },
+  "registration": {
+    "checked": 8,
+    "anchors": [],
+    "dy": null,
+    "ok": null,
+    "tolPx": 8,
+    "note": "no solid block to anchor on; registration not verified (not a pass)"
+  },
+  "icon_inventory": [],
+  "node_count": 13,
+  "regions": [
+    {
+      "node": 5,
+      "role": "TextView",
+      "boundsPx": "[45,144][1077,221]",
+      "wPx": 1032,
+      "hPx": 77,
+      "wVp": 393.14,
+      "hVp": 29.33,
+      "xRatio": -0.1551,
+      "yRatio": 0.06,
+      "wRatio": 1.1518,
+      "hRatio": 0.0321,
+      "clickable": false,
+      "text": "RequestValidationError.UnsupportedClientIdPrefix",
+      "desc": "",
+      "ink": {
+        "x1": 45,
+        "y1": 167,
+        "x2": 952,
+        "y2": 207,
+        "w": 908,
+        "h": 41,
+        "cx": 498.5,
+        "cy": 187,
+        "bgSpread": 0
+      },
+      "safeTopVp": 30.86,
+      "inkNote": "drawn shape is smaller than the declared box — the declared box may be a semantic/touch box, do not use it as the drawn size",
+      "inkColor": "#737373",
+      "bgColor": "#FAFAFA"
+    },
+    {
+      "node": 6,
+      "role": "TextView",
+      "boundsPx": "[45,221][1077,347]",
+      "wPx": 1032,
+      "hPx": 126,
+      "wVp": 393.14,
+      "hVp": 48,
+      "xRatio": -0.1551,
+      "yRatio": 0.0921,
+      "wRatio": 1.1518,
+      "hRatio": 0.0525,
+      "clickable": false,
+      "text": "data object UnsupportedClientIdPrefix : RequestValidationError ",
+      "desc": "",
+      "ink": {
+        "x1": 45,
+        "y1": 244,
+        "x2": 753,
+        "y2": 333,
+        "w": 709,
+        "h": 90,
+        "cx": 399,
+        "cy": 288.5,
+        "bgSpread": 0
+      },
+      "safeTopVp": 60.19,
+      "inkNote": "drawn shape is smaller than the declared box — the declared box may be a semantic/touch box, do not use it as the drawn size",
+      "inkColor": "#737373",
+      "bgColor": "#FAFAFA"
+    },
+    {
+      "node": 7,
+      "role": "TextView",
+      "boundsPx": "[45,347][1077,479]",
+      "wPx": 1032,
+      "hPx": 132,
+      "wVp": 393.14,
+      "hVp": 50.29,
+      "xRatio": -0.1551,
+      "yRatio": 0.1446,
+      "wRatio": 1.1518,
+      "hRatio": 0.055,
+      "clickable": false,
+      "text": "源码：openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt:488",
+      "desc": "",
+      "ink": {
+        "x1": 45,
+        "y1": 372,
+        "x2": 1031,
+        "y2": 465,
+        "w": 987,
+        "h": 94,
+        "cx": 538,
+        "cy": 418.5,
+        "bgSpread": 0
+      },
+      "safeTopVp": 108.19,
+      "inkNote": "drawn shape is smaller than the declared box — the declared box may be a semantic/touch box, do not use it as the drawn size",
+      "inkColor": "#737373",
+      "bgColor": "#FAFAFA"
+    },
+    {
+      "node": 8,
+      "role": "TextView",
+      "boundsPx": "[45,479][1077,611]",
+      "wPx": 1032,
+      "hPx": 132,
+      "wVp": 393.14,
+      "hVp": 50.29,
+      "xRatio": -0.1551,
+      "yRatio": 0.1996,
+      "wRatio": 1.1518,
+      "hRatio": 0.055,
+      "clickable": false,
+      "text": "参数与类型：&#10;",
+      "desc": "",
+      "ink": {
+        "x1": 45,
+        "y1": 502,
+        "x2": 249,
+        "y2": 541,
+        "w": 205,
+        "h": 40,
+        "cx": 147,
+        "cy": 521.5,
+        "bgSpread": 0
+      },
+      "safeTopVp": 158.48,
+      "inkNote": "drawn shape is smaller than the declared box — the declared box may be a semantic/touch box, do not use it as the drawn size",
+      "inkColor": "#737373",
+      "bgColor": "#FAFAFA"
+    },
+    {
+      "node": 9,
+      "role": "EditText",
+      "boundsPx": "[45,611][1077,949]",
+      "wPx": 1032,
+      "hPx": 338,
+      "wVp": 393.14,
+      "hVp": 128.76,
+      "xRatio": -0.1551,
+      "yRatio": 0.2546,
+      "wRatio": 1.1518,
+      "hRatio": 0.1408,
+      "clickable": true,
+      "text": "{}",
+      "desc": "",
+      "ink": {
+        "x1": 45,
+        "y1": 650,
+        "x2": 1047,
+        "y2": 928,
+        "w": 1003,
+        "h": 279,
+        "cx": 546,
+        "cy": 789,
+        "bgSpread": 0
+      },
+      "safeTopVp": 208.76,
+      "inkNote": "drawn shape is smaller than the declared box — the declared box may be a semantic/touch box, do not use it as the drawn size",
+      "inkColor": "#646464",
+      "bgColor": "#FAFAFA"
+    },
+    {
+      "node": 10,
+      "role": "TextView",
+      "boundsPx": "[45,949][1077,1213]",
+      "wPx": 1032,
+      "hPx": 264,
+      "wVp": 393.14,
+      "hVp": 100.57,
+      "xRatio": -0.1551,
+      "yRatio": 0.3954,
+      "wRatio": 1.1518,
+      "hRatio": 0.11,
+      "clickable": false,
+      "text": "",
+      "desc": "",
+      "ink": {
+        "x1": 45,
+        "y1": 972,
+        "x2": 1041,
+        "y2": 1199,
+        "w": 997,
+        "h": 228,
+        "cx": 543,
+        "cy": 1085.5,
+        "bgSpread": 0
+      },
+      "safeTopVp": 337.52,
+      "inkNote": "drawn shape is smaller than the declared box — the declared box may be a semantic/touch box, do not use it as the drawn size",
+      "inkColor": "#737373",
+      "bgColor": "#FAFAFA"
+    },
+    {
+      "node": 11,
+      "role": "Button",
+      "boundsPx": "[45,1213][1077,1339]",
+      "wPx": 1032,
+      "hPx": 126,
+      "wVp": 393.14,
+      "hVp": 48,
+      "xRatio": -0.1551,
+      "yRatio": 0.5054,
+      "wRatio": 1.1518,
+      "hRatio": 0.0525,
+      "clickable": true,
+      "text": "运行 RequestValidationError.UnsupportedClientIdPrefix",
+      "desc": "",
+      "ink": {
+        "x1": 45,
+        "y1": 1228,
+        "x2": 1050,
+        "y2": 1330,
+        "w": 1006,
+        "h": 103,
+        "cx": 547.5,
+        "cy": 1279,
+        "bgSpread": 0
+      },
+      "safeTopVp": 438.1,
+      "inkNote": "drawn shape is smaller than the declared box — the declared box may be a semantic/touch box, do not use it as the drawn size",
+      "inkColor": "#1C1C1C",
+      "bgColor": "#FAFAFA"
+    },
+    {
+      "node": 12,
+      "role": "TextView",
+      "boundsPx": "[45,1339][1077,1416]",
+      "wPx": 1032,
+      "hPx": 77,
+      "wVp": 393.14,
+      "hVp": 29.33,
+      "xRatio": -0.1551,
+      "yRatio": 0.5579,
+      "wRatio": 1.1518,
+      "hRatio": 0.0321,
+      "clickable": false,
+      "text": "",
+      "desc": "",
+      "ink": null,
+      "safeTopVp": 486.1,
+      "inkColor": "#FAFAFA",
+      "bgColor": "#FAFAFA"
+    }
+  ]
+}

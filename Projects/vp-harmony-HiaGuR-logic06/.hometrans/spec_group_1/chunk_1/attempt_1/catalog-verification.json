@@ -1,0 +1,39 @@
+{
+  "metadataCount": 1210,
+  "uniqueIds": 1210,
+  "allFiveFieldsMatchSource": true,
+  "queries": {
+    "": {
+      "count": 1210,
+      "first": [
+        "openid4vp_1",
+        "openid4vp_2",
+        "openid4vp_3"
+      ]
+    },
+    "CLIENT": {
+      "count": 201,
+      "first": [
+        "openid4vp_1",
+        "openid4vp_2",
+        "openid4vp_3"
+      ]
+    },
+    "openid4vp_1": {
+      "count": 322,
+      "first": [
+        "openid4vp_1",
+        "openid4vp_10",
+        "openid4vp_11"
+      ]
+    },
+    "  ": {
+      "count": 0,
+      "first": []
+    },
+    "NO_MATCH_zzzz": {
+      "count": 0,
+      "first": []
+    }
+  }
+}

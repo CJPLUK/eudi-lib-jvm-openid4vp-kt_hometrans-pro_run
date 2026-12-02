@@ -1,0 +1,30 @@
+<!-- state_doc key=api-preferences catalog=harmonyos-references slug=js-apis-data-preferences devecocli=1.3.12 -->
+### flushSync^14+^
+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+
+flushSync(): void
+
+将缓存的Preferences实例中的数据存储到用户首选项的持久化文件中。
+> 说明
+>
+> 当数据未修改或修改后的数据与缓存数据一致时，不会刷新持久化文件。
+
+**元服务API：** 从API version 14开始，该接口支持在元服务中使用。
+
+**系统能力：** SystemCapability.DistributedDataManager.Preferences.Core
+
+**错误码：**
+
+以下错误码的详细介绍请参见[用户首选项错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-preferences.md)。
+
+|错误码ID|错误信息|
+|:-------|:-----------|
+|15500000|Inner error.|
+
+**示例：**
+
+```ts
+dataPreferences.flushSync();
+```
+

@@ -1,0 +1,76 @@
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "Scroll",
+        "bounds": [
+          0,
+          137,
+          1280,
+          2734
+        ],
+        "scrollable": true,
+        "children": [
+          {
+            "type": "Text",
+            "text": "复杂参数可填构造器字段；接口可填 {\"$type\":\"完整具体类型名\", ...字段} 或现有对象引用。省略的可选构造参数使用库默认值。HTTP 客户端默认使用真实网络；填写 responses 可指定可复现的模拟响应。",
+            "bounds": [
+              32,
+              137,
+              1248,
+              330
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Button",
+            "bounds": [
+              32,
+              330,
+              1248,
+              498
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "type": "Text",
+                "text": "运行 OpenId4Vp.Companion.overDcApi()",
+                "bounds": [
+                  60,
+                  386,
+                  1220,
+                  443
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "Text",
+            "text": "调用完成\n@8 : eu.europa.ec.eudi.openid4vp.OpenId4Vp.OverDcAPI\nOverDcAPI(config=OpenId4VPConfig(issuer=https://self-issued.me/v2, signedRequestConfiguration=SignedRequestConfiguration(supportedAlgorithms=[ES256, ES384, ES512], supportedRequestUriMethods=Both(post=Post(includeWalletMetadata=true, jarEncryption=NotRequired(), useWalletNonce=Use(byteLength=32), issuer=https://self-issued.me/v2)), multiSignedRequestsPolicy=NotSupported(), clockSkew=PT15S, requestObjectAudienceCheckEnabled=true), responseEncryptionConfiguration=NotSupported(), knownDCQLQueriesPerScope=LinkedHashMap(), vpFormatsSupported=VpFormatsSupported(sdJwtVc=SdJwtVc(sdJwtAlgorithms=null, kbJwtAlgorithms=null), msoMdoc=null), supportedTransactionDataTypes=[], clock=SystemClock[Z], supportedClientIdPrefixes=[Preregistered(clients=LinkedHashMap(client_id=PreregisteredClient(clientId=client_id, legalName=verifierExample, jarConfig=null)))], errorDispatchPolicy=OnlyAuthenticatedClients, registrationCertificatePolicy=null), httpClient=null)",
+            "bounds": [
+              32,
+              498,
+              1248,
+              2702
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+]
+
+New cli version 1.3.13-alpha available, run `devecocli update` to update
+New docs version 1.3.13-alpha available, run `devecocli docs update` to upgrade

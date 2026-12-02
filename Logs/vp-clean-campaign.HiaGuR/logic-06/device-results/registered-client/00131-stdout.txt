@@ -1,0 +1,93 @@
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "Scroll",
+        "bounds": [
+          0,
+          137,
+          1280,
+          2734
+        ],
+        "scrollable": true,
+        "children": [
+          {
+            "type": "Text",
+            "text": "/**\n * The out-of-band knowledge of a Verifier, used in [SupportedClientIdPrefix.Preregistered]\n\n * @param clientId the client id of a trusted verifier\n * @param legalName the name of the trusted verifier\n * @param jarConfig in case, verifier communicates his request using JAR, the signing algorithm\n * that is used to sign his request and his available public keys in form of a JWKSet\n *\n */\ndata class PreregisteredClient(\n    val clientId: OriginalClientId,\n    val legalName: String,\n    val jarConfig: Pair<JWSAlgorithm, JWKSet>?",
+            "bounds": [
+              32,
+              137,
+              1248,
+              1385
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Text",
+            "text": "源码：openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt:44",
+            "bounds": [
+              32,
+              1385,
+              1248,
+              1573
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Text",
+            "text": "参数与类型：\nclientId: OriginalClientId\nlegalName: String\njarConfig: Pair<JWSAlgorithm, JWKSet>? (optional in library)",
+            "bounds": [
+              32,
+              1573,
+              1248,
+              2004
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "id": "api_arguments",
+            "type": "TextArea",
+            "text": "{\"clientId\":\"button-verifier\",\"legalName\":\"Button verifier\",\"jarConfig\":[\"ES256\",{\"keys\":[{\"kty\":\"EC\",\"crv\":\"P-256\",\"kid\":\"button-key\",\"x\":\"IUgdbL2ZXd4dFZjvo4CcmRY3VjNx3yPwS8mnG_c1HXU\",\"y\":\"BGoBt5PeEB6yqXAjdldt-9Ierx0f9VzxLJrD5Br2r1Q\"}]}]}",
+            "bounds": [
+              32,
+              2004,
+              1248,
+              2656
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Text",
+            "text": "复杂参数可填构造器字段；接口可填 {\"$type\":\"完整具体类型名\", ...字段} 或现有对象引用。省略的可选构造参数使用库默认值。HTTP 客户端默认使用真实网络；填写 responses 可指定可复现的模拟响应。",
+            "bounds": [
+              32,
+              2656,
+              1248,
+              2734
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+]
+
+New cli version 1.3.13-alpha available, run `devecocli update` to update
+New docs version 1.3.13-alpha available, run `devecocli docs update` to upgrade

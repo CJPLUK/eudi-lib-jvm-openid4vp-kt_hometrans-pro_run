@@ -1,0 +1,20 @@
+{
+  "exit_code": 0,
+  "hmos_mode": "scaffold_new",
+  "serialize_discover": true,
+  "defer_work_creation": true,
+  "app_module": ":vpapp",
+  "source_kind": "android",
+  "source_root": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r04",
+  "deveco_home": "/Applications/DevEco-Studio.app/Contents",
+  "adb_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/device-bin/adb",
+  "adb_serial": "emulator-5680",
+  "profile": "full",
+  "engine_mode": "auto",
+  "wave_width": 10,
+  "max_scenarios_per_chunk": 32,
+  "spec_concurrency": 8,
+  "spec_engine": "page-specgen",
+  "interaction_mode": "auto",
+  "interactive_gates": ""
+}

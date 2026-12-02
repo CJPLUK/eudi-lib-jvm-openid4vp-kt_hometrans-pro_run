@@ -1,0 +1,6 @@
+vp catalog 1210 table files 12 apk c657907883c4579f62777fec5e329347c7018809c58bf8f90ae4b7c1e971b547 class diff [] []
+matched distinct metadata slots Counter({'exact': 1002, 'field': 73, 'value-class': 24, 'inline': 1}) mismatch [] enum cases 12
+metadata public Counter({'fun': 726, 'get': 275, 'ctor': 99}) missing key 0 extra key 110 no exact bytecode match 25
+vci catalog 1931 table files 23 apk 2ac9894d4a1e9ef35c23a4e64c8b2a15b6bce8f3de0fec44d0d8e8ea9ad66868 class diff [] []
+matched distinct metadata slots Counter({'exact': 1665, 'field': 94, 'value-class': 38, 'inline': 3}) mismatch [] enum cases 18
+metadata public Counter({'fun': 1088, 'get': 495, 'ctor': 217}) missing key 0 extra key 131 no exact bytecode match 41

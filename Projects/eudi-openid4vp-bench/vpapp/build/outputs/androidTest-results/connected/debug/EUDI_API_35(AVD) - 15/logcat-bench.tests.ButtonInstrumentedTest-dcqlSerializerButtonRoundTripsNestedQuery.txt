@@ -1,0 +1,157 @@
+11-26 17:58:25.013 17253 17267 I TestRunner: started: dcqlSerializerButtonRoundTripsNestedQuery(bench.tests.ButtonInstrumentedTest)
+11-26 17:58:25.036   585   603 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10282, packageName = null, attributionTag = null, token = android.os.Binder@922919a, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-26 17:58:25.041   823  1000 D SplashScreenView: Build android.window.SplashScreenView{9ef48fd V.E...... ......ID 0,0-0,0}
+11-26 17:58:25.041   823  1000 D SplashScreenView: Icon: view: null drawable: null size: 0
+11-26 17:58:25.041   823  1000 D SplashScreenView: Branding: view: android.view.View{3cd59f2 G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+11-26 17:58:25.042  1270  1270 W SplitSelectStateCtor: Missing session instanceIds
+11-26 17:58:25.043  1270  1270 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+11-26 17:58:25.045   425   425 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+11-26 17:58:25.048  1270  1270 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=113, baseIntent=Intent { flg=0x14000000 cmp=eu.eudi.bench.openid4vp/bench.openid4vp.ui.MainActivity }
+11-26 17:58:25.058 17253 17253 D LifecycleMonitor: Lifecycle status change: bench.openid4vp.ui.MainActivity@97b28e2 in: PRE_ON_CREATE
+11-26 17:58:25.060 17253 17253 D CompatChangeReporter: Compat change id reported: 279646685; UID 10282; state: ENABLED
+11-26 17:58:25.061 17253 17253 D CompatChangeReporter: Compat change id reported: 63938206; UID 10282; state: ENABLED
+11-26 17:58:25.116 17253 17253 D CompatChangeReporter: Compat change id reported: 303326708; UID 10282; state: ENABLED
+11-26 17:58:25.125 17253 17257 I bench.openid4vp: Compiler allocated 4206KB to compile void android.widget.TextView.<init>(android.content.Context, android.util.AttributeSet, int, int)
+11-26 17:58:25.136 17253 17253 D CompatChangeReporter: Compat change id reported: 309578419; UID 10282; state: ENABLED
+11-26 17:58:25.140   585   685 I RoleService: Granting default roles...
+11-26 17:58:25.143   585  3205 W Role    : Default holder doesn't have required signing certificate: com.google.android.retaildemo:6547c73dee150c103980bfdffe55cc9a011d785dd694a5f99afd8205bcaf1f80
+11-26 17:58:25.143   585  3205 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+11-26 17:58:25.144   585  3205 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+11-26 17:58:25.149   585  3205 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
+11-26 17:58:25.151   585  3205 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.devicelockcontroller, role: android.app.role.SYSTEM_FINANCED_DEVICE_CONTROLLER
+11-26 17:58:25.200  1270  1506 D EGL_emulation: app_time_stats: avg=11248.63ms min=12.61ms max=269166.03ms count=24
+11-26 17:58:25.202   823  1017 D EGL_emulation: app_time_stats: avg=25072.78ms min=25072.78ms max=25072.78ms count=1
+11-26 17:58:25.322 17253 17253 D LifecycleMonitor: Lifecycle status change: bench.openid4vp.ui.MainActivity@97b28e2 in: CREATED
+11-26 17:58:25.323 17253 17253 D LifecycleMonitor: Lifecycle status change: bench.openid4vp.ui.MainActivity@97b28e2 in: STARTED
+11-26 17:58:25.324 17253 17253 D LifecycleMonitor: Lifecycle status change: bench.openid4vp.ui.MainActivity@97b28e2 in: RESUMED
+11-26 17:58:25.328 17253 17253 W HWUI    : Unknown dataspace 0
+11-26 17:58:25.377 17253 17257 I bench.openid4vp: Compiler allocated 5250KB to compile void android.view.ViewRootImpl.performTraversals()
+11-26 17:58:25.448  1270  1270 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+11-26 17:58:25.461  1270  1270 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+11-26 17:58:25.530   425   640 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10282 pid=0
+11-26 17:58:25.530   425   640 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10282 => denied (87 us)
+11-26 17:58:25.530   425   640 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10282 pid=0
+11-26 17:58:25.530   425   640 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10282 => denied (538 us)
+11-26 17:58:25.530   425   640 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10282 pid=0
+11-26 17:58:25.530   425   640 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10282 => denied (31 us)
+11-26 17:58:25.532 17253 17271 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+11-26 17:58:25.532 17253 17271 I EGL_emulation: Opening libGLESv2_emulation.so
+11-26 17:58:25.534 17253 17253 D AutofillManager: notifyViewReadyInner:1073741824
+11-26 17:58:25.536 17253 17271 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+11-26 17:58:25.537 17253 17271 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+11-26 17:58:25.548   159   159 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+11-26 17:58:25.549 17253 17271 I Gralloc4: mapper 4.x is not supported
+11-26 17:58:25.669   585   603 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10282 pid=0
+11-26 17:58:25.669   585   603 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10282 => denied (144 us)
+11-26 17:58:25.669   585   603 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10282 pid=0
+11-26 17:58:25.669   585   603 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10282 => denied (260 us)
+11-26 17:58:25.669   585   603 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10282 pid=0
+11-26 17:58:25.669   585   603 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10282 => denied (13 us)
+11-26 17:58:25.672   585   608 W ziparchive: Unable to open '/data/app/~~OID3GQUJF0VvsgwCoh97gA==/eu.eudi.bench.openid4vp-pcfKEhGz6I0T_ecTQXv6HA==/base.dm': No such file or directory
+11-26 17:58:25.673   585   608 I ActivityTaskManager: Displayed eu.eudi.bench.openid4vp/bench.openid4vp.ui.MainActivity for user 0: +636ms
+11-26 17:58:25.776   585   702 I ImeTracker: eu.eudi.bench.openid4vp:fd22de22: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-26 17:58:25.776   585   702 I ImeTracker: eu.eudi.bench.openid4vp:fd22de22: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-26 17:58:25.778  1272  1272 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157
+11-26 17:58:25.784  1272  1272 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+11-26 17:58:25.784  1272  1272 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=eu.eudi.bench.openid4vp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-26 17:58:25.784  1272  1272 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+11-26 17:58:25.785  1272  1272 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+11-26 17:58:25.944  1270  1270 D BaseDepthController: setSurface:
+11-26 17:58:25.944  1270  1270 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+11-26 17:58:25.944  1270  1270 D BaseDepthController: 	mSurface: null
+11-26 17:58:25.945  1270  1270 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+11-26 17:58:25.946  1270  1270 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+11-26 17:58:25.946  1270  1270 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:4)
+11-26 17:58:25.946  1270  1270 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:1)
+11-26 17:58:25.946  1270  1270 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:34)
+11-26 17:58:25.948  1270  1270 D StatsLog: LAUNCHER_ONSTOP
+11-26 17:58:25.948  1270  1605 D OneSearchSuggestProvider: Shut down the binder channel
+11-26 17:58:25.949  1270  1845 D GmsPlayProvider: Shut down the binder channel
+11-26 17:58:25.949  1270  1270 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+11-26 17:58:25.951   823   999 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@6c77f9
+11-26 17:58:25.951   585  1829 W InputManager-JNI: Input channel object '26a7b50 Splash Screen eu.eudi.bench.openid4vp (client)' was disposed without first being removed with the input manager!
+11-26 17:58:25.967   384   555 I netd    : tetherGetStats() -> {[]} <0.64ms>
+11-26 17:58:25.972  1272  1272 W AndroidSpellCheckerService: AndroidSpellCheckerService.initialize():73 initialize...
+11-26 17:58:25.972  1272  1272 I ShortcutsDataManager: ShortcutsDataManager.onContentChanged():72 onContentChanged()
+11-26 17:58:25.972  1272  1272 I ContactsDataManager: ContactsDataManager.onContentChanged():159 onContentChanged()
+11-26 17:58:25.972  1272  1272 W AndroidSpellCheckerService: AndroidSpellCheckerService.initialize():83 initialize...done
+11-26 17:58:25.973  1272  1771 I AndroidSpellCheckerService: AndroidSpellCheckerService.createSession():139 com.google.android.keyboard.client.delight5.LanguageIdentifier@fc0473f is created
+11-26 17:58:25.990 17253 17253 I AssistStructure: Flattened final assist data: 1280 bytes, containing 1 windows, 6 views
+11-26 17:58:26.165   585   694 W InputDispatcher: Dropping injected event from 3c57935 Taskbar: Injected event targeted at uid 10282 would be dispatched to window '3c57935 Taskbar' owned by uid 10177.
+11-26 17:58:26.187   585  1841 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10282, packageName = null, attributionTag = null, token = android.os.Binder@922919a, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-26 17:58:26.187   421 10805 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+11-26 17:58:26.188   585  1822 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+11-26 17:58:26.253   823  1017 D EGL_emulation: app_time_stats: avg=75.03ms min=9.63ms max=783.47ms count=14
+11-26 17:58:26.261 17253 17253 D LifecycleMonitor: Lifecycle status change: bench.openid4vp.ui.MainActivity@97b28e2 in: PAUSED
+11-26 17:58:26.261   425   425 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+11-26 17:58:26.274 17253 17253 D LifecycleMonitor: Lifecycle status change: bench.openid4vp.ui.ApiActivity@2147eb7 in: PRE_ON_CREATE
+11-26 17:58:26.276 17253 17253 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+11-26 17:58:26.280 17253 17253 D LifecycleMonitor: Lifecycle status change: bench.openid4vp.ui.ApiActivity@2147eb7 in: CREATED
+11-26 17:58:26.280 17253 17253 D LifecycleMonitor: Lifecycle status change: bench.openid4vp.ui.ApiActivity@2147eb7 in: STARTED
+11-26 17:58:26.281 17253 17253 D LifecycleMonitor: Lifecycle status change: bench.openid4vp.ui.ApiActivity@2147eb7 in: RESUMED
+11-26 17:58:26.313 17253 17253 D AutofillManager: view not autofillable - has multiline input type
+11-26 17:58:26.313 17253 17253 D AutofillManager: view not autofillable - has multiline input type
+11-26 17:58:26.344   585   608 I ActivityTaskManager: Displayed eu.eudi.bench.openid4vp/bench.openid4vp.ui.ApiActivity for user 0: +156ms
+11-26 17:58:26.352  1272  1771 I AndroidSpellCheckerService: AndroidSpellCheckerService.createSession():139 com.google.android.keyboard.client.delight5.LanguageIdentifier@62448f8 is created
+11-26 17:58:26.368 17253 17253 I AssistStructure: Flattened final assist data: 1972 bytes, containing 1 windows, 10 views
+11-26 17:58:26.411   421   494 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+11-26 17:58:26.463   585   702 I ImeTracker: eu.eudi.bench.openid4vp:f20ae89: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-26 17:58:26.463   585   702 I ImeTracker: eu.eudi.bench.openid4vp:f20ae89: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-26 17:58:26.464  1272  1272 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157
+11-26 17:58:26.464  1272  1272 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+11-26 17:58:26.464  1272  1272 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=eu.eudi.bench.openid4vp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-26 17:58:26.464  1272  1272 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+11-26 17:58:26.464  1272  1272 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+11-26 17:58:26.465  1272  1272 I ShortcutsDataManager: AbstractContentDataManager.startImportContentTask():240 startImportContentTask()
+11-26 17:58:26.465  1272  1651 I ShortcutsDataManager: AbstractContentDataManager$ImportContentTask.doInBackground():255 doInBackground()
+11-26 17:58:26.465  1272  1651 I PersonalDictionaryDataHandler: PersonalDictionaryDataHandler.beginProcess():114 LanguageTags = [en-US]
+11-26 17:58:26.471  1272  1651 I ShortcutsDataManager: AbstractContentDataManager.importRecords():345 importRecords() : Success : Count = 0
+11-26 17:58:26.471  1272  1651 I ShortcutsDataManager: AbstractContentDataManager.importContentData():295 importContentData() : Ending import process
+11-26 17:58:26.472  1272  1642 I Delight5Decoder: Delight5DecoderWrapper.unloadLanguageModel():943 unloadLanguageModel() : 4, version [n/a]
+11-26 17:58:26.476  1272  1651 I PersonalLanguageModelUpdater: PersonalLanguageModelUpdater$UpdateOperation.performInternal():165 run() : Added 0 words and 0 shortcuts
+11-26 17:58:26.476  1272  1651 I DynamicLanguageModelOperation: DynamicLanguageModelOperation.perform():43 perform() : 4 : dxm : Completed
+11-26 17:58:26.476  1272  1642 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():730 loadLanguageModel() : 4, version [n/a]
+11-26 17:58:26.476  1272  1272 I ShortcutsDataManager: AbstractContentDataManager$ImportContentTask.onPostExecute():266 onPostExecute() : Result = [2,0]
+11-26 17:58:26.476  1272  1272 I ShortcutsDataManager: ShortcutsDataManager.onImportFinished():82 onImportFinished() : Result = 2 : Count = 0
+11-26 17:58:26.476  1272  1642 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():771 Loaded dynamic LM 4.en
+11-26 17:58:26.749 17253 17271 D EGL_emulation: app_time_stats: avg=20.51ms min=0.98ms max=178.58ms count=46
+11-26 17:58:26.832 17253 17253 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+11-26 17:58:26.847 17253 17271 D HWUI    : endAllActiveAnimators on 0xb40000742fb0dd40 (RippleDrawable) with handle 0xb40000759f7443c0
+11-26 17:58:26.850 17253 17253 D LifecycleMonitor: Lifecycle status change: bench.openid4vp.ui.MainActivity@97b28e2 in: STOPPED
+11-26 17:58:26.865   585   694 W InputDispatcher: Dropping injected event from 3c57935 Taskbar: Injected event targeted at uid 10282 would be dispatched to window '3c57935 Taskbar' owned by uid 10177.
+11-26 17:58:26.883   421 10805 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+11-26 17:58:26.885   585   603 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+11-26 17:58:26.908   421   494 D AudioFlinger: mixer(0xb40000712b5618e0) throttle end: throttle time(34)
+11-26 17:58:26.996   585   694 W InputDispatcher: Dropping injected event from 3c57935 Taskbar: Injected event targeted at uid 10282 would be dispatched to window '3c57935 Taskbar' owned by uid 10177.
+11-26 17:58:27.013   585   603 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+11-26 17:58:27.099 17253 17253 D LifecycleMonitor: Lifecycle status change: bench.openid4vp.ui.ApiActivity@2147eb7 in: PAUSED
+11-26 17:58:27.100  1270  1270 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=48, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity }
+11-26 17:58:27.102 17253 17253 D AutofillManager: onActivityFinishing(): calling cancelLocked()
+11-26 17:58:27.102  1270  1270 D StatsLog: LAUNCHER_ONRESUME
+11-26 17:58:27.102 17253 17253 D LifecycleMonitor: Lifecycle status change: bench.openid4vp.ui.MainActivity@97b28e2 in: DESTROYED
+11-26 17:58:27.102 17253 17253 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@7d1d088
+11-26 17:58:27.103  1272  1771 I SpellCheckerSession: SpellCheckerSession.onClose():676 com.google.android.keyboard.client.delight5.LanguageIdentifier@fc0473f is closed
+11-26 17:58:27.103   585  1841 W InputManager-JNI: Input channel object '5d5e1b0 eu.eudi.bench.openid4vp/bench.openid4vp.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+11-26 17:58:27.103   585  1443 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+11-26 17:58:27.104  1270  1605 D OneSearchSuggestProvider: AppSearch 0-state cache not available, fallback to AGA
+11-26 17:58:27.104  1270  1605 D OneSearchSuggestProvider: java.util.concurrent.CompletionException: java.util.NoSuchElementException: No value present
+11-26 17:58:27.104  1270  1605 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:308)
+11-26 17:58:27.104  1270  1605 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:323)
+11-26 17:58:27.104  1270  1605 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:684)
+11-26 17:58:27.104  1270  1605 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:486)
+11-26 17:58:27.104  1270  1605 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeExceptionally(CompletableFuture.java:2138)
+11-26 17:58:27.104  1270  1605 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:67)
+11-26 17:58:27.104  1270  1605 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.lambda$onResult$0(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:144)
+11-26 17:58:27.104  1270  1605 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.$r8$lambda$CEk3q8sDAQVhU3rQwVueB8FAj_M(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:1)
+11-26 17:58:27.104  1270  1605 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1$$ExternalSyntheticLambda0.run(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:22)
+11-26 17:58:27.104  1270  1605 D OneSearchSuggestProvider: 	at android.os.Handler.handleCallback(Handler.java:959)
+11-26 17:58:27.104  1270  1605 D OneSearchSuggestProvider: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+11-26 17:58:27.104  1270  1605 D OneSearchSuggestProvider: 	at android.os.Looper.loopOnce(Looper.java:232)
+11-26 17:58:27.104  1270  1605 D OneSearchSuggestProvider: 	at android.os.Looper.loop(Looper.java:317)
+11-26 17:58:27.104  1270  1605 D OneSearchSuggestProvider: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+11-26 17:58:27.104  1270  1605 D OneSearchSuggestProvider: Caused by: java.util.NoSuchElementException: No value present
+11-26 17:58:27.104  1270  1605 D OneSearchSuggestProvider: 	at java.util.Optional.get(Optional.java:143)
+11-26 17:58:27.104  1270  1605 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:28)
+11-26 17:58:27.104  1270  1605 D OneSearchSuggestProvider: 	... 8 more
+11-26 17:58:27.104   983   983 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1438934667
+11-26 17:58:27.104 17253 17267 I TestRunner: finished: dcqlSerializerButtonRoundTripsNestedQuery(bench.tests.ButtonInstrumentedTest)

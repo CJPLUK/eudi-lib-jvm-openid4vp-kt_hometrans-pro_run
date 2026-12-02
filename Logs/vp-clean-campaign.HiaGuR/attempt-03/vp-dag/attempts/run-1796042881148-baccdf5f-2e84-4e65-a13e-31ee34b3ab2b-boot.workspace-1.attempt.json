@@ -1,0 +1,22 @@
+{
+  "attempt_id": "run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b:boot.workspace:1",
+  "file_id": "run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b-boot.workspace-1",
+  "node": "boot.workspace",
+  "index": 1,
+  "generation": 0,
+  "status": "done",
+  "started_at": "2026-11-30T12:55:32.094Z",
+  "request_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-03/vp-dag/attempts/run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b-boot.workspace-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-03/vp-dag/attempts/run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b-boot.workspace-1.result.json",
+  "attempt_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-03/vp-dag/attempts/run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b-boot.workspace-1.attempt.json",
+  "updated_at": "2026-11-30T12:55:32.158Z",
+  "stdout": "",
+  "stderr": "",
+  "result": {
+    "attempt_id": "run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b:boot.workspace:1",
+    "status": "done",
+    "evidence": {
+      "workspace": true
+    }
+  }
+}

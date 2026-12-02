@@ -1,0 +1,28 @@
+{
+  "attempt_id": "run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b:logic.finalize:1",
+  "file_id": "run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b-logic.finalize-1",
+  "node": "logic.finalize",
+  "index": 1,
+  "generation": 0,
+  "status": "done",
+  "started_at": "2026-12-02T13:58:35.193Z",
+  "request_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-06/vp-dag/attempts/run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b-logic.finalize-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-06/vp-dag/attempts/run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b-logic.finalize-1.result.json",
+  "attempt_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-06/vp-dag/attempts/run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b-logic.finalize-1.attempt.json",
+  "updated_at": "2026-12-02T14:00:37.166Z",
+  "stdout": "",
+  "stderr": "",
+  "result": {
+    "attempt_id": "run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b:logic.finalize:1",
+    "status": "done",
+    "evidence": {
+      "host": {
+        "attempt_id": "run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b:logic.finalize:1",
+        "ok": true,
+        "set_vars": {},
+        "report": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/app-migrate/logic-convert-report.md"
+      }
+    }
+  },
+  "outbox_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-06/vp-dag/outbox/run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b-logic.finalize-1.json"
+}

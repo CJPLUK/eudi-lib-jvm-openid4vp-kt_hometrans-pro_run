@@ -1,0 +1,9 @@
+{
+  "event_id": "faefb56ffce25e70",
+  "plan_version": "p-97acdd00",
+  "kind": "complete",
+  "at": "2026-11-30T12:08:36.675Z",
+  "source": "waker",
+  "nonce": "b49a0e620bbd68de",
+  "detail": "reconcile complete"
+}

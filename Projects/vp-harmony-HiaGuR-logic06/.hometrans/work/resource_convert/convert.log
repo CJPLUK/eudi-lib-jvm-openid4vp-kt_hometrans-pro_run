@@ -1,0 +1,15 @@
+[a2h_resource_convert]
+  values entries       : 2
+  media files copied   : 0 (nine-patch renamed: 0)
+  raw / font / profile : 0 / 0 / 0
+  XML drawable → SVG   : 1
+  layered-image JSON   : 1
+  icon layer SVG/solid : 1 / 1
+  unmappable           : 0
+  skipped qualifier dirs: 0
+  references resolved  : 0 (system: 0)
+  fallbacks applied    : 0
+  unresolved SVG colors: 0
+  target collisions    : 0
+  failed               : 0
+  inventory / mapping rows: 4 / 6

@@ -1,0 +1,42 @@
+INFO: Constructing runner from config.
+INFO: Configuring Android Instrumentation driver: android_instrumentation_runtime {
+  instrumentation_info {
+    app_package: "eu.eudi.bench.openid4vp"
+    test_package: "eu.eudi.bench.openid4vp.test"
+    test_runner_class: "androidx.test.runner.AndroidJUnitRunner"
+  }
+  instrumentation_args {
+    args_map {
+      key: "additionalTestOutputDir"
+      value: "/sdcard/Android/media/eu.eudi.bench.openid4vp/additional_test_output"
+    }
+  }
+}
+am_instrument_timeout: 31536000
+
+INFO: Configuring AndroidTestApkInstallerPlugin: apks_to_install {
+  apk_paths: "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/build/outputs/apk/debug/vpapp-debug.apk"
+  install_options {
+  }
+  uninstall_after_test: true
+}
+apks_to_install {
+  apk_paths: "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/build/outputs/apk/androidTest/debug/vpapp-debug-androidTest.apk"
+  install_options {
+  }
+  uninstall_after_test: true
+}
+
+INFO: No installables found in test fixture. Nothing to install.
+INFO: Installing [/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/build/outputs/apk/debug/vpapp-debug.apk] on device emulator-5556.
+INFO: Installing [/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/build/outputs/apk/androidTest/debug/vpapp-debug-androidTest.apk] on device emulator-5556.
+INFO: Start logcat streaming.
+INFO: Running Android Instrumentation driver.
+INFO: Copying files from device to host: /sdcard/Android/media/eu.eudi.bench.openid4vp/additional_test_output to /Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/EUDI_API_35(AVD) - 15
+INFO: Stop logcat streaming.
+INFO: Uninstalling eu.eudi.bench.openid4vp for device emulator-5556.
+INFO: Uninstalling eu.eudi.bench.openid4vp.test for device emulator-5556.
+INFO: Execute bench.tests.ButtonInstrumentedTest.dcqlSerializerButtonRoundTripsNestedQuery: PASSED
+INFO: Execute bench.tests.ButtonInstrumentedTest.dcqlSerializerButtonDisplaysReferenceAndSyntaxErrors: PASSED
+INFO: Execute bench.tests.ButtonInstrumentedTest.runButtonInvokesLibraryConstructor: PASSED
+INFO: Execute bench.tests.ButtonInstrumentedTest.everyCatalogEntryAppearsAsButton: PASSED

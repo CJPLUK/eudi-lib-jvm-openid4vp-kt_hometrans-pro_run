@@ -1,0 +1,48 @@
+[1m
+Callers of "DefaultDispatcherOverHttp" (15):
+[0m
+[36mnamespace   [0m[37meu.europa.ec.eudi.openid4vp[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/OpenId4Vp.kt:16[0m
+
+[36mmethod      [0m[37moverRedirects[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/OpenId4Vp.kt:50[0m
+
+[36mfunction    [0m[37mtest[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponseDispatcherTest.kt:111[0m
+
+[36mfunction    [0m[37mtest[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponseDispatcherTest.kt:206[0m
+
+[36mfunction    [0m[37mtest[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponseDispatcherTest.kt:266[0m
+
+[36mfunction    [0m[37mtest[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponseDispatcherTest.kt:338[0m
+
+[36mfunction    [0m[37mtest[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponseDispatcherTest.kt:378[0m
+
+[36mfunction    [0m[37mtest[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponseDispatcherTest.kt:430[0m
+
+[36mfunction    [0m[37mtest[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponseDispatcherTest.kt:469[0m
+
+[36mmethod      [0m[37mcreateDispatcherWithVerifierAsserting[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:178[0m
+
+[36mmethod      [0m[37m`verifier rejection with redirect_uri is reported as Rejected carrying the redirect_uri`[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:405[0m
+
+[36mmethod      [0m[37m`verifier rejection without redirect_uri is reported as Rejected with null redirect_uri`[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:443[0m
+
+[36mmethod      [0m[37m`unencrypted errors are sent when using direct_post_jwt`[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:480[0m
+
+[36mfunction    [0m[37mtest[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:679[0m
+
+[36mfunction    [0m[37mtest[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:831[0m
+

@@ -1,0 +1,21 @@
+{
+  "host_env": {
+    "host": "unknown",
+    "background_ready": false,
+    "action": "enable: run host_env.mjs enable, then restart the host session"
+  },
+  "caller_policy": "auto: treats restart request as declined; blocking reviewer/group waves; native collaboration handles used, no external agent CLI",
+  "image_read": true,
+  "image_probe_reason": "code matched",
+  "paradigm": "V2",
+  "state_docs": "available: check exit0 resolved29",
+  "initial_Q_init": "requires --prompts; with prompts no plan.groups on fresh campaign; no existing jobs or prior UI parent; initialize after conversion plan as Step5.4 requires",
+  "static_reuse": "failed exit2 Missing required --lang because device getprop persist.sys.locale returned empty; full UI static pipeline regenerated in own workspace; no Android index writes",
+  "fixture_prerequisite": {
+    "start_return_observed": true,
+    "check_config": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/utg_explore/config.json",
+    "check_exit_code": 0,
+    "check_log": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/fixture-check-01.log",
+    "sequence": "detach service -> independent check -> independent first run_cycle"
+  }
+}

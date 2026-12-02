@@ -1,0 +1,226 @@
+{
+ "group": "G001",
+ "images": true,
+ "files": [
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "meta",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/meta.json"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/screenshot.png"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_1.png"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_2.png"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_3.png"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_4.png"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_5.png"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_6.png"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_7.png"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_8.png"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_9.png"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_10.png"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_11.png"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_12.png"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_13.png"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_14.png"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_15.png"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_16.png"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_17.png"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_18.png"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_19.png"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/screenshot_scroll_20.png"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/view.xml"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/view_scroll_1.xml"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/view_scroll_2.xml"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/view_scroll_3.xml"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/view_scroll_4.xml"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/view_scroll_5.xml"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/view_scroll_6.xml"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/view_scroll_7.xml"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/view_scroll_8.xml"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/view_scroll_9.xml"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/view_scroll_10.xml"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/view_scroll_11.xml"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/view_scroll_12.xml"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/view_scroll_13.xml"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/view_scroll_14.xml"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/view_scroll_15.xml"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/view_scroll_16.xml"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/view_scroll_17.xml"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/view_scroll_18.xml"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/view_scroll_19.xml"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/view_scroll_20.xml"
+  },
+  {
+   "page": "page_0001_MainActivity",
+   "kind": "measure",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0001_MainActivity/measure_summary.txt"
+  }
+ ]
+}

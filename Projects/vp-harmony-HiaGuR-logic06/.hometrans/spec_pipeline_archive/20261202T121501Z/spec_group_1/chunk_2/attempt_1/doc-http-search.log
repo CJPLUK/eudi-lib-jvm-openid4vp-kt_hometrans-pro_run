@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "catalog": "harmonyos-references",
+ "query": "@ohos.net.http request",
+ "hits": [
+  {
+   "title": "@ohos.net.http (数据请求)",
+   "documentId": "harmonyos-references/harmonyos-references/API参考/系统/网络/Network_Kit_网络服务/ArkTS_API/ohos_net_http_数据请求/js-apis-http",
+   "section": "InterceptorType^22+^",
+   "snippet": "phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+ HTTP拦截器的类型枚举。 元服务API： 从API version 22开始，该接口支持在元服务中使用。 系统能力 ：SystemCapability.Communication.NetStack 名称 值 说明 INITIAL_REQUEST 'INITIAL_REQUES..."
+  },
+  {
+   "title": "@ohos.net.connection (网络连接管理)",
+   "documentId": "harmonyos-references/harmonyos-references/API参考/系统/网络/Network_Kit_网络服务/ArkTS_API/ohos_net_connection_网络连接管理/js-apis-net-connection",
+   "section": "HttpRequest",
+   "snippet": "phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ type HttpRequest = http.HttpRequest 定义一个HTTP请求，可以通过 http.createHttp 的httpcreatehttp章节创建。 元服务API： 从API version 11开始，该接口支持在元服务中使用。 系统能力..."
+  },
+  {
+   "title": "ArkTS API",
+   "documentId": "harmonyos-references/harmonyos-references/API参考/系统/网络/Network_Kit_网络服务/ArkTS_API/network-api-arkts",
+   "section": null,
+   "snippet": "@ohos.net.connection (网络连接管理) @ohos.net.ethernet (以太网连接管理) @ohos.net.http (数据请求) @ohos.net.mdns (MDNS管理) @ohos.net.policy (网络策略管理) @ohos.net.socket (Socket连接) @ohos.net.statistics (流量管理) @ohos.net..."
+  }
+ ]
+}

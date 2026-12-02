@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "hometrans_directory": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans",
+  "module_types": {
+    "products/vpworkbench": "HAP",
+    "features/apiworkbench": "HAR",
+    "features/presentationprotocol": "HAR",
+    "common/runtimeservices": "HAR"
+  },
+  "project_structure_tree": "common/\n└── runtimeservices/  # HAR\n    └── src/\n        └── main/\n            └── ets/\n                ├── components/\n                ├── cryptography/\n                ├── preferences/\n                └── transport/\nfeatures/\n├── apiworkbench/  # HAR\n│   └── src/\n│       └── main/\n│           └── ets/\n│               ├── components/\n│               ├── execution/\n│               ├── model/\n│               ├── pages/\n│               └── viewmodel/\n└── presentationprotocol/  # HAR\n    └── src/\n        └── main/\n            └── ets/\n                ├── components/\n                ├── queries/\n                ├── requests/\n                └── responses/\nproducts/\n└── vpworkbench/  # HAP\n    └── src/\n        └── main/\n            └── ets/\n                ├── applicationability/\n                ├── entryability/\n                └── pages/",
+  "directory_semantic_targets": [
+    {
+      "path": ".",
+      "type": "transitive_structural"
+    },
+    {
+      "path": "common",
+      "type": "transitive_structural",
+      "module_design_path": "common/module_design.md"
+    },
+    {
+      "path": "common/runtimeservices",
+      "type": "module",
+      "module_design_path": "common/runtimeservices/module_design.md"
+    },
+    {
+      "path": "common/runtimeservices/src",
+      "type": "structural"
+    },
+    {
+      "path": "common/runtimeservices/src/main",
+      "type": "structural"
+    },
+    {
+      "path": "common/runtimeservices/src/main/ets",
+      "type": "structural"
+    },
+    {
+      "path": "common/runtimeservices/src/main/ets/components",
+      "type": "structural"
+    },
+    {
+      "path": "common/runtimeservices/src/main/ets/cryptography",
+      "type": "structural"
+    },
+    {
+      "path": "common/runtimeservices/src/main/ets/preferences",
+      "type": "structural"
+    },
+    {
+      "path": "common/runtimeservices/src/main/ets/transport",
+      "type": "structural"
+    },
+    {
+      "path": "features",
+      "type": "transitive_structural",
+      "module_design_path": "features/module_design.md"
+    },
+    {
+      "path": "features/apiworkbench",
+      "type": "module",
+      "module_design_path": "features/apiworkbench/module_design.md"
+    },
+    {
+      "path": "features/apiworkbench/src",
+      "type": "transitive_structural",
+      "module_design_path": "features/apiworkbench/src/module_design.md"
+    },
+    {
+      "path": "features/apiworkbench/src/main",
+      "type": "transitive_structural",
+      "module_design_path": "features/apiworkbench/src/main/module_design.md"
+    },
+    {
+      "path": "features/apiworkbench/src/main/ets",
+      "type": "transitive_structural",
+      "module_design_path": "features/apiworkbench/src/main/ets/module_design.md"
+    },
+    {
+      "path": "features/apiworkbench/src/main/ets/components",
+      "type": "structural"
+    },
+    {
+      "path": "features/apiworkbench/src/main/ets/execution",
+      "type": "structural"
+    },
+    {
+      "path": "features/apiworkbench/src/main/ets/model",
+      "type": "module",
+      "module_design_path": "features/apiworkbench/src/main/ets/model/module_design.md"
+    },
+    {
+      "path": "features/apiworkbench/src/main/ets/pages",
+      "type": "module",
+      "module_design_path": "features/apiworkbench/src/main/ets/pages/module_design.md"
+    },
+    {
+      "path": "features/apiworkbench/src/main/ets/viewmodel",
+      "type": "module",
+      "module_design_path": "features/apiworkbench/src/main/ets/viewmodel/module_design.md"
+    },
+    {
+      "path": "features/presentationprotocol",
+      "type": "module",
+      "module_design_path": "features/presentationprotocol/module_design.md"
+    },
+    {
+      "path": "features/presentationprotocol/src",
+      "type": "structural"
+    },
+    {
+      "path": "features/presentationprotocol/src/main",
+      "type": "structural"
+    },
+    {
+      "path": "features/presentationprotocol/src/main/ets",
+      "type": "structural"
+    },
+    {
+      "path": "features/presentationprotocol/src/main/ets/components",
+      "type": "structural"
+    },
+    {
+      "path": "features/presentationprotocol/src/main/ets/queries",
+      "type": "structural"
+    },
+    {
+      "path": "features/presentationprotocol/src/main/ets/requests",
+      "type": "structural"
+    },
+    {
+      "path": "features/presentationprotocol/src/main/ets/responses",
+      "type": "structural"
+    },
+    {
+      "path": "products",
+      "type": "transitive_structural",
+      "module_design_path": "products/module_design.md"
+    },
+    {
+      "path": "products/vpworkbench",
+      "type": "transitive_structural",
+      "module_design_path": "products/vpworkbench/module_design.md"
+    },
+    {
+      "path": "products/vpworkbench/src",
+      "type": "transitive_structural",
+      "module_design_path": "products/vpworkbench/src/module_design.md"
+    },
+    {
+      "path": "products/vpworkbench/src/main",
+      "type": "transitive_structural",
+      "module_design_path": "products/vpworkbench/src/main/module_design.md"
+    },
+    {
+      "path": "products/vpworkbench/src/main/ets",
+      "type": "transitive_structural",
+      "module_design_path": "products/vpworkbench/src/main/ets/module_design.md"
+    },
+    {
+      "path": "products/vpworkbench/src/main/ets/applicationability",
+      "type": "module",
+      "module_design_path": "products/vpworkbench/src/main/ets/applicationability/module_design.md"
+    },
+    {
+      "path": "products/vpworkbench/src/main/ets/entryability",
+      "type": "structural"
+    },
+    {
+      "path": "products/vpworkbench/src/main/ets/pages",
+      "type": "module",
+      "module_design_path": "products/vpworkbench/src/main/ets/pages/module_design.md"
+    }
+  ],
+  "existing_generated_docs": [
+    {
+      "path": "project_design.md",
+      "associated_directory": ".",
+      "type": "project_design"
+    }
+  ],
+  "content_scan_resolution": {
+    "requires_user_input": false,
+    "target_directory": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02",
+    "build_profile_path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/build-profile.json5",
+    "content_scan_directories": [
+      "products/vpworkbench",
+      "features/apiworkbench",
+      "features/presentationprotocol",
+      "common/runtimeservices"
+    ],
+    "resolution": "build_profile_modules"
+  },
+  "scope_mode": "project-source",
+  "module_update_plan_path": "module_update_plan.json"
+}

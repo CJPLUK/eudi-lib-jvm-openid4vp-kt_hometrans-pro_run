@@ -1,0 +1,26 @@
+{
+  "tool_revision": "f38be1519b73bb7f5a68894e649ae21cdf410d27",
+  "skills_root": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills",
+  "projects": {
+    "vp": {
+      "variables": {
+        "ANDROID": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-fresh-JnQG7C",
+        "HMOS": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-fixed-9yH134",
+        "APK_PATH": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-fresh-JnQG7C/vpapp/build/outputs/apk/debug/vpapp-debug.apk",
+        "APP_MODULE": ":vpapp",
+        "ADB_SERIAL": "emulator-5556",
+        "INTERACTION_MODE": "auto",
+        "INTERACTIVE_GATES": "",
+        "REUSE_ALL": "false",
+        "SKILLS_ROOT": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills"
+      },
+      "apk_sha256": "5f20b130121448d5f7a323549b7f21fff8ba24fe9b8853075c199885e5ef359d",
+      "dag_dir": "/Volumes/AndroidDev/Logs/eudi-vp-fixed-full.9yH134/vp-dag"
+    }
+  },
+  "runner_environment": {
+    "DEVECO_HOME": "/Applications/DevEco-Studio.app/Contents"
+  },
+  "tool_snapshot_path": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC",
+  "restore_implementation_sha256": "4ee638afa86b7d2ccf9ae835d7afba0b8390b2d176834d17199bdd6ac8ca9e82"
+}

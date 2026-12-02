@@ -1,0 +1,144 @@
+{
+  "page_id": "activity:MainActivity",
+  "title": "公开调用目录与搜索",
+  "summary": "首页集中展示当前应用提供的全部公开调用项目，每个项目以标题和唯一编号标识。用户通过搜索输入实时筛选标题或编号，页面同步显示目录总数与匹配数量，并可点击任一项目进入对应的参数输入和结果页面。首页说明对象引用的复用方式及网络请求的触发时机，清空搜索后可恢复完整目录。",
+  "discovery_digest": "b41a2718897e6bad05cff4581b9f1a1ee627a902b6de082a54b6f0294f1633db",
+  "scenarios": [
+    {
+      "title": "进入首页展示完整公开调用目录",
+      "steps": [
+        "用户启动应用进入首页，页面显示标题“EUDI OpenID4VP API 测试”。",
+        "页面显示“每个按钮调用对应的真实公开 API。输入支持 JSON；前次调用产生的 @编号可通过 {\"$ref\":\"@1\"} 传入。网络请求只在点击相关 API 后执行。”，搜索框提示为“搜索类型、方法或 API 编号”。",
+        "页面按公开调用目录的原始顺序展示全部项目按钮，每个按钮显示项目标题、换行后的项目编号；统计显示“公开可调用项：”加总数及“；当前显示：”加当前数量，初始当前数量为总数。"
+      ]
+    },
+    {
+      "title": "输入搜索实时展示匹配调用项目",
+      "steps": [
+        "用户在首页输入搜索文本，每次文本变化都重新筛选目录。",
+        "系统保留输入原文而不裁剪首尾空白，在项目标题或项目编号中执行忽略大小写的子串匹配，任一项匹配即保留。",
+        "页面清除旧按钮并按目录原始顺序显示匹配项目的标题与编号；统计保持公开可调用项总数，并把当前显示数量更新为匹配项目数。"
+      ],
+      "contracts": {
+        "rules": [
+          {
+            "name": "搜索规则",
+            "statement": "保留输入原文，在项目标题或编号中执行忽略大小写的子串匹配；保留目录原始顺序，当前数量为匹配项目数。"
+          }
+        ]
+      }
+    },
+    {
+      "title": "搜索没有命中时显示零个项目",
+      "steps": [
+        "用户在首页输入搜索文本，该文本在所有项目标题和编号中均未匹配。",
+        "页面清除项目按钮，统计保持公开可调用项总数，并显示当前数量为 0。"
+      ]
+    },
+    {
+      "title": "清空搜索内容时恢复完整目录",
+      "steps": [
+        "用户在首页清空搜索输入内容，空字符串触发目录重新筛选。",
+        "所有项目重新按目录原始顺序显示为按钮，按钮包含标题和编号，统计中的当前显示数量恢复为公开可调用项总数。"
+      ]
+    },
+    {
+      "title": "点击项目按钮打开对应调用页面",
+      "steps": [
+        "用户点击首页任一公开项目按钮，系统携带该按钮对应的项目编号进入调用页面。",
+        "调用页面根据编号定位选定项目，展示该项目的标题、签名、源码来源、参数类型、参数输入区及运行按钮。"
+      ]
+    },
+    {
+      "title": "从调用页面返回时保留搜索状态",
+      "steps": [
+        "用户关闭调用页面返回尚未重建的首页。",
+        "首页保留原有搜索输入、筛选结果按钮和当前数量，不重新读取远端内容。"
+      ]
+    }
+  ],
+  "coverage": {
+    "edges": [
+      {
+        "item": "activity:ApiActivity",
+        "trigger": "onClick@vpapp/src/main/kotlin/Activities.kt:50",
+        "by_scenario": 5
+      }
+    ],
+    "widgets": [],
+    "interactions": [
+      {
+        "item": "vpapp/src/main/kotlin/Activities.kt:55",
+        "by_scenario": 2
+      }
+    ],
+    "excluded": [],
+    "behaviors": [
+      {
+        "assertion_id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+        "status": "specified",
+        "scenario": 5,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_480f7caa154e3e793bbf9000989eecb25e4d7bea57b0aff88a266066b74592f4",
+        "status": "specified",
+        "scenario": 1,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_a5e54753ce35e66703d54477f55e3af7828714b987bd4891e3324dd4ff801c09",
+        "status": "specified",
+        "scenario": 2,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_fb9c3300b9f6978e31ff5342cb036d73c1dacccad82d2f26d2414f886c1540a6",
+        "status": "specified",
+        "scenario": 3,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_08bbd2dd596e4c5042bfe6a387da5fc2b63918707251071417faf60fc6d76ed5",
+        "status": "specified",
+        "scenario": 4,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_bc931026531c998243bf8d93c12c3f331a8cd30b941556edecb40e48759fdb4f",
+        "status": "specified",
+        "scenario": 6,
+        "steps": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "anchors": [
+    "vpapp/src/main/kotlin/Activities.kt:29",
+    "vpapp/src/main/kotlin/Activities.kt:40",
+    "vpapp/src/main/kotlin/Activities.kt:50",
+    "vpapp/src/main/kotlin/Activities.kt:55",
+    "vpapp/src/main/kotlin/Catalog.kt:2",
+    "vpapp/src/main/AndroidManifest.xml:1"
+  ],
+  "spec_id": "activity:MainActivity"
+}

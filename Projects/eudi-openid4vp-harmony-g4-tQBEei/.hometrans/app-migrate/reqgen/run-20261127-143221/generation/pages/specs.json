@@ -1,0 +1,19 @@
+{
+  "specs": [
+    {
+      "so-id": 1,
+      "path": "./g01-vpapp/公开调用目录与搜索-SPEC.md",
+      "deps": [],
+      "spec_id": "activity:MainActivity",
+      "content_sha256": "df8ad95a108201ba49743269d8c9d30c4261517a1bd91a37275f532e95276567"
+    },
+    {
+      "so-id": 2,
+      "path": "./g01-vpapp/公开调用参数与结果-SPEC.md",
+      "deps": [],
+      "spec_id": "activity:ApiActivity",
+      "content_sha256": "cf68b15bc9148f5345e6e297e6e352ade86a6a0113177e3a8a867ab245f6c450"
+    }
+  ],
+  "completeness": "complete"
+}

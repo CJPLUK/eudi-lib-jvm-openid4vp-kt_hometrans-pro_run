@@ -1,0 +1,44 @@
+{
+  "status": "reviewed",
+  "count": 2,
+  "unresolved": 0,
+  "ownerless": 0,
+  "by_category": {
+    "navigation": 1,
+    "action": 1
+  },
+  "prescreened": 0,
+  "limitations": [
+    "Inventory covers XML onClick and setOnClickListener, not every event API.",
+    "Bounded source windows are evidence candidates, not a call-graph proof.",
+    "Resolve includes, binding expressions, inherited handlers and shared factories manually when ambiguous."
+  ],
+  "items": [
+    {
+      "key": "2df9975bc282ed2ae9c7",
+      "trigger_at": "vpapp/src/main/kotlin/Activities.kt:58",
+      "category": "navigation",
+      "reason": "本次重读按钮创建与监听代码：列表项显示当前 API 标题和编号，点击使用 api_id extra 启动 ApiActivity。covered_by 已给出该明确 Activity 跳转，故确认现有边，无额外转移。",
+      "evidence": [
+        "vpapp/src/main/kotlin/Activities.kt:56",
+        "vpapp/src/main/kotlin/Activities.kt:59"
+      ]
+    },
+    {
+      "key": "fd6865f862ac0ffddd0e",
+      "trigger_at": "vpapp/src/main/kotlin/Activities.kt:108",
+      "category": "action",
+      "reason": "本次重新逐行追踪运行监听：JSON 参数进入 Inputs 并在 IO 上调用目录 API，30 秒超时；结果为序列化往返 JSON 或 Values 对象引用，错误写入同一个输出标签，最终恢复运行按钮。过程只进行调用及值展示，未挂载新的交互区域；短暂按钮禁用不是需要独立建模的稳定页面或模式。",
+      "evidence": [
+        "vpapp/src/main/kotlin/Activities.kt:112",
+        "vpapp/src/main/kotlin/Activities.kt:114",
+        "vpapp/src/main/kotlin/Activities.kt:115",
+        "vpapp/src/main/kotlin/Activities.kt:118",
+        "vpapp/src/main/kotlin/Activities.kt:120",
+        "vpapp/src/main/kotlin/Activities.kt:124",
+        "vpapp/src/main/kotlin/Activities.kt:127",
+        "vpapp/src/main/kotlin/Activities.kt:128"
+      ]
+    }
+  ]
+}

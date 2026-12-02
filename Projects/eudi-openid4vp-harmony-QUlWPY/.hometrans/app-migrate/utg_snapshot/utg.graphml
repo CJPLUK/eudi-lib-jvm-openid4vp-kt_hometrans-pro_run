@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+<key id="label" for="node" attr.name="label" attr.type="string"/>
+<key id="mech" for="edge" attr.name="mechanism" attr.type="string"/>
+<graph edgedefault="directed">
+<node id="activity:MainActivity"><data key="label">MainActivity</data></node>
+<node id="activity:ApiActivity"><data key="label">ApiActivity</data></node>
+<edge source="activity:MainActivity" target="activity:ApiActivity"><data key="mech">startActivity-explicit</data></edge>
+</graph>
+</graphml>

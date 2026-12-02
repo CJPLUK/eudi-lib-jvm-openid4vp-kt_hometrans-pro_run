@@ -1,0 +1,120 @@
+Ensure the project source is trusted before proceeding.
+Auto-selected module: vpbench
+Auto-selected device: Mate 80 Pro (127.0.0.1:5555)
+
+[ohpm install] Running...
+ohpm INFO: MetaDataFetcher fetching meta info of package '@ohos/hypium' from https://ohpm.openharmony.cn/ohpm/
+ohpm INFO: MetaDataFetcher fetching meta info of package '@ohos/hamock' from https://ohpm.openharmony.cn/ohpm/
+ohpm INFO: fetch meta info of package '@ohos/hamock' success https://ohpm.openharmony.cn/ohpm/@ohos/hamock
+ohpm INFO: fetch meta info of package '@ohos/hypium' success https://ohpm.openharmony.cn/ohpm/@ohos/hypium
+[32minstall completed in 2s 59ms[39m
+
+[hvigor sync] Running...
+> hvigor [32mhvigor client: Starting hvigor daemon.[39m
+> hvigor [32mHvigor Daemon started in 270 ms[39m
+> hvigor [32mFinished :vpbench:clean... after 1 ms [39m
+> hvigor [32mFinished :apiexplorer:clean... after 1 ms [39m
+> hvigor [32mFinished :presentation:clean... after 1 ms [39m
+> hvigor [32mFinished :securetransport:clean... after 1 ms [39m
+> hvigor [32mFinished ::clean... after 1 ms [39m
+> hvigor [32mFinished :vpbench:init... after 1 ms [39m
+> hvigor [32mFinished :apiexplorer:init... after 1 ms [39m
+> hvigor [32mFinished :presentation:init... after 1 ms [39m
+> hvigor [32mFinished :securetransport:init... after 1 ms [39m
+> hvigor [32mFinished ::init... after 1 ms [39m
+
+[hvigor build] Running...
+> hvigor [32mFinished :vpbench:default@PreBuild... after 58 ms [39m
+> hvigor [32mFinished :apiexplorer:default@PreBuild... after 20 ms [39m
+> hvigor [32mFinished :securetransport:default@PreBuild... after 6 ms [39m
+> hvigor [32mFinished :presentation:default@PreBuild... after 3 ms [39m
+> hvigor [32mFinished :vpbench:default@CreateModuleInfo... after 1 ms [39m
+> hvigor [32mFinished :vpbench:default@GenerateMetadata... after 1 ms [39m
+> hvigor [32mFinished :vpbench:default@PreCheckSyscap... after 1 ms [39m
+> hvigor [32mFinished :vpbench:default@GeneratePkgContextInfo... after 2 ms [39m
+> hvigor [32mFinished :vpbench:default@GeneratePkgSdkInfo... after 1 ms [39m
+> hvigor [32mFinished :vpbench:default@ProcessIntegratedHsp... after 1 ms [39m
+> hvigor [32mFinished :securetransport:default@CreateHarBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :securetransport:default@ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :securetransport:default@MergeProfile... after 1 ms [39m
+> hvigor [32mFinished :vpbench:default@SyscapTransform... after 1 ms [39m
+> hvigor [32mFinished :vpbench:default@ProcessRouterMap... after 1 ms [39m
+> hvigor [32mFinished :vpbench:default@ProcessShareConfig... after 1 ms [39m
+> hvigor [32mFinished :vpbench:default@ProcessStartupConfig... after 1 ms [39m
+> hvigor [32mFinished :apiexplorer:default@CreateHarBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :presentation:default@CreateHarBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :securetransport:default@BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :apiexplorer:default@MergeProfile... after 1 ms [39m
+> hvigor [32mFinished :presentation:default@MergeProfile... after 1 ms [39m
+> hvigor [32mFinished :vpbench:default@GenerateLoaderJson... after 3 ms [39m
+> hvigor [32mFinished :vpbench:default@CreateBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :apiexplorer:default@ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :presentation:default@ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :securetransport:default@BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mFinished :vpbench:default@MergeProfile... after 1 ms [39m
+> hvigor [32mFinished :apiexplorer:default@BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :presentation:default@BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :securetransport:default@ProcessLibs... after 2 ms [39m
+> hvigor [32mFinished :vpbench:default@MakePackInfo... after 1 ms [39m
+> hvigor [32mFinished :vpbench:default@ProcessProfile... after 46 ms [39m
+> hvigor [32mFinished :vpbench:default@ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :securetransport:default@DoNativeStrip... after 1 ms [39m
+> hvigor [32mFinished :vpbench:default@ProcessResource... after 1 ms [39m
+> hvigor [32mFinished :vpbench:default@BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :apiexplorer:default@BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mFinished :presentation:default@BuildNativeWithNinja... after 1 ms [39m
+> hvigor [33mWARN: Warning: 'page_text_font_size' conflict, first declared.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main/resources/base/element/float.json
+but declared again.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/src/main/resources/base/element/float.json
+Warning: 'page_text_font_size' conflict, first declared.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main/resources/base/element/float.json
+but declared again.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/src/main/resources/base/element/float.json
+Warning: 'page_show' conflict, first declared.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/src/main/resources/base/element/string.json
+but declared again.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/src/main/resources/base/element/string.json
+Warning: 'page_text_font_size' conflict, first declared.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main/resources/base/element/float.json
+but declared again.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/src/main/resources/base/element/float.json
+Warning: 'page_show' conflict, first declared.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/src/main/resources/base/element/string.json
+but declared again.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/src/main/resources/base/element/string.json
+[39m
+> hvigor [32mFinished :vpbench:default@CompileResource... after 149 ms [39m
+> hvigor [32mFinished :apiexplorer:default@ProcessLibs... after 1 ms [39m
+> hvigor [32mFinished :presentation:default@ProcessLibs... after 1 ms [39m
+> hvigor [32mFinished :vpbench:default@BuildJS... after 1 ms [39m
+> hvigor [32mFinished :apiexplorer:default@DoNativeStrip... after 2 ms [39m
+> hvigor [32mFinished :presentation:default@DoNativeStrip... after 1 ms [39m
+> hvigor [32mFinished :vpbench:default@BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mFinished :vpbench:default@ProcessLibs... after 2 ms [39m
+> hvigor [32mFinished :vpbench:default@DoNativeStrip... after 1 ms [39m
+> hvigor [32mFinished :vpbench:default@CacheNativeLibs... after 3 ms [39m
+> hvigor [32mFinished :vpbench:default@CompileArkTS... after 1 s 722 ms [39m
+> hvigor [32mFinished :vpbench:default@GeneratePkgModuleJson... after 1 ms [39m
+> hvigor [32mFinished :vpbench:default@ProcessCompiledResources... after 1 ms [39m
+> hvigor [32mFinished :vpbench:default@PackageHap... after 247 ms [39m
+> hvigor [32mFinished :vpbench:default@PackingCheck... after 2 ms [39m
+> hvigor [33mWARN: Will skip sign 'hos_hap'. No signingConfigs profile is configured in current project.
+             If needed, configure the signingConfigs in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/build-profile.json5.[39m
+> hvigor [32mFinished :vpbench:default@SignHap... after 1 ms [39m
+> hvigor [32mFinished :vpbench:default@CollectDebugSymbol... after 1 ms [39m
+> hvigor [32mFinished :vpbench:assembleHap... after 1 ms [39m
+> hvigor [32mBUILD SUCCESSFUL in 2 s 865 ms [39m
+
+Merged central compile_commands.json for C++ language server.
+
+Build completed successfully.
+
+Installing artifacts to device 127.0.0.1:5555...
+Launching com.example.eudiopenid4vpharmonyqulwpy/ApplicationAbility...
+
+Application 'com.example.eudiopenid4vpharmonyqulwpy': start ability successfully.
+Smoke: PASS
+
+New cli version 1.3.13-alpha available, run `devecocli update` to update
+New docs version 1.3.13-alpha available, run `devecocli docs update` to upgrade

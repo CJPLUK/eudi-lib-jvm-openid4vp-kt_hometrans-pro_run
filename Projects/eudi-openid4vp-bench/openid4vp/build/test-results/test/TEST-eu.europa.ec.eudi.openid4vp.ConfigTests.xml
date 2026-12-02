@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="eu.europa.ec.eudi.openid4vp.ConfigTests" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-11-30T12:36:04.945Z" hostname="local-user" time="0.721">
+  <properties/>
+  <testcase name="ResponseEncryptionConfiguration_Supported rejects empty methods()" classname="eu.europa.ec.eudi.openid4vp.ConfigTests" time="0.02"/>
+  <testcase name="ResponseEncryptionConfiguration_Supported rejects RSA1_5()" classname="eu.europa.ec.eudi.openid4vp.ConfigTests" time="0.0"/>
+  <testcase name="VerifierAttestation clockSkew must not exceed 60 seconds()" classname="eu.europa.ec.eudi.openid4vp.ConfigTests" time="0.023"/>
+  <testcase name="SignedRequestConfiguration clockSkew must not exceed 60 seconds()" classname="eu.europa.ec.eudi.openid4vp.ConfigTests" time="0.005"/>
+  <testcase name="SupportedVpFormats requires at least one SupportedVpFormat()" classname="eu.europa.ec.eudi.openid4vp.ConfigTests" time="0.002"/>
+  <testcase name="fails when using request uri method post, wallet metadata, and no issuer()" classname="eu.europa.ec.eudi.openid4vp.ConfigTests" time="0.0"/>
+  <testcase name="if pre-registered client's jar config contains private keys configuration fails()" classname="eu.europa.ec.eudi.openid4vp.ConfigTests" time="0.022"/>
+  <testcase name="if jar config for multi-signed requests is MultiSignedRequestsPolicy_ExpectPrefix it must include a supported scheme()" classname="eu.europa.ec.eudi.openid4vp.ConfigTests" time="0.006"/>
+  <testcase name="ResponseEncryptionConfiguration_Supported rejects RSA_OAEP()" classname="eu.europa.ec.eudi.openid4vp.ConfigTests" time="0.001"/>
+  <testcase name="ResponseEncryptionConfiguration_Supported accepts ECDH_ES()" classname="eu.europa.ec.eudi.openid4vp.ConfigTests" time="0.0"/>
+  <testcase name="ResponseEncryptionConfiguration_Supported rejects empty algorithms()" classname="eu.europa.ec.eudi.openid4vp.ConfigTests" time="0.001"/>
+  <testcase name="ResponseEncryptionConfiguration_Supported accepts RSA_OAEP_256()" classname="eu.europa.ec.eudi.openid4vp.ConfigTests" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

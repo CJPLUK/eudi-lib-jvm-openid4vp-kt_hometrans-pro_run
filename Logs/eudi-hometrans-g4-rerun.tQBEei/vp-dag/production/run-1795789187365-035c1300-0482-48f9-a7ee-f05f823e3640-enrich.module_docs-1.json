@@ -1,0 +1,37 @@
+{
+  "schema": "a2h-production-attempt/v1",
+  "run_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640",
+  "node": "enrich.module_docs",
+  "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:enrich.module_docs:1",
+  "cursor": 0,
+  "vars": {},
+  "history": [
+    {
+      "action": "before_run:mark_module_docs_start",
+      "index": 0,
+      "output": {
+        "script": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-app-migrate/scripts/check_module_docs_done.mjs",
+        "args": [
+          "--hmos",
+          "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei",
+          "--marker",
+          "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/checkpoints/module-docs-started.json",
+          "--mark"
+        ],
+        "exit_code": 0,
+        "stdout": "{\"marker\":\"/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/checkpoints/module-docs-started.json\",\"marked\":true}\n",
+        "stderr": "",
+        "json": {
+          "marker": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/checkpoints/module-docs-started.json",
+          "marked": true
+        }
+      }
+    }
+  ],
+  "wait": null,
+  "phase": "actions",
+  "preflight_passed": false,
+  "updated_at": "2026-11-27T14:42:25.462Z",
+  "before_run_cursor": 1,
+  "before_run_done": true
+}

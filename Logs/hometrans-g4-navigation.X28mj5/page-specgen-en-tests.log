@@ -1,0 +1,625 @@
+[test-i18n] staged a2h-page-specgen into build-lang/en-g4-nav
+[test-i18n] running 3 file(s)
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-Vu6aCl/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-t5NLT1/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-PP2PZj/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-OKp55r/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-EbfR4A/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-AxhGQK/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-AxhGQK/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-vk4Dth/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-MJQL2z/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-mOm13M/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-vWJyN4/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-0lYUIg/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-3kGXLr/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-qq4sr1/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-sveNI7/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-FjlkxW/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-HiHDMd/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-4wf7oB/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-swke22/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-KLj7ew/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-swke22/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-0lYUIg/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-3kGXLr/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-qq4sr1/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-LJWacz/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-rD3Z0W/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-6Pymoc/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-2XT5b8/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-RbVuQj/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-hD7PV3/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-cKVVl5/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-rn0st5/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+
+================================================================================
+Next Steps: Run plan_groups.ts
+================================================================================
+
+First run (no spec_pipeline_state.json):
+
+  plan_groups.ts /var/folders/local/temp/T/plan-rYhwIQ/specs.json <hmos> --android <src> \
+    --design-dir <DESIGN_DIR> \   # not set; pass --design-dir to prepare.mjs
+    --engine-mode auto \           # not set; pass --engine-mode to prepare.mjs
+    --wave-width 10 --max-scenarios-per-chunk 32 \
+    --emit-state
+
+================================================================================
+✔ finalize keeps each group's artifact baseline scoped to that group (901.326959ms)
+✔ finalize binds independent group baselines to their own attempts (691.948167ms)
+✔ the union artifact check still rejects drift in a later group (414.772542ms)
+✔ partial finalization writes coverage report but preserves specs.json and SPEC bodies (45.4045ms)
+✔ a resolved composition gap delivers complete and keeps the raw reference as a diagnostic (145.751666ms)
+✔ a published gate-failed run still exits 0 and declares its failed shards (281.230916ms)
+✔ the orchestrator's completion check accepts exactly what finalize published (133.985041ms)
+✔ specs.json skips unrendered units and stays contiguous instead of aborting (0.131083ms)
+✔ finalize detects live drift for a zero-assertion SourceUnit (304.4325ms)
+✔ an unavailable source root fails closed instead of disabling live drift (499.178417ms)
+✔ a pre verdict recorded after drift is accepted without pre-audit-mismatch (266.056417ms)
+✔ a tampered discovery matches neither drift projection (235.060541ms)
+✔ G7 and G8 remain warnings in complete, partial, and hard-failure runs (208.295042ms)
+✔ open composition and explicit failed review stay partial; missing or tampered audit artifacts fail (1803.140041ms)
+✔ unchanged input produces byte-identical reports and complete/partial coder inputs (1132.291125ms)
+✔ G7/G8 do not change the expected delivery or CLI exit state (980.682583ms)
+✔ coverage report carries plan identity, inventory state, dispositions, links, unknowns, counts, and failures (410.6285ms)
+✔ unknown constructs and open composition appear as page unknowns with locations (697.034916ms)
+✔ a run-level behavior unknown alone downgrades delivery to partial (209.957125ms)
+✔ partial CLI states delivered-partial and its unresolved evidence areas, and failed never claims completion (761.054958ms)
+✔ finalize refuses plan/ledger identity drift before rendering or writing outputs (103.803125ms)
+✔ finalize refuses plan content drift before rendering or writing outputs (90.827333ms)
+✔ the artifact fence detects a replaced post-review before any output write (112.047334ms)
+✔ a behavior-anchored plan page without an audited state keeps an explicit partial placeholder (0.198666ms)
+✔ a purpose-built plan whose every behavior page is unaudited is delivered-partial, not complete (0.071875ms)
+✔ finalize cannot claim delivered-complete when a behavior-anchored plan page was never audited (157.953625ms)
+✔ a changed artifact cannot replace its validated baseline digest (102.898916ms)
+✔ an evidence file missing at baseline cannot appear later (97.431833ms)
+✔ report link collection accepts only real arrays (0.074625ms)
+✔ an embedded child SourceUnit's promoted scenario reaches the host SPEC (162.855833ms)
+✔ partial delivery keeps every specified scenario and its SPEC body identical to complete (237.236083ms)
+✔ a late group refresh cannot re-baseline an earlier group's shared artifact (68.107ms)
+✔ a failed group with missing audit artifacts is published as a failed shard, not awaited (92.932ms)
+✔ a live group with a missing audit artifact still blocks finalization (75.632167ms)
+✔ a compliant draft passes every gate (5.592333ms)
+✔ G4 step 1 rejects a coverage list that silently drops an edge (0.616125ms)
+✔ G4 step 3 rejects a claim whose token never appears in the scenario (0.944167ms)
+✔ a half of a compound claim token no longer satisfies the claim (1.545625ms)
+✔ G2 rejects a H1 without the space before SPEC (0.493417ms)
+✔ G2 rejects a BOM (1.103333ms)
+✔ 33 scenarios pass all active gates (0.498291ms)
+✔ G7 warns in both directions and respects the exact two-times boundary (0.300125ms)
+✔ G8 warns about missing dependency reasons without blocking delivery (0.253ms)
+✔ G8 accepts the dependency reasons emitted by buildPlan (10.664458ms)
+✔ widget claim tokens retain their existing lookup (0.227459ms)
+✔ G3 exempts URL scheme ports from source-ref violations (0.229625ms)
+✔ G3 exempts a URL port glued to English prose (0.132ms)
+✔ G3 rejects bare source-ref in body (0.103375ms)
+✔ G3 checks only body before the Android Code Reference section (0.0905ms)
+✔ G3 with symbols detects project symbol in body (0.14625ms)
+✔ G3 does not report a symbol the gate requires as a fact token (0.464375ms)
+✔ G3 still reports a project symbol that is not a required fact (0.216625ms)
+✔ G3 without symbols still catches framework patterns (0.093959ms)
+✔ G4 judges coverage per page_id across multiple SPECs (0.125541ms)
+✔ G6 checks the summary has at least 40 words (0.094708ms)
+✔ G6 checks every step has at least 5 words (0.537667ms)
+✔ G6 accepts a summary of exactly 40 words and steps of exactly 5 words (0.111625ms)
+✔ symbols parameter must be a Set (0.055ms)
+✔ G1 rejects a spec_units page_id that is not in group.pages (0.087833ms)
+✔ G4 accepts an excluded item in the documented {item, reason} shape (0.066ms)
+✔ G4 also accepts a plain string in excluded (backwards compat) (0.057375ms)
+✔ G4 pushes a failure when a scenario has no steps array (0.081542ms)
+✔ G6 rejects absent steps on a page SPEC (0.123625ms)
+✔ G6 rejects absent steps on a shared SPEC (0.08825ms)
+✔ G6 rejects null steps on a page SPEC (0.062958ms)
+✔ G6 rejects null steps on a shared SPEC (0.046584ms)
+✔ G6 rejects object steps on a page SPEC (0.070334ms)
+✔ G6 rejects object steps on a shared SPEC (0.034791ms)
+✔ G6 rejects empty array steps on a page SPEC (0.091667ms)
+✔ G6 rejects empty array steps on a shared SPEC (0.033708ms)
+✔ a missing pageRecord produces both G4 and the scenario-specific G6 (0.062916ms)
+✔ valid shared content passes G6 (0.039083ms)
+✔ G6 returns a diagnostic for absent scenarios on a shared SPEC (0.085583ms)
+✔ G6 returns a diagnostic for null scenarios on a shared SPEC (0.043334ms)
+✔ G6 returns a diagnostic for object scenarios on a shared SPEC (0.037083ms)
+✔ G7 does not compare a shared SPEC's fixed unit estimate with its scenario count (0.056917ms)
+✔ G6 rejects the exact vague step: perform appropriate handling (0.113917ms)
+✔ G6 rejects the exact vague step: perform the appropriate handling (0.079791ms)
+✔ G6 rejects the exact vague step: perform necessary validation (0.06ms)
+✔ G6 rejects the exact vague step: perform the necessary validation (0.061542ms)
+✔ G6 rejects the exact vague step: handle according to the rule (0.068167ms)
+✔ G6 rejects the exact vague step: handle according to the rules (0.0595ms)
+✔ G6 rejects the exact vague step: show an error message to the user (0.055292ms)
+✔ G6 rejects the exact vague step: display an error message to the user (0.053208ms)
+✔ G6 rejects the exact vague step: same as above (0.0575ms)
+✔ G6 normalizes English case and repeated whitespace before exact matching (0.073375ms)
+✔ G6 rejects a vague shared step (0.044ms)
+✔ G6 rejects the cross-scenario reference: same as scenario 2 (0.06025ms)
+✔ G6 rejects the cross-scenario reference: follow scenario 12 (0.049958ms)
+✔ G6 rejects the cross-scenario reference:   SAME   AS   SCENARIO 2!!!   (0.048959ms)
+✔ G6 accepts a concrete step that is not an exact closed-list match: Show an error message using the text returned by the server (0.057625ms)
+✔ G6 accepts a concrete step that is not an exact closed-list match: After the request finishes, stop loading and keep the old content without showing any message (0.049583ms)
+✔ G6 accepts a concrete step that is not an exact closed-list match: When offline, perform appropriate handling and preserve the old content (0.054541ms)
+✔ G6 accepts a concrete step that is not an exact closed-list match: Perform appropriate handling before showing the cached content (0.051542ms)
+✔ G6 accepts a concrete step that is not an exact closed-list match: If the request fails, show an error message to the user with response details (0.054666ms)
+✔ G6 accepts a concrete step that is not an exact closed-list match: The button label "same as above" remains unchanged on the page (0.072666ms)
+✔ G6 accepts a concrete step that is not an exact closed-list match: Follow scenario 2 before presenting the detailed server response (0.093833ms)
+✔ G6 accepts a concise one-step navigation (0.527042ms)
+✔ G4 and G6 coerce null, numeric, and plain-object steps without throwing (0.402ms)
+✔ G2 rejects endpoint fields the fact base cannot carry into the steps (0.566958ms)
+✔ G2 rejects response fields that are not strings (0.447875ms)
+✔ G2 requires a parameter's default and source in the merged steps (1.17975ms)
+✔ G2 treats empty page-level contracts declarations as absent (0.344208ms)
+✔ G2 rejects non-empty page-level contracts declarations (0.695792ms)
+✔ G2 rejects a page-level contracts container even when every kind is empty (0.526292ms)
+✔ G2 passes when every contract fact appears in the consuming scenario's steps (0.383084ms)
+✔ G2 rejects contract facts that never reach the steps (0.208167ms)
+✔ G2 checks endpoint method, url, parameter names and response fields (0.470375ms)
+✔ G2 reports every missing fact in one message (0.142ms)
+✔ G2 requires every numeric enum value, not just a value containing its digits (0.374625ms)
+✔ G2 matches a unit label attached to its number (0.234667ms)
+✔ G2 does not require layout units that the body rules forbid (0.135833ms)
+✔ G2 reports an entry whose fields carry no fact token (0.092292ms)
+✔ G2 does not token-check free-form rule statements (0.073375ms)
+✔ G2 rejects a non-empty scenario contract that carries no usable fact (0.082583ms)
+✔ G2 rejects a non-array kind string as an unusable scenario contract (0.362166ms)
+✔ G2 rejects a non-array kind object as an unusable scenario contract (0.058834ms)
+✔ G2 rejects a non-empty top-level array as an unusable scenario contract (0.05675ms)
+✔ G2 rejects a non-empty scalar as an unusable scenario contract (0.054916ms)
+✔ G2 rejects invalid entries mixed with usable entries (0.074875ms)
+✔ G2 rejects an unknown contract kind mixed with a usable kind (0.075333ms)
+✔ G2 treats empty objects and empty kind arrays as absent contracts (0.215292ms)
+✔ G2 rejects any Implementation Contract heading, wherever it appears (0.363333ms)
+✔ G3 rejects contract-only syntax copied into the merged steps (0.18675ms)
+✔ G3 rejects framework names inside steps carrying merged facts (0.112875ms)
+✔ G3 accepts a scheme-qualified endpoint URL in a merged step (0.0685ms)
+✔ shared SPECs also support merged facts (0.293083ms)
+✔ G2 rejects a scenario heading with the wrong single-scenario number (0.340542ms)
+✔ G2 rejects swapped scenario numbers in a multi-scenario document (0.145167ms)
+✔ G2 rejects a missing scenario heading even when that scenario has no contract (0.122042ms)
+✔ G2 rejects an extra scenario heading even when it has no contract (0.090417ms)
+✔ G2 rejects an extra scenario heading without whitespace after the hashes (0.077666ms)
+✔ G2 rejects an extra scenario heading after Android Code Reference: ## Scenario 3 (0.074542ms)
+✔ G2 rejects an extra scenario heading after Android Code Reference: ##Scenario 3 (0.063ms)
+✔ a behavior-enabled complete group passes G4 and exposes behavior (138.742208ms)
+✔ a missing post-review stays partial during submission; finalization applies the readiness barrier (161.288125ms)
+✔ malformed, digest-mismatched, attempt-mismatched, and ledger-mismatched post artifacts are G4 failures (756.697042ms)
+✔ tampered Evidence or plan content is a G4 failure (413.874375ms)
+✔ behavior groups keep G7 and G8 as warnings only (175.789416ms)
+✔ G4 accepts any claim_token when one line carries several interactions (0.124417ms)
+✔ G4 lists every expected token when no same-line interaction token matches (0.106875ms)
+✔ legacy plans without behavior never read the behavior ledger (0.133666ms)
+✔ G4 matches a dictionary-free target and records the exact frozen transition (7.7855ms)
+✔ G4 rejects the wrong planned source, claimed source and source in prose (1.004541ms)
+✔ G4 rejects an extra target claim and a different destination in the steps (0.935709ms)
+✔ G4 refuses a different or intervening trigger, a negated result and a page name alone (1.3255ms)
+✔ parallel edges to one target require the right trigger and the right visible control (0.683208ms)
+✔ a coverage exclusion must identify each distinct trigger it accounts for (0.589917ms)
+✔ coverage checks use the exact one-based scenario index (0.546208ms)
+✔ a navigation verb inside the recorded button label does not count as arrival (0.278208ms)
+✔ a navigation out of the target's draft is not an alias for the target (0.142791ms)
+✔ G4 rejects positive-looking prose when there is no recorded trigger action (0.654334ms)
+✔ the same arrival text cannot prove two indistinguishable destinations (0.306417ms)
+ℹ tests 153
+ℹ suites 0
+ℹ pass 153
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 12293.231334

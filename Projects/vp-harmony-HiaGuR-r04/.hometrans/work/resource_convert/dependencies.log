@@ -1,0 +1,33 @@
+[extract_project_resources]
+  project: /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r04
+  mode: source + APK merged resources
+  res dirs: 2
+  [Stage 3] building the resource index...
+    qualifier dirs: 4
+    values files: 4
+    style index: 0 styles
+  [Stage 2] parsing AndroidManifest.xml...
+    Manifest: /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r04/vpapp/src/main/AndroidManifest.xml
+    hard seeds: 2
+    APK merged Manifest: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/work/resource_convert/decoded/AndroidManifest.xml
+  [Stage 1] scanning source...
+    .kt/.java files: 86
+    R refs: 2 (android.R: 0)
+    BR refs: 0
+    annotation refs: 0
+  [Stage 4] resolving resource dependencies recursively...
+    visited: 5
+    max depth: 2
+    resources: 5
+    resolved: 4
+    unresolved: 1
+  [Stage 5] theme anchoring (?attr resolution)...
+    base theme: (not set)
+    ?attr refs: 0
+    resolved: 0
+    unresolved: 0
+
+  output: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/work/resource_convert/resource_deps.json
+  system refs: 1
+  theme attrs: 0
+  id refs: 0

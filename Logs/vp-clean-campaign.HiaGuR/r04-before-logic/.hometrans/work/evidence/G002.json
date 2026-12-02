@@ -1,0 +1,26 @@
+{
+ "group": "G002",
+ "images": true,
+ "files": [
+  {
+   "page": "page_0002_ApiActivity",
+   "kind": "meta",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0002_ApiActivity/meta.json"
+  },
+  {
+   "page": "page_0002_ApiActivity",
+   "kind": "screenshot",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0002_ApiActivity/screenshot.png"
+  },
+  {
+   "page": "page_0002_ApiActivity",
+   "kind": "view_tree",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0002_ApiActivity/view.xml"
+  },
+  {
+   "page": "page_0002_ApiActivity",
+   "kind": "measure",
+   "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0002_ApiActivity/measure_summary.txt"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+使用原版 HomeTransPro 执行下面这一条全量迁移。加载已安装的 hometrans 与 a2h-app-migrate，按工具原有 workflow.yaml、所有门禁、标准产物契约和原生代理派发运行。本次已明确选自动模式，从空鸿蒙目标启动，不复用任何旧迁移产物。
+
+/hometrans /Volumes/AndroidDev/Projects/eudi-openid4vp-bench /Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony apk_path=/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/build/outputs/apk/debug/vpapp-debug.apk app_module=:vpapp adb_serial=emulator-5556 profile=full interaction_mode=auto reuse_all=false
+
+启动时读取 /Users/local-user/.codex/skills/hometrans/SKILL.md 和 /Users/local-user/.codex/skills/a2h-app-migrate/SKILL.md，并按原流程完成环境预检。执行工作流自身要求的操作和合法恢复，不在流程外修改任何项目、工作流、门禁、状态、用例或产物，不手工捏造代码、日志或验收结果。只处理指定应用。4 项外部签发继续暂停。按原流程停机条件及软失败策略持续推进到终态。终态给出实际 ledger、manifest、最终构建和验收结果的位置；如遇硬阻塞，记录具体节点及原始原因。

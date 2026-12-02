@@ -1,0 +1,42 @@
+{
+  "time": "2026-12-02T12:14:27.979475+00:00",
+  "run_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab",
+  "runner_status": "waiting_external",
+  "root": "01a236a8-0567-7b60-9333-f428b21764b1",
+  "scope": "Workflow root thread and its recursively related workers; cumulative totals counted once per thread. Cached input is included in input.",
+  "session_count": 1,
+  "usage": {
+    "input_tokens": 2439913,
+    "cached_input_tokens": 2302336,
+    "output_tokens": 8971,
+    "reasoning_output_tokens": 678,
+    "cache_write_input_tokens": 0,
+    "total_tokens": 2448884,
+    "uncached_input_tokens": 137577
+  },
+  "input_tokens": 2439913,
+  "cached_input_tokens": 2302336,
+  "output_tokens": 8971,
+  "reasoning_output_tokens": 678,
+  "cache_write_input_tokens": 0,
+  "total_tokens": 2448884,
+  "uncached_input_tokens": 137577,
+  "per_session": {
+    "01a236a8-0567-7b60-9333-f428b21764b1": {
+      "input_tokens": 2439913,
+      "cached_input_tokens": 2302336,
+      "output_tokens": 8971,
+      "reasoning_output_tokens": 678,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 2448884,
+      "uncached_input_tokens": 137577
+    }
+  },
+  "event_source_differences": [],
+  "unlinked_host_threads": [],
+  "host_stopped": true,
+  "host_last_message": {
+    "time": "2026-12-02T12:13:42.576361+00:00",
+    "end": "app-server closed stdout"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "phase": "awaiting_answers",
+  "stages": [
+    {
+      "stage": "view_interactions",
+      "worklist": "view_interactions_worklist.json",
+      "answers": "view_interactions_answers.json",
+      "count": 2,
+      "answered": false
+    },
+    {
+      "stage": "state_guard",
+      "worklist": "state_guard_worklist.json",
+      "answers": "state_guard_answers.json",
+      "count": 0,
+      "answered": true
+    },
+    {
+      "stage": "nl_hints",
+      "worklist": "nl_hints_worklist.json",
+      "answers": "nl_hints_answers.json",
+      "count": 1,
+      "answered": false
+    }
+  ],
+  "parts": "worklist_parts.json"
+}

@@ -1,0 +1,193 @@
+{
+  "run_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640",
+  "node": "logic.spec_pipeline",
+  "node_id": "logic.spec_pipeline",
+  "node_definition": {
+    "id": "logic.spec_pipeline",
+    "lane": "logic",
+    "type": "skill",
+    "runner": {
+      "action": "production",
+      "kind": "skill",
+      "reuse_if": "${REUSE_LOGIC_PIPELINE} == true",
+      "after_terminal": "resume_summary"
+    },
+    "skill": "a2h-spec-design-pipeline",
+    "user_facing": {
+      "announce": "always",
+      "name": "业务逻辑",
+      "doing": "正在按功能清单把业务逻辑写进鸿蒙工程，并试着编译。这一步会分批进行。中途停下来等某一批写完是正常的，不代表全部结束。",
+      "done": "业务逻辑这一步结束了。规格 {specs_total} 份里完成 {specs_done} 份、失败 {specs_failed} 份。分组 {groups_total} 个里完成 {groups_done} 个、失败 {groups_failed} 个。编译结果是 {final_build}（只有 SUCCESS 算编译通过，PARTIAL 不算）。",
+      "failed": "业务逻辑没有全部写完：{reason}。已经写进工程的部分还在。收尾报告会列出没完成的分组。",
+      "reused": "这轮没有重写业务逻辑，沿用上一轮写好的结果。",
+      "skipped": "这轮不写业务逻辑。"
+    },
+    "dispatch": "primary_skill_inline",
+    "needs": [
+      "adopt.specs_json",
+      "adopt.signing"
+    ],
+    "skip_if": "${SKIP_LOGIC} or ${SKIP_LOGIC_PIPELINE}",
+    "before_run": [
+      {
+        "archive_stale_campaign": {
+          "script": "${SKILLS_ROOT}/a2h-app-migrate/scripts/check_spec_pipeline_done.mjs",
+          "runner": "node",
+          "args": "--state ${HMOS}/.hometrans/spec_pipeline_state.json --specs-json ${SPECS_JSON} --android ${ANDROID} --design-dir ${DESIGN_DIR} --wave-width ${WAVE_WIDTH} --max-scenarios-per-chunk ${MAX_SCENARIOS_PER_CHUNK} --engine-mode ${ENGINE_MODE} --archive-stale --archive-failed",
+          "exit_4": "已归档（硬指纹不一致）：把 JSON.stale 与 JSON.archived 告知用户并记入 ledger，然后照常运行本节点（新开一轮）",
+          "exit_3": "已归档（上一轮全部 group failed）：把 JSON.archived 告知用户并记入 ledger，然后照常运行本节点（新开一轮）",
+          "exit_1": "未完成 campaign：禁止删 state / 禁止当新 campaign；若有 JSON.soft_stale 告知用户后继续，交给叶子 Mid-flight",
+          "exit_other": "继续"
+        }
+      }
+    ],
+    "reads": {
+      "specs": "${SPECS_JSON}",
+      "android": "${ANDROID}",
+      "hmos": "${HMOS}"
+    },
+    "writes": {
+      "state": "${HMOS}/.hometrans/spec_pipeline_state.json",
+      "archive": "${HMOS}/.hometrans/spec_pipeline_archive/",
+      "design": "${DESIGN_DIR}/",
+      "resume_summary": "${RESUME_SUMMARIES_DIR}/logic.spec_pipeline.json"
+    },
+    "success": [
+      {
+        "any": [
+          {
+            "all": [
+              {
+                "file_exists": "${HMOS}/.hometrans/spec_pipeline_state.json"
+              },
+              {
+                "script_exit_0": {
+                  "runner": "node",
+                  "script": "${SKILLS_ROOT}/a2h-app-migrate/scripts/check_spec_pipeline_done.mjs",
+                  "args": "--state ${HMOS}/.hometrans/spec_pipeline_state.json --specs-json ${SPECS_JSON} --android ${ANDROID} --design-dir ${DESIGN_DIR} --wave-width ${WAVE_WIDTH} --max-scenarios-per-chunk ${MAX_SCENARIOS_PER_CHUNK} --engine-mode ${ENGINE_MODE}"
+                }
+              }
+            ]
+          },
+          {
+            "skipped": true
+          }
+        ]
+      }
+    ],
+    "invoke": "上下文预算、上下文窗口、token 余量、会话变长或即将压缩，都不是结束理由（policy.context_budget）。\n【前置】adopt.signing 终态为 failed（签名缺失）→ 按设备范围处理（签名只由入口把关，pipeline 不要求）：\n  `hdc list targets` 全部是 `127.0.0.1:`（仅模拟器）→ 照常运行（未签名构建，模拟器可装）；\n  有真机或没有鸿蒙设备 → 不运行，{ \"ok\": false, \"note\": \"签名缺失：<原因>\" }（soft_continue）。\n【dispatch】见 policy.dispatch_inline；本节点必须内联的额外理由见节点注释（B1/B2 等通知）。\nskill 名：a2h-spec-design-pipeline（路径 `${SKILLS_ROOT}/a2h-spec-design-pipeline`）。\n【内联参数】\n  ${SPECS_JSON} ${ANDROID} ${HMOS} ${DESIGN_DIR}\n  --engine-mode ${ENGINE_MODE}\n  --wave-width ${WAVE_WIDTH}\n  --max-scenarios-per-chunk ${MAX_SCENARIOS_PER_CHUNK}\n  [--deveco-home ${DEVECO_HOME} 仅当非空]   # I2 直接采用；B3 / Finalization 的构建都用它\n深度：pipeline 本身在 depth 0；它派发的设计 / 编码 / 评审 / 冲突解决 sub-agent 在 depth 1。\n事件循环：B1/B2 派出后台 chunk 后，pipeline 会按自己的协议**结束本轮**等完成通知——这是正常的，\n  不是节点结束。被通知唤醒后继续执行 pipeline 的事件循环（处理通知、派下一个 chunk、弹合并队列），\n  **不要**回到 migrate 调度、**不要**判本节点成功或失败、**不要**启动 logic.finalize。\n  只有 pipeline 走完全部 wave + 冒烟闸门 + Finalization（输出最终报告）后才回到 migrate 调度。\n交互（服从 ${INTERACTION_MODE}）：\n  · I4 公告：interactive 时照常给用户修正 wiring 清单的窗口；auto 时只公告、不停等。\n  · homegraph CLI 是否存在已在 bootstrap 预检 Hard-Stop，本节点不再把「命令不存在」当成可降级项。\n  · I2 其余需要用户拍板的项：auto 时按 pipeline 文档的安全默认继续并记入报告；\n    硬缺失（DEVECO_HOME / HMOS 非 git / Node 版本）\n    auto 时不提问，直接结束本节点并返回 { \"ok\": false, \"note\": \"<缺什么>\" }（fail_matrix: soft_continue）。\n  · 收尾冷启动冒烟遇到登录：auto 记 DEPLOY_ERROR 写进最终报告；其他提问按 policy.leaf_questions。\n断点续跑：${HMOS}/.hometrans/spec_pipeline_state.json（schema spec_pipeline_state/v2；\n  groups[] + per-spec 行；设计文件 SPEC_DESIGN_G<G>_c<k>.md）。\n  FROM_NODE=logic.spec_pipeline（或探测 7 未完成再进本节点）且 state 仍在时：\n  **禁止**删 state / **禁止**当新 campaign；照常内联 pipeline，由它的 Mid-flight 接上中断的 wave。\n  硬指纹已变的旧 campaign 才由 before_run 归档；软旋钮（WAVE_WIDTH 等）与 state.config 不一致\n  时接受 soft_stale 警告并继续，不要为对齐旋钮而归档。\n完成后先跑 check_spec_pipeline_done.mjs 核对（见 success）：exit 0 → 成功；\n  exit 1 且 reason 是 Finalization 未完成 → 回到 pipeline 把 Finalization（含第 5 步写 state.finalization）做完再核对；\n  其余 exit 1（pipeline 中途停了，JSON.unfinished 列出未结束的 group）/ exit 2、以及 exit 3（全部 group failed）\n  → 本节点失败（soft_continue），\n  把脚本输出的 unfinished / reason 带给 logic.finalize 写进报告。然后回到 migrate 调度，\n  记录摘要：\n{ \"ok\": true, \"specs_total\": N, \"specs_done\": M, \"specs_failed\": K,\n  \"groups_total\": G, \"groups_done\": Gd, \"groups_failed\": Gf,\n  \"final_build\": \"SUCCESS|FAILED|SKIPPED（取 state.finalization.final_build，与 pipeline 的报告模板同一取值；只有 SUCCESS 算构建通过，SKIPPED 只出现在本轮没有新组、全部沿用的情况）\" }。\n"
+  },
+  "node_state": {
+    "status": "running",
+    "attempt_count": 1,
+    "current_attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:logic.spec_pipeline:1",
+    "reason": "",
+    "generation": 0
+  },
+  "runner": {
+    "action": "production",
+    "kind": "skill",
+    "reuse_if": "${REUSE_LOGIC_PIPELINE} == true",
+    "after_terminal": "resume_summary"
+  },
+  "invoke": "上下文预算、上下文窗口、token 余量、会话变长或即将压缩，都不是结束理由（policy.context_budget）。\n【前置】adopt.signing 终态为 failed（签名缺失）→ 按设备范围处理（签名只由入口把关，pipeline 不要求）：\n  `hdc list targets` 全部是 `127.0.0.1:`（仅模拟器）→ 照常运行（未签名构建，模拟器可装）；\n  有真机或没有鸿蒙设备 → 不运行，{ \"ok\": false, \"note\": \"签名缺失：<原因>\" }（soft_continue）。\n【dispatch】见 policy.dispatch_inline；本节点必须内联的额外理由见节点注释（B1/B2 等通知）。\nskill 名：a2h-spec-design-pipeline（路径 `${SKILLS_ROOT}/a2h-spec-design-pipeline`）。\n【内联参数】\n  ${SPECS_JSON} ${ANDROID} ${HMOS} ${DESIGN_DIR}\n  --engine-mode ${ENGINE_MODE}\n  --wave-width ${WAVE_WIDTH}\n  --max-scenarios-per-chunk ${MAX_SCENARIOS_PER_CHUNK}\n  [--deveco-home ${DEVECO_HOME} 仅当非空]   # I2 直接采用；B3 / Finalization 的构建都用它\n深度：pipeline 本身在 depth 0；它派发的设计 / 编码 / 评审 / 冲突解决 sub-agent 在 depth 1。\n事件循环：B1/B2 派出后台 chunk 后，pipeline 会按自己的协议**结束本轮**等完成通知——这是正常的，\n  不是节点结束。被通知唤醒后继续执行 pipeline 的事件循环（处理通知、派下一个 chunk、弹合并队列），\n  **不要**回到 migrate 调度、**不要**判本节点成功或失败、**不要**启动 logic.finalize。\n  只有 pipeline 走完全部 wave + 冒烟闸门 + Finalization（输出最终报告）后才回到 migrate 调度。\n交互（服从 ${INTERACTION_MODE}）：\n  · I4 公告：interactive 时照常给用户修正 wiring 清单的窗口；auto 时只公告、不停等。\n  · homegraph CLI 是否存在已在 bootstrap 预检 Hard-Stop，本节点不再把「命令不存在」当成可降级项。\n  · I2 其余需要用户拍板的项：auto 时按 pipeline 文档的安全默认继续并记入报告；\n    硬缺失（DEVECO_HOME / HMOS 非 git / Node 版本）\n    auto 时不提问，直接结束本节点并返回 { \"ok\": false, \"note\": \"<缺什么>\" }（fail_matrix: soft_continue）。\n  · 收尾冷启动冒烟遇到登录：auto 记 DEPLOY_ERROR 写进最终报告；其他提问按 policy.leaf_questions。\n断点续跑：${HMOS}/.hometrans/spec_pipeline_state.json（schema spec_pipeline_state/v2；\n  groups[] + per-spec 行；设计文件 SPEC_DESIGN_G<G>_c<k>.md）。\n  FROM_NODE=logic.spec_pipeline（或探测 7 未完成再进本节点）且 state 仍在时：\n  **禁止**删 state / **禁止**当新 campaign；照常内联 pipeline，由它的 Mid-flight 接上中断的 wave。\n  硬指纹已变的旧 campaign 才由 before_run 归档；软旋钮（WAVE_WIDTH 等）与 state.config 不一致\n  时接受 soft_stale 警告并继续，不要为对齐旋钮而归档。\n完成后先跑 check_spec_pipeline_done.mjs 核对（见 success）：exit 0 → 成功；\n  exit 1 且 reason 是 Finalization 未完成 → 回到 pipeline 把 Finalization（含第 5 步写 state.finalization）做完再核对；\n  其余 exit 1（pipeline 中途停了，JSON.unfinished 列出未结束的 group）/ exit 2、以及 exit 3（全部 group failed）\n  → 本节点失败（soft_continue），\n  把脚本输出的 unfinished / reason 带给 logic.finalize 写进报告。然后回到 migrate 调度，\n  记录摘要：\n{ \"ok\": true, \"specs_total\": N, \"specs_done\": M, \"specs_failed\": K,\n  \"groups_total\": G, \"groups_done\": Gd, \"groups_failed\": Gf,\n  \"final_build\": \"SUCCESS|FAILED|SKIPPED（取 state.finalization.final_build，与 pipeline 的报告模板同一取值；只有 SUCCESS 算构建通过，SKIPPED 只出现在本轮没有新组、全部沿用的情况）\" }。\n",
+  "vars": {
+    "ANDROID": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench",
+    "HMOS": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei",
+    "APK_PATH": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/build/outputs/apk/debug/vpapp-debug.apk",
+    "APP_MODULE": ":vpapp",
+    "DEVECO_HOME": "/Applications/DevEco-Studio.app/Contents",
+    "ADB_SERIAL": "emulator-5556",
+    "ADB_PATH": "/Volumes/AndroidDev/SDK/platform-tools/adb",
+    "WORK": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate",
+    "SPECS_JSON": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/reqgen/run-20261127-143221/generation/pages/specs.json",
+    "SPECS_JSON_IS_DEFAULT": true,
+    "HMOS_MODE": "scaffold_new",
+    "SERIALIZE_DISCOVER": true,
+    "PROFILE": "full",
+    "SCOPE": "",
+    "SCOPE_ID": "",
+    "SCOPE_JSON": "",
+    "SCOPE_DOC": "",
+    "ANDROID_DIFF": "",
+    "REQ_HISTORY": "",
+    "SCOPE_FILE": "",
+    "FEATURE_SCOPE": false,
+    "SCOPE_PAGES": "",
+    "MIGRATED_PAGES": "",
+    "FROM_NODE": "bootstrap",
+    "RESUME_BASE_PROFILE": "",
+    "LAYERED_ARCHITECTURE": true,
+    "ARCH_SCOPE": "full",
+    "FOLLOW_SOURCE": true,
+    "SKIP_LOGIC": false,
+    "ENGINE_MODE": "auto",
+    "SPEC_ENGINE": "page-specgen",
+    "SPEC_ENGINE_GIVEN": false,
+    "DESIGN_DIR": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/spec_design",
+    "WAVE_WIDTH": 10,
+    "MAX_SCENARIOS_PER_CHUNK": 32,
+    "REUSE_ALL": "false",
+    "REUSE_DISCOVER_ARCH": false,
+    "REUSE_DISCOVER_UTG": false,
+    "SKIP_DISCOVER_ARCH": false,
+    "REUSE_SPEC_GENERATE": false,
+    "SKIP_SPEC_GENERATE": false,
+    "REUSE_UI_BATCH": false,
+    "REUSE_MODULE_DOCS": false,
+    "SKIP_MODULE_DOCS": false,
+    "REUSE_LOGIC_PIPELINE": false,
+    "SKIP_LOGIC_PIPELINE": false,
+    "INTERACTION_MODE": "auto",
+    "IMAGE_READ": true,
+    "INTERACTIVE_GATES": "",
+    "SPEC_CONCURRENCY": 8,
+    "RUN_DIR": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/reqgen/run-20261127-143221",
+    "RUN_DIR_GIVEN": false,
+    "UTG_DIR": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/utg_static",
+    "UI_UTG_DIR": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/utg_static",
+    "UTG_SNAPSHOT": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/utg_snapshot",
+    "UI_INFO_ROOT": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/ui_info",
+    "HOMETRANS_DIR": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans",
+    "SPEC_DIR": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/reqgen/run-20261127-143221/generation/pages",
+    "CHECKPOINT_DIR": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/checkpoints",
+    "MANIFEST": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/migrate-manifest.md",
+    "LEDGER": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/stage-ledger.jsonl",
+    "RESUME_SUMMARIES_DIR": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/resume_summaries",
+    "ARCH_ARTIFACTS": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/arch_generate",
+    "LOGIC_REPORT": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/logic-convert-report.md",
+    "SKILLS_ROOT": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills",
+    "DAG_RUN_DIR": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag",
+    "DAG_STATE": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/dag-run-state.json",
+    "WORKFLOW": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-app-migrate/references/workflow.yaml",
+    "LOGIC_STATE": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/spec_pipeline_state.json",
+    "ENV_PREFLIGHT_PASSED": true,
+    "RUN_MODE": "new"
+  },
+  "paths": {
+    "dag_run_dir": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag",
+    "run_dir": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/reqgen/run-20261127-143221",
+    "work": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate",
+    "hmos": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei",
+    "ledger": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/stage-ledger.jsonl",
+    "state_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/dag-run-state.json",
+    "logic_report": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/logic-convert-report.md",
+    "logic_state": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/spec_pipeline_state.json"
+  },
+  "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:logic.spec_pipeline:1",
+  "attempt": {
+    "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:logic.spec_pipeline:1",
+    "file_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-logic.spec_pipeline-1",
+    "node": "logic.spec_pipeline",
+    "index": 1,
+    "generation": 0,
+    "status": "running",
+    "started_at": "2026-11-27T14:42:57.309Z",
+    "request_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-logic.spec_pipeline-1.request.json",
+    "result_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-logic.spec_pipeline-1.result.json",
+    "attempt_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-logic.spec_pipeline-1.attempt.json",
+    "updated_at": "2026-11-27T14:42:57.309Z"
+  },
+  "request_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-logic.spec_pipeline-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-logic.spec_pipeline-1.result.json"
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab:bootstrap:1",
+  "set_vars": {
+    "INTERACTION_MODE": "auto",
+    "INTERACTIVE_GATES": "",
+    "REUSE_DISCOVER_UTG": true,
+    "REUSE_DISCOVER_ARCH": true,
+    "REUSE_SPEC_GENERATE": true,
+    "REUSE_UI_BATCH": true,
+    "REUSE_MODULE_DOCS": true,
+    "REUSE_LOGIC_PIPELINE": false,
+    "REUSE_ALL": "all"
+  }
+}

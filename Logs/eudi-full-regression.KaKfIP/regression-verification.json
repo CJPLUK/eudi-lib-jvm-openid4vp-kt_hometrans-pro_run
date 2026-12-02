@@ -1,0 +1,1267 @@
+{
+  "openid4vp": {
+    "upstream_jvm_passed": 162,
+    "upstream_jvm_skipped": 0,
+    "public_api": {
+      "total": 1210,
+      "passed": 1210,
+      "failed": 0,
+      "untested": 0
+    },
+    "jvm_test_count": 1161,
+    "android_device_test_count": 2,
+    "p1_ids_with_passed_new_assertions": 38,
+    "p1_junit_test_count": 7,
+    "p1_assertions": [
+      {
+        "api_id": "openid4vp_43",
+        "api": "TransactionData.Companion.parse",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_43 openid4vp_44 openid4vp_45 openid4vp_54 openid4vp_61 transaction data wire and rejection"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_44",
+        "api": "TransactionData.Companion.sdJwtVc",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_43 openid4vp_44 openid4vp_45 openid4vp_54 openid4vp_61 transaction data wire and rejection"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_45",
+        "api": "TransactionData.Companion.msoMdoc",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_43 openid4vp_44 openid4vp_45 openid4vp_54 openid4vp_61 transaction data wire and rejection"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_54",
+        "api": "TransactionData.SdJwtVc.Companion.invoke",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_43 openid4vp_44 openid4vp_45 openid4vp_54 openid4vp_61 transaction data wire and rejection"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_61",
+        "api": "TransactionData.MsoMdoc.Companion.invoke",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_43 openid4vp_44 openid4vp_45 openid4vp_54 openid4vp_61 transaction data wire and rejection"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_244",
+        "api": "AuthorizationRequestOverHttpResolver.resolveRequestUri",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationProtocolTest",
+            "test_case": "openid4vp_244_fetchesGetAndPostAndRejectsInvalidSignedRequest"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_245",
+        "api": "AuthorizationRequestOverDCApiResolver.resolveRequestObject",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationProtocolTest",
+            "test_case": "openid4vp_245 openid4vp_421 parses DC API and enforces configured formats"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_303",
+        "api": "ResponseEncryptionConfiguration.Supported",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_303 openid4vp_317 openid4vp_326 openid4vp_327 openid4vp_328 openid4vp_585 encryption configuration"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_317",
+        "api": "EncryptionRequirement.Required",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_303 openid4vp_317 openid4vp_326 openid4vp_327 openid4vp_328 openid4vp_585 encryption configuration"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_326",
+        "api": "EncryptionRequirement.Required.Companion.SUPPORTED_ENCRYPTION_ALGORITHMS",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_303 openid4vp_317 openid4vp_326 openid4vp_327 openid4vp_328 openid4vp_585 encryption configuration"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_327",
+        "api": "EncryptionRequirement.Required.Companion.SUPPORTED_ENCRYPTION_METHODS",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_303 openid4vp_317 openid4vp_326 openid4vp_327 openid4vp_328 openid4vp_585 encryption configuration"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_328",
+        "api": "EncryptionRequirement.Required.Companion.SUPPORTED_EPHEMERAL_ENCRYPTION_KEY_CURVES",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_303 openid4vp_317 openid4vp_326 openid4vp_327 openid4vp_328 openid4vp_585 encryption configuration"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_330",
+        "api": "SupportedRequestUriMethods.Post",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_330 openid4vp_353 openid4vp_383 openid4vp_405 openid4vp_406 openid4vp_412 request and wallet configuration"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_353",
+        "api": "SignedRequestConfiguration",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_330 openid4vp_353 openid4vp_383 openid4vp_405 openid4vp_406 openid4vp_412 request and wallet configuration"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_383",
+        "api": "OpenId4VPConfig",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_330 openid4vp_353 openid4vp_383 openid4vp_405 openid4vp_406 openid4vp_412 request and wallet configuration"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_405",
+        "api": "OpenId4VPConfig",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_330 openid4vp_353 openid4vp_383 openid4vp_405 openid4vp_406 openid4vp_412 request and wallet configuration"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_406",
+        "api": "OpenId4VPConfig",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_330 openid4vp_353 openid4vp_383 openid4vp_405 openid4vp_406 openid4vp_412 request and wallet configuration"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_409",
+        "api": "ErrorDispatcher.dispatchError",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationProtocolTest",
+            "test_case": "openid4vp_409 openid4vp_410 openid4vp_411 openid4vp_439 openid4vp_440 openid4vp_441 openid4vp_442 openid4vp_443 dispatches complete positive and error payloads"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_410",
+        "api": "ErrorDispatcher.post",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationProtocolTest",
+            "test_case": "openid4vp_409 openid4vp_410 openid4vp_411 openid4vp_439 openid4vp_440 openid4vp_441 openid4vp_442 openid4vp_443 dispatches complete positive and error payloads"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_411",
+        "api": "ErrorDispatcher.encodeRedirectURI",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationProtocolTest",
+            "test_case": "openid4vp_409 openid4vp_410 openid4vp_411 openid4vp_439 openid4vp_440 openid4vp_441 openid4vp_442 openid4vp_443 dispatches complete positive and error payloads"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_412",
+        "api": "Format",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_330 openid4vp_353 openid4vp_383 openid4vp_405 openid4vp_406 openid4vp_412 request and wallet configuration"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_421",
+        "api": "OpenId4Vp.Companion.overDcApi",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationProtocolTest",
+            "test_case": "openid4vp_245 openid4vp_421 parses DC API and enforces configured formats"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_439",
+        "api": "DispatcherOverHttp.dispatch",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationProtocolTest",
+            "test_case": "openid4vp_409 openid4vp_410 openid4vp_411 openid4vp_439 openid4vp_440 openid4vp_441 openid4vp_442 openid4vp_443 dispatches complete positive and error payloads"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_440",
+        "api": "DispatcherOverHttp.post",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationProtocolTest",
+            "test_case": "openid4vp_409 openid4vp_410 openid4vp_411 openid4vp_439 openid4vp_440 openid4vp_441 openid4vp_442 openid4vp_443 dispatches complete positive and error payloads"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_441",
+        "api": "DispatcherOverHttp.encodeRedirectURI",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationProtocolTest",
+            "test_case": "openid4vp_409 openid4vp_410 openid4vp_411 openid4vp_439 openid4vp_440 openid4vp_441 openid4vp_442 openid4vp_443 dispatches complete positive and error payloads"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_442",
+        "api": "DCApiResponseBuilder.assembleResponse",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationProtocolTest",
+            "test_case": "openid4vp_409 openid4vp_410 openid4vp_411 openid4vp_439 openid4vp_440 openid4vp_441 openid4vp_442 openid4vp_443 dispatches complete positive and error payloads"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_443",
+        "api": "DCApiResponseBuilder.assembleErrorResponse",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationProtocolTest",
+            "test_case": "openid4vp_409 openid4vp_410 openid4vp_411 openid4vp_439 openid4vp_440 openid4vp_441 openid4vp_442 openid4vp_443 dispatches complete positive and error payloads"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_585",
+        "api": "ResponseEncryptionSpecification",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_303 openid4vp_317 openid4vp_326 openid4vp_327 openid4vp_328 openid4vp_585 encryption configuration"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_674",
+        "api": "CredentialSets.ensureKnownIds",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_674 openid4vp_685 openid4vp_698 openid4vp_721 openid4vp_723 openid4vp_728 openid4vp_736 openid4vp_745 openid4vp_759 openid4vp_760 rejects invalid DCQL"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_685",
+        "api": "TrustedAuthority",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_674 openid4vp_685 openid4vp_698 openid4vp_721 openid4vp_723 openid4vp_728 openid4vp_736 openid4vp_745 openid4vp_759 openid4vp_760 rejects invalid DCQL"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_698",
+        "api": "CredentialQuery",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_674 openid4vp_685 openid4vp_698 openid4vp_721 openid4vp_723 openid4vp_728 openid4vp_736 openid4vp_745 openid4vp_759 openid4vp_760 rejects invalid DCQL"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_721",
+        "api": "ClaimSet",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_674 openid4vp_685 openid4vp_698 openid4vp_721 openid4vp_723 openid4vp_728 openid4vp_736 openid4vp_745 openid4vp_759 openid4vp_760 rejects invalid DCQL"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_723",
+        "api": "ClaimSet.ensureKnownClaimIds",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_674 openid4vp_685 openid4vp_698 openid4vp_721 openid4vp_723 openid4vp_728 openid4vp_736 openid4vp_745 openid4vp_759 openid4vp_760 rejects invalid DCQL"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_728",
+        "api": "CredentialSetQuery",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_674 openid4vp_685 openid4vp_698 openid4vp_721 openid4vp_723 openid4vp_728 openid4vp_736 openid4vp_745 openid4vp_759 openid4vp_760 rejects invalid DCQL"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_736",
+        "api": "CredentialQueryIds",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_674 openid4vp_685 openid4vp_698 openid4vp_721 openid4vp_723 openid4vp_728 openid4vp_736 openid4vp_745 openid4vp_759 openid4vp_760 rejects invalid DCQL"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_745",
+        "api": "ClaimsQuery",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_674 openid4vp_685 openid4vp_698 openid4vp_721 openid4vp_723 openid4vp_728 openid4vp_736 openid4vp_745 openid4vp_759 openid4vp_760 rejects invalid DCQL"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_759",
+        "api": "ClaimsQuery.Companion.ensureMsoMdoc",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_674 openid4vp_685 openid4vp_698 openid4vp_721 openid4vp_723 openid4vp_728 openid4vp_736 openid4vp_745 openid4vp_759 openid4vp_760 rejects invalid DCQL"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vp_760",
+        "api": "ClaimsQuery.Companion.ensureNotMsoMdoc",
+        "new_passed_cases": [
+          {
+            "test_class": "P1PresentationContractsTest",
+            "test_case": "openid4vp_674 openid4vp_685 openid4vp_698 openid4vp_721 openid4vp_723 openid4vp_728 openid4vp_736 openid4vp_745 openid4vp_759 openid4vp_760 rejects invalid DCQL"
+          }
+        ]
+      }
+    ],
+    "coverage": {
+      "BRANCH": {
+        "covered": 1337,
+        "total": 2085,
+        "pct": 64.12
+      },
+      "LINE": {
+        "covered": 2525,
+        "total": 2882,
+        "pct": 87.61
+      }
+    },
+    "coverage_previous_run": {
+      "BRANCH": {
+        "covered": 1337,
+        "total": 2085,
+        "pct": 64.12
+      },
+      "LINE": {
+        "covered": 2525,
+        "total": 2882,
+        "pct": 87.61
+      }
+    }
+  },
+  "openid4vci": {
+    "upstream_jvm_passed": 212,
+    "upstream_jvm_skipped": 4,
+    "public_api": {
+      "total": 1931,
+      "passed": 1931,
+      "failed": 0,
+      "untested": 0
+    },
+    "jvm_test_count": 1853,
+    "android_device_test_count": 2,
+    "p1_ids_with_passed_new_assertions": 80,
+    "p1_junit_test_count": 20,
+    "p1_assertions": [
+      {
+        "api_id": "openid4vci_46",
+        "api": "AuthorizeIssuance.prepareAuthorizationRequest",
+        "new_passed_cases": [
+          {
+            "test_class": "P1AuthorizationFlowTest",
+            "test_case": "openid4vci_46_checksPushedRequestAndParFailure"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_47",
+        "api": "AuthorizeIssuance.authorizeWithAuthorizationCode",
+        "new_passed_cases": [
+          {
+            "test_class": "P1AuthorizationFlowTest",
+            "test_case": "openid4vci_47 openid4vci_922 openid4vci_923 openid4vci_924 validates authorization issuer and token failures"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_48",
+        "api": "AuthorizeIssuance.authorizeWithPreAuthorizationCode",
+        "new_passed_cases": [
+          {
+            "test_class": "P1AuthorizationFlowTest",
+            "test_case": "openid4vci_48_checksTransactionCodeBeforeCallingTokenService"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_120",
+        "api": "ClientAttestationPoPJWT",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_120 openid4vci_122 openid4vci_123 proof of possession claims and validation"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_122",
+        "api": "ClientAttestationPoPJWT.clientId",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_120 openid4vci_122 openid4vci_123 proof of possession claims and validation"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_123",
+        "api": "ClientAttestationPoPJWT.claims",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_120 openid4vci_122 openid4vci_123 proof of possession claims and validation"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_175",
+        "api": "OpenId4VCIConfig",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_175 openid4vci_203 validates signed metadata policy during configuration"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_203",
+        "api": "OpenId4VCIConfig",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_175 openid4vci_203 validates signed metadata policy during configuration"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_239",
+        "api": "EncryptionSupportConfig",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_239 openid4vci_251 openid4vci_253 openid4vci_255 openid4vci_262 openid4vci_263 openid4vci_270 encryption capabilities and invalid algorithms"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_251",
+        "api": "EncryptionSupportConfig.supportedEncryptionAlgorithms",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_239 openid4vci_251 openid4vci_253 openid4vci_255 openid4vci_262 openid4vci_263 openid4vci_270 encryption capabilities and invalid algorithms"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_253",
+        "api": "EncryptionSupportConfig.Companion.SUPPORTED_ENCRYPTION_METHODS",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_239 openid4vci_251 openid4vci_253 openid4vci_255 openid4vci_262 openid4vci_263 openid4vci_270 encryption capabilities and invalid algorithms"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_255",
+        "api": "RsaConfig",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_239 openid4vci_251 openid4vci_253 openid4vci_255 openid4vci_262 openid4vci_263 openid4vci_270 encryption capabilities and invalid algorithms"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_262",
+        "api": "RsaConfig.Companion.SUPPORTED_ENCRYPTION_ALGORITHMS",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_239 openid4vci_251 openid4vci_253 openid4vci_255 openid4vci_262 openid4vci_263 openid4vci_270 encryption capabilities and invalid algorithms"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_263",
+        "api": "EcConfig",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_239 openid4vci_251 openid4vci_253 openid4vci_255 openid4vci_262 openid4vci_263 openid4vci_270 encryption capabilities and invalid algorithms"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_270",
+        "api": "EcConfig.Companion.SUPPORTED_ENCRYPTION_ALGORITHMS",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_239 openid4vci_251 openid4vci_253 openid4vci_255 openid4vci_262 openid4vci_263 openid4vci_270 encryption capabilities and invalid algorithms"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_527",
+        "api": "SupportedResponseEncryptionParameters",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_527 openid4vci_615 openid4vci_616 openid4vci_625 openid4vci_626 openid4vci_627 rejects invalid response and issuer metadata"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_535",
+        "api": "SupportedRequestEncryptionParameters",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_535 openid4vci_617 openid4vci_618 openid4vci_619 openid4vci_620 openid4vci_621 openid4vci_622 openid4vci_623 validates advertised encryption keys"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_607",
+        "api": "CredentialIssuerMetadataError.MissingSignedMetadata",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_607 openid4vci_630 openid4vci_632 openid4vci_1005 verifies signed metadata policies and trust"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_615",
+        "api": "CredentialIssuerMetadataValidationError.CredentialResponseEncryptionAlgorithmsRequired",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_527 openid4vci_615 openid4vci_616 openid4vci_625 openid4vci_626 openid4vci_627 rejects invalid response and issuer metadata"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_616",
+        "api": "CredentialIssuerMetadataValidationError.CredentialResponseAsymmetricEncryptionAlgorithmsRequired",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_527 openid4vci_615 openid4vci_616 openid4vci_625 openid4vci_626 openid4vci_627 rejects invalid response and issuer metadata"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_617",
+        "api": "CredentialIssuerMetadataValidationError.CredentialRequestEncryptionKeysRequired",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_535 openid4vci_617 openid4vci_618 openid4vci_619 openid4vci_620 openid4vci_621 openid4vci_622 openid4vci_623 validates advertised encryption keys"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_618",
+        "api": "CredentialIssuerMetadataValidationError.CredentialRequestEncryptionKeysMustHaveKeyId",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_535 openid4vci_617 openid4vci_618 openid4vci_619 openid4vci_620 openid4vci_621 openid4vci_622 openid4vci_623 validates advertised encryption keys"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_619",
+        "api": "CredentialIssuerMetadataValidationError.CredentialRequestEncryptionKeysMustHaveAlgorithm",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_535 openid4vci_617 openid4vci_618 openid4vci_619 openid4vci_620 openid4vci_621 openid4vci_622 openid4vci_623 validates advertised encryption keys"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_620",
+        "api": "CredentialIssuerMetadataValidationError.CredentialRequestEncryptionKeysMustHaveAsymmetricAlgorithm",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_535 openid4vci_617 openid4vci_618 openid4vci_619 openid4vci_620 openid4vci_621 openid4vci_622 openid4vci_623 validates advertised encryption keys"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_621",
+        "api": "CredentialIssuerMetadataValidationError.CredentialRequestEncryptionKeyWrongKeyType",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_535 openid4vci_617 openid4vci_618 openid4vci_619 openid4vci_620 openid4vci_621 openid4vci_622 openid4vci_623 validates advertised encryption keys"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_622",
+        "api": "CredentialIssuerMetadataValidationError.CredentialRequestEncryptionKeysMustHaveEncryptionUsage",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_535 openid4vci_617 openid4vci_618 openid4vci_619 openid4vci_620 openid4vci_621 openid4vci_622 openid4vci_623 validates advertised encryption keys"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_623",
+        "api": "CredentialIssuerMetadataValidationError.CredentialRequestEncryptionKeysMustBePublic",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_535 openid4vci_617 openid4vci_618 openid4vci_619 openid4vci_620 openid4vci_621 openid4vci_622 openid4vci_623 validates advertised encryption keys"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_625",
+        "api": "CredentialIssuerMetadataValidationError.CredentialsSupportedRequired",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_527 openid4vci_615 openid4vci_616 openid4vci_625 openid4vci_626 openid4vci_627 rejects invalid response and issuer metadata"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_626",
+        "api": "CredentialIssuerMetadataValidationError.CredentialRequestEncryptionMustExistIfCredentialResponseEncryptionExists",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_527 openid4vci_615 openid4vci_616 openid4vci_625 openid4vci_626 openid4vci_627 rejects invalid response and issuer metadata"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_627",
+        "api": "CredentialIssuerMetadataValidationError.InvalidBatchSize",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_527 openid4vci_615 openid4vci_616 openid4vci_625 openid4vci_626 openid4vci_627 rejects invalid response and issuer metadata"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_630",
+        "api": "CredentialIssuerMetadataResolver.resolve",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_607 openid4vci_630 openid4vci_632 openid4vci_1005 verifies signed metadata policies and trust"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_632",
+        "api": "CredentialIssuerMetadataResolver.Companion.invoke",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_607 openid4vci_630 openid4vci_632 openid4vci_1005 verifies signed metadata policies and trust"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_806",
+        "api": "DPoPJwtFactory",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_806 openid4vci_807 openid4vci_809 uses factory signer and enforces the DPoP algorithm"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_807",
+        "api": "DPoPJwtFactory.createDPoPJwt",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_806 openid4vci_807 openid4vci_809 uses factory signer and enforces the DPoP algorithm"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_809",
+        "api": "DPoPJwtFactory.Companion.invoke",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_806 openid4vci_807 openid4vci_809 uses factory signer and enforces the DPoP algorithm"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_855",
+        "api": "DeferredIssuer.Companion.queryForDeferredCredential",
+        "new_passed_cases": [
+          {
+            "test_class": "P1DeferredOperationsTest",
+            "test_case": "openid4vci_855 openid4vci_856 openid4vci_960 openid4vci_1109 refreshes expired tokens and detects deferred errors"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_856",
+        "api": "DeferredIssuer.Companion.make",
+        "new_passed_cases": [
+          {
+            "test_class": "P1DeferredOperationsTest",
+            "test_case": "openid4vci_855 openid4vci_856 openid4vci_960 openid4vci_1109 refreshes expired tokens and detects deferred errors"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_914",
+        "api": "RequestIssuance.request",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceEncryptionTest",
+            "test_case": "openid4vci_914 openid4vci_915 openid4vci_918 encrypted issuance with key attestation and credential identifier"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_915",
+        "api": "ResponseEncryptionSpecFactory.make",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceEncryptionTest",
+            "test_case": "openid4vci_914 openid4vci_915 openid4vci_918 encrypted issuance with key attestation and credential identifier"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_918",
+        "api": "RequestEncryptionSpecFactory.make",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceEncryptionTest",
+            "test_case": "openid4vci_914 openid4vci_915 openid4vci_918 encrypted issuance with key attestation and credential identifier"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_922",
+        "api": "CredentialIssuanceError.InvalidAuthorizationIssuer",
+        "new_passed_cases": [
+          {
+            "test_class": "P1AuthorizationFlowTest",
+            "test_case": "openid4vci_47 openid4vci_922 openid4vci_923 openid4vci_924 validates authorization issuer and token failures"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_923",
+        "api": "CredentialIssuanceError.MissingAuthorizationResponseIssuer",
+        "new_passed_cases": [
+          {
+            "test_class": "P1AuthorizationFlowTest",
+            "test_case": "openid4vci_47 openid4vci_922 openid4vci_923 openid4vci_924 validates authorization issuer and token failures"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_924",
+        "api": "CredentialIssuanceError.AuthorizationResponseIssuerParamNotSupported",
+        "new_passed_cases": [
+          {
+            "test_class": "P1AuthorizationFlowTest",
+            "test_case": "openid4vci_47 openid4vci_922 openid4vci_923 openid4vci_924 validates authorization issuer and token failures"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_946",
+        "api": "CredentialIssuanceError.InvalidToken",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceFailuresTest",
+            "test_case": "openid4vci_946 openid4vci_947 openid4vci_954 openid4vci_955 openid4vci_956 maps endpoint failures to domain errors"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_947",
+        "api": "CredentialIssuanceError.InvalidTransactionId",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceFailuresTest",
+            "test_case": "openid4vci_946 openid4vci_947 openid4vci_954 openid4vci_955 openid4vci_956 maps endpoint failures to domain errors"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_954",
+        "api": "CredentialIssuanceError.UnknownCredentialConfiguration",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceFailuresTest",
+            "test_case": "openid4vci_946 openid4vci_947 openid4vci_954 openid4vci_955 openid4vci_956 maps endpoint failures to domain errors"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_955",
+        "api": "CredentialIssuanceError.UnknownCredentialIdentifier",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceFailuresTest",
+            "test_case": "openid4vci_946 openid4vci_947 openid4vci_954 openid4vci_955 openid4vci_956 maps endpoint failures to domain errors"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_956",
+        "api": "CredentialIssuanceError.InvalidEncryptionParameters",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceFailuresTest",
+            "test_case": "openid4vci_946 openid4vci_947 openid4vci_954 openid4vci_955 openid4vci_956 maps endpoint failures to domain errors"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_957",
+        "api": "CredentialIssuanceError.IssuerDoesNotSupportBatchIssuance",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceFailuresTest",
+            "test_case": "openid4vci_957 openid4vci_981 openid4vci_982 openid4vci_983 validates proof capabilities before sending"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_960",
+        "api": "CredentialIssuanceError.IssuerDoesNotSupportDeferredIssuance",
+        "new_passed_cases": [
+          {
+            "test_class": "P1DeferredOperationsTest",
+            "test_case": "openid4vci_855 openid4vci_856 openid4vci_960 openid4vci_1109 refreshes expired tokens and detects deferred errors"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_981",
+        "api": "CredentialIssuanceError.ProofGenerationError.ProofTypeNotSupported",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceFailuresTest",
+            "test_case": "openid4vci_957 openid4vci_981 openid4vci_982 openid4vci_983 validates proof capabilities before sending"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_982",
+        "api": "CredentialIssuanceError.ProofGenerationError.ProofTypeSigningAlgorithmNotSupported",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceFailuresTest",
+            "test_case": "openid4vci_957 openid4vci_981 openid4vci_982 openid4vci_983 validates proof capabilities before sending"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_983",
+        "api": "CredentialIssuanceError.ProofGenerationError.DuplicateBindingKeys",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceFailuresTest",
+            "test_case": "openid4vci_957 openid4vci_981 openid4vci_982 openid4vci_983 validates proof capabilities before sending"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_984",
+        "api": "CredentialIssuanceError.RequestEncryptionError.RequestEncryptionKeyNotAnIssuerKey",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceEncryptionTest",
+            "test_case": "openid4vci_984 openid4vci_985 openid4vci_986 openid4vci_987 openid4vci_988 openid4vci_989 encryption negotiation rejects invalid keys and capabilities"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_985",
+        "api": "CredentialIssuanceError.RequestEncryptionError.RequestEncryptionMethodNotSupportedByIssuer",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceEncryptionTest",
+            "test_case": "openid4vci_984 openid4vci_985 openid4vci_986 openid4vci_987 openid4vci_988 openid4vci_989 encryption negotiation rejects invalid keys and capabilities"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_986",
+        "api": "CredentialIssuanceError.RequestEncryptionError.IssuerRequiresEncryptedRequestButEncryptionSpecCannotBeFormulated",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceEncryptionTest",
+            "test_case": "openid4vci_984 openid4vci_985 openid4vci_986 openid4vci_987 openid4vci_988 openid4vci_989 encryption negotiation rejects invalid keys and capabilities"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_987",
+        "api": "CredentialIssuanceError.ResponseEncryptionError.ResponseEncryptionRequiredByWalletButNotSupportedByIssuer",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceEncryptionTest",
+            "test_case": "openid4vci_984 openid4vci_985 openid4vci_986 openid4vci_987 openid4vci_988 openid4vci_989 encryption negotiation rejects invalid keys and capabilities"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_988",
+        "api": "CredentialIssuanceError.ResponseEncryptionError.ResponseEncryptionKeyDoesNotSpecifyAlgorithm",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceEncryptionTest",
+            "test_case": "openid4vci_984 openid4vci_985 openid4vci_986 openid4vci_987 openid4vci_988 openid4vci_989 encryption negotiation rejects invalid keys and capabilities"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_989",
+        "api": "CredentialIssuanceError.ResponseEncryptionError.ResponseEncryptionAlgorithmNotSupportedByIssuer",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceEncryptionTest",
+            "test_case": "openid4vci_984 openid4vci_985 openid4vci_986 openid4vci_987 openid4vci_988 openid4vci_989 encryption negotiation rejects invalid keys and capabilities"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_990",
+        "api": "CredentialIssuanceError.ResponseEncryptionError.ResponseEncryptionMethodNotSupportedByIssuer",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceEncryptionTest",
+            "test_case": "openid4vci_990 openid4vci_991 openid4vci_992 openid4vci_993 openid4vci_994 openid4vci_995 rejects encryption method and compression violations"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_991",
+        "api": "CredentialIssuanceError.ResponseEncryptionError.IssuerExpectsResponseEncryptionCryptoMaterialButNotProvided",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceEncryptionTest",
+            "test_case": "openid4vci_990 openid4vci_991 openid4vci_992 openid4vci_993 openid4vci_994 openid4vci_995 rejects encryption method and compression violations"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_992",
+        "api": "CredentialIssuanceError.ResponseEncryptionError.WalletRequiresCredentialResponseEncryptionButNoCryptoMaterialCanBeGenerated",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceEncryptionTest",
+            "test_case": "openid4vci_990 openid4vci_991 openid4vci_992 openid4vci_993 openid4vci_994 openid4vci_995 rejects encryption method and compression violations"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_993",
+        "api": "CredentialIssuanceError.ResponseEncryptionError.IssuerDoesNotSupportEncryptedPayloadCompression",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceEncryptionTest",
+            "test_case": "openid4vci_990 openid4vci_991 openid4vci_992 openid4vci_993 openid4vci_994 openid4vci_995 rejects encryption method and compression violations"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_994",
+        "api": "CredentialIssuanceError.ResponseEncryptionError.IssuerDoesNotSupportEncryptedPayloadCompressionAlgorithm",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceEncryptionTest",
+            "test_case": "openid4vci_990 openid4vci_991 openid4vci_992 openid4vci_993 openid4vci_994 openid4vci_995 rejects encryption method and compression violations"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_995",
+        "api": "CredentialIssuanceError.ResponseEncryptionError.MissingRequiredRequestEncryptionSpecification",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceEncryptionTest",
+            "test_case": "openid4vci_990 openid4vci_991 openid4vci_992 openid4vci_993 openid4vci_994 openid4vci_995 rejects encryption method and compression violations"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_1005",
+        "api": "Issuer.Companion.metaData",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_607 openid4vci_630 openid4vci_632 openid4vci_1005 verifies signed metadata policies and trust"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_1009",
+        "api": "ensureValid",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_1009_rejectsPrematureOrMismatchedClientAttestation"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_1010",
+        "api": "AuthorizationPolicyValidationError.MissingIssuerInfo",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_1010 openid4vci_1011 openid4vci_1012 openid4vci_1013 validates registration evidence at issuer negotiation"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_1011",
+        "api": "AuthorizationPolicyValidationError.MissingRegistrationCertificate",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_1010 openid4vci_1011 openid4vci_1012 openid4vci_1013 validates registration evidence at issuer negotiation"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_1012",
+        "api": "AuthorizationPolicyValidationError.MultipleRegistrationCertificates",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_1010 openid4vci_1011 openid4vci_1012 openid4vci_1013 validates registration evidence at issuer negotiation"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_1013",
+        "api": "AuthorizationPolicyValidationError.MissingAccessCertificate",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuerMetadataTest",
+            "test_case": "openid4vci_1010 openid4vci_1011 openid4vci_1012 openid4vci_1013 validates registration evidence at issuer negotiation"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_1028",
+        "api": "AttestedKeys",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_1028 openid4vci_1279 openid4vci_1283 openid4vci_1285 openid4vci_1293 openid4vci_1294 validates keys and exchange parameters"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_1088",
+        "api": "NotifyIssuer.notify",
+        "new_passed_cases": [
+          {
+            "test_class": "P1DeferredOperationsTest",
+            "test_case": "openid4vci_1088 openid4vci_1112 refresh and notification handle server nonces and errors"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_1109",
+        "api": "QueryForDeferredCredential.queryForDeferredCredential",
+        "new_passed_cases": [
+          {
+            "test_class": "P1DeferredOperationsTest",
+            "test_case": "openid4vci_855 openid4vci_856 openid4vci_960 openid4vci_1109 refreshes expired tokens and detects deferred errors"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_1112",
+        "api": "RefreshAccessToken.refresh",
+        "new_passed_cases": [
+          {
+            "test_class": "P1DeferredOperationsTest",
+            "test_case": "openid4vci_1088 openid4vci_1112 refresh and notification handle server nonces and errors"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_1279",
+        "api": "JwtBindingKey.Jwk",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_1028 openid4vci_1279 openid4vci_1283 openid4vci_1285 openid4vci_1293 openid4vci_1294 validates keys and exchange parameters"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_1283",
+        "api": "JwtBindingKey.X509",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_1028 openid4vci_1279 openid4vci_1283 openid4vci_1285 openid4vci_1293 openid4vci_1294 validates keys and exchange parameters"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_1285",
+        "api": "EncryptionSpec",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_1028 openid4vci_1279 openid4vci_1283 openid4vci_1285 openid4vci_1293 openid4vci_1294 validates keys and exchange parameters"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_1293",
+        "api": "EncryptionSpec.algorithm",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_1028 openid4vci_1279 openid4vci_1283 openid4vci_1285 openid4vci_1293 openid4vci_1294 validates keys and exchange parameters"
+          }
+        ]
+      },
+      {
+        "api_id": "openid4vci_1294",
+        "api": "ExchangeEncryptionSpecification",
+        "new_passed_cases": [
+          {
+            "test_class": "P1IssuanceContractsTest",
+            "test_case": "openid4vci_1028 openid4vci_1279 openid4vci_1283 openid4vci_1285 openid4vci_1293 openid4vci_1294 validates keys and exchange parameters"
+          }
+        ]
+      }
+    ],
+    "coverage": {
+      "BRANCH": {
+        "covered": 1967,
+        "total": 3346,
+        "pct": 58.79
+      },
+      "LINE": {
+        "covered": 4145,
+        "total": 4589,
+        "pct": 90.32
+      }
+    },
+    "coverage_previous_run": {
+      "BRANCH": {
+        "covered": 1967,
+        "total": 3346,
+        "pct": 58.79
+      },
+      "LINE": {
+        "covered": 4145,
+        "total": 4589,
+        "pct": 90.32
+      }
+    },
+    "external_examples_paused": 4,
+    "no_production_throw_site": {
+      "openid4vci_981": "ProofTypeNotSupported has no library throw site. Type and message verified. A real unsupported JWT request is rejected with IllegalArgumentException before the credential endpoint is contacted.",
+      "openid4vci_988": "ResponseEncryptionKeyDoesNotSpecifyAlgorithm has no library throw site. Type and message verified. A JWK without alg is rejected during real EncryptionSpec construction."
+    }
+  }
+}

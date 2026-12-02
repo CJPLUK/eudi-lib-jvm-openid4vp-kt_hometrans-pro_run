@@ -1,0 +1,30 @@
+{
+  "tool_revision": "f38be1519b73bb7f5a68894e649ae21cdf410d27",
+  "skills_root": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills",
+  "projects": {
+    "vp": {
+      "variables": {
+        "ANDROID": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r04",
+        "HMOS": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04",
+        "APK_PATH": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r04/vpapp/build/outputs/apk/debug/vpapp-debug.apk",
+        "APP_MODULE": ":vpapp",
+        "INTERACTION_MODE": "auto",
+        "INTERACTIVE_GATES": "",
+        "REUSE_ALL": "false",
+        "SKILLS_ROOT": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills",
+        "ADB_SERIAL": "emulator-5680"
+      },
+      "dag_dir": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag",
+      "apk_sha256": "c92420d62c29a6746e932a5d18d310b468a5abaf6608f474ba6143fe6d87790c"
+    }
+  },
+  "runner_environment": {
+    "DEVECO_HOME": "/Applications/DevEco-Studio.app/Contents",
+    "ADB_SERVER_SOCKET": "tcp:localhost:5099",
+    "ANDROID_ADB_SERVER_PORT": "5099",
+    "ANDROID_SERIAL": "emulator-5680"
+  },
+  "tool_snapshot_path": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC",
+  "restore_implementation_sha256": "4ee638afa86b7d2ccf9ae835d7afba0b8390b2d176834d17199bdd6ac8ca9e82",
+  "original_android": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench"
+}

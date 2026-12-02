@@ -1,0 +1,9 @@
+{
+  "argv": [
+    "devecocli",
+    "run",
+    "--skip-build"
+  ],
+  "DEVECO_CLI_SMOKE_WAIT_MS": 5000,
+  "exit_code": 0
+}

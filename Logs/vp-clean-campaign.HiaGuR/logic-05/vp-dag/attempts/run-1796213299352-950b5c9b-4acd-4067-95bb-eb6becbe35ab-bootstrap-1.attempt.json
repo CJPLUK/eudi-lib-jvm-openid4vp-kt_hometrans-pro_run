@@ -1,0 +1,48 @@
+{
+  "attempt_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab:bootstrap:1",
+  "file_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab-bootstrap-1",
+  "node": "bootstrap",
+  "index": 1,
+  "generation": 0,
+  "status": "done",
+  "started_at": "2026-12-02T12:08:19.687Z",
+  "request_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-05/vp-dag/attempts/run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab-bootstrap-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-05/vp-dag/attempts/run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab-bootstrap-1.result.json",
+  "attempt_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-05/vp-dag/attempts/run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab-bootstrap-1.attempt.json",
+  "updated_at": "2026-12-02T12:09:39.541Z",
+  "stdout": "",
+  "stderr": "",
+  "result": {
+    "attempt_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab:bootstrap:1",
+    "set_vars": {
+      "SPEC_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/run-20261130-140127/generation/pages",
+      "INTERACTIVE_GATES": "",
+      "REUSE_DISCOVER_UTG": true,
+      "REUSE_DISCOVER_ARCH": true,
+      "REUSE_SPEC_GENERATE": true,
+      "REUSE_UI_BATCH": true,
+      "REUSE_MODULE_DOCS": true,
+      "REUSE_LOGIC_PIPELINE": false,
+      "INTERACTION_MODE": "auto",
+      "REUSE_ALL": "all",
+      "HMOS_MODE": "existing_project",
+      "SERIALIZE_DISCOVER": false,
+      "APP_MODULE": ":vpapp",
+      "DEVECO_HOME": "/Applications/DevEco-Studio.app/Contents",
+      "ADB_SERIAL": "emulator-5680",
+      "ADB_PATH": "",
+      "ENGINE_MODE": "auto",
+      "WAVE_WIDTH": 10,
+      "MAX_SCENARIOS_PER_CHUNK": 32,
+      "SPEC_CONCURRENCY": 8,
+      "SPEC_ENGINE": "page-specgen",
+      "ENV_PREFLIGHT_PASSED": true
+    },
+    "status": "done",
+    "evidence": {
+      "actions": 13,
+      "preflight_passed": true
+    }
+  },
+  "outbox_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-05/vp-dag/outbox/run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab-bootstrap-1.json"
+}

@@ -1,0 +1,321 @@
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "Text",
+        "text": "EUDI OpenID4VP API 测试",
+        "bounds": [
+          32,
+          157,
+          1248,
+          292
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "type": "Text",
+        "text": "每个按钮调用对应的真实公开 API。输入支持 JSON；前次调用产生的 @编号可通过 {\"$ref\":\"@1\"} 传入。网络请求只在点击相关 API 后执行。",
+        "bounds": [
+          32,
+          292,
+          1248,
+          642
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "id": "catalog_search",
+        "type": "TextInput",
+        "bounds": [
+          32,
+          642,
+          1248,
+          807
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "scrollable": true,
+        "children": []
+      },
+      {
+        "id": "catalog_count",
+        "type": "Text",
+        "text": "公开可调用项：1210；当前显示：1210",
+        "bounds": [
+          32,
+          807,
+          1248,
+          914
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "type": "Scroll",
+        "bounds": [
+          32,
+          914,
+          1248,
+          2702
+        ],
+        "scrollable": true,
+        "children": [
+          {
+            "id": "openid4vp_1",
+            "type": "Button",
+            "bounds": [
+              64,
+              935,
+              1216,
+              1127
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "type": "Text",
+                "text": "Client.Preregistered()\nopenid4vp_1",
+                "bounds": [
+                  77,
+                  955,
+                  1203,
+                  1107
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "openid4vp_2",
+            "type": "Button",
+            "bounds": [
+              64,
+              1127,
+              1216,
+              1319
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "type": "Text",
+                "text": "Client.Preregistered.clientId\nopenid4vp_2",
+                "bounds": [
+                  77,
+                  1147,
+                  1203,
+                  1299
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "openid4vp_3",
+            "type": "Button",
+            "bounds": [
+              64,
+              1319,
+              1216,
+              1511
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "type": "Text",
+                "text": "Client.Preregistered.legalName\nopenid4vp_3",
+                "bounds": [
+                  77,
+                  1339,
+                  1203,
+                  1491
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "openid4vp_4",
+            "type": "Button",
+            "bounds": [
+              64,
+              1511,
+              1216,
+              1703
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "type": "Text",
+                "text": "Client.Preregistered.copy()\nopenid4vp_4",
+                "bounds": [
+                  77,
+                  1531,
+                  1203,
+                  1683
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "openid4vp_5",
+            "type": "Button",
+            "bounds": [
+              64,
+              1703,
+              1216,
+              1895
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "type": "Text",
+                "text": "Client.Preregistered.component1()\nopenid4vp_5",
+                "bounds": [
+                  77,
+                  1723,
+                  1203,
+                  1875
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "openid4vp_6",
+            "type": "Button",
+            "bounds": [
+              64,
+              1895,
+              1216,
+              2087
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "type": "Text",
+                "text": "Client.Preregistered.component2()\nopenid4vp_6",
+                "bounds": [
+                  77,
+                  1915,
+                  1203,
+                  2067
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "openid4vp_7",
+            "type": "Button",
+            "bounds": [
+              64,
+              2087,
+              1216,
+              2279
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "type": "Text",
+                "text": "Client.RedirectUri()\nopenid4vp_7",
+                "bounds": [
+                  77,
+                  2107,
+                  1203,
+                  2259
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "openid4vp_8",
+            "type": "Button",
+            "bounds": [
+              64,
+              2279,
+              1216,
+              2471
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "type": "Text",
+                "text": "Client.RedirectUri.clientId\nopenid4vp_8",
+                "bounds": [
+                  77,
+                  2299,
+                  1203,
+                  2451
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "openid4vp_9",
+            "type": "Button",
+            "bounds": [
+              64,
+              2471,
+              1216,
+              2663
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "type": "Text",
+                "text": "Client.RedirectUri.copy()\nopenid4vp_9",
+                "bounds": [
+                  77,
+                  2491,
+                  1203,
+                  2643
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "openid4vp_10",
+            "type": "Button",
+            "bounds": [
+              64,
+              2663,
+              1216,
+              2702
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "type": "Text",
+                "text": "Client.RedirectUri.component1()\nopenid4vp_10",
+                "bounds": [
+                  77,
+                  2683,
+                  1203,
+                  2702
+                ],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
+
+New cli version 1.3.13-alpha available, run `devecocli update` to update
+New docs version 1.3.13-alpha available, run `devecocli docs update` to upgrade

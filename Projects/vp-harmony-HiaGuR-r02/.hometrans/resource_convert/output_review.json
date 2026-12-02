@@ -1,0 +1,27 @@
+{
+  "element_files_checked": 10,
+  "string_escape_artifacts": [],
+  "unresolved_element_refs": [],
+  "ets_references": [
+    {
+      "file": "common/runtimeservices/src/main/ets/components/MainPage.ets",
+      "type": "float",
+      "name": "page_text_font_size"
+    },
+    {
+      "file": "features/apiworkbench/src/main/ets/components/MainPage.ets",
+      "type": "float",
+      "name": "page_text_font_size"
+    },
+    {
+      "file": "features/presentationprotocol/src/main/ets/components/MainPage.ets",
+      "type": "float",
+      "name": "page_text_font_size"
+    },
+    {
+      "file": "products/vpworkbench/src/main/ets/pages/Index.ets",
+      "type": "float",
+      "name": "page_text_font_size"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "argv": [
+    "devecocli",
+    "build"
+  ],
+  "exit_code": 0
+}

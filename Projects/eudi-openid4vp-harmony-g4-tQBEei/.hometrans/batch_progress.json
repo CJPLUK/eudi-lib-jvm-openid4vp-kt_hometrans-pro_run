@@ -1,0 +1,17 @@
+{
+  "harmony_project_dir": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei",
+  "mode": "full",
+  "scope_id": null,
+  "updated_at": "2026-11-27T14:31:38.841Z",
+  "stages": {
+    "resources": {
+      "done": true,
+      "at": "2026-11-27T14:31:38.841Z",
+      "scope_id": null
+    }
+  },
+  "pages": {},
+  "ui_module": "products/bench",
+  "paradigm": "V2",
+  "android_project_dir": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench"
+}

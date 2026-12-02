@@ -1,0 +1,38 @@
+{
+  "application_id": "eu.eudi.bench.openid4vp",
+  "emulator": "emulator-5590",
+  "android_api": 35,
+  "adb_version": "37.0.3-16887417",
+  "tested_source": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-fresh-JnQG7C/vpapp/src/main/kotlin/Activities.kt",
+  "apk": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-fresh-JnQG7C/vpapp/build/outputs/apk/debug/vpapp-debug.apk",
+  "apk_sha256": "5f20b130121448d5f7a323549b7f21fff8ba24fe9b8853075c199885e5ef359d",
+  "file": "files/catalog-count.txt",
+  "debug_build": "SUCCESS",
+  "fresh_install_clear_and_launch": "PASS",
+  "catalog_count_on_home": 1210,
+  "count_on_device_after_launch": 1210,
+  "snapshot_stage": "PASS",
+  "archive": "/Volumes/AndroidDev/Logs/vp-fresh-snapshot.JnQG7C/campaign/snapshots/fresh.tar",
+  "archive_bytes": 2560,
+  "archived_count": 1210,
+  "archive_sha256": "2803de5086472390c4dea9c25925863d1567830cbfbee3df7e99ea69fa8fc5a2",
+  "native_restore_after_clear": "FAIL",
+  "native_restore_error": "restore_app_data failed before any app data was removed: tar did not finish the unpack",
+  "recovered_count_before_relaunch": null,
+  "counter_file_absent_after_failed_restore": true,
+  "diagnostic_only": {
+    "unpacked_outside_app_files_dir": 1210,
+    "quote_probe": {
+      "as_passed": {
+        "rc": 0,
+        "stdout": "sh: echo VP_QUOTE_CHECK: inaccessible or not found",
+        "stderr": ""
+      },
+      "plain_arg": {
+        "rc": 0,
+        "stdout": "VP_QUOTE_CHECK",
+        "stderr": ""
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="eu.europa.ec.eudi.openid4vp.dcql.DCQLRulesTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-30T12:36:07.401Z" hostname="local-user" time="0.001">
+  <properties/>
+  <testcase name="whenClaimSetsIsPresentAndAClaimHasNoIdAnExceptionIsRaised()" classname="eu.europa.ec.eudi.openid4vp.dcql.DCQLRulesTest" time="0.0"/>
+  <testcase name="whenCredentialsContainsEntriesWithTheSameIdAnExceptionIsRaised()" classname="eu.europa.ec.eudi.openid4vp.dcql.DCQLRulesTest" time="0.0"/>
+  <testcase name="whenCredentialsSetIsEmptyAnExceptionIsRaised()" classname="eu.europa.ec.eudi.openid4vp.dcql.DCQLRulesTest" time="0.0"/>
+  <testcase name="whenCredentialsIsEmptyAnExceptionIsRaised()" classname="eu.europa.ec.eudi.openid4vp.dcql.DCQLRulesTest" time="0.0"/>
+  <testcase name="credentialQueryIdMustBeNonEemptyStringAlphanumericUnderscoreOrHyphen()" classname="eu.europa.ec.eudi.openid4vp.dcql.DCQLRulesTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

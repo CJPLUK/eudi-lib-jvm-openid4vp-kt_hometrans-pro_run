@@ -1,0 +1,47 @@
+{
+  "schema": "utg-states/1",
+  "states": [
+    {
+      "id": "initial",
+      "origin": "initial",
+      "archive": null,
+      "restorable": false,
+      "landing": {
+        "observation_id": "fbfa10ffff95402aa7bb303185d4637a",
+        "package": "eu.eudi.bench.openid4vp",
+        "activity": "bench.openid4vp.ui.MainActivity",
+        "static_id": "activity:MainActivity",
+        "texts": [
+          "EUDI OpenID4VP API 测试",
+          "每个按钮调用对应的真实公开 API。输入支持 JSON；前次调用产生的 @编号可通过 {\"$ref\":\"@1\"} 传入。网络请求只在点击相关 API 后执行。",
+          "搜索类型、方法或 API 编号",
+          "公开可调用项：1210；当前显示：1210",
+          "Client.Preregistered()\nopenid4vp_1",
+          "Client.Preregistered.clientId\nopenid4vp_2",
+          "Client.Preregistered.legalName\nopenid4vp_3",
+          "Client.Preregistered.copy()\nopenid4vp_4",
+          "Client.Preregistered.component1()\nopenid4vp_5",
+          "Client.Preregistered.component2()\nopenid4vp_6",
+          "Client.RedirectUri()\nopenid4vp_7",
+          "Client.RedirectUri.clientId\nopenid4vp_8",
+          "Client.RedirectUri.copy()\nopenid4vp_9",
+          "Client.RedirectUri.component1()\nopenid4vp_10",
+          "Client.DecentralizedIdentifier()\nopenid4vp_11",
+          "Client.DecentralizedIdentifier.clientId\nopenid4vp_12"
+        ],
+        "ids": [
+          "android:id/content"
+        ]
+      },
+      "empty": true,
+      "recorded_at": 1795799995.71
+    }
+  ],
+  "timeline": [
+    {
+      "ts": 1795800071.349,
+      "live": null,
+      "why": "d_prereqs restore-initial (empty: cleared)"
+    }
+  ]
+}

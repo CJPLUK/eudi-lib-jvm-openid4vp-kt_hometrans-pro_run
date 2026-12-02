@@ -1,0 +1,149 @@
+{
+  "schema": "spec_pipeline_state/v2",
+  "config": {
+    "specs_json": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/app-migrate/reqgen/run-20261130-114939/generation/pages/specs.json",
+    "specs_json_sha256": "7e775f7a2f9f9b31c276388b3bcf04e938dacfffcd6bdbef9294855fb8883df6",
+    "android": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r02",
+    "hmos": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02",
+    "design_dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/spec_design",
+    "engine": "homegraph",
+    "engine_mode": "auto",
+    "mvvm_mode": true,
+    "max_rounds_review": 2,
+    "grouping": "dir",
+    "wave_width": 10,
+    "design_granularity": "chunk",
+    "max_scenarios_per_chunk": 32,
+    "evidence_version": 1,
+    "wiring_files": [
+      "AppScope/resources/base/element/string.json",
+      "common/runtimeservices/Index.ets",
+      "common/runtimeservices/oh-package.json5",
+      "common/runtimeservices/src/main/module.json5",
+      "common/runtimeservices/src/main/resources/base/element/float.json",
+      "common/runtimeservices/src/main/resources/base/element/string.json",
+      "common/runtimeservices/src/ohosTest/module.json5",
+      "features/apiworkbench/Index.ets",
+      "features/apiworkbench/oh-package-lock.json5",
+      "features/apiworkbench/oh-package.json5",
+      "features/apiworkbench/src/main/module.json5",
+      "features/apiworkbench/src/main/resources/base/element/float.json",
+      "features/apiworkbench/src/main/resources/base/element/string.json",
+      "features/apiworkbench/src/ohosTest/module.json5",
+      "features/presentationprotocol/Index.ets",
+      "features/presentationprotocol/oh-package-lock.json5",
+      "features/presentationprotocol/oh-package.json5",
+      "features/presentationprotocol/src/main/module.json5",
+      "features/presentationprotocol/src/main/resources/base/element/float.json",
+      "features/presentationprotocol/src/main/resources/base/element/string.json",
+      "features/presentationprotocol/src/ohosTest/module.json5",
+      "oh-package-lock.json5",
+      "oh-package.json5",
+      "products/vpworkbench/oh-package-lock.json5",
+      "products/vpworkbench/oh-package.json5",
+      "products/vpworkbench/src/main/ets/applicationability/ApplicationAbility.ets",
+      "products/vpworkbench/src/main/module.json5",
+      "products/vpworkbench/src/main/resources/base/element/color.json",
+      "products/vpworkbench/src/main/resources/base/element/float.json",
+      "products/vpworkbench/src/main/resources/base/element/string.json",
+      "products/vpworkbench/src/main/resources/base/profile/main_pages.json",
+      "products/vpworkbench/src/ohosTest/module.json5"
+    ],
+    "wiring_compact": "- Categorical rules (any matching file): Index.ets, module.json5, oh-package*.json5, main_pages.json, route_map.json, resources/**/element/*.json (all locale variants)\n- Discrete entries: products/vpworkbench/src/main/ets/applicationability/ApplicationAbility.ets\n- lock files: features/apiworkbench/oh-package-lock.json5, features/presentationprotocol/oh-package-lock.json5, oh-package-lock.json5, products/vpworkbench/oh-package-lock.json5 — never edited, no wiring rows (the build regenerates them)",
+    "state_docs_mode": "available",
+    "api_docs_mode": "available",
+    "shared_layer": "auto",
+    "source_kind": "android",
+    "campaign_id": "2d5d1d12-841e-455a-ba90-1f841de0506c"
+  },
+  "groups": [
+    {
+      "G": 1,
+      "group_id": "g01-vpapp",
+      "merged_spec": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/spec_group_1/merged_spec.md",
+      "chunks": [
+        {
+          "spec_ids": [
+            1
+          ],
+          "scenario_count": 7,
+          "oversized": false,
+          "spec_file": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/spec_group_1/chunk_1_spec.md",
+          "design_file": "SPEC_DESIGN_G1_c1.md",
+          "ui_sequence": "",
+          "status": "done"
+        },
+        {
+          "spec_ids": [
+            2
+          ],
+          "scenario_count": 44,
+          "oversized": true,
+          "spec_file": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/spec_group_1/chunk_2_spec.md",
+          "design_file": "SPEC_DESIGN_G1_c2.md",
+          "ui_sequence": "",
+          "status": "failed"
+        }
+      ],
+      "status": "failed",
+      "wave": 1,
+      "commit": null,
+      "coding_base": "1c5e0878162f698291ef5b78c1312c93d33c09db",
+      "note": "chunk:g1c2 content-exhausted: validation_failure; full 1210 API/protocol chain incomplete, no group merge"
+    }
+  ],
+  "specs": [
+    {
+      "so-id": 1,
+      "index": 1,
+      "spec_file": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/app-migrate/reqgen/run-20261130-114939/generation/pages/g01-vpapp/公开API目录与搜索-SPEC.md",
+      "spec_stem": "公开API目录与搜索-SPEC",
+      "ui_sequence": "",
+      "group": 1,
+      "status": "failed",
+      "stage": "A",
+      "design_file": "SPEC_DESIGN_G1_c1.md",
+      "commit": "62575a0fa12f1f8ead1662184ec4ef59cb29c13c",
+      "start_ts": "2026-11-30T12:20:38.882Z",
+      "end_ts": null,
+      "note": "group1 failed; no code landed on main"
+    },
+    {
+      "so-id": 2,
+      "index": 2,
+      "spec_file": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/app-migrate/reqgen/run-20261130-114939/generation/pages/g01-vpapp/公开API真实调用与凭证协议-SPEC.md",
+      "spec_stem": "公开API真实调用与凭证协议-SPEC",
+      "ui_sequence": "",
+      "group": 1,
+      "status": "failed",
+      "stage": "A",
+      "design_file": "SPEC_DESIGN_G1_c2.md",
+      "commit": null,
+      "start_ts": "2026-11-30T12:26:00.471Z",
+      "end_ts": null,
+      "note": "group1 failed; no code landed on main"
+    }
+  ],
+  "engine": {
+    "android": {
+      "path": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r02",
+      "initialized": true,
+      "degraded": true,
+      "reason": "source-readonly: reused current-run Android index; query Activities verified; no write/sync per user"
+    },
+    "hmos": {
+      "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02",
+      "initialized": true,
+      "lastIndexed": "2026-11-30T12:09:28.632Z",
+      "fileCount": 50,
+      "degraded": false,
+      "reason": null
+    },
+    "lastSyncAt": {
+      "trigger": "w0",
+      "at": "2026-11-30T12:20:38.883Z",
+      "action": "sync",
+      "durationMs": 1272
+    }
+  }
+}

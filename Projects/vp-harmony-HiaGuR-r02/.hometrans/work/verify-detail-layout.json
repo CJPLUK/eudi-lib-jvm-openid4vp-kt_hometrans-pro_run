@@ -1,0 +1,119 @@
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "Text",
+        "text": "RequestValidationError.UnsupportedClientIdPrefix",
+        "bounds": [
+          31,
+          157,
+          1249,
+          325
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "type": "Text",
+        "text": "data object UnsupportedClientIdPrefix : RequestValidationError ",
+        "bounds": [
+          31,
+          325,
+          1249,
+          493
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "type": "Text",
+        "text": "源码：openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt:488",
+        "bounds": [
+          31,
+          493,
+          1249,
+          727
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "type": "Text",
+        "text": "参数与类型：\n",
+        "bounds": [
+          31,
+          727,
+          1249,
+          895
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "id": "api_json_input",
+        "type": "TextArea",
+        "text": "{}",
+        "bounds": [
+          31,
+          895,
+          1250,
+          1348
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "type": "Text",
+        "text": "复杂参数可填构造器字段；接口可填 {\"$type\":\"完整具体类型名\", ...字段} 或现有对象引用。省略的可选构造参数使用库默认值。HTTP 客户端默认使用真实网络；填写 responses 可指定可复现的模拟响应。",
+        "bounds": [
+          31,
+          1348,
+          1249,
+          1714
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "id": "api_run",
+        "type": "Button",
+        "text": "运行 RequestValidationError.UnsupportedClientIdPrefix",
+        "bounds": [
+          31,
+          1714,
+          1249,
+          1882
+        ],
+        "clickable": true,
+        "children": []
+      },
+      {
+        "type": "Text",
+        "bounds": [
+          31,
+          1882,
+          1249,
+          1918
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      }
+    ]
+  }
+]
+
+New cli version 1.3.13-alpha available, run `devecocli update` to update
+New docs version 1.3.13-alpha available, run `devecocli docs update` to upgrade

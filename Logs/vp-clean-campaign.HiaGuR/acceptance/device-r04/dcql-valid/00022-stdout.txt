@@ -1,0 +1,142 @@
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "Scroll",
+        "bounds": [
+          0,
+          137,
+          1280,
+          2734
+        ],
+        "scrollable": true,
+        "children": [
+          {
+            "type": "Text",
+            "text": "fun eu.europa.ec.eudi.openid4vp.dcql.DCQL.Companion.serializer(): kotlinx.serialization.KSerializer<eu.europa.ec.eudi.openid4vp.dcql.DCQL>",
+            "bounds": [
+              32,
+              137,
+              1248,
+              492
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Text",
+            "text": "源码：openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt:28",
+            "bounds": [
+              32,
+              492,
+              1248,
+              680
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Text",
+            "text": "参数与类型：\n",
+            "bounds": [
+              32,
+              680,
+              1248,
+              868
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "id": "api_arguments",
+            "type": "TextArea",
+            "text": "{\"json\":{\"credentials\":[{\"id\":\"residency\",\"format\":\"dc+sd-jwt\",\"meta\":{\"vct_values\":[\"urn:example:residency\"]},\"multiple\":true,\"claims\":[{\"id\":\"region\",\"path\":[\"addresses\",null,\"region\"],\"values\":[\"GB\",true]}],\"claim_sets\":[[\"region\"]]},{\"id\":\"licence\",\"format\":\"mso_mdoc\",\"meta\":{\"doctype_value\":\"org.iso.18013.5.1.mDL\"}}],\"credential_sets\":[{\"options\":[[\"residency\"],[\"licence\"]],\"required\":false}]}}",
+            "bounds": [
+              32,
+              868,
+              1248,
+              1890
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Text",
+            "text": "填入 {\"json\": <样本>} 可查看编码结果和往返后的 JSON。输入 {} 返回序列化器引用。",
+            "bounds": [
+              32,
+              1890,
+              1248,
+              2078
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Text",
+            "text": "复杂参数可填构造器字段；接口可填 {\"$type\":\"完整具体类型名\", ...字段} 或现有对象引用。省略的可选构造参数使用库默认值。HTTP 客户端默认使用真实网络；填写 responses 可指定可复现的模拟响应。",
+            "bounds": [
+              32,
+              2078,
+              1248,
+              2509
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "id": "api_run",
+            "type": "Button",
+            "bounds": [
+              32,
+              2509,
+              1248,
+              2677
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "type": "Text",
+                "text": "运行 DCQL.Companion.serializer()",
+                "bounds": [
+                  45,
+                  2546,
+                  1235,
+                  2641
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "Text",
+            "bounds": [
+              32,
+              2677,
+              1248,
+              2703
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+]
+
+New cli version 1.3.13-alpha available, run `devecocli update` to update
+New docs version 1.3.13-alpha available, run `devecocli docs update` to upgrade

@@ -1,0 +1,59 @@
+{
+  "schema": "a2h-production-attempt/v1",
+  "run_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8",
+  "node": "boot.workspace",
+  "attempt_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8:boot.workspace:1",
+  "cursor": 4,
+  "vars": {},
+  "history": [
+    {
+      "action": "ensure_dirs",
+      "index": 0,
+      "output": {
+        "directories": [
+          "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/app-migrate",
+          "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/app-migrate/checkpoints",
+          "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/app-migrate/resume_summaries"
+        ]
+      }
+    },
+    {
+      "action": "init_manifest",
+      "index": 1,
+      "output": {
+        "manifest": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/app-migrate/migrate-manifest.md"
+      }
+    },
+    {
+      "action": "init_ledger",
+      "index": 2,
+      "output": {
+        "runner_owned": true
+      }
+    },
+    {
+      "action": "clear_stale_resume_summaries",
+      "index": 3,
+      "output": {
+        "script": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-app-migrate/scripts/write_resume_summary.mjs",
+        "args": [
+          "--work",
+          "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/app-migrate",
+          "--clear-stale"
+        ],
+        "exit_code": 0,
+        "stdout": "{\"ok\":true,\"cleared\":true,\"removed\":[]}\n",
+        "stderr": "",
+        "json": {
+          "ok": true,
+          "cleared": true,
+          "removed": []
+        }
+      }
+    }
+  ],
+  "wait": null,
+  "phase": "actions",
+  "preflight_passed": false,
+  "updated_at": "2026-11-27T17:15:59.500Z"
+}

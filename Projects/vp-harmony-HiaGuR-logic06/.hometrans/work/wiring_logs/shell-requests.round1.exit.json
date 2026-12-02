@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "node",
+    "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-batch-ui-align/scripts/shell_requests.mjs",
+    "verify",
+    "--hp",
+    "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04",
+    "--report",
+    "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/work/wiring.report.draft.md",
+    "--deleted"
+  ],
+  "exit_code": 0,
+  "deleted_input": []
+}

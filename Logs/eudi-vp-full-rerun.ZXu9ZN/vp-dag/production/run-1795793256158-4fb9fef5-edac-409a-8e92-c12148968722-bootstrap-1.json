@@ -1,0 +1,248 @@
+{
+  "schema": "a2h-production-attempt/v1",
+  "run_id": "run-1795793256158-4fb9fef5-edac-409a-8e92-c12148968722",
+  "node": "bootstrap",
+  "attempt_id": "run-1795793256158-4fb9fef5-edac-409a-8e92-c12148968722:bootstrap:1",
+  "cursor": 7,
+  "vars": {
+    "INTERACTIVE_GATES": "",
+    "REUSE_DISCOVER_UTG": false,
+    "REUSE_DISCOVER_ARCH": false,
+    "REUSE_SPEC_GENERATE": false,
+    "REUSE_UI_BATCH": false,
+    "REUSE_MODULE_DOCS": false,
+    "REUSE_LOGIC_PIPELINE": false
+  },
+  "history": [
+    {
+      "action": "plan_resume",
+      "index": 0,
+      "output": {
+        "skipped": true
+      }
+    },
+    {
+      "action": "infer_android_root",
+      "index": 1,
+      "output": {
+        "script": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-app-migrate/scripts/infer_android_root.mjs",
+        "args": [
+          "--android",
+          "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench",
+          "--apk",
+          "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/build/outputs/apk/debug/vpapp-debug.apk"
+        ],
+        "exit_code": 0,
+        "stdout": "{\"android\":\"/Volumes/AndroidDev/Projects/eudi-openid4vp-bench\",\"replaced\":false,\"inferred\":\"/Volumes/AndroidDev/Projects/eudi-openid4vp-bench\"}\n",
+        "stderr": "",
+        "json": {
+          "android": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench",
+          "replaced": false,
+          "inferred": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench"
+        }
+      }
+    },
+    {
+      "action": "resolve_run_dir_show",
+      "index": 2,
+      "output": {
+        "script": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-app-migrate/scripts/run_dir.mjs",
+        "args": [
+          "--work",
+          "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/app-migrate",
+          "--show",
+          "--json",
+          "--engine",
+          "page-specgen"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "",
+        "json": null
+      }
+    },
+    {
+      "action": "describe_run_dir",
+      "index": 3,
+      "output": {
+        "skipped": true
+      }
+    },
+    {
+      "action": "probe_all_artifacts",
+      "index": 4,
+      "output": {
+        "probes": {
+          "1": {
+            "node": "discover.utg_static",
+            "complete": false,
+            "files": [
+              "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/app-migrate/utg_static/utg.json",
+              "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/app-migrate/utg_static/click_paths.json"
+            ],
+            "check": null
+          },
+          "2": {
+            "node": "discover.arch",
+            "complete": false,
+            "files": [
+              "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/project_design.md",
+              "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/database_design.md",
+              "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/preferences_design.md"
+            ],
+            "check": null
+          },
+          "3": {
+            "node": "enrich.spec_gen",
+            "complete": false,
+            "files": [
+              "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/app-migrate/reqgen/<run-id>/generation/pages/specs.json"
+            ],
+            "check": null
+          },
+          "4": {
+            "node": "ui.batch",
+            "complete": false,
+            "files": [
+              "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/batch_report.md"
+            ],
+            "check": null
+          },
+          "5": {
+            "node": "enrich.module_docs",
+            "complete": false,
+            "files": [
+              "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/module_understanding/.module_semantic_docs_state.json"
+            ],
+            "check": null
+          },
+          "6": {
+            "node": "adopt.specs_json",
+            "complete": false,
+            "files": [
+              "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/app-migrate/reqgen/<run-id>/generation/pages/specs.json",
+              "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/app-migrate/reqgen/<run-id>/generation/pages/specs.json"
+            ],
+            "check": null
+          },
+          "7": {
+            "node": "logic.spec_pipeline",
+            "complete": false,
+            "files": [
+              "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/spec_pipeline_state.json"
+            ],
+            "check": null
+          },
+          "8": {
+            "node": "logic.finalize",
+            "complete": false,
+            "files": [
+              "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/app-migrate/logic-convert-report.md"
+            ],
+            "check": null
+          }
+        }
+      }
+    },
+    {
+      "action": "ask_run_config_once",
+      "index": 5,
+      "output": null
+    },
+    {
+      "action": "infer_android_root_after_config",
+      "index": 6,
+      "output": {
+        "script": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-app-migrate/scripts/infer_android_root.mjs",
+        "args": [
+          "--android",
+          "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench",
+          "--apk",
+          "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/build/outputs/apk/debug/vpapp-debug.apk"
+        ],
+        "exit_code": 0,
+        "stdout": "{\"android\":\"/Volumes/AndroidDev/Projects/eudi-openid4vp-bench\",\"replaced\":false,\"inferred\":\"/Volumes/AndroidDev/Projects/eudi-openid4vp-bench\"}\n",
+        "stderr": "",
+        "json": {
+          "android": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench",
+          "replaced": false,
+          "inferred": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench"
+        }
+      }
+    }
+  ],
+  "wait": null,
+  "phase": "actions",
+  "preflight_passed": false,
+  "updated_at": "2026-11-27T15:27:36.352Z",
+  "probes": {
+    "1": {
+      "node": "discover.utg_static",
+      "complete": false,
+      "files": [
+        "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/app-migrate/utg_static/utg.json",
+        "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/app-migrate/utg_static/click_paths.json"
+      ],
+      "check": null
+    },
+    "2": {
+      "node": "discover.arch",
+      "complete": false,
+      "files": [
+        "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/project_design.md",
+        "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/database_design.md",
+        "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/preferences_design.md"
+      ],
+      "check": null
+    },
+    "3": {
+      "node": "enrich.spec_gen",
+      "complete": false,
+      "files": [
+        "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/app-migrate/reqgen/<run-id>/generation/pages/specs.json"
+      ],
+      "check": null
+    },
+    "4": {
+      "node": "ui.batch",
+      "complete": false,
+      "files": [
+        "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/batch_report.md"
+      ],
+      "check": null
+    },
+    "5": {
+      "node": "enrich.module_docs",
+      "complete": false,
+      "files": [
+        "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/module_understanding/.module_semantic_docs_state.json"
+      ],
+      "check": null
+    },
+    "6": {
+      "node": "adopt.specs_json",
+      "complete": false,
+      "files": [
+        "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/app-migrate/reqgen/<run-id>/generation/pages/specs.json",
+        "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/app-migrate/reqgen/<run-id>/generation/pages/specs.json"
+      ],
+      "check": null
+    },
+    "7": {
+      "node": "logic.spec_pipeline",
+      "complete": false,
+      "files": [
+        "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/spec_pipeline_state.json"
+      ],
+      "check": null
+    },
+    "8": {
+      "node": "logic.finalize",
+      "complete": false,
+      "files": [
+        "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-ZXu9ZN/.hometrans/app-migrate/logic-convert-report.md"
+      ],
+      "check": null
+    }
+  }
+}

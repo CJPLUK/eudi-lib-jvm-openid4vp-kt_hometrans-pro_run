@@ -1,0 +1,34 @@
+{
+  "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:discover.utg_static:1",
+  "file_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-discover.utg_static-1",
+  "node": "discover.utg_static",
+  "index": 1,
+  "generation": 0,
+  "status": "done",
+  "started_at": "2026-11-27T14:25:44.088Z",
+  "request_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-discover.utg_static-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-discover.utg_static-1.result.json",
+  "attempt_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-discover.utg_static-1.attempt.json",
+  "updated_at": "2026-11-27T14:27:28.808Z",
+  "stdout": "",
+  "stderr": "",
+  "result": {
+    "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:discover.utg_static:1",
+    "status": "done",
+    "evidence": {
+      "host": {
+        "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:discover.utg_static:1",
+        "ok": true,
+        "set_vars": {},
+        "nodes": 2,
+        "edges": 1,
+        "view_interactions_answered": 2,
+        "nl_hints_answered": 1,
+        "state_guard_answered": 0,
+        "state_guard_abstained": 0,
+        "note": "sanity: []. Phase B complete; hints_checked=1 hints_bad=0. Audit: activity=2, startActivity-explicit=1; non-entry orphans=0; raw unlabelled edge=1 resolved by executable nl_hint Tap the first row. Interactions navigation=1 action=1 unresolved=0 ownerless=0. XML/onClick and setOnClickListener inventory cannot prove every runtime event; code-built widgets not extracted (widgets=0)."
+      }
+    }
+  },
+  "outbox_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/outbox/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-discover.utg_static-1.json"
+}

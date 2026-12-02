@@ -1,0 +1,79 @@
+{
+  "status": "failed",
+  "reason": "The default static page driver selected the sibling VCI application and merged both applications into the VP campaign. VP navigation is attributed to VCI nodes and VP detail page has no incoming edge. Continuing would use the wrong page scope.",
+  "expected_app_module": ":vpapp",
+  "expected_package": "eu.eudi.bench.openid4vp",
+  "detected_package": "eu.eudi.bench.openid4vci",
+  "source_project": "/Volumes/AndroidDev/Projects/eudi-bench",
+  "graph_nodes": [
+    {
+      "id": "activity:MainActivity",
+      "label": "MainActivity",
+      "entry": true,
+      "declared_at": "vciapp/src/main/AndroidManifest.xml"
+    },
+    {
+      "id": "activity:ApiActivity",
+      "label": "ApiActivity",
+      "entry": null,
+      "declared_at": "vciapp/src/main/AndroidManifest.xml"
+    },
+    {
+      "id": "activity:bench.openid4vp.ui.MainActivity",
+      "label": "MainActivity",
+      "entry": true,
+      "declared_at": "vpapp/src/main/AndroidManifest.xml"
+    },
+    {
+      "id": "activity:bench.openid4vp.ui.ApiActivity",
+      "label": "ApiActivity",
+      "entry": null,
+      "declared_at": "vpapp/src/main/AndroidManifest.xml"
+    }
+  ],
+  "graph_edges": [
+    {
+      "source": "activity:MainActivity",
+      "target": "activity:ApiActivity",
+      "mechanism": "startActivity-explicit",
+      "trigger": "onClick@shared/Activities.kt:49",
+      "guard": null,
+      "args": {
+        "source_resolved_by": "graph-node-class"
+      },
+      "provenance": "static:homegraph",
+      "confidence": 1.0,
+      "status": "static-only"
+    },
+    {
+      "source": "activity:MainActivity",
+      "target": "activity:ApiActivity",
+      "mechanism": "startActivity-explicit",
+      "trigger": "onClick@vciapp/src/main/kotlin/Activities.kt:49",
+      "guard": null,
+      "args": {
+        "source_resolved_by": "graph-node-class"
+      },
+      "provenance": "static:homegraph",
+      "confidence": 1.0,
+      "status": "static-only"
+    },
+    {
+      "source": "activity:MainActivity",
+      "target": "activity:ApiActivity",
+      "mechanism": "startActivity-explicit",
+      "trigger": "onClick@vpapp/src/main/kotlin/Activities.kt:49",
+      "guard": null,
+      "args": {
+        "source_resolved_by": "graph-node-class"
+      },
+      "provenance": "static:homegraph",
+      "confidence": 1.0,
+      "status": "static-only"
+    }
+  ],
+  "driver_phase": "awaiting_answers",
+  "review_state": "not_confirmed",
+  "tool_files_modified": false,
+  "recommended_preparation": "Provide two independent Android source project roots, each containing one application, its matching protocol source and API assets; build/validate both before rerunning the unchanged HomeTransPro workflow."
+}

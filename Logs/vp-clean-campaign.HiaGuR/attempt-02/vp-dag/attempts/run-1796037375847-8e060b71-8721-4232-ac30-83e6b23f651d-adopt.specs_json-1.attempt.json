@@ -1,0 +1,25 @@
+{
+  "attempt_id": "run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d:adopt.specs_json:1",
+  "file_id": "run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d-adopt.specs_json-1",
+  "node": "adopt.specs_json",
+  "index": 1,
+  "generation": 0,
+  "status": "done",
+  "started_at": "2026-11-30T12:12:27.640Z",
+  "request_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-02/vp-dag/attempts/run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d-adopt.specs_json-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-02/vp-dag/attempts/run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d-adopt.specs_json-1.result.json",
+  "attempt_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-02/vp-dag/attempts/run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d-adopt.specs_json-1.attempt.json",
+  "updated_at": "2026-11-30T12:12:27.709Z",
+  "stdout": "",
+  "stderr": "",
+  "result": {
+    "attempt_id": "run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d:adopt.specs_json:1",
+    "set_vars": {
+      "SPECS_JSON": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/app-migrate/reqgen/run-20261130-114939/generation/pages/specs.json"
+    },
+    "status": "done",
+    "evidence": {
+      "kind": "adopt_specs"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="when authorization request comes through redirects" tests="23" skipped="0" failures="0" errors="0" timestamp="2026-11-30T12:36:07.225Z" hostname="local-user" time="0.125">
+  <properties/>
+  <testcase name="if no common ground between wallet and verifier on non query requested vp_formats resolution succeeds()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.003"/>
+  <testcase name="error dispatch with client URI mismatch should be non-dispatchable()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.005"/>
+  <testcase name="vp token auth request()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.003"/>
+  <testcase name="resolution success with client id prefix redirect_uri, response mode fragment and no redirect_uri()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.002"/>
+  <testcase name="common ground on msoMdoc vp_format includes only common algorithms()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.002"/>
+  <testcase name="if client_id is missing reject the request()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.002"/>
+  <testcase name="JAR auth request, request passed as JWT, verified with pre-registered client prefix()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.011"/>
+  <testcase name="nonce validation()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.002"/>
+  <testcase name="common ground on dc+sd-jwt vp_format includes only common algorithms()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.002"/>
+  <testcase name="response type provided is miss-spelled()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.002"/>
+  <testcase name="resolution failure with client id prefix redirect_uri, response mode fragment and redirect_uri mismatch()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.002"/>
+  <testcase name="resolution failure with client id prefix redirect_uri, response mode direct_post and response_uri mismatch()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.002"/>
+  <testcase name="error dispatch with valid HTTPS URI should be dispatchable under AllClients policy()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.001"/>
+  <testcase name="error dispatch with non-HTTPS redirect_uri should be non-dispatchable()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.001"/>
+  <testcase name="if response_mode does not require encryption, related client_metadata are not mandatory to be provided()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.001"/>
+  <testcase name="JAR auth request, request passed as JWT, verified with x509_san_dns prefix()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.011"/>
+  <testcase name="error dispatch with non-HTTPS response_uri should be non-dispatchable()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.002"/>
+  <testcase name="invalid client metadata - no vp_formats()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.001"/>
+  <testcase name="resolution success with client id prefix redirect_uri, response mode direct_post and no response_uri()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.051"/>
+  <testcase name="error dispatch with both redirect_uri and response_uri should be non-dispatchable()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.002"/>
+  <testcase name="if no common ground on wallet and verifier vp_formats resolution fails with ClientVpFormatsNotSupportedFromWallet()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.002"/>
+  <testcase name="if no client metadata provided no vpFormats are included in the resolved authorization request()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.0"/>
+  <testcase name="JAR auth request, request passed as JWT, verified with x509_hash prefix()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverRedirectsTest" time="0.011"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,127 @@
+{
+  "schema": "spec_pipeline_state/v2",
+  "config": {
+    "specs_json": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/reqgen/run-20261123-135747/generation/pages/specs.json",
+    "specs_json_sha256": "74012668237d7f37e8388daa5e24e0d09ae7b92917a1afc5d2d0aef3b210c3e3",
+    "android": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench",
+    "hmos": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony",
+    "design_dir": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/spec_design",
+    "engine": "homegraph",
+    "engine_mode": "auto",
+    "docs_mode": "skill",
+    "mvvm_mode": true,
+    "max_rounds_review": 2,
+    "grouping": "dir",
+    "wave_width": 10,
+    "design_granularity": "chunk",
+    "max_scenarios_per_chunk": 32,
+    "wiring_files": [
+      "AppScope/resources/base/element/string.json",
+      "common/platform/Index.ets",
+      "common/platform/oh-package.json5",
+      "common/platform/src/main/module.json5",
+      "common/platform/src/main/resources/base/element/float.json",
+      "common/platform/src/main/resources/base/element/string.json",
+      "common/platform/src/ohosTest/module.json5",
+      "features/apibench/Index.ets",
+      "features/apibench/oh-package-lock.json5",
+      "features/apibench/oh-package.json5",
+      "features/apibench/src/main/module.json5",
+      "features/apibench/src/main/resources/base/element/float.json",
+      "features/apibench/src/main/resources/base/element/string.json",
+      "features/apibench/src/ohosTest/module.json5",
+      "features/openidpresentation/Index.ets",
+      "features/openidpresentation/oh-package-lock.json5",
+      "features/openidpresentation/oh-package.json5",
+      "features/openidpresentation/src/main/module.json5",
+      "features/openidpresentation/src/main/resources/base/element/float.json",
+      "features/openidpresentation/src/main/resources/base/element/string.json",
+      "features/openidpresentation/src/ohosTest/module.json5",
+      "oh-package-lock.json5",
+      "oh-package.json5",
+      "products/entry/oh-package-lock.json5",
+      "products/entry/oh-package.json5",
+      "products/entry/src/main/ets/applicationability/ApplicationAbility.ets",
+      "products/entry/src/main/ets/pages/Index.ets",
+      "products/entry/src/main/module.json5",
+      "products/entry/src/main/resources/base/element/color.json",
+      "products/entry/src/main/resources/base/element/float.json",
+      "products/entry/src/main/resources/base/element/string.json",
+      "products/entry/src/main/resources/base/profile/main_pages.json",
+      "products/entry/src/ohosTest/module.json5"
+    ],
+    "wiring_compact": "- Categorical rules (any matching file): Index.ets, module.json5, oh-package*.json5, main_pages.json, route_map.json, resources/**/element/*.json (all locale variants)\n- Discrete entries: products/entry/src/main/ets/applicationability/ApplicationAbility.ets\n- lock files: features/apibench/oh-package-lock.json5, features/openidpresentation/oh-package-lock.json5, oh-package-lock.json5, products/entry/oh-package-lock.json5 — never edited, no wiring rows (the build regenerates them)",
+    "state_docs_mode": "available",
+    "api_docs_mode": "available",
+    "shared_layer": "auto",
+    "source_kind": "android",
+    "campaign_id": "b4992920-2d8d-430f-8fa1-aa22c1644c45",
+    "deveco_home": "/Applications/DevEco-Studio.app/Contents"
+  },
+  "groups": [
+    {
+      "G": 1,
+      "group_id": "g01-vpapp",
+      "merged_spec": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/spec_group_1/merged_spec.md",
+      "chunks": [
+        {
+          "spec_ids": [
+            1
+          ],
+          "scenario_count": 6,
+          "oversized": false,
+          "spec_file": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/spec_group_1/chunk_1_spec.md",
+          "design_file": "SPEC_DESIGN_G1_c1.md",
+          "ui_sequence": "",
+          "status": "pending"
+        },
+        {
+          "spec_ids": [
+            2
+          ],
+          "scenario_count": 201,
+          "oversized": true,
+          "spec_file": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/spec_group_1/chunk_2_spec.md",
+          "design_file": "SPEC_DESIGN_G1_c2.md",
+          "ui_sequence": "",
+          "status": "pending"
+        }
+      ],
+      "status": "pending",
+      "wave": 1,
+      "commit": null
+    }
+  ],
+  "specs": [
+    {
+      "so-id": 1,
+      "index": 1,
+      "spec_file": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/reqgen/run-20261123-135747/generation/pages/g01-vpapp/公开能力浏览搜索与详情导航-SPEC.md",
+      "spec_stem": "公开能力浏览搜索与详情导航-SPEC",
+      "ui_sequence": "",
+      "group": 1,
+      "status": "pending",
+      "stage": null,
+      "design_file": null,
+      "commit": null,
+      "start_ts": null,
+      "end_ts": null,
+      "note": null
+    },
+    {
+      "so-id": 2,
+      "index": 2,
+      "spec_file": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/reqgen/run-20261123-135747/generation/pages/g01-vpapp/公开能力输入执行及凭证展示协议-SPEC.md",
+      "spec_stem": "公开能力输入执行及凭证展示协议-SPEC",
+      "ui_sequence": "",
+      "group": 1,
+      "status": "pending",
+      "stage": null,
+      "design_file": null,
+      "commit": null,
+      "start_ts": null,
+      "end_ts": null,
+      "note": null
+    }
+  ]
+}

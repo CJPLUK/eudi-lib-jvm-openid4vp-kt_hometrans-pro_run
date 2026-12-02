@@ -1,0 +1,54 @@
+{
+  "schema": "spec_group_plan/v2",
+  "generated_at": "2026-11-27T14:43:18.872Z",
+  "config": {
+    "specs_json": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/reqgen/run-20261127-143221/generation/pages/specs.json",
+    "specs_json_sha256": "6fbc5aa4452d6f27ac83b8dbfdfc4e97373cd37799beda598e8d81b5c40f6322",
+    "hmos": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei",
+    "design_dir": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/spec_design",
+    "grouping": "dir",
+    "design_granularity": "chunk",
+    "max_scenarios_per_chunk": 32
+  },
+  "groups": [
+    {
+      "G": 1,
+      "group_id": "g01-vpapp",
+      "specs": [
+        {
+          "so_id": 1,
+          "index": 1,
+          "spec_file": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/reqgen/run-20261127-143221/generation/pages/g01-vpapp/公开调用目录与搜索-SPEC.md",
+          "spec_stem": "公开调用目录与搜索-SPEC",
+          "ui_sequence": "",
+          "scenarios": 6
+        },
+        {
+          "so_id": 2,
+          "index": 2,
+          "spec_file": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/reqgen/run-20261127-143221/generation/pages/g01-vpapp/公开调用参数与结果-SPEC.md",
+          "spec_stem": "公开调用参数与结果-SPEC",
+          "ui_sequence": "",
+          "scenarios": 18
+        }
+      ],
+      "total_scenarios": 24,
+      "group_ui_sequence": "",
+      "merged_spec": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/spec_group_1/merged_spec.md",
+      "chunks": [
+        {
+          "spec_ids": [
+            1,
+            2
+          ],
+          "scenario_count": 24,
+          "oversized": false,
+          "spec_file": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/spec_group_1/chunk_1_spec.md",
+          "design_file": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/spec_design/SPEC_DESIGN_G1_c1.md",
+          "ui_sequence": ""
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

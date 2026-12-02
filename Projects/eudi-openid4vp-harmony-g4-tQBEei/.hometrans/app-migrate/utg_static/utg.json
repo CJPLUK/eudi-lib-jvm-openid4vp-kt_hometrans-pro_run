@@ -1,0 +1,69 @@
+{
+  "directed": true,
+  "multigraph": true,
+  "nodes": [
+    {
+      "id": "activity:MainActivity",
+      "kind": "activity",
+      "name": "MainActivity",
+      "label": "MainActivity",
+      "fqn": "bench.openid4vp.ui.MainActivity",
+      "declared_at": "vpapp/src/main/AndroidManifest.xml",
+      "provenance": "static:manifest",
+      "confidence": 1.0,
+      "exported": true,
+      "is_launcher": true,
+      "deep_links": [],
+      "launch_hint": {
+        "is_launcher": true,
+        "exported": true,
+        "actions": [],
+        "deep_links": []
+      },
+      "entry": true,
+      "entry_kind": "launcher",
+      "launch": {
+        "type": "component",
+        "component_fqn": "bench.openid4vp.ui.MainActivity"
+      },
+      "status": "static-only",
+      "slug": "activity_MainActivity"
+    },
+    {
+      "id": "activity:ApiActivity",
+      "kind": "activity",
+      "name": "ApiActivity",
+      "label": "ApiActivity",
+      "fqn": "bench.openid4vp.ui.ApiActivity",
+      "declared_at": "vpapp/src/main/AndroidManifest.xml",
+      "provenance": "static:manifest",
+      "confidence": 1.0,
+      "exported": false,
+      "is_launcher": false,
+      "deep_links": [],
+      "launch_hint": {
+        "is_launcher": false,
+        "exported": false,
+        "actions": [],
+        "deep_links": []
+      },
+      "status": "static-only",
+      "slug": "activity_ApiActivity"
+    }
+  ],
+  "links": [
+    {
+      "source": "activity:MainActivity",
+      "target": "activity:ApiActivity",
+      "mechanism": "startActivity-explicit",
+      "trigger": "onClick@vpapp/src/main/kotlin/Activities.kt:50",
+      "guard": null,
+      "args": {
+        "source_resolved_by": "graph-node-class"
+      },
+      "provenance": "static:homegraph",
+      "confidence": 1.0,
+      "status": "static-only"
+    }
+  ]
+}

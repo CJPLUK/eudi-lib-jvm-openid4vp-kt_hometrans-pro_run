@@ -1,0 +1,2634 @@
+{
+  "schema_version": "behavior-ledger-v3",
+  "profile": {
+    "id": "static-source-v2",
+    "interaction_rules": "interaction-rules-v2",
+    "composition_depth": 3
+  },
+  "snapshot_digest": "61a02245520d1cdb215620c0120cc7eed02b006850ed67c77b9d92f84dff7927",
+  "composition_roots": [
+    "vpapp/src/main/kotlin/Activities.kt"
+  ],
+  "source_units": [
+    {
+      "id": "su_6dec757fa321ec566ca4f8e58cc4b02386d7c3d5d14ae6b77c3f3027b55c81ce",
+      "role": "shared-content",
+      "locator": "openid4vp/build.gradle.kts",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "45e8006fc34e95a3d792cb1ea269597c5bdcd6c29f4d59195335350c3ce4c832",
+      "line_count": 145,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "fab9c47d105bb97574c76c4e698dd1ed028d70e49ded2dd240b5f16d239fd20b",
+      "line_count": 733,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "9ed9ac76daaf739c854b94a1c7547240c558e3399caf92431411d7cfec3c491d",
+      "line_count": 625,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "e71c98c2b2f11af7b5bc589edd2942064ee5c6d8d7fb353037b3252ae0e6c50b",
+      "line_count": 37,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "60c16a0dad8f81abe0f487e0461e0f4b54ea478152b5fd8ed1fc74908f37239a",
+      "line_count": 172,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "d007a410f61a4e8a90ed54cd5abf7575c8a3be838b83de4b8868bf2009a39ce0",
+      "line_count": 129,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "48364a1a3548d64228d64dcfe7a9a1d98057ebf4423f85e0a6c8ccf2035f866d",
+      "line_count": 430,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Util.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "cc463db278982a35fad41c15fb3fd459cf7531f627f6d54ec03ba2aff2a1c1f9",
+      "line_count": 28,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "1f87a840e18e62690d1967d8849c086d7cdda2d41f3c4ed74fb30ff34bfcb018",
+      "line_count": 244,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "a8605d2d1655cf9f3948efeed6e07454d47b948b63a93ca5132eb2022c895fc5",
+      "line_count": 583,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "8cb0f5aaeaf4c86dc5c76b645ddc8b8920a6d422c02c0f3d7c2fb97bf14a62b5",
+      "line_count": 21,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/JWSAlgorithmSerializer.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "e09b60f964e0615a14d63b3f8f251633915ccc96207cddd9b110e13ab2dee22a",
+      "line_count": 38,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Json.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "cf6f04a39d3b28489377c53686fb495b11ddb5c9653ddc2e1ebdc14c19bd526f",
+      "line_count": 54,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "6e560cdf7574d079c99af664598997a03de52b1a733b8fa2f28a1320d0d36c2b",
+      "line_count": 167,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/ResultOps.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "8d9827b1c98ad99ff214d54e6035c989cd5842f2476a01ef0f241a61fcaaf853",
+      "line_count": 49,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/AuthorizationRequest.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "ce0c5fda9d6840cba905401c36d35212d0f11db0a7f8db6b0e61a5bc245e4ea7",
+      "line_count": 87,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "27423fe331cdeec2756f0bfc1e1233e69f7fd4495fa7e54693e532e0dcf363c8",
+      "line_count": 278,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "0613b5198d9827c7ab434a6b62246accd8d42ffe3ea557ee027e05e942f894c8",
+      "line_count": 127,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "083ea2a3da6b3b9cc45c4bb324b23c359f7fbadb07a7e511db66d12eab911ea1",
+      "line_count": 475,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "54b30321b1777295c2d00dbe0dab7dcaea0c06c13b51fae7e18cc4238fafb994",
+      "line_count": 588,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "ec80e8e2bc5ea39e51edc82fdb67c106774f769ba0140e00eef3e229b3ea5f60",
+      "line_count": 269,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "feae1146f1b45ff15fb1f71a81d2cb907616f76c7a61f1d835e2cbcc0fcf8e26",
+      "line_count": 509,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/UriSupport.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "ac286c6a470303c4e33536ac041e239b7e248046b94244688461c3238df37f55",
+      "line_count": 56,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "fff5e2a800be992368efee2b50aec2f3ba9208f1238f6ab1b1b2e4443285f7a9",
+      "line_count": 276,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+      "role": "shared-content",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "a58c66e0b6861305dbbd1c058c7dcbb43d5edb86d64e70bbcae2f958a3a98ae1",
+      "line_count": 159,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+      "role": "shared-content",
+      "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/ClientTest.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "3de61e1098ff698271c65b46f76f284a3578d05283c128124aca3db72446b046",
+      "line_count": 43,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+      "role": "shared-content",
+      "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "4560e16a207ffe593ac95e38b08d7f78299cd5e88ee3a2abe9f601678469b8c1",
+      "line_count": 534,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+      "role": "shared-content",
+      "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/HttpClient.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "3d8add144ad425813d71c0bc22e7d1b9d4d0eeb584eaf98e1e52664aace46290",
+      "line_count": 93,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+      "role": "shared-content",
+      "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcherTest.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "bd9c828167fca9ffcd8c5f0da154e6dafadc5ff69aaecc8b10db55af78623e31",
+      "line_count": 411,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_2b6772e7abab1cec2c3f48e2cebff398b0efac443f556bc44080771d17d5b936",
+      "role": "required-evidence",
+      "locator": "vpapp/src/main/AndroidManifest.xml",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "adcfab22790820769adaa8e3d0ef1597532f10933ab4bc67601d0f28ff638c32",
+      "line_count": 1,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+      "role": "page-body",
+      "locator": "vpapp/src/main/kotlin/Activities.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "67b1e50a44c1e456a29653e2434118cbcc0880ed8e956f563edda7ef519f1743",
+      "line_count": 131,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+      "role": "shared-content",
+      "locator": "vpapp/src/main/kotlin/BenchBindings0.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "e8c3ab78648355fa630b16c054f572e4075a5192db005c8205e0d71a4b15bea5",
+      "line_count": 471,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+      "role": "shared-content",
+      "locator": "vpapp/src/main/kotlin/BenchBindings8.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "01239d6c3df20abd5a712db320f8feb3d90e05fe51b6d3fe3634047b4922c2f9",
+      "line_count": 54,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+      "role": "shared-content",
+      "locator": "vpapp/src/main/kotlin/Catalog.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "8a5358760f7ec0679ac5c99baf0947483a5aab58d4e612a7c599f58c15390b2f",
+      "line_count": 3,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+      "role": "shared-content",
+      "locator": "vpapp/src/main/kotlin/Runtime.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "ae90ccec09e10ca6e6db5e518a6def4e5563d70c64825ebf2e42c79bb566f330",
+      "line_count": 144,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+      "role": "shared-content",
+      "locator": "vpapp/src/main/kotlin/TypeCatalog.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "4fbe7a5c979d5e5e085326516697f05592edb0b7b3179e919c186f195adbaa11",
+      "line_count": 230,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+      "role": "shared-content",
+      "locator": "vpapp/src/test/kotlin/bench/ClaimBindingTests.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "aa130681ac3341f01678d88e336cee7d5673ed5db93b81570718bcd65ef48614",
+      "line_count": 99,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+      "role": "shared-content",
+      "locator": "vpapp/src/test/kotlin/bench/P1PresentationContractsTest.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "d5ab12a4bff09a223e0d68b6278b322a4e4f6d3b332548035608dcfc94cfbf0b",
+      "line_count": 214,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+      "role": "shared-content",
+      "locator": "vpapp/src/test/kotlin/bench/P1PresentationProtocolTest.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "af7436ff2187724b90882aa46d6ba2f707e263bc361a8317f21bbd219befca43",
+      "line_count": 251,
+      "unknown_reasons": []
+    },
+    {
+      "id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+      "role": "shared-content",
+      "locator": "vpapp/src/test/kotlin/bench/PublicApiTest.kt",
+      "read_status": "read",
+      "profile_status": "review-required",
+      "content_digest": "acda8aeaf5f68ff0df8eb5dccf523c5a2fb572416331fe9ee19edb39de21b2f1",
+      "line_count": 28,
+      "unknown_reasons": []
+    }
+  ],
+  "current_snapshot": {
+    "profile_id": "static-source-v2",
+    "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+    "source_units": [
+      {
+        "id": "su_6dec757fa321ec566ca4f8e58cc4b02386d7c3d5d14ae6b77c3f3027b55c81ce",
+        "role": "shared-content",
+        "locator": "openid4vp/build.gradle.kts",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "45e8006fc34e95a3d792cb1ea269597c5bdcd6c29f4d59195335350c3ce4c832",
+        "line_count": 145,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "fab9c47d105bb97574c76c4e698dd1ed028d70e49ded2dd240b5f16d239fd20b",
+        "line_count": 733,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "9ed9ac76daaf739c854b94a1c7547240c558e3399caf92431411d7cfec3c491d",
+        "line_count": 625,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "e71c98c2b2f11af7b5bc589edd2942064ee5c6d8d7fb353037b3252ae0e6c50b",
+        "line_count": 37,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "60c16a0dad8f81abe0f487e0461e0f4b54ea478152b5fd8ed1fc74908f37239a",
+        "line_count": 172,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "d007a410f61a4e8a90ed54cd5abf7575c8a3be838b83de4b8868bf2009a39ce0",
+        "line_count": 129,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "48364a1a3548d64228d64dcfe7a9a1d98057ebf4423f85e0a6c8ccf2035f866d",
+        "line_count": 430,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Util.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "cc463db278982a35fad41c15fb3fd459cf7531f627f6d54ec03ba2aff2a1c1f9",
+        "line_count": 28,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "1f87a840e18e62690d1967d8849c086d7cdda2d41f3c4ed74fb30ff34bfcb018",
+        "line_count": 244,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "a8605d2d1655cf9f3948efeed6e07454d47b948b63a93ca5132eb2022c895fc5",
+        "line_count": 583,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "8cb0f5aaeaf4c86dc5c76b645ddc8b8920a6d422c02c0f3d7c2fb97bf14a62b5",
+        "line_count": 21,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/JWSAlgorithmSerializer.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "e09b60f964e0615a14d63b3f8f251633915ccc96207cddd9b110e13ab2dee22a",
+        "line_count": 38,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Json.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "cf6f04a39d3b28489377c53686fb495b11ddb5c9653ddc2e1ebdc14c19bd526f",
+        "line_count": 54,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "6e560cdf7574d079c99af664598997a03de52b1a733b8fa2f28a1320d0d36c2b",
+        "line_count": 167,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/ResultOps.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "8d9827b1c98ad99ff214d54e6035c989cd5842f2476a01ef0f241a61fcaaf853",
+        "line_count": 49,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/AuthorizationRequest.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "ce0c5fda9d6840cba905401c36d35212d0f11db0a7f8db6b0e61a5bc245e4ea7",
+        "line_count": 87,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "27423fe331cdeec2756f0bfc1e1233e69f7fd4495fa7e54693e532e0dcf363c8",
+        "line_count": 278,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "0613b5198d9827c7ab434a6b62246accd8d42ffe3ea557ee027e05e942f894c8",
+        "line_count": 127,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "083ea2a3da6b3b9cc45c4bb324b23c359f7fbadb07a7e511db66d12eab911ea1",
+        "line_count": 475,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "54b30321b1777295c2d00dbe0dab7dcaea0c06c13b51fae7e18cc4238fafb994",
+        "line_count": 588,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "ec80e8e2bc5ea39e51edc82fdb67c106774f769ba0140e00eef3e229b3ea5f60",
+        "line_count": 269,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "feae1146f1b45ff15fb1f71a81d2cb907616f76c7a61f1d835e2cbcc0fcf8e26",
+        "line_count": 509,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/UriSupport.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "ac286c6a470303c4e33536ac041e239b7e248046b94244688461c3238df37f55",
+        "line_count": 56,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "fff5e2a800be992368efee2b50aec2f3ba9208f1238f6ab1b1b2e4443285f7a9",
+        "line_count": 276,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+        "role": "shared-content",
+        "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "a58c66e0b6861305dbbd1c058c7dcbb43d5edb86d64e70bbcae2f958a3a98ae1",
+        "line_count": 159,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+        "role": "shared-content",
+        "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/ClientTest.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "3de61e1098ff698271c65b46f76f284a3578d05283c128124aca3db72446b046",
+        "line_count": 43,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+        "role": "shared-content",
+        "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "4560e16a207ffe593ac95e38b08d7f78299cd5e88ee3a2abe9f601678469b8c1",
+        "line_count": 534,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+        "role": "shared-content",
+        "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/HttpClient.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "3d8add144ad425813d71c0bc22e7d1b9d4d0eeb584eaf98e1e52664aace46290",
+        "line_count": 93,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+        "role": "shared-content",
+        "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcherTest.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "bd9c828167fca9ffcd8c5f0da154e6dafadc5ff69aaecc8b10db55af78623e31",
+        "line_count": 411,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_2b6772e7abab1cec2c3f48e2cebff398b0efac443f556bc44080771d17d5b936",
+        "role": "required-evidence",
+        "locator": "vpapp/src/main/AndroidManifest.xml",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "adcfab22790820769adaa8e3d0ef1597532f10933ab4bc67601d0f28ff638c32",
+        "line_count": 1,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+        "role": "page-body",
+        "locator": "vpapp/src/main/kotlin/Activities.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "67b1e50a44c1e456a29653e2434118cbcc0880ed8e956f563edda7ef519f1743",
+        "line_count": 131,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+        "role": "shared-content",
+        "locator": "vpapp/src/main/kotlin/BenchBindings0.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "e8c3ab78648355fa630b16c054f572e4075a5192db005c8205e0d71a4b15bea5",
+        "line_count": 471,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+        "role": "shared-content",
+        "locator": "vpapp/src/main/kotlin/BenchBindings8.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "01239d6c3df20abd5a712db320f8feb3d90e05fe51b6d3fe3634047b4922c2f9",
+        "line_count": 54,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+        "role": "shared-content",
+        "locator": "vpapp/src/main/kotlin/Catalog.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "8a5358760f7ec0679ac5c99baf0947483a5aab58d4e612a7c599f58c15390b2f",
+        "line_count": 3,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+        "role": "shared-content",
+        "locator": "vpapp/src/main/kotlin/Runtime.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "ae90ccec09e10ca6e6db5e518a6def4e5563d70c64825ebf2e42c79bb566f330",
+        "line_count": 144,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+        "role": "shared-content",
+        "locator": "vpapp/src/main/kotlin/TypeCatalog.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "4fbe7a5c979d5e5e085326516697f05592edb0b7b3179e919c186f195adbaa11",
+        "line_count": 230,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+        "role": "shared-content",
+        "locator": "vpapp/src/test/kotlin/bench/ClaimBindingTests.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "aa130681ac3341f01678d88e336cee7d5673ed5db93b81570718bcd65ef48614",
+        "line_count": 99,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+        "role": "shared-content",
+        "locator": "vpapp/src/test/kotlin/bench/P1PresentationContractsTest.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "d5ab12a4bff09a223e0d68b6278b322a4e4f6d3b332548035608dcfc94cfbf0b",
+        "line_count": 214,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+        "role": "shared-content",
+        "locator": "vpapp/src/test/kotlin/bench/P1PresentationProtocolTest.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "af7436ff2187724b90882aa46d6ba2f707e263bc361a8317f21bbd219befca43",
+        "line_count": 251,
+        "unknown_reasons": []
+      },
+      {
+        "id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+        "role": "shared-content",
+        "locator": "vpapp/src/test/kotlin/bench/PublicApiTest.kt",
+        "read_status": "read",
+        "profile_status": "review-required",
+        "content_digest": "acda8aeaf5f68ff0df8eb5dccf523c5a2fb572416331fe9ee19edb39de21b2f1",
+        "line_count": 28,
+        "unknown_reasons": []
+      }
+    ]
+  },
+  "snapshot_history": [
+    {
+      "profile_id": "static-source-v2",
+      "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+      "source_units": [
+        {
+          "id": "su_6dec757fa321ec566ca4f8e58cc4b02386d7c3d5d14ae6b77c3f3027b55c81ce",
+          "role": "shared-content",
+          "locator": "openid4vp/build.gradle.kts",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "45e8006fc34e95a3d792cb1ea269597c5bdcd6c29f4d59195335350c3ce4c832",
+          "line_count": 145,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "fab9c47d105bb97574c76c4e698dd1ed028d70e49ded2dd240b5f16d239fd20b",
+          "line_count": 733,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "9ed9ac76daaf739c854b94a1c7547240c558e3399caf92431411d7cfec3c491d",
+          "line_count": 625,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "e71c98c2b2f11af7b5bc589edd2942064ee5c6d8d7fb353037b3252ae0e6c50b",
+          "line_count": 37,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "60c16a0dad8f81abe0f487e0461e0f4b54ea478152b5fd8ed1fc74908f37239a",
+          "line_count": 172,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "d007a410f61a4e8a90ed54cd5abf7575c8a3be838b83de4b8868bf2009a39ce0",
+          "line_count": 129,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "48364a1a3548d64228d64dcfe7a9a1d98057ebf4423f85e0a6c8ccf2035f866d",
+          "line_count": 430,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Util.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "cc463db278982a35fad41c15fb3fd459cf7531f627f6d54ec03ba2aff2a1c1f9",
+          "line_count": 28,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "1f87a840e18e62690d1967d8849c086d7cdda2d41f3c4ed74fb30ff34bfcb018",
+          "line_count": 244,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "a8605d2d1655cf9f3948efeed6e07454d47b948b63a93ca5132eb2022c895fc5",
+          "line_count": 583,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "8cb0f5aaeaf4c86dc5c76b645ddc8b8920a6d422c02c0f3d7c2fb97bf14a62b5",
+          "line_count": 21,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/JWSAlgorithmSerializer.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "e09b60f964e0615a14d63b3f8f251633915ccc96207cddd9b110e13ab2dee22a",
+          "line_count": 38,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Json.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "cf6f04a39d3b28489377c53686fb495b11ddb5c9653ddc2e1ebdc14c19bd526f",
+          "line_count": 54,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "6e560cdf7574d079c99af664598997a03de52b1a733b8fa2f28a1320d0d36c2b",
+          "line_count": 167,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/ResultOps.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "8d9827b1c98ad99ff214d54e6035c989cd5842f2476a01ef0f241a61fcaaf853",
+          "line_count": 49,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/AuthorizationRequest.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "ce0c5fda9d6840cba905401c36d35212d0f11db0a7f8db6b0e61a5bc245e4ea7",
+          "line_count": 87,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "27423fe331cdeec2756f0bfc1e1233e69f7fd4495fa7e54693e532e0dcf363c8",
+          "line_count": 278,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "0613b5198d9827c7ab434a6b62246accd8d42ffe3ea557ee027e05e942f894c8",
+          "line_count": 127,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "083ea2a3da6b3b9cc45c4bb324b23c359f7fbadb07a7e511db66d12eab911ea1",
+          "line_count": 475,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "54b30321b1777295c2d00dbe0dab7dcaea0c06c13b51fae7e18cc4238fafb994",
+          "line_count": 588,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "ec80e8e2bc5ea39e51edc82fdb67c106774f769ba0140e00eef3e229b3ea5f60",
+          "line_count": 269,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "feae1146f1b45ff15fb1f71a81d2cb907616f76c7a61f1d835e2cbcc0fcf8e26",
+          "line_count": 509,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/UriSupport.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "ac286c6a470303c4e33536ac041e239b7e248046b94244688461c3238df37f55",
+          "line_count": 56,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "fff5e2a800be992368efee2b50aec2f3ba9208f1238f6ab1b1b2e4443285f7a9",
+          "line_count": 276,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+          "role": "shared-content",
+          "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "a58c66e0b6861305dbbd1c058c7dcbb43d5edb86d64e70bbcae2f958a3a98ae1",
+          "line_count": 159,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+          "role": "shared-content",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/ClientTest.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "3de61e1098ff698271c65b46f76f284a3578d05283c128124aca3db72446b046",
+          "line_count": 43,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+          "role": "shared-content",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "4560e16a207ffe593ac95e38b08d7f78299cd5e88ee3a2abe9f601678469b8c1",
+          "line_count": 534,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+          "role": "shared-content",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/HttpClient.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "3d8add144ad425813d71c0bc22e7d1b9d4d0eeb584eaf98e1e52664aace46290",
+          "line_count": 93,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+          "role": "shared-content",
+          "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcherTest.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "bd9c828167fca9ffcd8c5f0da154e6dafadc5ff69aaecc8b10db55af78623e31",
+          "line_count": 411,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_2b6772e7abab1cec2c3f48e2cebff398b0efac443f556bc44080771d17d5b936",
+          "role": "required-evidence",
+          "locator": "vpapp/src/main/AndroidManifest.xml",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "adcfab22790820769adaa8e3d0ef1597532f10933ab4bc67601d0f28ff638c32",
+          "line_count": 1,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+          "role": "page-body",
+          "locator": "vpapp/src/main/kotlin/Activities.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "67b1e50a44c1e456a29653e2434118cbcc0880ed8e956f563edda7ef519f1743",
+          "line_count": 131,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+          "role": "shared-content",
+          "locator": "vpapp/src/main/kotlin/BenchBindings0.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "e8c3ab78648355fa630b16c054f572e4075a5192db005c8205e0d71a4b15bea5",
+          "line_count": 471,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+          "role": "shared-content",
+          "locator": "vpapp/src/main/kotlin/BenchBindings8.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "01239d6c3df20abd5a712db320f8feb3d90e05fe51b6d3fe3634047b4922c2f9",
+          "line_count": 54,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+          "role": "shared-content",
+          "locator": "vpapp/src/main/kotlin/Catalog.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "8a5358760f7ec0679ac5c99baf0947483a5aab58d4e612a7c599f58c15390b2f",
+          "line_count": 3,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+          "role": "shared-content",
+          "locator": "vpapp/src/main/kotlin/Runtime.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "ae90ccec09e10ca6e6db5e518a6def4e5563d70c64825ebf2e42c79bb566f330",
+          "line_count": 144,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+          "role": "shared-content",
+          "locator": "vpapp/src/main/kotlin/TypeCatalog.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "4fbe7a5c979d5e5e085326516697f05592edb0b7b3179e919c186f195adbaa11",
+          "line_count": 230,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+          "role": "shared-content",
+          "locator": "vpapp/src/test/kotlin/bench/ClaimBindingTests.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "aa130681ac3341f01678d88e336cee7d5673ed5db93b81570718bcd65ef48614",
+          "line_count": 99,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+          "role": "shared-content",
+          "locator": "vpapp/src/test/kotlin/bench/P1PresentationContractsTest.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "d5ab12a4bff09a223e0d68b6278b322a4e4f6d3b332548035608dcfc94cfbf0b",
+          "line_count": 214,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+          "role": "shared-content",
+          "locator": "vpapp/src/test/kotlin/bench/P1PresentationProtocolTest.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "af7436ff2187724b90882aa46d6ba2f707e263bc361a8317f21bbd219befca43",
+          "line_count": 251,
+          "unknown_reasons": []
+        },
+        {
+          "id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+          "role": "shared-content",
+          "locator": "vpapp/src/test/kotlin/bench/PublicApiTest.kt",
+          "read_status": "read",
+          "profile_status": "review-required",
+          "content_digest": "acda8aeaf5f68ff0df8eb5dccf523c5a2fb572416331fe9ee19edb39de21b2f1",
+          "line_count": 28,
+          "unknown_reasons": []
+        }
+      ]
+    }
+  ],
+  "inventory_status": "partial",
+  "unresolved_references": [
+    {
+      "referring_file": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+      "locator": "eu.europa.ec.eudi.openid4vp.SupportedClientIdPrefix.X509SanDns",
+      "target_node_id": "namespace:e577236b8916fb2348e2f5798570b1af",
+      "kind": "imports",
+      "line": 29,
+      "col": 0,
+      "status": "failed",
+      "reason": "unresolved-source-unit"
+    },
+    {
+      "referring_file": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+      "locator": "Base64",
+      "target_node_id": "method:7181544d79f83d904a3abc8b18cee347",
+      "kind": "references",
+      "line": 461,
+      "col": 48,
+      "status": "failed",
+      "reason": "unresolved-source-unit"
+    },
+    {
+      "referring_file": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+      "locator": "eu.europa.ec.eudi.openid4vp.SupportedClientIdPrefix.X509Hash",
+      "target_node_id": "namespace:e577236b8916fb2348e2f5798570b1af",
+      "kind": "imports",
+      "line": 28,
+      "col": 0,
+      "status": "failed",
+      "reason": "unresolved-source-unit"
+    },
+    {
+      "referring_file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+      "locator": "eu.europa.ec.eudi.openid4vp.internal.request.UnvalidatedRequest.JwtSecured.PassByReference",
+      "target_node_id": "namespace:a58b3d1230f1b2426a6cb1c5d200a361",
+      "kind": "imports",
+      "line": 23,
+      "col": 0,
+      "status": "failed",
+      "reason": "unresolved-source-unit"
+    },
+    {
+      "referring_file": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+      "locator": "Base64",
+      "target_node_id": "method:7181544d79f83d904a3abc8b18cee347",
+      "kind": "references",
+      "line": 461,
+      "col": 21,
+      "status": "failed",
+      "reason": "unresolved-source-unit"
+    },
+    {
+      "referring_file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+      "locator": "eu.europa.ec.eudi.openid4vp.internal.request.UnvalidatedRequest.JwtSecured.PassByValue",
+      "target_node_id": "namespace:a58b3d1230f1b2426a6cb1c5d200a361",
+      "kind": "imports",
+      "line": 24,
+      "col": 0,
+      "status": "failed",
+      "reason": "unresolved-source-unit"
+    }
+  ],
+  "interaction_scans": [
+    {
+      "source_unit_id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Util.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/JWSAlgorithmSerializer.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Json.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/ResultOps.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/AuthorizationRequest.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/UriSupport.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+      "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/ClientTest.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+      "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+      "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/HttpClient.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+      "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcherTest.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+      "locator": "vpapp/src/main/kotlin/Activities.kt",
+      "status": "ok",
+      "signal_count": 1,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+      "locator": "vpapp/src/main/kotlin/BenchBindings0.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+      "locator": "vpapp/src/main/kotlin/BenchBindings8.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+      "locator": "vpapp/src/main/kotlin/Catalog.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+      "locator": "vpapp/src/main/kotlin/Runtime.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+      "locator": "vpapp/src/main/kotlin/TypeCatalog.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+      "locator": "vpapp/src/test/kotlin/bench/ClaimBindingTests.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+      "locator": "vpapp/src/test/kotlin/bench/P1PresentationContractsTest.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+      "locator": "vpapp/src/test/kotlin/bench/P1PresentationProtocolTest.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+      "locator": "vpapp/src/test/kotlin/bench/PublicApiTest.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    }
+  ],
+  "lifecycle_scans": [
+    {
+      "source_unit_id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Util.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/JWSAlgorithmSerializer.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Json.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/ResultOps.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/AuthorizationRequest.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/UriSupport.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+      "locator": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+      "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/ClientTest.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+      "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+      "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/HttpClient.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+      "locator": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcherTest.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+      "locator": "vpapp/src/main/kotlin/Activities.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+      "locator": "vpapp/src/main/kotlin/BenchBindings0.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+      "locator": "vpapp/src/main/kotlin/BenchBindings8.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+      "locator": "vpapp/src/main/kotlin/Catalog.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+      "locator": "vpapp/src/main/kotlin/Runtime.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+      "locator": "vpapp/src/main/kotlin/TypeCatalog.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+      "locator": "vpapp/src/test/kotlin/bench/ClaimBindingTests.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+      "locator": "vpapp/src/test/kotlin/bench/P1PresentationContractsTest.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+      "locator": "vpapp/src/test/kotlin/bench/P1PresentationProtocolTest.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    },
+    {
+      "source_unit_id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+      "locator": "vpapp/src/test/kotlin/bench/PublicApiTest.kt",
+      "status": "ok",
+      "signal_count": 0,
+      "truncated": false
+    }
+  ],
+  "graph_evidence": {
+    "schema_version": "graph-evidence-v1",
+    "status": "resolved",
+    "index": {
+      "initialized": true,
+      "lastIndexed": "2026-11-26T18:25:19.765Z",
+      "fileCount": 98,
+      "nodeCount": 2721,
+      "edgeCount": 8836,
+      "version": "1.6.4",
+      "builtWithVersion": "1.6.4",
+      "reindexRecommended": false,
+      "action": "none",
+      "retries": 0
+    },
+    "query": [],
+    "query_definitions": [],
+    "query_results": [],
+    "limits": [],
+    "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+    "source_refs": [
+      {
+        "source_unit_id": "su_6dec757fa321ec566ca4f8e58cc4b02386d7c3d5d14ae6b77c3f3027b55c81ce",
+        "uri": "openid4vp/build.gradle.kts",
+        "span": {
+          "start": 1,
+          "end": 145
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "45e8006fc34e95a3d792cb1ea269597c5bdcd6c29f4d59195335350c3ce4c832"
+      },
+      {
+        "source_unit_id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+        "span": {
+          "start": 1,
+          "end": 733
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "fab9c47d105bb97574c76c4e698dd1ed028d70e49ded2dd240b5f16d239fd20b"
+      },
+      {
+        "source_unit_id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+        "span": {
+          "start": 1,
+          "end": 625
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "9ed9ac76daaf739c854b94a1c7547240c558e3399caf92431411d7cfec3c491d"
+      },
+      {
+        "source_unit_id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt",
+        "span": {
+          "start": 1,
+          "end": 37
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "e71c98c2b2f11af7b5bc589edd2942064ee5c6d8d7fb353037b3252ae0e6c50b"
+      },
+      {
+        "source_unit_id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+        "span": {
+          "start": 1,
+          "end": 172
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "60c16a0dad8f81abe0f487e0461e0f4b54ea478152b5fd8ed1fc74908f37239a"
+      },
+      {
+        "source_unit_id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt",
+        "span": {
+          "start": 1,
+          "end": 129
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "d007a410f61a4e8a90ed54cd5abf7575c8a3be838b83de4b8868bf2009a39ce0"
+      },
+      {
+        "source_unit_id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+        "span": {
+          "start": 1,
+          "end": 430
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "48364a1a3548d64228d64dcfe7a9a1d98057ebf4423f85e0a6c8ccf2035f866d"
+      },
+      {
+        "source_unit_id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Util.kt",
+        "span": {
+          "start": 1,
+          "end": 28
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "cc463db278982a35fad41c15fb3fd459cf7531f627f6d54ec03ba2aff2a1c1f9"
+      },
+      {
+        "source_unit_id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+        "span": {
+          "start": 1,
+          "end": 244
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "1f87a840e18e62690d1967d8849c086d7cdda2d41f3c4ed74fb30ff34bfcb018"
+      },
+      {
+        "source_unit_id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+        "span": {
+          "start": 1,
+          "end": 583
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "a8605d2d1655cf9f3948efeed6e07454d47b948b63a93ca5132eb2022c895fc5"
+      },
+      {
+        "source_unit_id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt",
+        "span": {
+          "start": 1,
+          "end": 21
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "8cb0f5aaeaf4c86dc5c76b645ddc8b8920a6d422c02c0f3d7c2fb97bf14a62b5"
+      },
+      {
+        "source_unit_id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/JWSAlgorithmSerializer.kt",
+        "span": {
+          "start": 1,
+          "end": 38
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "e09b60f964e0615a14d63b3f8f251633915ccc96207cddd9b110e13ab2dee22a"
+      },
+      {
+        "source_unit_id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Json.kt",
+        "span": {
+          "start": 1,
+          "end": 54
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "cf6f04a39d3b28489377c53686fb495b11ddb5c9653ddc2e1ebdc14c19bd526f"
+      },
+      {
+        "source_unit_id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt",
+        "span": {
+          "start": 1,
+          "end": 167
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "6e560cdf7574d079c99af664598997a03de52b1a733b8fa2f28a1320d0d36c2b"
+      },
+      {
+        "source_unit_id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/ResultOps.kt",
+        "span": {
+          "start": 1,
+          "end": 49
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "8d9827b1c98ad99ff214d54e6035c989cd5842f2476a01ef0f241a61fcaaf853"
+      },
+      {
+        "source_unit_id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/AuthorizationRequest.kt",
+        "span": {
+          "start": 1,
+          "end": 87
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "ce0c5fda9d6840cba905401c36d35212d0f11db0a7f8db6b0e61a5bc245e4ea7"
+      },
+      {
+        "source_unit_id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt",
+        "span": {
+          "start": 1,
+          "end": 278
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "27423fe331cdeec2756f0bfc1e1233e69f7fd4495fa7e54693e532e0dcf363c8"
+      },
+      {
+        "source_unit_id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+        "span": {
+          "start": 1,
+          "end": 127
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "0613b5198d9827c7ab434a6b62246accd8d42ffe3ea557ee027e05e942f894c8"
+      },
+      {
+        "source_unit_id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+        "span": {
+          "start": 1,
+          "end": 475
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "083ea2a3da6b3b9cc45c4bb324b23c359f7fbadb07a7e511db66d12eab911ea1"
+      },
+      {
+        "source_unit_id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+        "span": {
+          "start": 1,
+          "end": 588
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "54b30321b1777295c2d00dbe0dab7dcaea0c06c13b51fae7e18cc4238fafb994"
+      },
+      {
+        "source_unit_id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+        "span": {
+          "start": 1,
+          "end": 269
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "ec80e8e2bc5ea39e51edc82fdb67c106774f769ba0140e00eef3e229b3ea5f60"
+      },
+      {
+        "source_unit_id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+        "span": {
+          "start": 1,
+          "end": 509
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "feae1146f1b45ff15fb1f71a81d2cb907616f76c7a61f1d835e2cbcc0fcf8e26"
+      },
+      {
+        "source_unit_id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/UriSupport.kt",
+        "span": {
+          "start": 1,
+          "end": 56
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "ac286c6a470303c4e33536ac041e239b7e248046b94244688461c3238df37f55"
+      },
+      {
+        "source_unit_id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+        "span": {
+          "start": 1,
+          "end": 276
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "fff5e2a800be992368efee2b50aec2f3ba9208f1238f6ab1b1b2e4443285f7a9"
+      },
+      {
+        "source_unit_id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+        "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+        "span": {
+          "start": 1,
+          "end": 159
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "a58c66e0b6861305dbbd1c058c7dcbb43d5edb86d64e70bbcae2f958a3a98ae1"
+      },
+      {
+        "source_unit_id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+        "uri": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/ClientTest.kt",
+        "span": {
+          "start": 1,
+          "end": 43
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "3de61e1098ff698271c65b46f76f284a3578d05283c128124aca3db72446b046"
+      },
+      {
+        "source_unit_id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+        "uri": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+        "span": {
+          "start": 1,
+          "end": 534
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "4560e16a207ffe593ac95e38b08d7f78299cd5e88ee3a2abe9f601678469b8c1"
+      },
+      {
+        "source_unit_id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+        "uri": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/HttpClient.kt",
+        "span": {
+          "start": 1,
+          "end": 93
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "3d8add144ad425813d71c0bc22e7d1b9d4d0eeb584eaf98e1e52664aace46290"
+      },
+      {
+        "source_unit_id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+        "uri": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcherTest.kt",
+        "span": {
+          "start": 1,
+          "end": 411
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "bd9c828167fca9ffcd8c5f0da154e6dafadc5ff69aaecc8b10db55af78623e31"
+      },
+      {
+        "source_unit_id": "su_2b6772e7abab1cec2c3f48e2cebff398b0efac443f556bc44080771d17d5b936",
+        "uri": "vpapp/src/main/AndroidManifest.xml",
+        "span": {
+          "start": 1,
+          "end": 1
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "adcfab22790820769adaa8e3d0ef1597532f10933ab4bc67601d0f28ff638c32"
+      },
+      {
+        "source_unit_id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+        "uri": "vpapp/src/main/kotlin/Activities.kt",
+        "span": {
+          "start": 1,
+          "end": 131
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "67b1e50a44c1e456a29653e2434118cbcc0880ed8e956f563edda7ef519f1743"
+      },
+      {
+        "source_unit_id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+        "uri": "vpapp/src/main/kotlin/BenchBindings0.kt",
+        "span": {
+          "start": 1,
+          "end": 471
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "e8c3ab78648355fa630b16c054f572e4075a5192db005c8205e0d71a4b15bea5"
+      },
+      {
+        "source_unit_id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+        "uri": "vpapp/src/main/kotlin/BenchBindings8.kt",
+        "span": {
+          "start": 1,
+          "end": 54
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "01239d6c3df20abd5a712db320f8feb3d90e05fe51b6d3fe3634047b4922c2f9"
+      },
+      {
+        "source_unit_id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+        "uri": "vpapp/src/main/kotlin/Catalog.kt",
+        "span": {
+          "start": 1,
+          "end": 3
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "8a5358760f7ec0679ac5c99baf0947483a5aab58d4e612a7c599f58c15390b2f"
+      },
+      {
+        "source_unit_id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+        "uri": "vpapp/src/main/kotlin/Runtime.kt",
+        "span": {
+          "start": 1,
+          "end": 144
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "ae90ccec09e10ca6e6db5e518a6def4e5563d70c64825ebf2e42c79bb566f330"
+      },
+      {
+        "source_unit_id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+        "uri": "vpapp/src/main/kotlin/TypeCatalog.kt",
+        "span": {
+          "start": 1,
+          "end": 230
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "4fbe7a5c979d5e5e085326516697f05592edb0b7b3179e919c186f195adbaa11"
+      },
+      {
+        "source_unit_id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+        "uri": "vpapp/src/test/kotlin/bench/ClaimBindingTests.kt",
+        "span": {
+          "start": 1,
+          "end": 99
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "aa130681ac3341f01678d88e336cee7d5673ed5db93b81570718bcd65ef48614"
+      },
+      {
+        "source_unit_id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+        "uri": "vpapp/src/test/kotlin/bench/P1PresentationContractsTest.kt",
+        "span": {
+          "start": 1,
+          "end": 214
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "d5ab12a4bff09a223e0d68b6278b322a4e4f6d3b332548035608dcfc94cfbf0b"
+      },
+      {
+        "source_unit_id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+        "uri": "vpapp/src/test/kotlin/bench/P1PresentationProtocolTest.kt",
+        "span": {
+          "start": 1,
+          "end": 251
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "af7436ff2187724b90882aa46d6ba2f707e263bc361a8317f21bbd219befca43"
+      },
+      {
+        "source_unit_id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+        "uri": "vpapp/src/test/kotlin/bench/PublicApiTest.kt",
+        "span": {
+          "start": 1,
+          "end": 28
+        },
+        "snapshot_digest": "e6064331d302e62ef293197d5190bc7adf66352c40ba93195a46e87402510e2e",
+        "profile_id": "static-source-v2",
+        "content_digest": "acda8aeaf5f68ff0df8eb5dccf523c5a2fb572416331fe9ee19edb39de21b2f1"
+      }
+    ],
+    "unknown": []
+  },
+  "operation_candidates": [],
+  "outbound_evidence": [
+    {
+      "source": "activity:MainActivity",
+      "target": "activity:ApiActivity",
+      "trigger": "onClick@vpapp/src/main/kotlin/Activities.kt:50",
+      "status": "partial",
+      "reason": "outbound-target-unresolved",
+      "callees": [
+        {
+          "id": "namespace:afc284b3c336e253968dd4b615c8b278",
+          "node_kind": "namespace",
+          "name": "bench.openid4vp.runtime",
+          "qualified_name": "bench.openid4vp.runtime",
+          "file_path": "vpapp/src/main/kotlin/Catalog.kt",
+          "edge_kind": "imports",
+          "line": 11
+        },
+        {
+          "id": "class:30f7bbcce999048c1cc8d0c9cc2c61d5",
+          "node_kind": "class",
+          "name": "Catalog",
+          "qualified_name": "bench.openid4vp.runtime::Catalog",
+          "file_path": "vpapp/src/main/kotlin/Catalog.kt",
+          "edge_kind": "references",
+          "line": 66
+        },
+        {
+          "id": "method:ce96836835abf03bffff8e438f9b57d9",
+          "node_kind": "method",
+          "name": "label",
+          "qualified_name": "bench.openid4vp.ui::BenchActivity::label",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 34
+        },
+        {
+          "id": "method:ce96836835abf03bffff8e438f9b57d9",
+          "node_kind": "method",
+          "name": "label",
+          "qualified_name": "bench.openid4vp.ui::BenchActivity::label",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 89
+        },
+        {
+          "id": "method:7adfdc83c63fcc0e0d3c78eba9cd4d0e",
+          "node_kind": "method",
+          "name": "onCreate",
+          "qualified_name": "bench.openid4vp.ui::ApiActivity::onCreate",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 64
+        },
+        {
+          "id": "method:46ee26cb7e1df8b5c342ce7be00c2c92",
+          "node_kind": "method",
+          "name": "renderSerializerRoundTrip",
+          "qualified_name": "bench.openid4vp.ui::ApiActivity::renderSerializerRoundTrip",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 102
+        },
+        {
+          "id": "method:44043b0bfb7f59e38ad04f483b57c04e",
+          "node_kind": "method",
+          "name": "setContentView",
+          "qualified_name": "bench.openid4vp.ui::BenchActivity::setContentView",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 56
+        },
+        {
+          "id": "method:8d2d06f94471395578592677e6d82b55",
+          "node_kind": "method",
+          "name": "filter",
+          "qualified_name": "VpFormatsSupported::filter",
+          "file_path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+          "edge_kind": "calls",
+          "line": 43
+        },
+        {
+          "id": "method:44043b0bfb7f59e38ad04f483b57c04e",
+          "node_kind": "method",
+          "name": "setContentView",
+          "qualified_name": "bench.openid4vp.ui::BenchActivity::setContentView",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 115
+        },
+        {
+          "id": "method:5bd9d9151486773e508ed5c4b38cfd28",
+          "node_kind": "method",
+          "name": "column",
+          "qualified_name": "bench.openid4vp.ui::BenchActivity::column",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 39
+        },
+        {
+          "id": "method:5bee1c26a80de866844f035db23320d6",
+          "node_kind": "method",
+          "name": "onCreate",
+          "qualified_name": "bench.openid4vp.ui::MainActivity::onCreate",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 31
+        },
+        {
+          "id": "method:ce96836835abf03bffff8e438f9b57d9",
+          "node_kind": "method",
+          "name": "label",
+          "qualified_name": "bench.openid4vp.ui::BenchActivity::label",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 87
+        },
+        {
+          "id": "method:5bd9d9151486773e508ed5c4b38cfd28",
+          "node_kind": "method",
+          "name": "column",
+          "qualified_name": "bench.openid4vp.ui::BenchActivity::column",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 67
+        },
+        {
+          "id": "function:dc50fbca384e1f2b9e749eec8769df59",
+          "node_kind": "function",
+          "name": "refresh",
+          "qualified_name": "bench.openid4vp.ui::MainActivity::onCreate::refresh",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 56
+        },
+        {
+          "id": "method:ce96836835abf03bffff8e438f9b57d9",
+          "node_kind": "method",
+          "name": "label",
+          "qualified_name": "bench.openid4vp.ui::BenchActivity::label",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 68
+        },
+        {
+          "id": "method:ce96836835abf03bffff8e438f9b57d9",
+          "node_kind": "method",
+          "name": "label",
+          "qualified_name": "bench.openid4vp.ui::BenchActivity::label",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 68
+        },
+        {
+          "id": "method:ce96836835abf03bffff8e438f9b57d9",
+          "node_kind": "method",
+          "name": "label",
+          "qualified_name": "bench.openid4vp.ui::BenchActivity::label",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 68
+        },
+        {
+          "id": "class:30f7bbcce999048c1cc8d0c9cc2c61d5",
+          "node_kind": "class",
+          "name": "Catalog",
+          "qualified_name": "bench.openid4vp.runtime::Catalog",
+          "file_path": "vpapp/src/main/kotlin/Catalog.kt",
+          "edge_kind": "references",
+          "line": 44
+        },
+        {
+          "id": "method:ce96836835abf03bffff8e438f9b57d9",
+          "node_kind": "method",
+          "name": "label",
+          "qualified_name": "bench.openid4vp.ui::BenchActivity::label",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 38
+        },
+        {
+          "id": "function:dc50fbca384e1f2b9e749eec8769df59",
+          "node_kind": "function",
+          "name": "refresh",
+          "qualified_name": "bench.openid4vp.ui::MainActivity::onCreate::refresh",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 55
+        },
+        {
+          "id": "method:8b056d42d9b2b2e18b360a74975f6995",
+          "node_kind": "method",
+          "name": "toString",
+          "qualified_name": "eu.europa.ec.eudi.openid4vp::VerifierInfo::toString",
+          "file_path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+          "edge_kind": "calls",
+          "line": 96
+        },
+        {
+          "id": "method:d78d2635d68817e6222e36107269210f",
+          "node_kind": "method",
+          "name": "contains",
+          "qualified_name": "eu.europa.ec.eudi.openid4vp::Scope::contains",
+          "file_path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+          "edge_kind": "calls",
+          "line": 43
+        },
+        {
+          "id": "method:d78d2635d68817e6222e36107269210f",
+          "node_kind": "method",
+          "name": "contains",
+          "qualified_name": "eu.europa.ec.eudi.openid4vp::Scope::contains",
+          "file_path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+          "edge_kind": "calls",
+          "line": 43
+        },
+        {
+          "id": "method:89b7f77e3062a8bd07d51b0246715ebe",
+          "node_kind": "method",
+          "name": "serializer",
+          "qualified_name": "bench::BindingSession::serializer",
+          "file_path": "vpapp/src/test/kotlin/bench/ClaimBindingTests.kt",
+          "edge_kind": "calls",
+          "line": 83
+        },
+        {
+          "id": "method:ebe72a7e0175b5f5b8d73bc2af2627a9",
+          "node_kind": "method",
+          "name": "store",
+          "qualified_name": "bench.openid4vp.runtime::Values::store",
+          "file_path": "vpapp/src/main/kotlin/Runtime.kt",
+          "edge_kind": "calls",
+          "line": 104
+        },
+        {
+          "id": "method:8b056d42d9b2b2e18b360a74975f6995",
+          "node_kind": "method",
+          "name": "toString",
+          "qualified_name": "eu.europa.ec.eudi.openid4vp::VerifierInfo::toString",
+          "file_path": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+          "edge_kind": "calls",
+          "line": 42
+        },
+        {
+          "id": "method:89b7f77e3062a8bd07d51b0246715ebe",
+          "node_kind": "method",
+          "name": "serializer",
+          "qualified_name": "bench::BindingSession::serializer",
+          "file_path": "vpapp/src/test/kotlin/bench/ClaimBindingTests.kt",
+          "edge_kind": "calls",
+          "line": 128
+        },
+        {
+          "id": "method:ce96836835abf03bffff8e438f9b57d9",
+          "node_kind": "method",
+          "name": "label",
+          "qualified_name": "bench.openid4vp.ui::BenchActivity::label",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 35
+        },
+        {
+          "id": "class:d7ac51ab761fad421e38f7b1ef8f4951",
+          "node_kind": "class",
+          "name": "Inputs",
+          "qualified_name": "bench.openid4vp.runtime::Inputs",
+          "file_path": "vpapp/src/main/kotlin/Runtime.kt",
+          "edge_kind": "instantiates",
+          "line": 99
+        },
+        {
+          "id": "method:ce96836835abf03bffff8e438f9b57d9",
+          "node_kind": "method",
+          "name": "label",
+          "qualified_name": "bench.openid4vp.ui::BenchActivity::label",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 91
+        },
+        {
+          "id": "method:8f37dc7a727c881cd007e7f957b24488",
+          "node_kind": "method",
+          "name": "onDestroy",
+          "qualified_name": "bench.openid4vp.ui::ApiActivity::onDestroy",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 62
+        },
+        {
+          "id": "method:5bd9d9151486773e508ed5c4b38cfd28",
+          "node_kind": "method",
+          "name": "column",
+          "qualified_name": "bench.openid4vp.ui::BenchActivity::column",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 33
+        },
+        {
+          "id": "method:44043b0bfb7f59e38ad04f483b57c04e",
+          "node_kind": "method",
+          "name": "setContentView",
+          "qualified_name": "bench.openid4vp.ui::BenchActivity::setContentView",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 23
+        },
+        {
+          "id": "class:30f7bbcce999048c1cc8d0c9cc2c61d5",
+          "node_kind": "class",
+          "name": "Catalog",
+          "qualified_name": "bench.openid4vp.runtime::Catalog",
+          "file_path": "vpapp/src/main/kotlin/Catalog.kt",
+          "edge_kind": "references",
+          "line": 43
+        },
+        {
+          "id": "method:ce96836835abf03bffff8e438f9b57d9",
+          "node_kind": "method",
+          "name": "label",
+          "qualified_name": "bench.openid4vp.ui::BenchActivity::label",
+          "file_path": "vpapp/src/main/kotlin/Activities.kt",
+          "edge_kind": "calls",
+          "line": 70
+        }
+      ],
+      "dynamic_dispatch": false,
+      "implementation": null,
+      "required_locators": [
+        "vpapp/src/main/kotlin/Activities.kt"
+      ],
+      "query": {
+        "command": "callees",
+        "symbol": "onClick",
+        "limit": 100,
+        "returned": 35,
+        "truncated": false,
+        "version": null
+      },
+      "provenance": {
+        "method": "static"
+      }
+    }
+  ]
+}

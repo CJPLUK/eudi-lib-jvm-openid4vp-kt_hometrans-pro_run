@@ -1,0 +1,402 @@
+<!-- state_doc key=api-http catalog=harmonyos-references slug=js-apis-http devecocli=1.3.12 -->
+# @ohos.net.http (数据请求)
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+本模块提供HTTP数据请求能力。应用可以通过HTTP发起一个数据请求，支持常见的GET、POST、OPTIONS、HEAD、PUT、DELETE、PATCH、TRACE、CONNECT方法。
+> 说明
+>
+> 本模块首批接口从API version 6开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+
+## 导入模块
+
+> phone | 2in1 | tablet | tv | wearable
+
+```ts
+import { http } from '@kit.NetworkKit';
+```
+
+## 完整示例
+
+> phone | 2in1 | tablet | tv | wearable
+> 说明
+>
+> 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-usage.md)的获取uiability的上下文信息章节。
+
+```ts
+// 引入包名
+import { http, connection } from '@kit.NetworkKit';
+import { BusinessError } from '@kit.BasicServicesKit';
+import { common } from '@kit.AbilityKit';
+
+let context: common.UIAbilityContext = this.getUIContext().getHostContext() as common.UIAbilityContext;
+// 每一个httpRequest对应一个HTTP请求任务，不可复用。
+let httpRequest = http.createHttp();
+// 用于订阅HTTP响应头，此接口会比request请求先返回。可以根据业务需要订阅此消息。
+// 从API 8开始，使用on('headersReceive', Callback)替代on('headerReceive', AsyncCallback)。 8+
+httpRequest.on('headersReceive', (header: Object) => {
+  console.info('header: ' + JSON.stringify(header));
+});
+
+httpRequest.request(// 填写HTTP请求的URL地址，可以带参数也可以不带参数。URL地址需要开发者自定义。
+  "EXAMPLE_URL",
+  {
+    method: http.RequestMethod.POST, // 可选，默认为http.RequestMethod.GET。
+    // 推荐使用body字段传递请求体内容，具体格式与服务端协商确定。
+    body: 'data to send', // 自API 26开始支持。
+    // 推荐使用queryParams字段传递URL参数。可传string或对象。
+    queryParams: { scene: 'demo', tag: ['a', 'b'] }, // 自API 26开始支持。
+    expectDataType: http.HttpDataType.STRING, // 可选，指定返回数据的类型。
+    usingCache: true, // 可选，默认为true。
+    priority: 1, // 可选，默认为1。
+    // 开发者根据自身业务需要添加header字段，且header字段不支持传入map对象。
+    header: { 'Accept' : 'application/json' },
+    readTimeout: 60000, // 可选，默认为60000ms。
+    connectTimeout: 60000, // 可选，默认为60000ms。
+    usingProtocol: http.HttpProtocol.HTTP1_1, // 可选，协议类型默认值由系统自动指定。
+    usingProxy: false, // 可选，默认使用系统代理，设置为false不使用代理，自API 10开始支持该属性。
+    caPath: '/path/to/cacert.pem', // 可选，默认使用系统预设CA证书，自API 10开始支持该属性。
+    caData: '-----BEGIN CERTIFICATE-----\n' +
+        'MIIDaTCCAlGgAwIBAgIICN287lmB2cMwDQYJKoZIhvcNAQELBQAwgYoxCzAJBgNV\n' +
+        'BAYTAkNOMRMwEQYDVQQDDApleGFtcGxlLmNuMRAwDgYDVQQKDAdDb21wYW55MREw\n' +
+        'DwYDVQQLDAhEaXZpc2lvbjEOMAwGA1UECAwFQW5IdWkxDjAMBgNVBAcMBUhlRmVp\n' +
+        'MSEwHwYJKoZIhvcNAQkBFhJleGFtcGxlQGV4YW1wbGUuY24wHhcNMjUwNDEzMDAy\n' +
+        'MjQxWhcNMjgwNDEzMDAyMjQxWjBeMQswCQYDVQQGEwJDTjESMBAGA1UEAwwJMTI3\n' +
+        'LjAuMC4xMQkwBwYDVQQKDAAxCTAHBgNVBAsMADEJMAcGA1UECAwAMQkwBwYDVQQH\n' +
+        'DAAxDzANBgkqhkiG9w0BCQEWADCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoC\n' +
+        'ggEBANN/JrQC8dy7sxUk+TDJlGlq4h8lajdqSASkFbWVBadU4eMCbRrKejXuFX/n\n' +
+        'Yu4J3wkgni0NKRejdWu/M+LLibQEIF9RUGNR/OgdlR4AKr8ZxmG44+7Ps2aiDcOy\n' +
+        'Z95UcxYj59ctfFk63cacbBi19aq200spjl/H0jTVsQ2/JvwMVEH62WbyjIJ3KXgq\n' +
+        'yyjf75rKbR9CdVdGk+OoR4S4c6nY5cTZP6T7iCupYR6MpKEtIR2bbams/N5GxQEh\n' +
+        '9+7YxswTQn4EkVhi+UOFZolYLhtIdoLThmStN+WiSL5VDvchAkTUmwUBTGV21WnH\n' +
+        'qo6J1t7XtwUpAZF6OuWl85R8D50CAwEAATANBgkqhkiG9w0BAQsFAAOCAQEAqjKq\n' +
+        'gwR+4B6bwdAOZ6k0cutLqxvVgBaktX28omuYtoiYagM0zfB8/8WijXL8jT1VLEFx\n' +
+        'wPaojwegqYWANfQkPd7A6rjsabgOH7oYBCDoCH52cjzGlJunC0BL6w5g3z6MCOB4\n' +
+        'Ciz8rnYMvYqQJiMqrO7Po9onoFBHiRQGO4Wva3O8ErEmd2dKvXb3vN02P3T7CtwM\n' +
+        'Z6D0rtZbzdsSOQfGcX08WFIfvfpz6tdU/X/6VqKrt5oiaNQH7ded6gJ3C6RM/Q/x\n' +
+        'I2j/hSKy0yU7FoCFSOnlhxbm3TlbIvtjZKQ9ymK4x7iE0VKqExUAA6Z8qsIUBUt4\n' +
+        'aqNDeZWXFBqrSujLJA==\n' +
+        '-----END CERTIFICATE-----', // 可选，默认使用系统预设CA证书，自API 20开始支持该属性。
+    clientCert: { // 可选，默认不使用客户端证书，自API 11开始支持该属性。
+      certPath: '/path/to/client.pem', // 默认不使用客户端证书，自API 11开始支持该属性。
+      keyPath: '/path/to/client.key', // 若证书包含Key信息，传入空字符串，自API 11开始支持该属性。
+      certType: http.CertType.PEM, // 可选，默认使用PEM，自API 11开始支持该属性。
+      keyPassword: "passwordToKey" // 可选，输入key文件的密码，自API 11开始支持该属性。
+    },
+    certificatePinning: [ // 可选，支持证书锁定配置信息的动态设置，自API 12开始支持该属性。
+      {
+        publicKeyHash: 'Pin1', // 由应用传入的证书PIN码，自API 12开始支持该属性。
+        hashAlgorithm: 'SHA-256' // 加密算法，当前仅支持SHA-256，自API 12开始支持该属性。
+      }, {
+        publicKeyHash: 'Pin2', // 由应用传入的证书PIN码，自API 12开始支持该属性。
+        hashAlgorithm: 'SHA-256' // 加密算法，当前仅支持SHA-256，自API 12开始支持该属性。
+      }
+    ],
+    multiFormDataList: [ // 可选，仅当Header中，'content-Type'为'multipart/form-data'时生效，自API 11开始支持该属性。
+      {
+        name: "Part1", // 数据名，自API 11开始支持该属性。
+        contentType: 'text/plain', // 数据类型，自API 11开始支持该属性。
+        data: 'Example data', // 可选，数据内容，自API 11开始支持该属性。
+        remoteFileName: 'example.txt' // 可选，自API 11开始支持该属性。
+      }, {
+        name: "Part2", // 数据名，自API 11开始支持该属性。
+        contentType: 'text/plain', // 数据类型，自API 11开始支持该属性。
+        // data/app/el2/100/base/com.example.myapplication/haps/entry/files/fileName.txt
+        filePath: `${context.filesDir}/fileName.txt`, // 可选，传入文件路径，自API 11开始支持该属性。
+        remoteFileName: 'fileName.txt' // 可选，自API 11开始支持该属性。
+      }
+    ],
+    addressFamily: http.AddressFamily.DEFAULT, // 可选，系统默认选择目标域名的IPv4地址或IPv6地址，自API 15开始支持该属性。
+    customMethod: 'GET', // 可选，自API 23开始支持该属性。
+    maxRedirects: 30, // 可选，默认值是30次，自API 23开始支持该属性。
+    sniHostName: "www.example.com", // 可选，自API 23开始支持该属性。
+    reuseConnections: true, // 可选，默认为true，自API 26.0.0开始支持该属性。
+    inactivityMs: 0, // 可选，默认为0表示不限制，自API 26.0.0开始支持该属性。
+    usingSocks5Proxy: { // 可选，默认不使用SOCKS5代理，自API 26.0.0开始支持该属性。如果指定了此属性，usingProxy属性不生效。
+      host: 'host', // SOCKS5代理服务器主机名，自API 26.0.0开始支持该属性。
+      port: 1080, // SOCKS5代理服务器端口，自API 26.0.0开始支持该属性。
+      username: 'username', // 可选，SOCKS5代理认证用户名，自API 26.0.0开始支持该属性。
+      password: 'password', // 可选，SOCKS5代理认证密码，自API 26.0.0开始支持该属性。
+      dnsStrategy: connection.Socks5DnsStrategy.SYSTEM_MODE, // 可选，指定DNS解析由系统执行还是由SOCKS5代理服务器执行，默认由系统执行，自API 26.0.0开始支持该属性。
+      exclusionList: [ 'www.example.com' ] // 可选，指定哪些域名不使用SOCKS5代理，自API 26.0.0开始支持该属性。
+    }
+  },
+  (err: BusinessError, data: http.HttpResponse) => {
+    if (!err) {
+      // data.result为HTTP响应内容，可根据业务需要进行解析。
+      console.info('Result:' + JSON.stringify(data.result));
+      console.info('code:' + JSON.stringify(data.responseCode));
+      console.info('type:' + JSON.stringify(data.resultType));
+      // data.header为HTTP响应头，可根据业务需要进行解析。
+      console.info('header:' + JSON.stringify(data.header));
+      console.info('cookies:' + JSON.stringify(data.cookies)); // 自API version 8开始支持cookie。
+      // 自API version 24开始支持获取http交互信息。
+      console.info('connectionExtraInfo:' + JSON.stringify(data.connectionExtraInfo));
+      // 取消订阅HTTP响应头事件。
+      httpRequest.off('headersReceive');
+      // 当该请求使用完毕时，开发者务必调用destroy方法释放资源，避免出现内存泄漏。
+      httpRequest.destroy();
+    } else {
+      console.error('error:' + JSON.stringify(err));
+      // 取消订阅HTTP响应头事件。
+      httpRequest.off('headersReceive');
+      // 当该请求使用完毕时，开发者务必调用destroy方法释放资源，避免出现内存泄漏。
+      httpRequest.destroy();
+    }
+  });
+```
+
+> 说明
+>
+> console.info()输出的数据中包含换行符会将换行符渲染为换行进行显示。
+>
+> 自API 12开始支持接收经过brotli算法压缩的HTTP响应。
+
+## http.createHttp
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+createHttp(): HttpRequest
+
+创建一个HTTP请求，里面包括发起请求、中断请求、订阅/取消订阅HTTP Response Header事件。当发起多个HTTP请求时，需为每个HTTP请求创建对应HttpRequest对象。每一个HttpRequest对象对应一个HTTP请求。
+> 说明
+>
+> 当该请求使用完毕时，需调用destroy方法释放资源，否则会出现内存泄漏问题。
+
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
+
+**系统能力**：SystemCapability.Communication.NetStack
+
+**返回值：**
+
+|类型|说明|
+|:----------|:-------------------------------------------------------------------------------------------|
+|HttpRequest|返回一个HttpRequest对象，里面包括request、requestInStream、requestSync、enableAutoCookie、destroy、on和off方法。|
+
+**示例：**
+
+```ts
+import { http } from '@kit.NetworkKit';
+
+let httpRequest = http.createHttp();
+```
+
+## HttpRequest
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+HTTP请求任务。在调用HttpRequest的方法前，需要先通过[createHttp()](#httpcreatehttp)创建一个任务。
+
+### request
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+request(url: string, callback: AsyncCallback<HttpResponse>): void
+
+根据URL地址，发起HTTP网络请求，使用callback方式作为异步方法。
+> 说明
+>
+> (1) 此接口仅支持接收5MB以内的数据，如果需要接收超过5MB的数据，则需主动在[HttpRequestOptions](#httprequestoptions)的maxLimit中进行设置，或者使用[requestInStream](#requestinstream10)接口发起流式请求。自API version 23开始，本接口支持的最大接收数据量为50MB，API version 23之前仍为5MB，超过5MB会接收失败。
+>
+> (2) 如需传入cookies，请开发者自行在参数options中添加。
+>
+> (3) 若URL包含中文或其他语言，需先调用encodeURL(URL)编码，再发起请求。
+
+**需要权限**：ohos.permission.INTERNET
+
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
+
+**系统能力**：SystemCapability.Communication.NetStack
+
+**参数：**
+
+|参数名|类型|必填|说明|
+|:-------|:-------------------------------------------|:-|:-----------------------------------|
+|url|string|是|发起网络请求的URL地址。示例：https://www.test.com|
+|callback|AsyncCallback<[HttpResponse](#httpresponse)>|是|回调函数。|
+
+**错误码：**
+
+以下错误码的详细介绍参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal.md)和[HTTP错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-net-http.md)。
+
+HTTP错误码映射关系：2300000 + curl错误码。更多常用错误码可参考：[curl错误码](https://curl.se/libcurl/c/libcurl-errors.html)
+
+|错误码ID|错误信息|
+|:------|:-----------------------------------------------------------------------|
+|401|Parameter error.|
+|201|Permission denied.|
+|2300001|Unsupported protocol.|
+|2300003|Invalid URL format or missing URL.|
+|2300005|Failed to resolve the proxy name.|
+|2300006|Failed to resolve the host name.|
+|2300007|Failed to connect to the server.|
+|2300008|Invalid server response.|
+|2300009|Access to the remote resource denied.|
+|2300016|Error in the HTTP2 framing layer.|
+|2300018|Transferred a partial file.|
+|2300023|Failed to write the received data to the disk or application.|
+|2300025|Upload failed.|
+|2300026|Failed to open or read local data from the file or application.|
+|2300027|Out of memory.|
+|2300028|Operation timeout.|
+|2300047|The number of redirections reaches the maximum allowed.|
+|2300052|The server returned nothing (no header or data).|
+|2300055|Failed to send data to the peer.|
+|2300056|Failed to receive data from the peer.|
+|2300058|Local SSL certificate error.|
+|2300059|The specified SSL cipher cannot be used.|
+|2300060|Invalid SSL peer certificate or SSH remote key.|
+|2300061|Invalid HTTP encoding format.|
+|2300063|Maximum file size exceeded.|
+|2300070|Remote disk full.|
+|2300073|Remote file already exists.|
+|2300077|The SSL CA certificate does not exist or is inaccessible.|
+|2300078|Remote file not found.|
+|2300094|Authentication error.|
+|2300996|The request was intercepted by the HTTP global interceptor. 适用版本：26.0.0+|
+|2300997|Cleartext traffic not permitted. 适用版本：18+|
+|2300998|It is not allowed to access this domain. 适用版本：12+|
+|2300999|Internal error.|
+
+**示例：**
+
+```ts
+import { http } from '@kit.NetworkKit';
+
+let httpRequest = http.createHttp();
+httpRequest.request("EXAMPLE_URL", (err: Error, data: http.HttpResponse) => {
+  if (!err) {
+    console.info('Result:' + data.result);
+    console.info('code:' + data.responseCode);
+    console.info('type:' + JSON.stringify(data.resultType));
+    console.info('header:' + JSON.stringify(data.header));
+    console.info('cookies:' + data.cookies); // 自API version 8开始支持cookie。
+  } else {
+    console.error('error:' + JSON.stringify(err));
+  }
+});
+```
+
+### request
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+request(url: string, options: HttpRequestOptions, callback: AsyncCallback<HttpResponse>):void
+
+根据URL地址和相关配置项，发起HTTP网络请求，使用callback方式作为异步方法。
+> 说明
+>
+> (1) 此接口仅支持接收5MB以内的数据，如果需要接收超过5MB的数据，则需主动在[HttpRequestOptions](#httprequestoptions)的maxLimit中进行设置，或者使用[requestInStream](#requestinstream10)接口发起流式请求。自API version 23开始，本接口支持的最大接收数据量为50MB，API version 23之前仍为5MB，超过5MB会接收失败。
+>
+> (2) 如需传入cookies，请开发者自行在参数options中添加。
+>
+> (3) 若URL包含中文或其他语言，需先调用encodeURL(URL)编码，再发起请求。
+
+**需要权限**：ohos.permission.INTERNET
+
+**元服务API：** 从API version 11开始，该接口支持在元服务中使用。
+
+**系统能力**：SystemCapability.Communication.NetStack
+
+**参数：**
+
+|参数名|类型|必填|说明|
+|:-------|:-------------------------------------------|:-|:---------------------------------------------------------------|
+|url|string|是|发起网络请求的URL地址。|
+|options|HttpRequestOptions|是|参考[HttpRequestOptions](#httprequestoptions)。|
+|callback|AsyncCallback<[HttpResponse](#httpresponse)>|是|回调函数。当请求成功时，回调内容是[HttpResponse](#httpresponse) ，请求失败时为undefined。|
+
+**错误码：**
+
+以下错误码的详细介绍参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-universal.md)和[HTTP错误码](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/errorcode-net-http.md)。
+
+HTTP错误码映射关系：2300000 + curl错误码。更多常用错误码可参考：[curl错误码](https://curl.se/libcurl/c/libcurl-errors.html)
+
+|错误码ID|错误信息|
+|:------|:-----------------------------------------------------------------------|
+|401|Parameter error.|
+|201|Permission denied.|
+|2300001|Unsupported protocol.|
+|2300003|Invalid URL format or missing URL.|
+|2300005|Failed to resolve the proxy name.|
+|2300006|Failed to resolve the host name.|
+|2300007|Failed to connect to the server.|
+|2300008|Invalid server response.|
+|2300009|Access to the remote resource denied.|
+|2300016|Error in the HTTP2 framing layer.|
+|2300018|Transferred a partial file.|
+|2300023|Failed to write the received data to the disk or application.|
+|2300025|Upload failed.|
+|2300026|Failed to open or read local data from the file or application.|
+|2300027|Out of memory.|
+|2300028|Operation timeout.|
+|2300047|The number of redirections reaches the maximum allowed.|
+|2300052|The server returned nothing (no header or data).|
+|2300055|Failed to send data to the peer.|
+|2300056|Failed to receive data from the peer.|
+|2300058|Local SSL certificate error.|
+|2300059|The specified SSL cipher cannot be used.|
+|2300060|Invalid SSL peer certificate or SSH remote key.|
+|2300061|Invalid HTTP encoding format.|
+|2300063|Maximum file size exceeded.|
+|2300070|Remote disk full.|
+|2300073|Remote file already exists.|
+|2300077|The SSL CA certificate does not exist or is inaccessible.|
+|2300078|Remote file not found.|
+|2300094|Authentication error.|
+|2300996|The request was intercepted by the HTTP global interceptor. 适用版本：26.0.0+|
+|2300997|Cleartext traffic not permitted. 适用版本：18+|
+|2300998|It is not allowed to access this domain. 适用版本：12+|
+|2300999|Internal error.|
+
+**示例：**
+
+```ts
+import { http } from '@kit.NetworkKit';
+
+class Header {
+  public contentType: string;
+
+  constructor(contentType: string) {
+    this.contentType = contentType;
+  }
+}
+
+let httpRequest = http.createHttp();
+let options: http.HttpRequestOptions = {
+    method: http.RequestMethod.POST, // 可选，默认为http.RequestMethod.GET。
+  // 推荐使用body字段传递请求体内容，具体格式与服务端协商确定。
+  body: 'data to send', // 自API 26开始支持。
+  // 推荐使用queryParams字段传递URL参数。可传string或对象。
+  queryParams: { scene: 'request-demo', page: 1 }, // 自API 26开始支持。
+    expectDataType: http.HttpDataType.STRING, // 可选，指定返回数据的类型。
+    usingCache: true, // 可选，默认为true。
+    priority: 1, // 可选，默认为1。
+    // 开发者根据自身业务需要添加header字段。
+    header: new Header('application/json'),
+    readTimeout: 60000, // 可选，默认为60000ms。
+    connectTimeout: 60000, // 可选，默认为60000ms。
+    usingProtocol: http.HttpProtocol.HTTP1_1, // 可选，协议类型默认值由系统自动指定。
+    usingProxy: false, // 可选，默认使用系统代理，设置为false不使用代理，自API 10开始支持该属性。
+};
+
+httpRequest.request("EXAMPLE_URL", options, (err: Error, data: http.HttpResponse) => {
+  if (!err) {
+    console.info('Result:' + data.result);
+    console.info('code:' + data.responseCode);
+    console.info('type:' + JSON.stringify(data.resultType));
+    console.info('header:' + JSON.stringify(data.header));
+    console.info('cookies:' + data.cookies); // 自API version 8开始支持cookie。
+  } else {
+    console.error('error:' + JSON.stringify(err));
+  }
+});
+```
+
+### request
+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+
+request(url: string, options? : HttpRequestOptions): Promise<HttpResponse>
+
+… [truncated at 400 lines; re-run with --section "<heading>"]

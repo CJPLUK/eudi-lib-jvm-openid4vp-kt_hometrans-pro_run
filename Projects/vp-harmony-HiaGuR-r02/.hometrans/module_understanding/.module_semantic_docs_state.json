@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "target_directory": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02",
+  "hometrans_directory": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans",
+  "scope_mode": "project-source",
+  "modules": {
+    "common": {
+      "path": "common",
+      "module_design_path": "common/module_design.md",
+      "module_structure_tree_hash": "f0a2d5b6707fe7a423d6da6ede2f9abc4bdd0c22695e0fa68b718631b647fb30",
+      "semantic_source_files": {},
+      "fingerprint_version": 2,
+      "module_fingerprint": "98e2ec271048638cb99c44894cda01ac1f403074fe3d2985ffab8e61c0206726",
+      "legacy_fingerprint": "b9db2d078dd9ae13819c2fec2f1d4b7e117ebc8333f805a7dc3a63f2747eea29"
+    },
+    "common/runtimeservices": {
+      "path": "common/runtimeservices",
+      "module_design_path": "common/runtimeservices/module_design.md",
+      "module_structure_tree_hash": "4ab380259122365a9634d021c935a30c28fe698c84c7a0ecaedf6dc769846a62",
+      "semantic_source_files": {
+        "./BuildProfile.ets": {
+          "path": "./BuildProfile.ets",
+          "exists": true,
+          "mtime_ns": 1796039000714690942,
+          "size": 519,
+          "sha256": "89c1631cc980b9032f32ebeba3ce9c2f7d30427bd374331bf53478f8791754ec"
+        },
+        "./Index.ets": {
+          "path": "./Index.ets",
+          "exists": true,
+          "mtime_ns": 1796038856528425485,
+          "size": 81,
+          "sha256": "47f5af20ef09b69ca87038356ce2b4e987a7633acd58a3c608b5dc55e570ffad"
+        }
+      },
+      "fingerprint_version": 2,
+      "module_fingerprint": "fdc876834eb155d8d0722b1cf2301d9761e2d919896cd917e2604cafaa313d85",
+      "legacy_fingerprint": "3204997df07cdbee502dc54d4ad2721054b85a5ff9974993ce426444535728d5"
+    },
+    "features": {
+      "path": "features",
+      "module_design_path": "features/module_design.md",
+      "module_structure_tree_hash": "a9ffc92bb6eb0ae6cd3631dd5a4158f5a21aa5c017b4560d7c79448ee286cde1",
+      "semantic_source_files": {},
+      "fingerprint_version": 2,
+      "module_fingerprint": "f2f1f131f56a910892288f19d7db8b5815eb61cb32453fb88aa0a4be7e9d7cad",
+      "legacy_fingerprint": "eb1807b5675bc7127b8f9be0b52f8fd079cab7153c1f231884ec24e0c0fdd9df"
+    },
+    "features/apiworkbench": {
+      "path": "features/apiworkbench",
+      "module_design_path": "features/apiworkbench/module_design.md",
+      "module_structure_tree_hash": "9ffb5380da7e912eb33c66b1d81c6c2cac44ffd6db384f223b68be656eea9a38",
+      "semantic_source_files": {
+        "./BuildProfile.ets": {
+          "path": "./BuildProfile.ets",
+          "exists": true,
+          "mtime_ns": 1796039000721264548,
+          "size": 519,
+          "sha256": "89c1631cc980b9032f32ebeba3ce9c2f7d30427bd374331bf53478f8791754ec"
+        },
+        "./Index.ets": {
+          "path": "./Index.ets",
+          "exists": true,
+          "mtime_ns": 1796038827087487620,
+          "size": 339,
+          "sha256": "6490733e8c6198f5e9e574c275eb2a4da3b1ff256c2de51682bd84c59e1de5b2"
+        }
+      },
+      "fingerprint_version": 2,
+      "module_fingerprint": "c8ce7c567711e2cf15ac659abdd30bdcac0ed5824a175b5fcf89d592e4cc1e36",
+      "legacy_fingerprint": "85430b470c4235c2bb80672bb20d5bcf58403551236a14777cc5fb2a9063fc8d"
+    },
+    "features/apiworkbench/src": {
+      "path": "features/apiworkbench/src",
+      "module_design_path": "features/apiworkbench/src/module_design.md",
+      "module_structure_tree_hash": "b63345fea68bdf9d89dbcc7bc55ad94052b123b7eabeb67157e6d8b1f791f220",
+      "semantic_source_files": {},
+      "fingerprint_version": 2,
+      "module_fingerprint": "c39d942e21b08e1ff34c254aee41a1d924dd8c3d28a55b90b7704bdc7d26bf49",
+      "legacy_fingerprint": "c8d1c8aa07d7f49025d6af7b8f255b22f2b798f40f32083f17fcd70407975e01"
+    },
+    "features/apiworkbench/src/main": {
+      "path": "features/apiworkbench/src/main",
+      "module_design_path": "features/apiworkbench/src/main/module_design.md",
+      "module_structure_tree_hash": "092c2d5beef52f000c0189b84119353d13718103652698fae731a3955b582b55",
+      "semantic_source_files": {},
+      "fingerprint_version": 2,
+      "module_fingerprint": "3cf1b4315b217bd083596fcb856d25329aac52751986daf917a19fae2ebd5442",
+      "legacy_fingerprint": "337c6a494947e002f8f6b3d7971924c7a686f24e4bc47120931860b8cd03616d"
+    },
+    "features/apiworkbench/src/main/ets": {
+      "path": "features/apiworkbench/src/main/ets",
+      "module_design_path": "features/apiworkbench/src/main/ets/module_design.md",
+      "module_structure_tree_hash": "ffb8fce206690e389844cfde3ac8f7a91ced244bb5a4b27b69e61b0ead075b1e",
+      "semantic_source_files": {},
+      "fingerprint_version": 2,
+      "module_fingerprint": "fe098358705855d7bd0e7147a39bea1ca6e01f0103053c033c12c0ed34659e8e",
+      "legacy_fingerprint": "a7c5cd8abe68149ec93589f051e7a16c5ebde277f91a900b618bba6df8bb0659"
+    },
+    "features/apiworkbench/src/main/ets/model": {
+      "path": "features/apiworkbench/src/main/ets/model",
+      "module_design_path": "features/apiworkbench/src/main/ets/model/module_design.md",
+      "module_structure_tree_hash": "38b675b2415ecc2d81f05d5da3cc992d3b644feb800c1cd175709a5ecc128631",
+      "semantic_source_files": {
+        "./ApiCatalogModel.ets": {
+          "path": "./ApiCatalogModel.ets",
+          "exists": true,
+          "mtime_ns": 1796038623709786732,
+          "size": 530038,
+          "sha256": "898e671039bca77c0bd4656b4a14b9912531db111f1e50df9a551144e90b15fe"
+        }
+      },
+      "fingerprint_version": 2,
+      "module_fingerprint": "019f7894fdc3938c76823f6fb4df313949eb6a1a304056aade83b4f1f35d6a9e",
+      "legacy_fingerprint": "87b18cf3264443d61fae032cd9eab1dff73d06b6a82be76fc0b67a80c9101ef5"
+    },
+    "features/apiworkbench/src/main/ets/pages": {
+      "path": "features/apiworkbench/src/main/ets/pages",
+      "module_design_path": "features/apiworkbench/src/main/ets/pages/module_design.md",
+      "module_structure_tree_hash": "4d334738c2984dfea1a35ee6de04e5387bbeae0c1306784caa98e14013853641",
+      "semantic_source_files": {
+        "./ApiPage.ets": {
+          "path": "./ApiPage.ets",
+          "exists": true,
+          "mtime_ns": 1796038827093118681,
+          "size": 5935,
+          "sha256": "e1a4a3199dc6ce0d7b00466167095dc14f6c2600df0de5f095cc77efa5fbf9fe"
+        },
+        "./MainPage.ets": {
+          "path": "./MainPage.ets",
+          "exists": true,
+          "mtime_ns": 1796038827090570755,
+          "size": 6366,
+          "sha256": "6e34fa1123498d7d327e8b8cc3f00a09564281ed740513f953351ab3f36c4778"
+        }
+      },
+      "fingerprint_version": 2,
+      "module_fingerprint": "9e78de54cdcfa704069a622d87334c47c047b90cfdea7dcc5e2450e70059e2ed",
+      "legacy_fingerprint": "c31dbbe48de8d8d492414d8cc9643d20207a79fb496ed957340d379e4adec922"
+    },
+    "features/apiworkbench/src/main/ets/viewmodel": {
+      "path": "features/apiworkbench/src/main/ets/viewmodel",
+      "module_design_path": "features/apiworkbench/src/main/ets/viewmodel/module_design.md",
+      "module_structure_tree_hash": "c88314b1a555186e73120f28c6e17c58067f3387e674613cd2776e975438f239",
+      "semantic_source_files": {
+        "./ApiViewModel.ets": {
+          "path": "./ApiViewModel.ets",
+          "exists": true,
+          "mtime_ns": 1796038484361174552,
+          "size": 3602,
+          "sha256": "36e731d0efd4d4cfdb6a9a594e7f46ef140761473e489176449e5fa222faf267"
+        },
+        "./MainViewModel.ets": {
+          "path": "./MainViewModel.ets",
+          "exists": true,
+          "mtime_ns": 1796038558007454735,
+          "size": 1617,
+          "sha256": "cbd8979b972da32c395a8b930a661381c18d8926d70e59b64554a178a3c9a81e"
+        }
+      },
+      "fingerprint_version": 2,
+      "module_fingerprint": "1f4a275aa128c670332463ad3065bd7257cd1da289b308f4c3ac8c4e46eb0ecc",
+      "legacy_fingerprint": "966bdca9950f5d3762a957f288b3eb781b4c7bfaa46c756b2bfffa2b98d8b649"
+    },
+    "features/presentationprotocol": {
+      "path": "features/presentationprotocol",
+      "module_design_path": "features/presentationprotocol/module_design.md",
+      "module_structure_tree_hash": "4ab380259122365a9634d021c935a30c28fe698c84c7a0ecaedf6dc769846a62",
+      "semantic_source_files": {
+        "./BuildProfile.ets": {
+          "path": "./BuildProfile.ets",
+          "exists": true,
+          "mtime_ns": 1796039000721577424,
+          "size": 519,
+          "sha256": "89c1631cc980b9032f32ebeba3ce9c2f7d30427bd374331bf53478f8791754ec"
+        },
+        "./Index.ets": {
+          "path": "./Index.ets",
+          "exists": true,
+          "mtime_ns": 1796038856528276693,
+          "size": 81,
+          "sha256": "47f5af20ef09b69ca87038356ce2b4e987a7633acd58a3c608b5dc55e570ffad"
+        }
+      },
+      "fingerprint_version": 2,
+      "module_fingerprint": "fdc876834eb155d8d0722b1cf2301d9761e2d919896cd917e2604cafaa313d85",
+      "legacy_fingerprint": "de7c537b9521cb474c854138fc59f912a9fcba09aa33dfc5e817c79e91110a6e"
+    },
+    "products": {
+      "path": "products",
+      "module_design_path": "products/module_design.md",
+      "module_structure_tree_hash": "3a30bae4fc330687d163ca882518226c311f61a406f2c47cebb28e7f27f9037d",
+      "semantic_source_files": {},
+      "fingerprint_version": 2,
+      "module_fingerprint": "3e06481a1cfdc9ce7429eef773a00702ca8f042f5bccd652cf592e1d82bd8856",
+      "legacy_fingerprint": "68d2716a81774cea8e1890355fe5022e7a354df716896f84fdccdd1474813c7e"
+    },
+    "products/vpworkbench": {
+      "path": "products/vpworkbench",
+      "module_design_path": "products/vpworkbench/module_design.md",
+      "module_structure_tree_hash": "ace70ed1c3cd37afc7629336da0a9cc256fadea5fccba28c477d5b254ea545b1",
+      "semantic_source_files": {},
+      "fingerprint_version": 2,
+      "module_fingerprint": "14cd43773be0a3e41db3019f4cb2cfc57f82563f0a95fdf84250f79ad34b9967",
+      "legacy_fingerprint": "a66bdaec804711186fd60ac750859776259e2e15a5ebe7d23cd79c4c11d6d839"
+    },
+    "products/vpworkbench/src": {
+      "path": "products/vpworkbench/src",
+      "module_design_path": "products/vpworkbench/src/module_design.md",
+      "module_structure_tree_hash": "ecb909d981021dcc3fb7b000ffdb610897c71fbacc462a72ef65ba4f6406812f",
+      "semantic_source_files": {},
+      "fingerprint_version": 2,
+      "module_fingerprint": "d494d693e2d81a545a828c47a6c1007053cc9c10cdc35dd9b7f3af50a08a9e4f",
+      "legacy_fingerprint": "0a03dd6f81c5e48c4ecb0e56159d765417fc7d6a4907dce86768f15158819cec"
+    },
+    "products/vpworkbench/src/main": {
+      "path": "products/vpworkbench/src/main",
+      "module_design_path": "products/vpworkbench/src/main/module_design.md",
+      "module_structure_tree_hash": "42480c0971174e87628ea2f19731f08643e0c62bd970702df2a9c4eb5cef9482",
+      "semantic_source_files": {},
+      "fingerprint_version": 2,
+      "module_fingerprint": "7bb4f87c32962c2b2e1087fed6463c2d03645a04db6581893d727fb008c7f575",
+      "legacy_fingerprint": "c5919d197e70dff0cc539f1dd92819bd4aafef4e0ce12f182e844ba78be955f7"
+    },
+    "products/vpworkbench/src/main/ets": {
+      "path": "products/vpworkbench/src/main/ets",
+      "module_design_path": "products/vpworkbench/src/main/ets/module_design.md",
+      "module_structure_tree_hash": "327fb3ca3c6fec3ce5f3878205669f0ad36ad0c73b9001fd387e5b8605068b20",
+      "semantic_source_files": {},
+      "fingerprint_version": 2,
+      "module_fingerprint": "44ecf0ed1971ee1574d749141e6546ab9fcb9a1147e2bde7ac80fe871f7d35dd",
+      "legacy_fingerprint": "1097926b9f43f1aa1e333ee094126c693b99375f076f6d7b585a2c5636f4b8d9"
+    },
+    "products/vpworkbench/src/main/ets/applicationability": {
+      "path": "products/vpworkbench/src/main/ets/applicationability",
+      "module_design_path": "products/vpworkbench/src/main/ets/applicationability/module_design.md",
+      "module_structure_tree_hash": "76ea5d496b96d6b9925ec33a4f61cf683cd9bf506f2c16f1498f87a254a85eed",
+      "semantic_source_files": {
+        "./ApplicationAbility.ets": {
+          "path": "./ApplicationAbility.ets",
+          "exists": true,
+          "mtime_ns": 1796038827096159525,
+          "size": 1460,
+          "sha256": "fd45f8384be440e6a9cdd19e5bcf385a3db8058d9005b0b85fca90029a62fd9e"
+        }
+      },
+      "fingerprint_version": 2,
+      "module_fingerprint": "59b2e93bc75a829992267d20952ce04f01b02ba735137e6ff0b2214aaa171d5c",
+      "legacy_fingerprint": "38bf9bb8361299b3ce9812d7a9eade3d4818a65c5a1fda5145ee7ebf17676238"
+    },
+    "products/vpworkbench/src/main/ets/pages": {
+      "path": "products/vpworkbench/src/main/ets/pages",
+      "module_design_path": "products/vpworkbench/src/main/ets/pages/module_design.md",
+      "module_structure_tree_hash": "4d334738c2984dfea1a35ee6de04e5387bbeae0c1306784caa98e14013853641",
+      "semantic_source_files": {
+        "./ApiPage.ets": {
+          "path": "./ApiPage.ets",
+          "exists": true,
+          "mtime_ns": 1796038827093274681,
+          "size": 804,
+          "sha256": "a712ca40467dcdee30b0a2aad9fad03f6aa583ec3967f7d78b20b4712a555261"
+        },
+        "./MainPage.ets": {
+          "path": "./MainPage.ets",
+          "exists": true,
+          "mtime_ns": 1796039027961254510,
+          "size": 307,
+          "sha256": "adac6f21f93f32492774aae6dfb24f00b4b43e1fe97c04842ba8c48075f53bc7"
+        }
+      },
+      "fingerprint_version": 2,
+      "module_fingerprint": "2245af2adace7ae3681d3647c5b804c2146a542e6d9c48eae21e0afeb941edb5",
+      "legacy_fingerprint": "645697c9b5dea1db2cb3a7434673229a60c496afc9b95480934487f4ba8b682d"
+    }
+  },
+  "committed_at": "2026-11-30T12:11:49.774000+00:00",
+  "source_plan_path": "module_update_plan.json"
+}

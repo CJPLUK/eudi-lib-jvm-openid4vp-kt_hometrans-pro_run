@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "key": "bd6b4b09c806018367c7",
+      "category": "navigation",
+      "reason": "目录条目的点击回调显式 startActivity 到 ApiActivity，并传入所选 api_id；该页面跳转已经由 covered_by 的现有边表达，不重复添加。",
+      "evidence": ["vpapp/src/main/kotlin/Activities.kt:50"]
+    },
+    {
+      "key": "cec319be65c5b9f58d32",
+      "category": "action",
+      "reason": "运行按钮解析输入 JSON 并异步调用当前 API，必要时完成序列化往返或保存会话对象引用，最后在既有结果标签中显示成功或失败。执行期间禁用按钮并在 finally 恢复是短暂的防重复调用状态；回调不导航、不挂载新的交互区域，也不建立独立稳定交互模式。",
+      "evidence": [
+        "vpapp/src/main/kotlin/Activities.kt:93",
+        "vpapp/src/main/kotlin/Activities.kt:96",
+        "vpapp/src/main/kotlin/Activities.kt:99",
+        "vpapp/src/main/kotlin/Activities.kt:102",
+        "vpapp/src/main/kotlin/Activities.kt:104",
+        "vpapp/src/main/kotlin/Activities.kt:108",
+        "vpapp/src/main/kotlin/Activities.kt:111",
+        "vpapp/src/main/kotlin/Activities.kt:112"
+      ]
+    }
+  ]
+}

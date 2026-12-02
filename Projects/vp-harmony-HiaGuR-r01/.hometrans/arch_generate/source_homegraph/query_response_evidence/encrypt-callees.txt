@@ -1,0 +1,12 @@
+[1m
+Callees of "encrypt" (3):
+[0m
+[36mfunction    [0m[37mjweHeader[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt:51[0m
+
+[36mmethod      [0m[37mencryptedJwtClaimSet[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt:92[0m
+
+[36mmethod      [0m[37mcreateEncrypter[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt:124[0m
+

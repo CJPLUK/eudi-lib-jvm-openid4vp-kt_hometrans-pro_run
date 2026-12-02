@@ -1,0 +1,5057 @@
+{
+  "schema_version": "behavior-ledger-v3",
+  "attempt": 1,
+  "pages": [
+    {
+      "page_id": "activity:ApiActivity",
+      "attempt": 1,
+      "assertions": [
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "进入调用页面展示选中目录元数据"
+          },
+          "preconditions": [
+            "已携带存在的 api_id"
+          ],
+          "source_branch": "进入调用页面展示选中目录元数据",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "展示对应标题、完整签名、源码位置和逐项参数类型，输入区由参数类型生成初始 JSON。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 81,
+                "end": 107
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Catalog.kt",
+              "span": {
+                "start": 2,
+                "end": 2
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [
+            "cand_b135bfff20b1178a92551f7fe650384b81249bb8a710b5b96ba06a02c40bd711"
+          ],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_9e7c343d39a2c90dc9c12de36bd785e07511bbe628366f81b66d6c7f73ccc427",
+          "id": "ba_c8233f5373a2b899b15ed2b56192f3bef641c3838ae1f8bbf524bd951c68fecb"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "运行期间禁止重复提交"
+          },
+          "preconditions": [
+            "输入内容可编辑"
+          ],
+          "source_branch": "运行期间禁止重复提交",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "按钮立即禁用，结果区替换为运行中…，启动本次真实公开调用。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 108,
+                "end": 119
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_cc341c7162eac49affc06af2e42dd5992be47898ccdd9360e150e85d2d5dfe81",
+          "id": "ba_5a8ad17453b7763bc6787627aa116ae7be6a6391a22f770f042ac4aac173da46"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "成功结果保存为连续对象引用"
+          },
+          "preconditions": [
+            "调用没有失败"
+          ],
+          "source_branch": "成功结果保存为连续对象引用",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "结果区显示调用完成、连续的 @编号、实际对象类型及对象文本，后续页面调用可以引用同一对象。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 119,
+                "end": 126
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 26,
+                "end": 41
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_e8cded187497b8447537bde271d0cc60f174b93aab7264afd027a379f01c7188",
+          "id": "ba_e2bd993acd7d6aa1dbc1e7b6059bc85b58000686498aed714bda94d1d759f5b5"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "空结果展示且不分配引用"
+          },
+          "preconditions": [
+            "真实结果为空"
+          ],
+          "source_branch": "空结果展示且不分配引用",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "结果区显示调用完成与 null，不增加对象引用编号。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 29,
+                "end": 33
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 119,
+                "end": 126
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_60d99680b4e140828eef50c9682f0abd546a78dc5c7f169b5f75275d695a8311",
+          "id": "ba_430a208c78cfa7e69f321da137b5e772c385fd02e8548a655a02bd9babf3a7a6"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "复合结果展开子对象引用"
+          },
+          "preconditions": [
+            "实际结果为配对或列表"
+          ],
+          "source_branch": "复合结果展开子对象引用",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "配对按 first、second 递归展示，列表只展开前 20 项并从 0 标号，各非空子对象取得独立引用。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 29,
+                "end": 41
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_59c44fc5afcdd7016d975d6529dd303a89f3c50f41a2a451b49c9234f7f2d98e",
+          "id": "ba_5c183ee91ec5ae3b3d439b0645d85f93f6fa86ea680ee00b0f301edeefd39be2"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "失败展示真实原因并恢复运行"
+          },
+          "preconditions": [
+            "普通失败发生"
+          ],
+          "source_branch": "失败展示真实原因并恢复运行",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "结果区显示调用失败、实际错误类型、优先的原因消息及前 8 条堆栈，运行按钮恢复可点击。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 111,
+                "end": 131
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Util.kt",
+              "span": {
+                "start": 20,
+                "end": 27
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_dd18f2d15657491df84be0c8abcf83afc8acc59a082950a226257984fc90a503",
+          "id": "ba_02016867e10fc8edbc1c7227199cfb09636e4ea65bf6c80ddd74706e4e01a344"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "三十秒超时结束本次调用"
+          },
+          "preconditions": [
+            "调用超过 30 秒"
+          ],
+          "source_branch": "三十秒超时结束本次调用",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "本次运行按实际超时失败展示并恢复运行按钮。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 113,
+                "end": 131
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_c793b1f1a4b57ce390e0993d6d265e6092e461352dc28e2d6accadfc7932b08f",
+          "id": "ba_3ad101f80544c4b5a216274d38b0339eb92dcdfb3d81afbf27bffb4ac3b3d6c8"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "页面销毁取消未完成任务"
+          },
+          "preconditions": [
+            "调用尚未完成"
+          ],
+          "source_branch": "页面销毁取消未完成任务",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "取消本页面未完成任务，不将普通取消显示为调用失败；重新进入得到新页面。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 75,
+                "end": 78
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 127,
+                "end": 131
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_8180ffbe0e4e2d7c7e49e6313390a6dfa074482a6df5c30d1b4ebf87eb38b0dd",
+          "id": "ba_2b93235e24b5e319694cbab4fb68da3d25ca9649dc33b462742798b93c4d5979"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "序列化样本真实编码往返"
+          },
+          "preconditions": [
+            "输入带 json 样本且真实结果为序列化器"
+          ],
+          "source_branch": "序列化样本真实编码往返",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "依次进行解码、编码、再次解码和编码，显示美化 JSON 中的 encoded 与 roundTrip；不能以固定样本代替真实处理。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 102,
+                "end": 105
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 116,
+                "end": 121
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 138,
+                "end": 146
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/JWSAlgorithmSerializer.kt",
+              "span": {
+                "start": 26,
+                "end": 36
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_94d684a7dd083c4e912521ca26cbd661cbd06e47e76710ea2c1d93b447583586",
+          "id": "ba_26ba8e3d01fe01c181dc9cab56b4a39c2889f5efdde7f814f7415f7800c20a6a"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "序列化空输入取得对象引用"
+          },
+          "preconditions": [
+            "输入对象不带 json"
+          ],
+          "source_branch": "序列化空输入取得对象引用",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "保存实际序列化器并显示可在后续调用使用的对象引用。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 102,
+                "end": 121
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 29,
+                "end": 40
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_5635177523a7142d8c82e732673f1b41633e81befa0768384c703daa6d5f7b82",
+          "id": "ba_113a25fef3078dd5bbc80720c7b0aec30b34418256937088f8f02ef61e3a837a"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "有效引用恢复真实对象"
+          },
+          "preconditions": [
+            "输入 $ref 指向现存且类型兼容的对象"
+          ],
+          "source_branch": "有效引用恢复真实对象",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "恢复该对象作为真实参数而非对象说明文本，调用结果由真实公开逻辑决定。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 53,
+                "end": 63
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings0.kt",
+              "span": {
+                "start": 265,
+                "end": 266
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_2946538834075942689d82426e7d690efa0216cc02bcb535c367f569bc06e43d",
+          "id": "ba_346b1cf78eb701446ab52ce97cec9708a579457cbc6345ef96b9a22db4194a4a"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "无效引用按实际错误失败"
+          },
+          "preconditions": [
+            "引用对象不存在"
+          ],
+          "source_branch": "无效引用按实际错误失败",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "终止参数转换并在结果区显示实际引用错误。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 55,
+                "end": 61
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 127,
+                "end": 131
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_bd413e0dbc8217b26a2292d2133f984afa75d3b9854ac9a545b4146cc1b10c32",
+          "id": "ba_5fbfb97e2f9efff16e307a0108b55616ad56435bca7aede501590d01b8c78b50"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "引用类型不符终止参数转换"
+          },
+          "preconditions": [
+            "引用存在但不是所需类型"
+          ],
+          "source_branch": "引用类型不符终止参数转换",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "终止参数转换并显示对象实际类型与预期类型对应的真实原因。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 56,
+                "end": 61
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 127,
+                "end": 131
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_9ca927d223fe0c8154a7da54b83de83050b084aeed60a16f094781bd98ef157f",
+          "id": "ba_780ac5243ce9c54e387862799a56853eaa2e4852d8b8de4f76fd75371b4356f6"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "具体类型构造保留库默认值"
+          },
+          "preconditions": [
+            "类型已登记且与参数兼容"
+          ],
+          "source_branch": "具体类型构造保留库默认值",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "使用 $type 选择真实公开类型；选取必填字段最少的公开构造入口，只传必填字段及用户实际提供的可选字段，省略字段沿用库默认值。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 113,
+                "end": 144
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/TypeCatalog.kt",
+              "span": {
+                "start": 1,
+                "end": 230
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_20371de8320c8307ea4c1a7ff3d6ba0457ed20aac1fa77129073733ae27894d4",
+          "id": "ba_502923a8bf9b28c11f896fa06290b2bf12bb5cabf6c34aa1a20af954e4845b36"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "未登记具体类型转换失败"
+          },
+          "preconditions": [
+            "类型名称不在公开登记表"
+          ],
+          "source_branch": "未登记具体类型转换失败",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "终止转换并在结果区显示未知公开类型的真实原因。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 118,
+                "end": 122
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 127,
+                "end": 131
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_7668be211ea6911401d73fb625d9263625bafc25ab9de856b226cdc13499eac0",
+          "id": "ba_af5f6c0cca21b1b7f069e8e4a8044f83442652f4f742a9a45c06bfc93d52ec44"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "输入嵌套达到上限失败"
+          },
+          "preconditions": [
+            "递归深度达到 16"
+          ],
+          "source_branch": "输入嵌套达到上限失败",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "转换立即失败，实际原因指向嵌套位置并提示使用之前生成的对象引用。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 53,
+                "end": 54
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 127,
+                "end": 131
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_9051a9149efb2418caa98589df28b8a2f11008a151f79b3689e09543adfea9dd",
+          "id": "ba_3a501428f65b3a1daec9e3a22b84d3f0d73ac7708bf4b0d9a6a8fda91af6956d"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "基础参数按类型转换和回退"
+          },
+          "preconditions": [
+            "没有对象引用"
+          ],
+          "source_branch": "基础参数按类型转换和回退",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "可空缺失或 null 保持空；基础值、地址、时间、时长、时钟、密钥和集合按所需类型真实转换；没有有效基础值时采用源码定义的默认值。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 63,
+                "end": 116
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_7452b161fac3dbd3e858984f942af99a1914cd0b2a8fd1000bf73e485ff6a8ac",
+          "id": "ba_f98ae3b4f22b012ccb055a6c00f55f6014f13b4783ab32b4bbf71bc1f7aa8a46"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "接口回调按配置产生真实结果"
+          },
+          "preconditions": [
+            "使用 $return 或已保存回调引用"
+          ],
+          "source_branch": "接口回调按配置产生真实结果",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "回调触发时按所需结果类型转换 $return；回调引用恢复实际可调用对象，未提供引用时保留绑定的真实默认回调。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 43,
+                "end": 51
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 123,
+                "end": 137
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings0.kt",
+              "span": {
+                "start": 251,
+                "end": 251
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_f18df395a5c09b6742fe41d47d56c4a9470203e0e9b79236fd41692a24bd4982",
+          "id": "ba_4b28a0f9acd4e604bf7bc9a0211f2511cc32616dfd77fd3396324238b7f02420"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "真实网络客户端在运行时使用"
+          },
+          "preconditions": [
+            "客户端参数未提供 responses"
+          ],
+          "source_branch": "真实网络客户端在运行时使用",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "创建真实网络客户端并保留 JSON 忽略未知字段的解析语义；网络操作由所选公开逻辑在本次运行发起。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 87,
+                "end": 96
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 106,
+                "end": 118
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_7186effbc0a0437d79c168a85e32389a2ea27b046a4bbb6a4b18b3309f563e05",
+          "id": "ba_3d2be850c86e382a76a109fc14bd07e8ad14f3d44a929f9552f2c6182d6befd6"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "显式模拟响应按完整地址匹配"
+          },
+          "preconditions": [
+            "客户端提供 responses 且地址已配置"
+          ],
+          "source_branch": "显式模拟响应按完整地址匹配",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "按实际请求完整地址查找响应，读取 body 字符串与 status 整数，缺省分别为 {} 与 200，响应内容类型为 application/json。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 87,
+                "end": 96
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_2b739c72cf680dbbd5f175e9b002fac0e2b6b583c997d7e566431b5ded870625",
+          "id": "ba_c9cd92498cbf592c7be89faf87e046be07237a2adb80aedf54372f7132cd8202"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "未配置模拟地址导致真实失败"
+          },
+          "preconditions": [
+            "responses 中没有实际请求完整地址"
+          ],
+          "source_branch": "未配置模拟地址导致真实失败",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "请求在缺少模拟响应处失败并显示真实原因，不转向真实网络。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 91,
+                "end": 95
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 127,
+                "end": 131
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_8a1010426c8ae07534620e09b960c9a17cc1e26ac5a66bc183cc80e52c41de5e",
+          "id": "ba_120a0295e429618b2ed0e7a15b240ddb1e039afb6e41525035377707378f6589"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "链接内普通请求解析成功"
+          },
+          "preconditions": [
+            "链接承载未签名请求且全部校验通过"
+          ],
+          "source_branch": "链接内普通请求解析成功",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "读取链接首个同名查询值，解析请求字段，认证客户端后按顺序校验并显示包含真实解析请求的成功对象。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 120,
+                "end": 263
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+              "span": {
+                "start": 83,
+                "end": 115
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings0.kt",
+              "span": {
+                "start": 265,
+                "end": 265
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_12b4220593956ba81cf319232281b9fb5f3db0f9993f942335de64bf42328bb7",
+          "id": "ba_1af6a19ee543e2a0235202faa76ccb445d43d98aabd205e9e43acbb573ed12c6"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "链接内签名请求真实验证成功"
+          },
+          "preconditions": [
+            "request 承载有效签名请求"
+          ],
+          "source_branch": "链接内签名请求真实验证成功",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "解析紧凑签名，核对算法、client_id、aud，真实校验签名及时间后输出真实成功对象。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 133,
+                "end": 154
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+              "span": {
+                "start": 132,
+                "end": 185
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+              "span": {
+                "start": 125,
+                "end": 150
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+              "span": {
+                "start": 441,
+                "end": 588
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_dd56529c6dbaa0d3228cef2a02f0d2b4a97aedf864513d0947697f9e2482eb72",
+          "id": "ba_dff8797933de8fc83bab654b379e1113220d4aed68dcea435861ad2458f152b3"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "远程请求对象通过读取获取"
+          },
+          "preconditions": [
+            "request_uri 为 HTTPS 且使用 get 或未指定方法"
+          ],
+          "source_branch": "远程请求对象通过读取获取",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "向完整 request_uri 发起 GET，Accept 为 application/oauth-authz-req+jwt，解析实际请求对象并完成认证和校验后显示成功对象。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+              "span": {
+                "start": 69,
+                "end": 83
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+              "span": {
+                "start": 125,
+                "end": 128
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+              "span": {
+                "start": 192,
+                "end": 219
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_9a9210e2a146a7200a6c88545c74e3f42afc57c5c4d8199e068c723d27cd8d58",
+          "id": "ba_21e0e2ffad6bf6b37fc1c13d323a26bf5676034ce3e58a43728468078ca76e4a"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "远程请求对象通过表单获取"
+          },
+          "preconditions": [
+            "request_uri_method 为 post 且配置支持 POST"
+          ],
+          "source_branch": "远程请求对象通过表单获取",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "发起真实 POST 表单，根据配置生成随机 wallet_nonce 与 wallet_metadata，必要时真实生成临时密钥并解密收到的请求，再验证 nonce、aud、签名与请求。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+              "span": {
+                "start": 85,
+                "end": 128
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+              "span": {
+                "start": 132,
+                "end": 185
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcher.kt",
+              "span": {
+                "start": 201,
+                "end": 268
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_6514d40a5e9f03f1e665bd4a828c1d774a65152123bc47617f140829975db53c",
+          "id": "ba_14fea7fe0457a01c2e42ab0997a1d6b68244f24d856a109ef3a88082b7d8a981"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "签名无效产生无效请求对象"
+          },
+          "preconditions": [
+            "请求签名不能被认证客户端公钥验证"
+          ],
+          "source_branch": "签名无效产生无效请求对象",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "真实密码校验拒绝该签名，调用本身完成并显示包含实际签名错误的无效解析对象。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+              "span": {
+                "start": 441,
+                "end": 462
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 225,
+                "end": 263
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+              "span": {
+                "start": 51,
+                "end": 67
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_091befd6a205e3bc610c62dc432c3a102912fc56dcfce8af408274d4beb6e3c4",
+          "id": "ba_662d2bd74fc6b0b412efad3d31a5c806ef75b39e0ef9bddcd64f0649f34049a7"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "数字凭证未签名通道解析成功"
+          },
+          "preconditions": [
+            "protocol 为 openid4vp-v1-unsigned 且请求有效"
+          ],
+          "source_branch": "数字凭证未签名通道解析成功",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "以 origin 作为客户端身份，校验请求并显示成功对象，state 为空，不发送 HTTP 请求。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+              "span": {
+                "start": 29,
+                "end": 95
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+              "span": {
+                "start": 163,
+                "end": 175
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+              "span": {
+                "start": 34,
+                "end": 71
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_b194c6efbea3b679204d87ad213e3341c981092dc58ae107c32e693f8d01d4f1",
+          "id": "ba_68f8c4531ff988819908d24f7e75cf28f2633799144be7e47e5a8520234811a8"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "数字凭证签名通道解析成功"
+          },
+          "preconditions": [
+            "protocol 为 openid4vp-v1-signed 且 request 为有效紧凑签名"
+          ],
+          "source_branch": "数字凭证签名通道解析成功",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "真实认证客户端、验证签名与时间、校验请求并验证 origin 属于 expected_origins，显示实际成功对象。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+              "span": {
+                "start": 51,
+                "end": 95
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+              "span": {
+                "start": 97,
+                "end": 120
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+              "span": {
+                "start": 34,
+                "end": 71
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+              "span": {
+                "start": 412,
+                "end": 421
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_cc71c077d3c5957dd4e7138fe08337a02cbcb49d7dbfec131a57612ba9c9e425",
+          "id": "ba_40e6db605733dc5ad77bf8e82daf7af10670691f216276b323c93062f53aea42"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "数字凭证未知协议被拒绝"
+          },
+          "preconditions": [
+            "protocol 不是三种支持值"
+          ],
+          "source_branch": "数字凭证未知协议被拒绝",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "调用完成并显示不支持数字凭证交换协议的无效解析对象，派发详情为空。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+              "span": {
+                "start": 29,
+                "end": 67
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_332e09f31707be37a66e69cbbd1ed8a0bf7c5b7c49c17493271e0e6fa45433e6",
+          "id": "ba_b5e63a508166a134b1447af2332b8a72c510f59f1e85eb83d85113b34d51d2d1"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "数字凭证协议与载荷不匹配"
+          },
+          "preconditions": [
+            "支持的 protocol 与载荷签名形态不一致"
+          ],
+          "source_branch": "数字凭证协议与载荷不匹配",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "显示包含协议和实际载荷不匹配原因的无效解析对象，派发详情为空。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+              "span": {
+                "start": 51,
+                "end": 127
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_5e853eac3d889cee28164e95bad1f76e35028a0c4c3cc216eb8c2e4a17cc7c2d",
+          "id": "ba_51415b26f99eb9ad15586f70969d36397d25398f141a984049fcd0f12416a90f"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "数字凭证多重签名选择成功"
+          },
+          "preconditions": [
+            "protocol 为 openid4vp-v1-multisigned 且允许预期客户端前缀"
+          ],
+          "source_branch": "数字凭证多重签名选择成功",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "读取 request 对象的 payload 和 signatures，按受保护 client_id 前缀选择第一条符合策略的签名，真实验证后完成请求解析。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+              "span": {
+                "start": 69,
+                "end": 95
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+              "span": {
+                "start": 178,
+                "end": 248
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt",
+              "span": {
+                "start": 56,
+                "end": 141
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_0a4cb852f4f2bfda3134bf7b52602a4965a07c100e55d01d57fea53806828299",
+          "id": "ba_26b252d585b9a51394e3e039acc0c1f49684b8807deba18ef4a4ba709d35f4cf"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "数字凭证来源不符合预期"
+          },
+          "preconditions": [
+            "expected_origins 已存在但不含当前 origin"
+          ],
+          "source_branch": "数字凭证来源不符合预期",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "显示来源不符合预期的无效解析对象，不生成成功请求。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+              "span": {
+                "start": 412,
+                "end": 421
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt",
+              "span": {
+                "start": 51,
+                "end": 67
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_893ae7a3dfc40d90587aab72ed0b73d739c621cea3ec527911b19d8605699a5f",
+          "id": "ba_470887f68c3360d6b6dbdb891c0caba6e7c38da7a121c93487d911768a9fe218"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "公开查询对象与字段构造成功"
+          },
+          "preconditions": [
+            "字段满足真实公开类型约束"
+          ],
+          "source_branch": "公开查询对象与字段构造成功",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "生成实际查询对象，保留凭证与声明顺序、可空属性和默认语义，后续公开读取获得相同实际字段。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+              "span": {
+                "start": 27,
+                "end": 365
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+              "span": {
+                "start": 372,
+                "end": 582
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings8.kt",
+              "span": {
+                "start": 14,
+                "end": 53
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_6933cb1ccf01a65ccf9484df50f93faecffb3c0188baf8803bfd857350cf9368",
+          "id": "ba_1bfc4e161d326ea3d264162ad0e987f4417172e1b74a54a280ce1bdcc8d76f7f"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "无效查询标识被真实校验拒绝"
+          },
+          "preconditions": [
+            "标识为空或含非字母数字下划线连字符"
+          ],
+          "source_branch": "无效查询标识被真实校验拒绝",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "真实构造校验失败，页面显示实际校验原因并恢复运行。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+              "span": {
+                "start": 178,
+                "end": 188
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+              "span": {
+                "start": 572,
+                "end": 581
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 127,
+                "end": 131
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_f750a983fe3dec534988c43b189fd53fe6b03a65971404bdc10be1ed18662e97",
+          "id": "ba_df8fb63db70cf583481f6523512658d67858f2cec28d1afb4b1e2d9c47b585c3"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "重复凭证查询编号被拒绝"
+          },
+          "preconditions": [
+            "两个凭证查询具有相同 id"
+          ],
+          "source_branch": "重复凭证查询编号被拒绝",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "真实构造校验失败并显示查询编号重复的实际原因。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+              "span": {
+                "start": 48,
+                "end": 74
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 127,
+                "end": 131
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_66a81c8058d8ee04a74520e83d4c6213a4430a9f8e2762078ac7cc61b164526a",
+          "id": "ba_46abb0d60b6ad26b8bd6f577c02465bf31f4885d112a1fd2564a680de294874e"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "未知查询引用被真实校验拒绝"
+          },
+          "preconditions": [
+            "options 引用了 credentials 中不存在的编号"
+          ],
+          "source_branch": "未知查询引用被真实校验拒绝",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "真实检查每个集合和选项的编号，失败内容保留集合与选项位置及未知编号。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+              "span": {
+                "start": 27,
+                "end": 41
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+              "span": {
+                "start": 79,
+                "end": 132
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_b5d6a01681755491217d1b1176a183a2fb8afb3bf97bb9299ee790167c45bf74",
+          "id": "ba_cba96ad17e932f350d9a38e63bc29b27297970e78c5822c0d955c2d818d1e33e"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "声明路径操作保留真实包含关系"
+          },
+          "preconditions": [
+            "路径非空且数组下标非负"
+          ],
+          "source_branch": "声明路径操作保留真实包含关系",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "拼接路径产生实际新路径，通配数组元素包含具体数组下标，名称和具体下标按实际相等关系比较，根路径的父与尾为空。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+              "span": {
+                "start": 42,
+                "end": 194
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings8.kt",
+              "span": {
+                "start": 14,
+                "end": 53
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_f076902cbbb0edccc5bedb99f7038568426e608189e6b738e3be9418e31621d1",
+          "id": "ba_be0802e61e3bbe5eb5c5c4dbf97db521cfe5c344a9bd53527d7886eb09ec37ac"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "声明路径样本真实序列化"
+          },
+          "preconditions": [
+            "json 是合法路径数组"
+          ],
+          "source_branch": "声明路径样本真实序列化",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "字符串保留声明名，整数保留非负数组下标，null 保留通配数组元素，真实往返后显示 encoded 与 roundTrip。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt",
+              "span": {
+                "start": 199,
+                "end": 242
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 138,
+                "end": 146
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_8c35fca2f08065952a35a6ac2647d9a39f93ed88573629d444daa162f2608e80",
+          "id": "ba_4bf9e214a4fbe82d2567e08953daffa5e7d83004548014ce3b0f8f8e1eedc0a8"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "真实响应表单发送成功"
+          },
+          "preconditions": [
+            "已解析请求采用 direct_post 且用户提供正向同意"
+          ],
+          "source_branch": "真实响应表单发送成功",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "向请求实际 response_uri 发送 POST 表单，vp_token 是查询编号映射到呈现数组的 JSON 文本，state 非空时发送；真实成功状态显示接受及可空 redirect_uri。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+              "span": {
+                "start": 105,
+                "end": 136
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+              "span": {
+                "start": 40,
+                "end": 98
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+              "span": {
+                "start": 106,
+                "end": 145
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+              "span": {
+                "start": 233,
+                "end": 260
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_c2cc0946da348fd160ff1b0a278fa5cfc472806601883a84d80574151789a60e",
+          "id": "ba_6ab8158ef022383aaa93d7a9b4a781b7bd395d539c356550b62bf29c92950215"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "真实响应表单拒绝结果保留"
+          },
+          "preconditions": [
+            "真实服务状态不是成功状态且响应合法"
+          ],
+          "source_branch": "真实响应表单拒绝结果保留",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "仍解析响应中的可空 redirect_uri，显示真实拒绝对象，不把拒绝状态转换成固定成功。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+              "span": {
+                "start": 84,
+                "end": 145
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_232c6b51870c61e0fd4aa60302cc8edfa0c41a36d3d0f055a7920f131b2f1fcd",
+          "id": "ba_e384e33c87eb0f18586395daa99fea0e089266190fe542ae677d1cabb8dba38e"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "拒绝同意发送访问拒绝"
+          },
+          "preconditions": [
+            "提供负向同意且响应方式与调用匹配"
+          ],
+          "source_branch": "拒绝同意发送访问拒绝",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "根据真实响应方式生成 error 为 access_denied 的载荷，state 非空时携带该值，显示真实派发或组装结果。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+              "span": {
+                "start": 25,
+                "end": 43
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+              "span": {
+                "start": 97,
+                "end": 114
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+              "span": {
+                "start": 40,
+                "end": 98
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_df6ae1703a66128b228d215be498d7b15df74191539aed309680ed8014201a71",
+          "id": "ba_f574226a34c75786e873cdf9f34e5366bca52cd41ce615a744b343eaa13928f2"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "重定向响应只编码实际地址"
+          },
+          "preconditions": [
+            "请求为查询或片段响应方式且提供正向同意"
+          ],
+          "source_branch": "重定向响应只编码实际地址",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "保留实际目标地址，查询方式追加编码参数，片段方式替换片段，普通响应包含 vp_token 和非空 state，加密方式仅携带 response。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+              "span": {
+                "start": 105,
+                "end": 156
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+              "span": {
+                "start": 148,
+                "end": 259
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_7f0a75f0915b20f98f4094e313e3e705d64c718fa08e4518e3b2715eefb165ea",
+          "id": "ba_24e63e231ce88cf011cee78dd01c35557d708eb31dcf4360031bc96cc67adfcf"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "数字凭证响应生成真实结构"
+          },
+          "preconditions": [
+            "请求采用 dc_api 且提供正向同意"
+          ],
+          "source_branch": "数字凭证响应生成真实结构",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "返回 vp_token 对象，其中每个查询编号保持为呈现数组，数字凭证请求解析的 state 为空时不添加该字段；显示实际 JSON 结果。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+              "span": {
+                "start": 163,
+                "end": 170
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+              "span": {
+                "start": 233,
+                "end": 251
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+              "span": {
+                "start": 97,
+                "end": 114
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_79045b3af5e07d9efa7b85b74357ac5efa50abc3459c0f56bc7366720bf71bb1",
+          "id": "ba_eb24147a9c4d0f2a75544aea0e8425677c4f02d8ad8391d43e25b83b83f1ee1b"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "响应加密使用实际密钥与算法"
+          },
+          "preconditions": [
+            "请求采用加密响应方式且加密参数合法"
+          ],
+          "source_branch": "响应加密使用实际密钥与算法",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "真实生成加密紧凑令牌，使用所选算法与接收者公钥；ECDH 使用 apu、nonce 的 apv 和 kid，显示真实 response 或派发结果。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+              "span": {
+                "start": 43,
+                "end": 158
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+              "span": {
+                "start": 180,
+                "end": 207
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_86a9ac0d3f160a8914132a14a6c1189795aa7043db87c6256f93eec605f05e8b",
+          "id": "ba_ba949f5ebcf8d82529535a2789cea6894fb6e7eaa1abc6f1ebc992360d72126a"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "错误响应沿用真实协议映射"
+          },
+          "preconditions": [
+            "提供实际授权请求错误"
+          ],
+          "source_branch": "错误响应沿用真实协议映射",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "数字凭证错误组装只输出 error；HTTP 错误响应携带映射 error、实际错误描述 error_description 和非空 state，显示真实结果。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+              "span": {
+                "start": 163,
+                "end": 170
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt",
+              "span": {
+                "start": 97,
+                "end": 114
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+              "span": {
+                "start": 49,
+                "end": 60
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt",
+              "span": {
+                "start": 157,
+                "end": 193
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_2ef8d1d56a34bb2ff3f024ae3ea6c366ea8e2cb1cef2bbf0c45042e77f28cd52",
+          "id": "ba_b1e1f626043527e99513cd93334911786fec0ba76bc3077bf9544554449fb7df"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "客户端认证保留各前缀规则"
+          },
+          "preconditions": [
+            "配置支持请求客户端前缀且客户端证明有效"
+          ],
+          "source_branch": "客户端认证保留各前缀规则",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "预登记客户端使用登记信息；重定向客户端必须是未签名 HTTPS；证书客户端验证真实证书信任与 DNS 名或叶证书 SHA-256；去中心标识使用属于同一标识的密钥；验证者证明检查真实证明签名、时间和主体。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 44,
+                "end": 175
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+              "span": {
+                "start": 250,
+                "end": 433
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/X509SubjectAlternativeName.kt",
+              "span": {
+                "start": 21,
+                "end": 46
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/DID.kt",
+              "span": {
+                "start": 21,
+                "end": 74
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_9778f26216fe3ff6ae00c7f9799509a2a022dbe1cf0b52f348e8caf4e40cb3d5",
+          "id": "ba_15f5a18688fade8f0aa2e5f47d72508cf83734e31c7090bae85d2495a676ce0a"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "请求查询与响应方式按顺序验证"
+          },
+          "preconditions": [
+            "请求字段合法且查询格式受支持"
+          ],
+          "source_branch": "请求查询与响应方式按顺序验证",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "按通道真实顺序验证 response_type、nonce、查询来源、response_mode、目标地址、transaction_data、verifier_info 与 client_metadata；成功对象保留实际请求字段。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+              "span": {
+                "start": 34,
+                "end": 170
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+              "span": {
+                "start": 173,
+                "end": 421
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/AuthorizationRequest.kt",
+              "span": {
+                "start": 30,
+                "end": 45
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_f108dd5f29cef010c4b84c4ada3882cf3cfb9a03b6ba15823b01056b595e2042",
+          "id": "ba_9e911bb130912bdbbd81bb23149298e6cfebefa86009bdbb30ebd194589f30f8"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "客户端元数据协商真实交集"
+          },
+          "preconditions": [
+            "真实密钥和格式配置兼容"
+          ],
+          "source_branch": "客户端元数据协商真实交集",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "校验 jwks 非空和 kid 唯一，按钱包优先顺序选择双方支持的方法、算法与可用公钥；缺省加密方法为 A128GCM，凭证算法保留实际兼容交集。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt",
+              "span": {
+                "start": 35,
+                "end": 277
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_b9d682250eadc5f738bf8deb3026b372e6aed936356746fd911ab15688bcb05d",
+          "id": "ba_741e527e75b7854c4a1407c9a7f4116527e5356481778f37f5015f85e09e9712"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "交易数据与证明信息真实解析"
+          },
+          "preconditions": [
+            "交易与证明信息满足查询及配置限制"
+          ],
+          "source_branch": "交易数据与证明信息真实解析",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "交易数据按无填充 Base64URL 解码，验证 type、credential_ids 与实际查询同格式引用及哈希支持；证明信息保留 format、data、credential_ids 并验证引用，成功对象保留实际解析数据。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+              "span": {
+                "start": 127,
+                "end": 344
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+              "span": {
+                "start": 173,
+                "end": 212
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt",
+              "span": {
+                "start": 478,
+                "end": 508
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Base64.kt",
+              "span": {
+                "start": 20,
+                "end": 20
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Json.kt",
+              "span": {
+                "start": 21,
+                "end": 53
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_df3ea8612a5536cd9f995e64b9ac2789167dc05def140eacf92579591735097c",
+          "id": "ba_6e9f6c308f32118eb05b5dedbac59b0089868313e69a5c75d3bf6747f4892cbf"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "公开配置构造执行真实约束"
+          },
+          "preconditions": [
+            "提供满足真实公开约束的参数"
+          ],
+          "source_branch": "公开配置构造执行真实约束",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "保持真实签名算法、前缀、格式、随机 nonce 长度、加密算法与方法、时钟及策略配置，省略可选构造字段使用真实库默认值。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 180,
+                "end": 445
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 450,
+                "end": 624
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+              "span": {
+                "start": 278,
+                "end": 414
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Runtime.kt",
+              "span": {
+                "start": 138,
+                "end": 144
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_e8bf960d1c389c0b197af9b5cd3bbf605c48faf8252b4fd54f7268062619c9c5",
+          "id": "ba_6f035337f58b59a05f82441de6727c3f15213e6bd1d8b080ab477499f3edb54e"
+        },
+        {
+          "subject": {
+            "page_id": "activity:ApiActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或运行完成",
+            "target": "公开常量与基础值保持调用结果"
+          },
+          "preconditions": [
+            "真实调用与输入合法"
+          ],
+          "source_branch": "公开常量与基础值保持调用结果",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "常量、枚举、属性、复制、相等、散列、文本、分解及作用域操作返回真实公开库的实际结果，目录中的每个编号始终对应同一可调用项。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt",
+              "span": {
+                "start": 21,
+                "end": 128
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+              "span": {
+                "start": 34,
+                "end": 217
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt",
+              "span": {
+                "start": 20,
+                "end": 35
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings0.kt",
+              "span": {
+                "start": 13,
+                "end": 470
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings8.kt",
+              "span": {
+                "start": 13,
+                "end": 53
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_847559b4ef393b047629802a2fa5cddd213d5b261e34f669efef1389849b8bdb",
+          "id": "ba_0aa48a95fc3641cd87d6fbb096a6a38e35ba4fe0adcc65c8bf0b35ec43a17ebd"
+        }
+      ],
+      "source_unit_reviews": [
+        {
+          "source_unit_id": "su_6dec757fa321ec566ca4f8e58cc4b02386d7c3d5d14ae6b77c3f3027b55c81ce",
+          "status": "reviewed",
+          "reviewed_digest": "45e8006fc34e95a3d792cb1ea269597c5bdcd6c29f4d59195335350c3ce4c832",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+          "status": "reviewed",
+          "reviewed_digest": "fab9c47d105bb97574c76c4e698dd1ed028d70e49ded2dd240b5f16d239fd20b",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_6e9f6c308f32118eb05b5dedbac59b0089868313e69a5c75d3bf6747f4892cbf"
+          ]
+        },
+        {
+          "source_unit_id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+          "status": "reviewed",
+          "reviewed_digest": "9ed9ac76daaf739c854b94a1c7547240c558e3399caf92431411d7cfec3c491d",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_15f5a18688fade8f0aa2e5f47d72508cf83734e31c7090bae85d2495a676ce0a",
+            "ba_6f035337f58b59a05f82441de6727c3f15213e6bd1d8b080ab477499f3edb54e"
+          ]
+        },
+        {
+          "source_unit_id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+          "status": "reviewed",
+          "reviewed_digest": "e71c98c2b2f11af7b5bc589edd2942064ee5c6d8d7fb353037b3252ae0e6c50b",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_0aa48a95fc3641cd87d6fbb096a6a38e35ba4fe0adcc65c8bf0b35ec43a17ebd"
+          ]
+        },
+        {
+          "source_unit_id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+          "status": "reviewed",
+          "reviewed_digest": "60c16a0dad8f81abe0f487e0461e0f4b54ea478152b5fd8ed1fc74908f37239a",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_6ab8158ef022383aaa93d7a9b4a781b7bd395d539c356550b62bf29c92950215",
+            "ba_f574226a34c75786e873cdf9f34e5366bca52cd41ce615a744b343eaa13928f2",
+            "ba_24e63e231ce88cf011cee78dd01c35557d708eb31dcf4360031bc96cc67adfcf",
+            "ba_eb24147a9c4d0f2a75544aea0e8425677c4f02d8ad8391d43e25b83b83f1ee1b",
+            "ba_b1e1f626043527e99513cd93334911786fec0ba76bc3077bf9544554449fb7df"
+          ]
+        },
+        {
+          "source_unit_id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+          "status": "reviewed",
+          "reviewed_digest": "d007a410f61a4e8a90ed54cd5abf7575c8a3be838b83de4b8868bf2009a39ce0",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_0aa48a95fc3641cd87d6fbb096a6a38e35ba4fe0adcc65c8bf0b35ec43a17ebd"
+          ]
+        },
+        {
+          "source_unit_id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+          "status": "reviewed",
+          "reviewed_digest": "48364a1a3548d64228d64dcfe7a9a1d98057ebf4423f85e0a6c8ccf2035f866d",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_6f035337f58b59a05f82441de6727c3f15213e6bd1d8b080ab477499f3edb54e",
+            "ba_0aa48a95fc3641cd87d6fbb096a6a38e35ba4fe0adcc65c8bf0b35ec43a17ebd"
+          ]
+        },
+        {
+          "source_unit_id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+          "status": "reviewed",
+          "reviewed_digest": "cc463db278982a35fad41c15fb3fd459cf7531f627f6d54ec03ba2aff2a1c1f9",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_02016867e10fc8edbc1c7227199cfb09636e4ea65bf6c80ddd74706e4e01a344"
+          ]
+        },
+        {
+          "source_unit_id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+          "status": "reviewed",
+          "reviewed_digest": "1f87a840e18e62690d1967d8849c086d7cdda2d41f3c4ed74fb30ff34bfcb018",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_be0802e61e3bbe5eb5c5c4dbf97db521cfe5c344a9bd53527d7886eb09ec37ac",
+            "ba_4bf9e214a4fbe82d2567e08953daffa5e7d83004548014ce3b0f8f8e1eedc0a8"
+          ]
+        },
+        {
+          "source_unit_id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+          "status": "reviewed",
+          "reviewed_digest": "a8605d2d1655cf9f3948efeed6e07454d47b948b63a93ca5132eb2022c895fc5",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_1bfc4e161d326ea3d264162ad0e987f4417172e1b74a54a280ce1bdcc8d76f7f",
+            "ba_df8fb63db70cf583481f6523512658d67858f2cec28d1afb4b1e2d9c47b585c3",
+            "ba_46abb0d60b6ad26b8bd6f577c02465bf31f4885d112a1fd2564a680de294874e",
+            "ba_cba96ad17e932f350d9a38e63bc29b27297970e78c5822c0d955c2d818d1e33e"
+          ]
+        },
+        {
+          "source_unit_id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+          "status": "reviewed",
+          "reviewed_digest": "8cb0f5aaeaf4c86dc5c76b645ddc8b8920a6d422c02c0f3d7c2fb97bf14a62b5",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_6e9f6c308f32118eb05b5dedbac59b0089868313e69a5c75d3bf6747f4892cbf"
+          ]
+        },
+        {
+          "source_unit_id": "su_c4e841e8ad14137493b635d2ea1a65531f67c1ee78058ab9f58a119fe0fba530",
+          "status": "reviewed",
+          "reviewed_digest": "992fd5ca3575d01a6f8162612816aef9854f1e993531aef9f5f31c1197483484",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_15f5a18688fade8f0aa2e5f47d72508cf83734e31c7090bae85d2495a676ce0a"
+          ]
+        },
+        {
+          "source_unit_id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+          "status": "reviewed",
+          "reviewed_digest": "e09b60f964e0615a14d63b3f8f251633915ccc96207cddd9b110e13ab2dee22a",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_26ba8e3d01fe01c181dc9cab56b4a39c2889f5efdde7f814f7415f7800c20a6a"
+          ]
+        },
+        {
+          "source_unit_id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+          "status": "reviewed",
+          "reviewed_digest": "cf6f04a39d3b28489377c53686fb495b11ddb5c9653ddc2e1ebdc14c19bd526f",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_6e9f6c308f32118eb05b5dedbac59b0089868313e69a5c75d3bf6747f4892cbf"
+          ]
+        },
+        {
+          "source_unit_id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+          "status": "reviewed",
+          "reviewed_digest": "6e560cdf7574d079c99af664598997a03de52b1a733b8fa2f28a1320d0d36c2b",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_26b252d585b9a51394e3e039acc0c1f49684b8807deba18ef4a4ba709d35f4cf"
+          ]
+        },
+        {
+          "source_unit_id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+          "status": "reviewed",
+          "reviewed_digest": "8d9827b1c98ad99ff214d54e6035c989cd5842f2476a01ef0f241a61fcaaf853",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_1b6efc88e7f507cbf87c38d9ef55f74f47fb229e27dbeb964233c25c99ba60e0",
+          "status": "reviewed",
+          "reviewed_digest": "077b6f25322eea6b779eace3a12c124662d718e58f0016b6b277a8ee18505835",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_15f5a18688fade8f0aa2e5f47d72508cf83734e31c7090bae85d2495a676ce0a"
+          ]
+        },
+        {
+          "source_unit_id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+          "status": "reviewed",
+          "reviewed_digest": "ce0c5fda9d6840cba905401c36d35212d0f11db0a7f8db6b0e61a5bc245e4ea7",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_9e911bb130912bdbbd81bb23149298e6cfebefa86009bdbb30ebd194589f30f8"
+          ]
+        },
+        {
+          "source_unit_id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+          "status": "reviewed",
+          "reviewed_digest": "27423fe331cdeec2756f0bfc1e1233e69f7fd4495fa7e54693e532e0dcf363c8",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_741e527e75b7854c4a1407c9a7f4116527e5356481778f37f5015f85e09e9712"
+          ]
+        },
+        {
+          "source_unit_id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+          "status": "reviewed",
+          "reviewed_digest": "0613b5198d9827c7ab434a6b62246accd8d42ffe3ea557ee027e05e942f894c8",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_662d2bd74fc6b0b412efad3d31a5c806ef75b39e0ef9bddcd64f0649f34049a7",
+            "ba_68f8c4531ff988819908d24f7e75cf28f2633799144be7e47e5a8520234811a8",
+            "ba_40e6db605733dc5ad77bf8e82daf7af10670691f216276b323c93062f53aea42",
+            "ba_b5e63a508166a134b1447af2332b8a72c510f59f1e85eb83d85113b34d51d2d1",
+            "ba_51415b26f99eb9ad15586f70969d36397d25398f141a984049fcd0f12416a90f",
+            "ba_26b252d585b9a51394e3e039acc0c1f49684b8807deba18ef4a4ba709d35f4cf",
+            "ba_470887f68c3360d6b6dbdb891c0caba6e7c38da7a121c93487d911768a9fe218"
+          ]
+        },
+        {
+          "source_unit_id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+          "status": "reviewed",
+          "reviewed_digest": "083ea2a3da6b3b9cc45c4bb324b23c359f7fbadb07a7e511db66d12eab911ea1",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_1af6a19ee543e2a0235202faa76ccb445d43d98aabd205e9e43acbb573ed12c6",
+            "ba_dff8797933de8fc83bab654b379e1113220d4aed68dcea435861ad2458f152b3",
+            "ba_662d2bd74fc6b0b412efad3d31a5c806ef75b39e0ef9bddcd64f0649f34049a7"
+          ]
+        },
+        {
+          "source_unit_id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+          "status": "reviewed",
+          "reviewed_digest": "54b30321b1777295c2d00dbe0dab7dcaea0c06c13b51fae7e18cc4238fafb994",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_dff8797933de8fc83bab654b379e1113220d4aed68dcea435861ad2458f152b3",
+            "ba_662d2bd74fc6b0b412efad3d31a5c806ef75b39e0ef9bddcd64f0649f34049a7",
+            "ba_68f8c4531ff988819908d24f7e75cf28f2633799144be7e47e5a8520234811a8",
+            "ba_40e6db605733dc5ad77bf8e82daf7af10670691f216276b323c93062f53aea42",
+            "ba_26b252d585b9a51394e3e039acc0c1f49684b8807deba18ef4a4ba709d35f4cf",
+            "ba_15f5a18688fade8f0aa2e5f47d72508cf83734e31c7090bae85d2495a676ce0a"
+          ]
+        },
+        {
+          "source_unit_id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+          "status": "reviewed",
+          "reviewed_digest": "ec80e8e2bc5ea39e51edc82fdb67c106774f769ba0140e00eef3e229b3ea5f60",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_dff8797933de8fc83bab654b379e1113220d4aed68dcea435861ad2458f152b3",
+            "ba_21e0e2ffad6bf6b37fc1c13d323a26bf5676034ce3e58a43728468078ca76e4a",
+            "ba_14fea7fe0457a01c2e42ab0997a1d6b68244f24d856a109ef3a88082b7d8a981"
+          ]
+        },
+        {
+          "source_unit_id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+          "status": "reviewed",
+          "reviewed_digest": "feae1146f1b45ff15fb1f71a81d2cb907616f76c7a61f1d835e2cbcc0fcf8e26",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_1af6a19ee543e2a0235202faa76ccb445d43d98aabd205e9e43acbb573ed12c6",
+            "ba_68f8c4531ff988819908d24f7e75cf28f2633799144be7e47e5a8520234811a8",
+            "ba_40e6db605733dc5ad77bf8e82daf7af10670691f216276b323c93062f53aea42",
+            "ba_470887f68c3360d6b6dbdb891c0caba6e7c38da7a121c93487d911768a9fe218",
+            "ba_9e911bb130912bdbbd81bb23149298e6cfebefa86009bdbb30ebd194589f30f8",
+            "ba_6e9f6c308f32118eb05b5dedbac59b0089868313e69a5c75d3bf6747f4892cbf"
+          ]
+        },
+        {
+          "source_unit_id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+          "status": "reviewed",
+          "reviewed_digest": "ac286c6a470303c4e33536ac041e239b7e248046b94244688461c3238df37f55",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+          "status": "reviewed",
+          "reviewed_digest": "fff5e2a800be992368efee2b50aec2f3ba9208f1238f6ab1b1b2e4443285f7a9",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_6ab8158ef022383aaa93d7a9b4a781b7bd395d539c356550b62bf29c92950215",
+            "ba_e384e33c87eb0f18586395daa99fea0e089266190fe542ae677d1cabb8dba38e",
+            "ba_f574226a34c75786e873cdf9f34e5366bca52cd41ce615a744b343eaa13928f2",
+            "ba_24e63e231ce88cf011cee78dd01c35557d708eb31dcf4360031bc96cc67adfcf",
+            "ba_eb24147a9c4d0f2a75544aea0e8425677c4f02d8ad8391d43e25b83b83f1ee1b",
+            "ba_ba949f5ebcf8d82529535a2789cea6894fb6e7eaa1abc6f1ebc992360d72126a",
+            "ba_b1e1f626043527e99513cd93334911786fec0ba76bc3077bf9544554449fb7df"
+          ]
+        },
+        {
+          "source_unit_id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+          "status": "reviewed",
+          "reviewed_digest": "a58c66e0b6861305dbbd1c058c7dcbb43d5edb86d64e70bbcae2f958a3a98ae1",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_f574226a34c75786e873cdf9f34e5366bca52cd41ce615a744b343eaa13928f2",
+            "ba_eb24147a9c4d0f2a75544aea0e8425677c4f02d8ad8391d43e25b83b83f1ee1b",
+            "ba_ba949f5ebcf8d82529535a2789cea6894fb6e7eaa1abc6f1ebc992360d72126a",
+            "ba_b1e1f626043527e99513cd93334911786fec0ba76bc3077bf9544554449fb7df"
+          ]
+        },
+        {
+          "source_unit_id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+          "status": "reviewed",
+          "reviewed_digest": "3de61e1098ff698271c65b46f76f284a3578d05283c128124aca3db72446b046",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+          "status": "reviewed",
+          "reviewed_digest": "4560e16a207ffe593ac95e38b08d7f78299cd5e88ee3a2abe9f601678469b8c1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+          "status": "reviewed",
+          "reviewed_digest": "3d8add144ad425813d71c0bc22e7d1b9d4d0eeb584eaf98e1e52664aace46290",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+          "status": "reviewed",
+          "reviewed_digest": "bd9c828167fca9ffcd8c5f0da154e6dafadc5ff69aaecc8b10db55af78623e31",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_e98bc3faa9a40ca7cb8a2e0d5789f0de0bfa70cfe08d4210fc93b7c0673d00b3",
+          "status": "reviewed",
+          "reviewed_digest": "61e7fafc457d7412f98268127c8c22e3be8943f96c4f66b5ef72aa5713f5e6e4",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_2b6772e7abab1cec2c3f48e2cebff398b0efac443f556bc44080771d17d5b936",
+          "status": "reviewed",
+          "reviewed_digest": "adcfab22790820769adaa8e3d0ef1597532f10933ab4bc67601d0f28ff638c32",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+          "status": "reviewed",
+          "reviewed_digest": "c41b3671c2ffc34052b88a39c60d36ccdb54bd0b98627807ce096c7153cb68a8",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_c8233f5373a2b899b15ed2b56192f3bef641c3838ae1f8bbf524bd951c68fecb",
+            "ba_5a8ad17453b7763bc6787627aa116ae7be6a6391a22f770f042ac4aac173da46",
+            "ba_e2bd993acd7d6aa1dbc1e7b6059bc85b58000686498aed714bda94d1d759f5b5",
+            "ba_430a208c78cfa7e69f321da137b5e772c385fd02e8548a655a02bd9babf3a7a6",
+            "ba_02016867e10fc8edbc1c7227199cfb09636e4ea65bf6c80ddd74706e4e01a344",
+            "ba_3ad101f80544c4b5a216274d38b0339eb92dcdfb3d81afbf27bffb4ac3b3d6c8",
+            "ba_2b93235e24b5e319694cbab4fb68da3d25ca9649dc33b462742798b93c4d5979",
+            "ba_26ba8e3d01fe01c181dc9cab56b4a39c2889f5efdde7f814f7415f7800c20a6a",
+            "ba_113a25fef3078dd5bbc80720c7b0aec30b34418256937088f8f02ef61e3a837a",
+            "ba_5fbfb97e2f9efff16e307a0108b55616ad56435bca7aede501590d01b8c78b50",
+            "ba_780ac5243ce9c54e387862799a56853eaa2e4852d8b8de4f76fd75371b4356f6",
+            "ba_af5f6c0cca21b1b7f069e8e4a8044f83442652f4f742a9a45c06bfc93d52ec44",
+            "ba_3a501428f65b3a1daec9e3a22b84d3f0d73ac7708bf4b0d9a6a8fda91af6956d",
+            "ba_3d2be850c86e382a76a109fc14bd07e8ad14f3d44a929f9552f2c6182d6befd6",
+            "ba_120a0295e429618b2ed0e7a15b240ddb1e039afb6e41525035377707378f6589",
+            "ba_df8fb63db70cf583481f6523512658d67858f2cec28d1afb4b1e2d9c47b585c3",
+            "ba_46abb0d60b6ad26b8bd6f577c02465bf31f4885d112a1fd2564a680de294874e",
+            "ba_4bf9e214a4fbe82d2567e08953daffa5e7d83004548014ce3b0f8f8e1eedc0a8"
+          ]
+        },
+        {
+          "source_unit_id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+          "status": "reviewed",
+          "reviewed_digest": "e8c3ab78648355fa630b16c054f572e4075a5192db005c8205e0d71a4b15bea5",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_346b1cf78eb701446ab52ce97cec9708a579457cbc6345ef96b9a22db4194a4a",
+            "ba_4b28a0f9acd4e604bf7bc9a0211f2511cc32616dfd77fd3396324238b7f02420",
+            "ba_1af6a19ee543e2a0235202faa76ccb445d43d98aabd205e9e43acbb573ed12c6",
+            "ba_0aa48a95fc3641cd87d6fbb096a6a38e35ba4fe0adcc65c8bf0b35ec43a17ebd"
+          ]
+        },
+        {
+          "source_unit_id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+          "status": "reviewed",
+          "reviewed_digest": "01239d6c3df20abd5a712db320f8feb3d90e05fe51b6d3fe3634047b4922c2f9",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_1bfc4e161d326ea3d264162ad0e987f4417172e1b74a54a280ce1bdcc8d76f7f",
+            "ba_be0802e61e3bbe5eb5c5c4dbf97db521cfe5c344a9bd53527d7886eb09ec37ac",
+            "ba_0aa48a95fc3641cd87d6fbb096a6a38e35ba4fe0adcc65c8bf0b35ec43a17ebd"
+          ]
+        },
+        {
+          "source_unit_id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+          "status": "reviewed",
+          "reviewed_digest": "8a5358760f7ec0679ac5c99baf0947483a5aab58d4e612a7c599f58c15390b2f",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_c8233f5373a2b899b15ed2b56192f3bef641c3838ae1f8bbf524bd951c68fecb"
+          ]
+        },
+        {
+          "source_unit_id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+          "status": "reviewed",
+          "reviewed_digest": "45925f3802cde90a17e6e1cbf14bfe89258752a35fbd7d60cf374d36d35bb4b6",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_e2bd993acd7d6aa1dbc1e7b6059bc85b58000686498aed714bda94d1d759f5b5",
+            "ba_430a208c78cfa7e69f321da137b5e772c385fd02e8548a655a02bd9babf3a7a6",
+            "ba_5c183ee91ec5ae3b3d439b0645d85f93f6fa86ea680ee00b0f301edeefd39be2",
+            "ba_113a25fef3078dd5bbc80720c7b0aec30b34418256937088f8f02ef61e3a837a",
+            "ba_346b1cf78eb701446ab52ce97cec9708a579457cbc6345ef96b9a22db4194a4a",
+            "ba_5fbfb97e2f9efff16e307a0108b55616ad56435bca7aede501590d01b8c78b50",
+            "ba_780ac5243ce9c54e387862799a56853eaa2e4852d8b8de4f76fd75371b4356f6",
+            "ba_502923a8bf9b28c11f896fa06290b2bf12bb5cabf6c34aa1a20af954e4845b36",
+            "ba_af5f6c0cca21b1b7f069e8e4a8044f83442652f4f742a9a45c06bfc93d52ec44",
+            "ba_3a501428f65b3a1daec9e3a22b84d3f0d73ac7708bf4b0d9a6a8fda91af6956d",
+            "ba_f98ae3b4f22b012ccb055a6c00f55f6014f13b4783ab32b4bbf71bc1f7aa8a46",
+            "ba_4b28a0f9acd4e604bf7bc9a0211f2511cc32616dfd77fd3396324238b7f02420",
+            "ba_3d2be850c86e382a76a109fc14bd07e8ad14f3d44a929f9552f2c6182d6befd6",
+            "ba_c9cd92498cbf592c7be89faf87e046be07237a2adb80aedf54372f7132cd8202",
+            "ba_120a0295e429618b2ed0e7a15b240ddb1e039afb6e41525035377707378f6589",
+            "ba_6f035337f58b59a05f82441de6727c3f15213e6bd1d8b080ab477499f3edb54e"
+          ]
+        },
+        {
+          "source_unit_id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+          "status": "reviewed",
+          "reviewed_digest": "4fbe7a5c979d5e5e085326516697f05592edb0b7b3179e919c186f195adbaa11",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_502923a8bf9b28c11f896fa06290b2bf12bb5cabf6c34aa1a20af954e4845b36"
+          ]
+        },
+        {
+          "source_unit_id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+          "status": "reviewed",
+          "reviewed_digest": "aa130681ac3341f01678d88e336cee7d5673ed5db93b81570718bcd65ef48614",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+          "status": "reviewed",
+          "reviewed_digest": "d5ab12a4bff09a223e0d68b6278b322a4e4f6d3b332548035608dcfc94cfbf0b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+          "status": "reviewed",
+          "reviewed_digest": "af7436ff2187724b90882aa46d6ba2f707e263bc361a8317f21bbd219befca43",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+          "status": "reviewed",
+          "reviewed_digest": "acda8aeaf5f68ff0df8eb5dccf523c5a2fb572416331fe9ee19edb39de21b2f1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        }
+      ],
+      "planned": [
+        {
+          "assertion_id": "ba_c8233f5373a2b899b15ed2b56192f3bef641c3838ae1f8bbf524bd951c68fecb",
+          "status": "specified",
+          "scenario": 1,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_5a8ad17453b7763bc6787627aa116ae7be6a6391a22f770f042ac4aac173da46",
+          "status": "specified",
+          "scenario": 2,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_e2bd993acd7d6aa1dbc1e7b6059bc85b58000686498aed714bda94d1d759f5b5",
+          "status": "specified",
+          "scenario": 3,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_430a208c78cfa7e69f321da137b5e772c385fd02e8548a655a02bd9babf3a7a6",
+          "status": "specified",
+          "scenario": 4,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_5c183ee91ec5ae3b3d439b0645d85f93f6fa86ea680ee00b0f301edeefd39be2",
+          "status": "specified",
+          "scenario": 5,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_02016867e10fc8edbc1c7227199cfb09636e4ea65bf6c80ddd74706e4e01a344",
+          "status": "specified",
+          "scenario": 6,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_3ad101f80544c4b5a216274d38b0339eb92dcdfb3d81afbf27bffb4ac3b3d6c8",
+          "status": "specified",
+          "scenario": 7,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_2b93235e24b5e319694cbab4fb68da3d25ca9649dc33b462742798b93c4d5979",
+          "status": "specified",
+          "scenario": 8,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_26ba8e3d01fe01c181dc9cab56b4a39c2889f5efdde7f814f7415f7800c20a6a",
+          "status": "specified",
+          "scenario": 9,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_113a25fef3078dd5bbc80720c7b0aec30b34418256937088f8f02ef61e3a837a",
+          "status": "specified",
+          "scenario": 10,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_346b1cf78eb701446ab52ce97cec9708a579457cbc6345ef96b9a22db4194a4a",
+          "status": "specified",
+          "scenario": 11,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_5fbfb97e2f9efff16e307a0108b55616ad56435bca7aede501590d01b8c78b50",
+          "status": "specified",
+          "scenario": 12,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_780ac5243ce9c54e387862799a56853eaa2e4852d8b8de4f76fd75371b4356f6",
+          "status": "specified",
+          "scenario": 13,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_502923a8bf9b28c11f896fa06290b2bf12bb5cabf6c34aa1a20af954e4845b36",
+          "status": "specified",
+          "scenario": 14,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_af5f6c0cca21b1b7f069e8e4a8044f83442652f4f742a9a45c06bfc93d52ec44",
+          "status": "specified",
+          "scenario": 15,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_3a501428f65b3a1daec9e3a22b84d3f0d73ac7708bf4b0d9a6a8fda91af6956d",
+          "status": "specified",
+          "scenario": 16,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_f98ae3b4f22b012ccb055a6c00f55f6014f13b4783ab32b4bbf71bc1f7aa8a46",
+          "status": "specified",
+          "scenario": 17,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_4b28a0f9acd4e604bf7bc9a0211f2511cc32616dfd77fd3396324238b7f02420",
+          "status": "specified",
+          "scenario": 18,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_3d2be850c86e382a76a109fc14bd07e8ad14f3d44a929f9552f2c6182d6befd6",
+          "status": "specified",
+          "scenario": 19,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_c9cd92498cbf592c7be89faf87e046be07237a2adb80aedf54372f7132cd8202",
+          "status": "specified",
+          "scenario": 20,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_120a0295e429618b2ed0e7a15b240ddb1e039afb6e41525035377707378f6589",
+          "status": "specified",
+          "scenario": 21,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_1af6a19ee543e2a0235202faa76ccb445d43d98aabd205e9e43acbb573ed12c6",
+          "status": "specified",
+          "scenario": 22,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_dff8797933de8fc83bab654b379e1113220d4aed68dcea435861ad2458f152b3",
+          "status": "specified",
+          "scenario": 23,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_21e0e2ffad6bf6b37fc1c13d323a26bf5676034ce3e58a43728468078ca76e4a",
+          "status": "specified",
+          "scenario": 24,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_14fea7fe0457a01c2e42ab0997a1d6b68244f24d856a109ef3a88082b7d8a981",
+          "status": "specified",
+          "scenario": 25,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_662d2bd74fc6b0b412efad3d31a5c806ef75b39e0ef9bddcd64f0649f34049a7",
+          "status": "specified",
+          "scenario": 26,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_68f8c4531ff988819908d24f7e75cf28f2633799144be7e47e5a8520234811a8",
+          "status": "specified",
+          "scenario": 27,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_40e6db605733dc5ad77bf8e82daf7af10670691f216276b323c93062f53aea42",
+          "status": "specified",
+          "scenario": 28,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_b5e63a508166a134b1447af2332b8a72c510f59f1e85eb83d85113b34d51d2d1",
+          "status": "specified",
+          "scenario": 29,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_51415b26f99eb9ad15586f70969d36397d25398f141a984049fcd0f12416a90f",
+          "status": "specified",
+          "scenario": 30,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_26b252d585b9a51394e3e039acc0c1f49684b8807deba18ef4a4ba709d35f4cf",
+          "status": "specified",
+          "scenario": 31,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_470887f68c3360d6b6dbdb891c0caba6e7c38da7a121c93487d911768a9fe218",
+          "status": "specified",
+          "scenario": 32,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_1bfc4e161d326ea3d264162ad0e987f4417172e1b74a54a280ce1bdcc8d76f7f",
+          "status": "specified",
+          "scenario": 33,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_df8fb63db70cf583481f6523512658d67858f2cec28d1afb4b1e2d9c47b585c3",
+          "status": "specified",
+          "scenario": 34,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_46abb0d60b6ad26b8bd6f577c02465bf31f4885d112a1fd2564a680de294874e",
+          "status": "specified",
+          "scenario": 35,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_cba96ad17e932f350d9a38e63bc29b27297970e78c5822c0d955c2d818d1e33e",
+          "status": "specified",
+          "scenario": 36,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_be0802e61e3bbe5eb5c5c4dbf97db521cfe5c344a9bd53527d7886eb09ec37ac",
+          "status": "specified",
+          "scenario": 37,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_4bf9e214a4fbe82d2567e08953daffa5e7d83004548014ce3b0f8f8e1eedc0a8",
+          "status": "specified",
+          "scenario": 38,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_6ab8158ef022383aaa93d7a9b4a781b7bd395d539c356550b62bf29c92950215",
+          "status": "specified",
+          "scenario": 39,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_e384e33c87eb0f18586395daa99fea0e089266190fe542ae677d1cabb8dba38e",
+          "status": "specified",
+          "scenario": 40,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_f574226a34c75786e873cdf9f34e5366bca52cd41ce615a744b343eaa13928f2",
+          "status": "specified",
+          "scenario": 41,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_24e63e231ce88cf011cee78dd01c35557d708eb31dcf4360031bc96cc67adfcf",
+          "status": "specified",
+          "scenario": 42,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_eb24147a9c4d0f2a75544aea0e8425677c4f02d8ad8391d43e25b83b83f1ee1b",
+          "status": "specified",
+          "scenario": 43,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_ba949f5ebcf8d82529535a2789cea6894fb6e7eaa1abc6f1ebc992360d72126a",
+          "status": "specified",
+          "scenario": 44,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_b1e1f626043527e99513cd93334911786fec0ba76bc3077bf9544554449fb7df",
+          "status": "specified",
+          "scenario": 45,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_15f5a18688fade8f0aa2e5f47d72508cf83734e31c7090bae85d2495a676ce0a",
+          "status": "specified",
+          "scenario": 46,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_9e911bb130912bdbbd81bb23149298e6cfebefa86009bdbb30ebd194589f30f8",
+          "status": "specified",
+          "scenario": 47,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_741e527e75b7854c4a1407c9a7f4116527e5356481778f37f5015f85e09e9712",
+          "status": "specified",
+          "scenario": 48,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_6e9f6c308f32118eb05b5dedbac59b0089868313e69a5c75d3bf6747f4892cbf",
+          "status": "specified",
+          "scenario": 49,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_6f035337f58b59a05f82441de6727c3f15213e6bd1d8b080ab477499f3edb54e",
+          "status": "specified",
+          "scenario": 50,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_0aa48a95fc3641cd87d6fbb096a6a38e35ba4fe0adcc65c8bf0b35ec43a17ebd",
+          "status": "specified",
+          "scenario": 51,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        }
+      ],
+      "evidence_reviews": [
+        {
+          "assertion_id": "ba_c8233f5373a2b899b15ed2b56192f3bef641c3838ae1f8bbf524bd951c68fecb",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_5a8ad17453b7763bc6787627aa116ae7be6a6391a22f770f042ac4aac173da46",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_e2bd993acd7d6aa1dbc1e7b6059bc85b58000686498aed714bda94d1d759f5b5",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_430a208c78cfa7e69f321da137b5e772c385fd02e8548a655a02bd9babf3a7a6",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_5c183ee91ec5ae3b3d439b0645d85f93f6fa86ea680ee00b0f301edeefd39be2",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_02016867e10fc8edbc1c7227199cfb09636e4ea65bf6c80ddd74706e4e01a344",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_3ad101f80544c4b5a216274d38b0339eb92dcdfb3d81afbf27bffb4ac3b3d6c8",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_2b93235e24b5e319694cbab4fb68da3d25ca9649dc33b462742798b93c4d5979",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_26ba8e3d01fe01c181dc9cab56b4a39c2889f5efdde7f814f7415f7800c20a6a",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_113a25fef3078dd5bbc80720c7b0aec30b34418256937088f8f02ef61e3a837a",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_346b1cf78eb701446ab52ce97cec9708a579457cbc6345ef96b9a22db4194a4a",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_5fbfb97e2f9efff16e307a0108b55616ad56435bca7aede501590d01b8c78b50",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_780ac5243ce9c54e387862799a56853eaa2e4852d8b8de4f76fd75371b4356f6",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_502923a8bf9b28c11f896fa06290b2bf12bb5cabf6c34aa1a20af954e4845b36",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_af5f6c0cca21b1b7f069e8e4a8044f83442652f4f742a9a45c06bfc93d52ec44",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_3a501428f65b3a1daec9e3a22b84d3f0d73ac7708bf4b0d9a6a8fda91af6956d",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_f98ae3b4f22b012ccb055a6c00f55f6014f13b4783ab32b4bbf71bc1f7aa8a46",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_4b28a0f9acd4e604bf7bc9a0211f2511cc32616dfd77fd3396324238b7f02420",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_3d2be850c86e382a76a109fc14bd07e8ad14f3d44a929f9552f2c6182d6befd6",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_c9cd92498cbf592c7be89faf87e046be07237a2adb80aedf54372f7132cd8202",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_120a0295e429618b2ed0e7a15b240ddb1e039afb6e41525035377707378f6589",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_1af6a19ee543e2a0235202faa76ccb445d43d98aabd205e9e43acbb573ed12c6",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_dff8797933de8fc83bab654b379e1113220d4aed68dcea435861ad2458f152b3",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_21e0e2ffad6bf6b37fc1c13d323a26bf5676034ce3e58a43728468078ca76e4a",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_14fea7fe0457a01c2e42ab0997a1d6b68244f24d856a109ef3a88082b7d8a981",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_662d2bd74fc6b0b412efad3d31a5c806ef75b39e0ef9bddcd64f0649f34049a7",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_68f8c4531ff988819908d24f7e75cf28f2633799144be7e47e5a8520234811a8",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_40e6db605733dc5ad77bf8e82daf7af10670691f216276b323c93062f53aea42",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_b5e63a508166a134b1447af2332b8a72c510f59f1e85eb83d85113b34d51d2d1",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_51415b26f99eb9ad15586f70969d36397d25398f141a984049fcd0f12416a90f",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_26b252d585b9a51394e3e039acc0c1f49684b8807deba18ef4a4ba709d35f4cf",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_470887f68c3360d6b6dbdb891c0caba6e7c38da7a121c93487d911768a9fe218",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_1bfc4e161d326ea3d264162ad0e987f4417172e1b74a54a280ce1bdcc8d76f7f",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_df8fb63db70cf583481f6523512658d67858f2cec28d1afb4b1e2d9c47b585c3",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_46abb0d60b6ad26b8bd6f577c02465bf31f4885d112a1fd2564a680de294874e",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_cba96ad17e932f350d9a38e63bc29b27297970e78c5822c0d955c2d818d1e33e",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_be0802e61e3bbe5eb5c5c4dbf97db521cfe5c344a9bd53527d7886eb09ec37ac",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_4bf9e214a4fbe82d2567e08953daffa5e7d83004548014ce3b0f8f8e1eedc0a8",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_6ab8158ef022383aaa93d7a9b4a781b7bd395d539c356550b62bf29c92950215",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_e384e33c87eb0f18586395daa99fea0e089266190fe542ae677d1cabb8dba38e",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_f574226a34c75786e873cdf9f34e5366bca52cd41ce615a744b343eaa13928f2",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_24e63e231ce88cf011cee78dd01c35557d708eb31dcf4360031bc96cc67adfcf",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_eb24147a9c4d0f2a75544aea0e8425677c4f02d8ad8391d43e25b83b83f1ee1b",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_ba949f5ebcf8d82529535a2789cea6894fb6e7eaa1abc6f1ebc992360d72126a",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_b1e1f626043527e99513cd93334911786fec0ba76bc3077bf9544554449fb7df",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_15f5a18688fade8f0aa2e5f47d72508cf83734e31c7090bae85d2495a676ce0a",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_9e911bb130912bdbbd81bb23149298e6cfebefa86009bdbb30ebd194589f30f8",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_741e527e75b7854c4a1407c9a7f4116527e5356481778f37f5015f85e09e9712",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_6e9f6c308f32118eb05b5dedbac59b0089868313e69a5c75d3bf6747f4892cbf",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_6f035337f58b59a05f82441de6727c3f15213e6bd1d8b080ab477499f3edb54e",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_0aa48a95fc3641cd87d6fbb096a6a38e35ba4fe0adcc65c8bf0b35ec43a17ebd",
+          "status": "supported"
+        }
+      ],
+      "candidate_reviews": [
+        {
+          "candidate_id": "cand_8fa3532d95216c89031d0c0f612c189d73d965cffa4bcfa407514ac1126f309b",
+          "status": "supported"
+        },
+        {
+          "candidate_id": "cand_b135bfff20b1178a92551f7fe650384b81249bb8a710b5b96ba06a02c40bd711",
+          "status": "supported"
+        },
+        {
+          "candidate_id": "cand_4e89e49db447b3c51b24d0c995ae11a7c6dc2ccdb47d6271b341b810ebeb4dc5",
+          "status": "refuted"
+        }
+      ],
+      "candidate_dispositions": [
+        {
+          "candidate_id": "cand_8fa3532d95216c89031d0c0f612c189d73d965cffa4bcfa407514ac1126f309b",
+          "status": "waived",
+          "reason": "out-of-scope",
+          "scope_rule": "external-surface",
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 30,
+                "end": 73
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_b135bfff20b1178a92551f7fe650384b81249bb8a710b5b96ba06a02c40bd711",
+          "status": "promoted",
+          "assertion_id": "ba_c8233f5373a2b899b15ed2b56192f3bef641c3838ae1f8bbf524bd951c68fecb",
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_4e89e49db447b3c51b24d0c995ae11a7c6dc2ccdb47d6271b341b810ebeb4dc5",
+          "status": "waived",
+          "reason": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/androidTest/kotlin/bench/tests/ButtonInstrumentedTest.kt",
+              "span": {
+                "start": 16,
+                "end": 20
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "review_status": "reviewed"
+        }
+      ],
+      "promotions": [
+        {
+          "candidate_id": "cand_b135bfff20b1178a92551f7fe650384b81249bb8a710b5b96ba06a02c40bd711",
+          "assertion_id": "ba_c8233f5373a2b899b15ed2b56192f3bef641c3838ae1f8bbf524bd951c68fecb"
+        }
+      ],
+      "resolutions": [
+        {
+          "unknown_id": "unk_4f61c4e7b3dbd13bda41a6cb27d4603c2983bdccec63f4e2431003aef02ecad8",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 225,
+                "end": 263
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_15f5a18688fade8f0aa2e5f47d72508cf83734e31c7090bae85d2495a676ce0a",
+            "ba_6f035337f58b59a05f82441de6727c3f15213e6bd1d8b080ab477499f3edb54e"
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_0219f330a007d5037b82cc87e374b1ac03fef0e2c63879a7db716663d995bab4",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 69,
+                "end": 175
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_15f5a18688fade8f0aa2e5f47d72508cf83734e31c7090bae85d2495a676ce0a",
+            "ba_6f035337f58b59a05f82441de6727c3f15213e6bd1d8b080ab477499f3edb54e"
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_99ec7744a07effd21e37b80a105bbc124106c58bc5fe01846b99282702793bdf",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 79,
+                "end": 115
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_1af6a19ee543e2a0235202faa76ccb445d43d98aabd205e9e43acbb573ed12c6",
+            "ba_dff8797933de8fc83bab654b379e1113220d4aed68dcea435861ad2458f152b3",
+            "ba_662d2bd74fc6b0b412efad3d31a5c806ef75b39e0ef9bddcd64f0649f34049a7"
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_be45cece0c6d1667ad8b2e53ae4d6cb4f629610290a610cbd6557604d25a8c80",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+              "span": {
+                "start": 1,
+                "end": 534
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_085d3c077afa0c280d685225d1a4d32df7ee692ff88c06df01fe3377dd86d350",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+              "span": {
+                "start": 1,
+                "end": 534
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_0939ce5d63bbb68d1eb2b83f1b1fb4e0a7f0a35ac26ea2fa841eb8bf380af7f0",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 69,
+                "end": 175
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_15f5a18688fade8f0aa2e5f47d72508cf83734e31c7090bae85d2495a676ce0a",
+            "ba_6f035337f58b59a05f82441de6727c3f15213e6bd1d8b080ab477499f3edb54e"
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_fdfce18e8b4d2d641b8b232c254804accc89f62fd1e4a8866c9a70626dfa625e",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 79,
+                "end": 115
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_1af6a19ee543e2a0235202faa76ccb445d43d98aabd205e9e43acbb573ed12c6",
+            "ba_dff8797933de8fc83bab654b379e1113220d4aed68dcea435861ad2458f152b3",
+            "ba_662d2bd74fc6b0b412efad3d31a5c806ef75b39e0ef9bddcd64f0649f34049a7"
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_4c113904df1637969f902fb7c1217a8e3155ef9258550dd4c7791cfc63196c81",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 69,
+                "end": 175
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_15f5a18688fade8f0aa2e5f47d72508cf83734e31c7090bae85d2495a676ce0a",
+            "ba_6f035337f58b59a05f82441de6727c3f15213e6bd1d8b080ab477499f3edb54e"
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_053772ce9bc7191e2b5983d49c52cec05ffc6c413f4e19bef39699e31cc9ae9f",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+              "span": {
+                "start": 552,
+                "end": 555
+              },
+              "snapshot_digest": "1b5c0838de0648bd31f3521d0d536d5f9b12163d460ba901a92497144e666269",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_6e9f6c308f32118eb05b5dedbac59b0089868313e69a5c75d3bf6747f4892cbf"
+          ],
+          "review_status": "reviewed"
+        }
+      ]
+    },
+    {
+      "page_id": "activity:MainActivity",
+      "attempt": 1,
+      "assertions": [
+        {
+          "subject": {
+            "page_id": "activity:MainActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "startactivity-explicit",
+            "target": "activity:ApiActivity"
+          },
+          "preconditions": [],
+          "source_branch": "unconditional",
+          "outcomes": [
+            {
+              "kind": "navigation",
+              "description": "Navigate to activity:ApiActivity",
+              "target": "activity:ApiActivity"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 59,
+                "end": 59
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "provenance": {
+            "method": "structural",
+            "profile": "static-source-v2"
+          },
+          "candidate_ids": [],
+          "behavior_key": "bk_83523d3626b2fe9634dd6c86f4dc8d4aa0409044f3e694249e0fb7867ef444d2",
+          "id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a"
+        },
+        {
+          "subject": {
+            "page_id": "activity:MainActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或页面进入",
+            "target": "首次启动展示完整公开调用目录"
+          },
+          "preconditions": [
+            "首次启动且没有保存搜索文本"
+          ],
+          "source_branch": "首次启动展示完整公开调用目录",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "展示 VP 测试标题、调用说明、空搜索框及全部 1210 条真实公开调用，顺序保留 12 个绑定组聚合顺序；首次创建 search_query 空字符串记录。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 30,
+                "end": 62
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/Catalog.kt",
+              "span": {
+                "start": 2,
+                "end": 2
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings0.kt",
+              "span": {
+                "start": 13,
+                "end": 470
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/kotlin/BenchBindings8.kt",
+              "span": {
+                "start": 13,
+                "end": 53
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            },
+            {
+              "uri": "vpapp/src/main/AndroidManifest.xml",
+              "span": {
+                "start": 1,
+                "end": 1
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [
+            "cand_8153054eca500fe998f599291f92c3869db1e5cd6b4f36015884056c6847731f",
+            "cand_965e36059d0152c39c1859ad8f56746663cf30eb79ff669303cd92adb853775e",
+            "cand_712dd75b5b158ed4729d27b3cddb2be167cd75a5c96772cdc828f8703f2dc689",
+            "cand_b9bd4d8a2ebd0ce878e354665858de0561b4564d31583225448fd4c6c8e4a83f"
+          ],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_e48439e10a4e506b51510fbfaf20fd6cf64ad39ad4741d9f896f36ba292dcfca",
+          "id": "ba_6b353de7fb438a819d736e08b256cdac6fc0206b8cb19f17584530d7519f4e9b"
+        },
+        {
+          "subject": {
+            "page_id": "activity:MainActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或页面进入",
+            "target": "重新创建目录回读已保存搜索"
+          },
+          "preconditions": [
+            "本地已经保存搜索文本"
+          ],
+          "source_branch": "重新创建目录回读已保存搜索",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "回读 catalog 中 search_query 字符串并将输入光标置于末尾，以该文本过滤完整真实目录并展示总量与命中量。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 37,
+                "end": 62
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_f49a97e7a8a49d06b34a8bef8722c0472c1b017ea5d8e842098f0d95dc5aa483",
+          "id": "ba_a33fe4121e820c9e5300deaee17b112e0dfddb43a070b8127c4d3bf5fbb5b913"
+        },
+        {
+          "subject": {
+            "page_id": "activity:MainActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或页面进入",
+            "target": "输入搜索即时保存并刷新命中"
+          },
+          "preconditions": [
+            "搜索文本可匹配标题或编号"
+          ],
+          "source_branch": "输入搜索即时保存并刷新命中",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "不裁剪输入文本，标题或编号不区分大小写包含匹配；保存 search_query 后立即重建命中列表与数量。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 50,
+                "end": 68
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [
+            "cand_b620a53b90be3844bae9b8ababef6f70dde501dc759ce2c4ab7582a07e34bd46"
+          ],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_cca58e3258a8697efb8536c8b8e4b3c47852fc708907df7124e573c32f07a9d3",
+          "id": "ba_e603799eb7ad377822bd029d8c30dc0c8c89ddabbc1b169a7dda259dfd3f2cfc"
+        },
+        {
+          "subject": {
+            "page_id": "activity:MainActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或页面进入",
+            "target": "搜索无命中只显示零项"
+          },
+          "preconditions": [
+            "输入文本不能匹配任何标题或编号"
+          ],
+          "source_branch": "搜索无命中只显示零项",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "保存原始搜索文本，显示公开可调用项 1210 和当前显示 0，列表没有调用按钮，不添加空结果提示。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 50,
+                "end": 68
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_26293da52dd8371f05213ac64ed82590afe9ddae3014dc8dc6bdc6ce403e9588",
+          "id": "ba_d1e72f8a4f00d3ab3087ca9bddf8119e451c0ec268b0a9e98fa067a08905cf5c"
+        },
+        {
+          "subject": {
+            "page_id": "activity:MainActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或页面进入",
+            "target": "清空搜索恢复完整调用目录"
+          },
+          "preconditions": [
+            "搜索文本曾经非空"
+          ],
+          "source_branch": "清空搜索恢复完整调用目录",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "保存 search_query 为空字符串，立即恢复全部 1210 条真实目录按钮并同步显示完整数量。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 50,
+                "end": 68
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_b3c320cdbac19d177028fa657645c0cd764680b1762b2703ac280142a122a9a1",
+          "id": "ba_5d39fae9e1aeceb6e1c94513b6fea49addad5baa22b0fbc1df3d5a0a4e29e4d9"
+        },
+        {
+          "subject": {
+            "page_id": "activity:MainActivity",
+            "region_id": null
+          },
+          "trigger": {
+            "verb": "用户操作或页面进入",
+            "target": "调用页面返回保留目录状态"
+          },
+          "preconditions": [
+            "目录页面未被销毁且从下级调用页面返回"
+          ],
+          "source_branch": "调用页面返回保留目录状态",
+          "outcomes": [
+            {
+              "kind": "visible-change",
+              "description": "保留现有搜索文本、过滤列表与数量，不重新发起 API 调用，不增加返回时重新读取的逻辑。"
+            }
+          ],
+          "side_effects": [],
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 30,
+                "end": 73
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "candidate_ids": [],
+          "provenance": {
+            "method": "semantic",
+            "profile": "static-source-v2"
+          },
+          "behavior_key": "bk_ec8aa571dafcc5fc9627cc5fe272b8eab48940743448385bd420e96f0b4b7542",
+          "id": "ba_820b37f4478d2ee33d78fbe48b98c6d4b3a76cd5127f7e59dca47988d1197afd"
+        }
+      ],
+      "source_unit_reviews": [
+        {
+          "source_unit_id": "su_6dec757fa321ec566ca4f8e58cc4b02386d7c3d5d14ae6b77c3f3027b55c81ce",
+          "status": "reviewed",
+          "reviewed_digest": "45e8006fc34e95a3d792cb1ea269597c5bdcd6c29f4d59195335350c3ce4c832",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_8e2934113276ec7dd56d8dc3fcf4e085ed1b29b0e0c840695d854b6f920f67f7",
+          "status": "reviewed",
+          "reviewed_digest": "fab9c47d105bb97574c76c4e698dd1ed028d70e49ded2dd240b5f16d239fd20b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_38faa119b279aa5da13ab284292a4799f7495464c632b2d0ecd16f519e8e7340",
+          "status": "reviewed",
+          "reviewed_digest": "9ed9ac76daaf739c854b94a1c7547240c558e3399caf92431411d7cfec3c491d",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_6c2fed262ae5d73094d13c24e1caa6cda06f786c5b04358aef5e213fbdb9b47e",
+          "status": "reviewed",
+          "reviewed_digest": "e71c98c2b2f11af7b5bc589edd2942064ee5c6d8d7fb353037b3252ae0e6c50b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_d9dc7a595c611eeca5449e094efd73484a80ca80ff22112b9cad4d37a1338fc9",
+          "status": "reviewed",
+          "reviewed_digest": "60c16a0dad8f81abe0f487e0461e0f4b54ea478152b5fd8ed1fc74908f37239a",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_753ea522ac45ccc30a311128739ce7a43bcb02f71a1e1eeb7e9a983abae06fcb",
+          "status": "reviewed",
+          "reviewed_digest": "d007a410f61a4e8a90ed54cd5abf7575c8a3be838b83de4b8868bf2009a39ce0",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_ce5792eed688d30aa5d09b456650f22e4b4c844356f5fb6733f127e70e86225b",
+          "status": "reviewed",
+          "reviewed_digest": "48364a1a3548d64228d64dcfe7a9a1d98057ebf4423f85e0a6c8ccf2035f866d",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_dba05790f69c79f0642036555eb5dd7957723c68215c42dc30739a8a078ec9e7",
+          "status": "reviewed",
+          "reviewed_digest": "cc463db278982a35fad41c15fb3fd459cf7531f627f6d54ec03ba2aff2a1c1f9",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_fc8547ffe43b4778b60d14e1566175b6817acc71e8970fa32e941dddca0dc950",
+          "status": "reviewed",
+          "reviewed_digest": "1f87a840e18e62690d1967d8849c086d7cdda2d41f3c4ed74fb30ff34bfcb018",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_8ad627b2666a542159126e5d8e08817ebdad0a1be8c3780f041617b8d75c0daa",
+          "status": "reviewed",
+          "reviewed_digest": "a8605d2d1655cf9f3948efeed6e07454d47b948b63a93ca5132eb2022c895fc5",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_04a1c3b2b0b198c406988e1a757e4fb1513861fe069379c82661e3daaafec842",
+          "status": "reviewed",
+          "reviewed_digest": "8cb0f5aaeaf4c86dc5c76b645ddc8b8920a6d422c02c0f3d7c2fb97bf14a62b5",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_c4e841e8ad14137493b635d2ea1a65531f67c1ee78058ab9f58a119fe0fba530",
+          "status": "reviewed",
+          "reviewed_digest": "992fd5ca3575d01a6f8162612816aef9854f1e993531aef9f5f31c1197483484",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_2cdc2251cb0a32cc6c7b20c956178d4276614e9516024a4f4020b604c484c6a0",
+          "status": "reviewed",
+          "reviewed_digest": "e09b60f964e0615a14d63b3f8f251633915ccc96207cddd9b110e13ab2dee22a",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_0b8313ddfb9fa9a03d68bdc9547346b30b6f7d254ca1974f3d370438ddea9d93",
+          "status": "reviewed",
+          "reviewed_digest": "cf6f04a39d3b28489377c53686fb495b11ddb5c9653ddc2e1ebdc14c19bd526f",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_1b64b9225e9f2ff260c0586658992196fe1e01ed53891c372fb4aa58aa86e2a1",
+          "status": "reviewed",
+          "reviewed_digest": "6e560cdf7574d079c99af664598997a03de52b1a733b8fa2f28a1320d0d36c2b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_3b380d7d513eb70171e60776b085134cc2893763454b8742560a12618327a7d6",
+          "status": "reviewed",
+          "reviewed_digest": "8d9827b1c98ad99ff214d54e6035c989cd5842f2476a01ef0f241a61fcaaf853",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_1b6efc88e7f507cbf87c38d9ef55f74f47fb229e27dbeb964233c25c99ba60e0",
+          "status": "reviewed",
+          "reviewed_digest": "077b6f25322eea6b779eace3a12c124662d718e58f0016b6b277a8ee18505835",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_36056278fa1211ceb412168545f3332bbc0f303d8fdb3fb7609d861ab6939355",
+          "status": "reviewed",
+          "reviewed_digest": "ce0c5fda9d6840cba905401c36d35212d0f11db0a7f8db6b0e61a5bc245e4ea7",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_042f081768f19d99bc434b515b7c8b5e6b455f2011c61ecaea35f034163bf4cf",
+          "status": "reviewed",
+          "reviewed_digest": "27423fe331cdeec2756f0bfc1e1233e69f7fd4495fa7e54693e532e0dcf363c8",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_fddac2ee7b7b6f55eed1b4cf933e645686728a90dfaf1a8c6c85ca7bbdb26572",
+          "status": "reviewed",
+          "reviewed_digest": "0613b5198d9827c7ab434a6b62246accd8d42ffe3ea557ee027e05e942f894c8",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_877555ef52dca62f02b624f1a1372ab924a6358442bc87cffef2ed88a6f88e84",
+          "status": "reviewed",
+          "reviewed_digest": "083ea2a3da6b3b9cc45c4bb324b23c359f7fbadb07a7e511db66d12eab911ea1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_e9e42d4c21f454293ef21333afbcedb2d5817425ac99acdf0cc42c96c752d703",
+          "status": "reviewed",
+          "reviewed_digest": "54b30321b1777295c2d00dbe0dab7dcaea0c06c13b51fae7e18cc4238fafb994",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_3d1528d3676924b4da333afb592bed59ee5a42cc8cf02575327e5bf142666c2a",
+          "status": "reviewed",
+          "reviewed_digest": "ec80e8e2bc5ea39e51edc82fdb67c106774f769ba0140e00eef3e229b3ea5f60",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_e004b122ea840130976545b87997587940154137cb49ab5416d5d93b4be68462",
+          "status": "reviewed",
+          "reviewed_digest": "feae1146f1b45ff15fb1f71a81d2cb907616f76c7a61f1d835e2cbcc0fcf8e26",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_2f6b85e257d203d28e37229022b34f9660f5ab3845202b31dcec719c4f5515a8",
+          "status": "reviewed",
+          "reviewed_digest": "ac286c6a470303c4e33536ac041e239b7e248046b94244688461c3238df37f55",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_2ff98dcb7b9ec96804262c766f2614dd0ac229ba7c2a69cf84f10d08aa890d34",
+          "status": "reviewed",
+          "reviewed_digest": "fff5e2a800be992368efee2b50aec2f3ba9208f1238f6ab1b1b2e4443285f7a9",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_1f8226b492d032a99b0fccb451858a26aea94b74b49a4dabd27e940b058c358a",
+          "status": "reviewed",
+          "reviewed_digest": "a58c66e0b6861305dbbd1c058c7dcbb43d5edb86d64e70bbcae2f958a3a98ae1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_95b98aac11a8f8f16e1c1e758b6ca405587edc0969db8e80f5972f127d8301ca",
+          "status": "reviewed",
+          "reviewed_digest": "3de61e1098ff698271c65b46f76f284a3578d05283c128124aca3db72446b046",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_375bb5f6a7db62eb68442c1773bc6eb50e655ef7b96f75d0e6d89bd06ec3a782",
+          "status": "reviewed",
+          "reviewed_digest": "4560e16a207ffe593ac95e38b08d7f78299cd5e88ee3a2abe9f601678469b8c1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_833104d15d5146d99b8441d388d9d45d9a24e6374be7e6a93a6556a4ff903e85",
+          "status": "reviewed",
+          "reviewed_digest": "3d8add144ad425813d71c0bc22e7d1b9d4d0eeb584eaf98e1e52664aace46290",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_f9ce714f93ba1207977ebd02c929f01ff0aa984cf3daded97902ed55eb7e3093",
+          "status": "reviewed",
+          "reviewed_digest": "bd9c828167fca9ffcd8c5f0da154e6dafadc5ff69aaecc8b10db55af78623e31",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_2b6772e7abab1cec2c3f48e2cebff398b0efac443f556bc44080771d17d5b936",
+          "status": "reviewed",
+          "reviewed_digest": "adcfab22790820769adaa8e3d0ef1597532f10933ab4bc67601d0f28ff638c32",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_6b353de7fb438a819d736e08b256cdac6fc0206b8cb19f17584530d7519f4e9b"
+          ]
+        },
+        {
+          "source_unit_id": "su_805a1a62f32ef0696ee0ca16d586c619d662fdd966e13f6ee8c116c5e97a0c1f",
+          "status": "reviewed",
+          "reviewed_digest": "c41b3671c2ffc34052b88a39c60d36ccdb54bd0b98627807ce096c7153cb68a8",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+            "ba_6b353de7fb438a819d736e08b256cdac6fc0206b8cb19f17584530d7519f4e9b",
+            "ba_a33fe4121e820c9e5300deaee17b112e0dfddb43a070b8127c4d3bf5fbb5b913",
+            "ba_e603799eb7ad377822bd029d8c30dc0c8c89ddabbc1b169a7dda259dfd3f2cfc",
+            "ba_d1e72f8a4f00d3ab3087ca9bddf8119e451c0ec268b0a9e98fa067a08905cf5c",
+            "ba_5d39fae9e1aeceb6e1c94513b6fea49addad5baa22b0fbc1df3d5a0a4e29e4d9",
+            "ba_820b37f4478d2ee33d78fbe48b98c6d4b3a76cd5127f7e59dca47988d1197afd"
+          ]
+        },
+        {
+          "source_unit_id": "su_3ccc09431276815ffc1a010cf31f6c1afdaef37120408eef6673cd07509168f5",
+          "status": "reviewed",
+          "reviewed_digest": "e8c3ab78648355fa630b16c054f572e4075a5192db005c8205e0d71a4b15bea5",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_6b353de7fb438a819d736e08b256cdac6fc0206b8cb19f17584530d7519f4e9b"
+          ]
+        },
+        {
+          "source_unit_id": "su_44fe590f986fce06a59e7acc4e15aea3c22b8b645dec1f5d2315b854cdd64722",
+          "status": "reviewed",
+          "reviewed_digest": "01239d6c3df20abd5a712db320f8feb3d90e05fe51b6d3fe3634047b4922c2f9",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_6b353de7fb438a819d736e08b256cdac6fc0206b8cb19f17584530d7519f4e9b"
+          ]
+        },
+        {
+          "source_unit_id": "su_a88ee20d737effa9ab62bd7835131ab5bd21dfcc931e279086c586b03a31750d",
+          "status": "reviewed",
+          "reviewed_digest": "8a5358760f7ec0679ac5c99baf0947483a5aab58d4e612a7c599f58c15390b2f",
+          "conclusion": "assertions-found",
+          "assertion_ids": [
+            "ba_6b353de7fb438a819d736e08b256cdac6fc0206b8cb19f17584530d7519f4e9b"
+          ]
+        },
+        {
+          "source_unit_id": "su_7aee180d682f4562302b0819d42caa93594e15ce2a2767d26a5c3cbf7bb8565a",
+          "status": "reviewed",
+          "reviewed_digest": "45925f3802cde90a17e6e1cbf14bfe89258752a35fbd7d60cf374d36d35bb4b6",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_e965db3264ebf4284905c26942adcacd539f752cefa1ec4127edf2a90c1f648d",
+          "status": "reviewed",
+          "reviewed_digest": "4fbe7a5c979d5e5e085326516697f05592edb0b7b3179e919c186f195adbaa11",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_9b87fcd23e7e61f2ba4e2472a469cee7f37eab69af49833931aea6d4ee331b83",
+          "status": "reviewed",
+          "reviewed_digest": "aa130681ac3341f01678d88e336cee7d5673ed5db93b81570718bcd65ef48614",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_f149d92f6c309efdf87d7b3d77f21ca7b95ac16115e4dde78c6aa3adf5ab76fd",
+          "status": "reviewed",
+          "reviewed_digest": "d5ab12a4bff09a223e0d68b6278b322a4e4f6d3b332548035608dcfc94cfbf0b",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_33311eb9c6016f71b2d499ae1d67042b1ddb5a82479f61651243a7f67d5dcfc8",
+          "status": "reviewed",
+          "reviewed_digest": "af7436ff2187724b90882aa46d6ba2f707e263bc361a8317f21bbd219befca43",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        },
+        {
+          "source_unit_id": "su_d2dde9552106590a2a3cba713163c7498db7a0257e1b74a70ca484211b6f7a17",
+          "status": "reviewed",
+          "reviewed_digest": "acda8aeaf5f68ff0df8eb5dccf523c5a2fb572416331fe9ee19edb39de21b2f1",
+          "conclusion": "no-assertions-found",
+          "assertion_ids": []
+        }
+      ],
+      "planned": [
+        {
+          "assertion_id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+          "status": "specified",
+          "scenario": 6,
+          "steps": [
+            1,
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_6b353de7fb438a819d736e08b256cdac6fc0206b8cb19f17584530d7519f4e9b",
+          "status": "specified",
+          "scenario": 1,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_a33fe4121e820c9e5300deaee17b112e0dfddb43a070b8127c4d3bf5fbb5b913",
+          "status": "specified",
+          "scenario": 2,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_e603799eb7ad377822bd029d8c30dc0c8c89ddabbc1b169a7dda259dfd3f2cfc",
+          "status": "specified",
+          "scenario": 3,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_d1e72f8a4f00d3ab3087ca9bddf8119e451c0ec268b0a9e98fa067a08905cf5c",
+          "status": "specified",
+          "scenario": 4,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_5d39fae9e1aeceb6e1c94513b6fea49addad5baa22b0fbc1df3d5a0a4e29e4d9",
+          "status": "specified",
+          "scenario": 5,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "assertion_id": "ba_820b37f4478d2ee33d78fbe48b98c6d4b3a76cd5127f7e59dca47988d1197afd",
+          "status": "specified",
+          "scenario": 7,
+          "steps": [
+            2
+          ],
+          "review_status": "reviewed"
+        }
+      ],
+      "evidence_reviews": [
+        {
+          "assertion_id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_6b353de7fb438a819d736e08b256cdac6fc0206b8cb19f17584530d7519f4e9b",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_a33fe4121e820c9e5300deaee17b112e0dfddb43a070b8127c4d3bf5fbb5b913",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_e603799eb7ad377822bd029d8c30dc0c8c89ddabbc1b169a7dda259dfd3f2cfc",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_d1e72f8a4f00d3ab3087ca9bddf8119e451c0ec268b0a9e98fa067a08905cf5c",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_5d39fae9e1aeceb6e1c94513b6fea49addad5baa22b0fbc1df3d5a0a4e29e4d9",
+          "status": "supported"
+        },
+        {
+          "assertion_id": "ba_820b37f4478d2ee33d78fbe48b98c6d4b3a76cd5127f7e59dca47988d1197afd",
+          "status": "supported"
+        }
+      ],
+      "candidate_reviews": [
+        {
+          "candidate_id": "cand_8153054eca500fe998f599291f92c3869db1e5cd6b4f36015884056c6847731f",
+          "status": "supported"
+        },
+        {
+          "candidate_id": "cand_b620a53b90be3844bae9b8ababef6f70dde501dc759ce2c4ab7582a07e34bd46",
+          "status": "supported"
+        },
+        {
+          "candidate_id": "cand_965e36059d0152c39c1859ad8f56746663cf30eb79ff669303cd92adb853775e",
+          "status": "supported"
+        },
+        {
+          "candidate_id": "cand_712dd75b5b158ed4729d27b3cddb2be167cd75a5c96772cdc828f8703f2dc689",
+          "status": "supported"
+        },
+        {
+          "candidate_id": "cand_b9bd4d8a2ebd0ce878e354665858de0561b4564d31583225448fd4c6c8e4a83f",
+          "status": "supported"
+        }
+      ],
+      "candidate_dispositions": [
+        {
+          "candidate_id": "cand_8153054eca500fe998f599291f92c3869db1e5cd6b4f36015884056c6847731f",
+          "status": "promoted",
+          "assertion_id": "ba_6b353de7fb438a819d736e08b256cdac6fc0206b8cb19f17584530d7519f4e9b",
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_b620a53b90be3844bae9b8ababef6f70dde501dc759ce2c4ab7582a07e34bd46",
+          "status": "promoted",
+          "assertion_id": "ba_e603799eb7ad377822bd029d8c30dc0c8c89ddabbc1b169a7dda259dfd3f2cfc",
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_965e36059d0152c39c1859ad8f56746663cf30eb79ff669303cd92adb853775e",
+          "status": "promoted",
+          "assertion_id": "ba_6b353de7fb438a819d736e08b256cdac6fc0206b8cb19f17584530d7519f4e9b",
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_712dd75b5b158ed4729d27b3cddb2be167cd75a5c96772cdc828f8703f2dc689",
+          "status": "promoted",
+          "assertion_id": "ba_6b353de7fb438a819d736e08b256cdac6fc0206b8cb19f17584530d7519f4e9b",
+          "review_status": "reviewed"
+        },
+        {
+          "candidate_id": "cand_b9bd4d8a2ebd0ce878e354665858de0561b4564d31583225448fd4c6c8e4a83f",
+          "status": "promoted",
+          "assertion_id": "ba_6b353de7fb438a819d736e08b256cdac6fc0206b8cb19f17584530d7519f4e9b",
+          "review_status": "reviewed"
+        }
+      ],
+      "promotions": [
+        {
+          "candidate_id": "cand_8153054eca500fe998f599291f92c3869db1e5cd6b4f36015884056c6847731f",
+          "assertion_id": "ba_6b353de7fb438a819d736e08b256cdac6fc0206b8cb19f17584530d7519f4e9b"
+        },
+        {
+          "candidate_id": "cand_b620a53b90be3844bae9b8ababef6f70dde501dc759ce2c4ab7582a07e34bd46",
+          "assertion_id": "ba_e603799eb7ad377822bd029d8c30dc0c8c89ddabbc1b169a7dda259dfd3f2cfc"
+        },
+        {
+          "candidate_id": "cand_965e36059d0152c39c1859ad8f56746663cf30eb79ff669303cd92adb853775e",
+          "assertion_id": "ba_6b353de7fb438a819d736e08b256cdac6fc0206b8cb19f17584530d7519f4e9b"
+        },
+        {
+          "candidate_id": "cand_712dd75b5b158ed4729d27b3cddb2be167cd75a5c96772cdc828f8703f2dc689",
+          "assertion_id": "ba_6b353de7fb438a819d736e08b256cdac6fc0206b8cb19f17584530d7519f4e9b"
+        },
+        {
+          "candidate_id": "cand_b9bd4d8a2ebd0ce878e354665858de0561b4564d31583225448fd4c6c8e4a83f",
+          "assertion_id": "ba_6b353de7fb438a819d736e08b256cdac6fc0206b8cb19f17584530d7519f4e9b"
+        }
+      ],
+      "resolutions": [
+        {
+          "unknown_id": "unk_4f61c4e7b3dbd13bda41a6cb27d4603c2983bdccec63f4e2431003aef02ecad8",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 225,
+                "end": 263
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_0219f330a007d5037b82cc87e374b1ac03fef0e2c63879a7db716663d995bab4",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 69,
+                "end": 175
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_3a635a59ecd88fc9f721893f3e1ac84e24ac21664e763b9743e78f00e5b049e8",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/AndroidManifest.xml",
+              "span": {
+                "start": 1,
+                "end": 1
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_6b353de7fb438a819d736e08b256cdac6fc0206b8cb19f17584530d7519f4e9b"
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_99ec7744a07effd21e37b80a105bbc124106c58bc5fe01846b99282702793bdf",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 79,
+                "end": 115
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_be45cece0c6d1667ad8b2e53ae4d6cb4f629610290a610cbd6557604d25a8c80",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+              "span": {
+                "start": 1,
+                "end": 534
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_be9ae1afc2af6d8e02e4553cb62346cc11891ad1d5d968c022b29eed584105f9",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/AndroidManifest.xml",
+              "span": {
+                "start": 1,
+                "end": 1
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_6b353de7fb438a819d736e08b256cdac6fc0206b8cb19f17584530d7519f4e9b"
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_085d3c077afa0c280d685225d1a4d32df7ee692ff88c06df01fe3377dd86d350",
+          "status": "no-user-observable",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt",
+              "span": {
+                "start": 1,
+                "end": 534
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_0939ce5d63bbb68d1eb2b83f1b1fb4e0a7f0a35ac26ea2fa841eb8bf380af7f0",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 69,
+                "end": 175
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_fdfce18e8b4d2d641b8b232c254804accc89f62fd1e4a8866c9a70626dfa625e",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+              "span": {
+                "start": 79,
+                "end": 115
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_4c113904df1637969f902fb7c1217a8e3155ef9258550dd4c7791cfc63196c81",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+              "span": {
+                "start": 69,
+                "end": 175
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_cfa1743951a1d624bdf5b720b3c9e6ce4029639ed98f1e525cec73b40bc06199",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/AndroidManifest.xml",
+              "span": {
+                "start": 1,
+                "end": 1
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_6b353de7fb438a819d736e08b256cdac6fc0206b8cb19f17584530d7519f4e9b"
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_cfb7501f44481ded49cbdb2ad216e5d201a823f254624994a8d73ecbc8c96024",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "vpapp/src/main/kotlin/Activities.kt",
+              "span": {
+                "start": 58,
+                "end": 59
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [
+            "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+            "ba_6b353de7fb438a819d736e08b256cdac6fc0206b8cb19f17584530d7519f4e9b",
+            "ba_a33fe4121e820c9e5300deaee17b112e0dfddb43a070b8127c4d3bf5fbb5b913",
+            "ba_e603799eb7ad377822bd029d8c30dc0c8c89ddabbc1b169a7dda259dfd3f2cfc",
+            "ba_d1e72f8a4f00d3ab3087ca9bddf8119e451c0ec268b0a9e98fa067a08905cf5c",
+            "ba_5d39fae9e1aeceb6e1c94513b6fea49addad5baa22b0fbc1df3d5a0a4e29e4d9",
+            "ba_820b37f4478d2ee33d78fbe48b98c6d4b3a76cd5127f7e59dca47988d1197afd"
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "unknown_id": "unk_053772ce9bc7191e2b5983d49c52cec05ffc6c413f4e19bef39699e31cc9ae9f",
+          "status": "resolved",
+          "evidence_refs": [
+            {
+              "uri": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+              "span": {
+                "start": 552,
+                "end": 555
+              },
+              "snapshot_digest": "03b5358fe73800ab1ea932b2b9c4cfa3f1d33d12e7754838f9eb3dfe38a3b904",
+              "profile_id": "static-source-v2"
+            }
+          ],
+          "assertion_ids": [],
+          "review_status": "reviewed"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+i2-android sync ok=true lastIndexed=2026-11-30T13:06:32.079Z durationMs=1398
+i2-hmos sync ok=true lastIndexed=2026-11-30T14:29:10.176Z durationMs=1379
+w0 sync ok=true lastIndexed=2026-11-30T14:29:10.176Z durationMs=1338
+F0 skipped members<2
+2026-12-02T12:37:36.598754+00:00 chunk:g1c2 attempt1 validation_failure: 47/67 incomplete after 3 self-check rounds; native content retry attempt2 dispatched. Original AssertionError retained in attempt_1. No so-2 commit or merge.
+2026-12-02T13:33:20.831021+00:00 RAW lease-expired orphan chunk:g1c2 attempt2; host missed beat before reconcile; real worker running; incomplete evidence, retain late-evidence path.
+chunk:g1c2 attempt2 validation_failure 22/67 incomplete after 3 rounds; content-exhausted; group1 failed; no landing. Original host AssertionErrors and Non-UTF-8 report SyntaxError preserved.
+permissions default scan FAILED exit2 no module.json5 found; actual registered products/apitest module.type=entry; same checker --entry products/apitest/src/main/module.json5 PASS; permissions: required 0, added 0, missing 0, held 0; no wiring commit.
+B3 SUCCESS fixes0 commit=null main only, failed group not landed.
+b4-step0 sync ok=true lastIndexed=2026-11-30T14:29:10.176Z durationMs=1350
+B4 round1 review set empty (0 merged groups); no reviewer/fixer dispatched.
+B5 ok=true modules_updated=0 modules_total=27. C skipped failed group, no marker commit. Failed worktree/branch discarded after raw patch+untracked evidence snapshot in DAG control dir.

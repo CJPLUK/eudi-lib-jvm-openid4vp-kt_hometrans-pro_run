@@ -1,0 +1,21 @@
+{
+  "schema": "resume_summary/v1",
+  "node": "enrich.spec_gen",
+  "node_status": "done",
+  "run_at": "2026-11-26T18:22:20.322Z",
+  "at": "2026-11-26T18:40:48.637Z",
+  "source": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/reqgen/run-20261126-182504/generation/pages/specs.json",
+  "ok": true,
+  "run_dir": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/reqgen/run-20261126-182504",
+  "specs_json": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony/.hometrans/app-migrate/reqgen/run-20261126-182504/generation/pages/specs.json",
+  "spec_count": 2,
+  "completeness": "incomplete-known",
+  "incomplete": {
+    "failedShards": [
+      "g01-vpapp"
+    ],
+    "unresolvedReasonCodes": [
+      "group-failed"
+    ]
+  }
+}

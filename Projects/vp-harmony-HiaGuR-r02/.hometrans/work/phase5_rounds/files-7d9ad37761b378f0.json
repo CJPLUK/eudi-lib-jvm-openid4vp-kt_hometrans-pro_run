@@ -1,0 +1,12 @@
+{
+ "features/apiworkbench/src/main/ets/pages/ApiPage.ets,features/apiworkbench/src/main/ets/viewmodel/ApiViewModel.ets": {
+  "1": {
+   "features/apiworkbench/src/main/ets/pages/ApiPage.ets": "82b98ba9fc9efc9118237f88197f8be226509080",
+   "features/apiworkbench/src/main/ets/viewmodel/ApiViewModel.ets": "e3db334385550b6c738e43617b3a5905016e0ebe"
+  },
+  "2": {
+   "features/apiworkbench/src/main/ets/pages/ApiPage.ets": "82b98ba9fc9efc9118237f88197f8be226509080",
+   "features/apiworkbench/src/main/ets/viewmodel/ApiViewModel.ets": "6239e5939bf38e216d157532272132ad9f5e1b26"
+  }
+ }
+}

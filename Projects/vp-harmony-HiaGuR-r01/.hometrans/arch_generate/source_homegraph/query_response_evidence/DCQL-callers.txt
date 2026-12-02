@@ -1,0 +1,63 @@
+[1m
+Callers of "DCQL" (20):
+[0m
+[36mnamespace   [0m[37meu.europa.ec.eudi.openid4vp[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt:16[0m
+
+[36mnamespace   [0m[37meu.europa.ec.eudi.openid4vp[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt:16[0m
+
+[36mnamespace   [0m[37meu.europa.ec.eudi.openid4vp.internal.request[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt:16[0m
+
+[36mnamespace   [0m[37meu.europa.ec.eudi.openid4vp.internal.request[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt:16[0m
+
+[36mnamespace   [0m[37meu.europa.ec.eudi.openid4vp[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt:16[0m
+
+[36mnamespace   [0m[37meu.europa.ec.eudi.openid4vp.internal.response[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponseDispatcherTest.kt:16[0m
+
+[36mnamespace   [0m[37meu.europa.ec.eudi.openid4vp[0m
+[2m  vpapp/src/main/kotlin/BenchBindings0.kt:2[0m
+
+[36mnamespace   [0m[37meu.europa.ec.eudi.openid4vp[0m
+[2m  vpapp/src/main/kotlin/BenchBindings1.kt:2[0m
+
+[36mmethod      [0m[37mtest01[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQLParseTest.kt:120[0m
+
+[36mmethod      [0m[37mtest02[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQLParseTest.kt:164[0m
+
+[36mmethod      [0m[37mtest03[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQLParseTest.kt:233[0m
+
+[36mmethod      [0m[37mtest04[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQLParseTest.kt:394[0m
+
+[36mmethod      [0m[37mtest05[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQLParseTest.kt:599[0m
+
+[36mfunction    [0m[37mtest[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponseBuilderTest.kt:105[0m
+
+[36mmethod      [0m[37mcreateOpenId4VPRequest[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:98[0m
+
+[36mmethod      [0m[37mcreateOpenID4VPRequestWithDCQL[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:573[0m
+
+[36mmethod      [0m[37m`if response mode is dc_api, positive consensus is assembled as vp_token JsonObject`[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:954[0m
+
+[36mmethod      [0m[37m`if response mode is dc_api jwt, positive consensus is assembled as an encrypted response embedded in JsonObject`[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:999[0m
+
+[36mmethod      [0m[37m`if response dc_api, negative consensus is assembled as JsonObject`[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:1068[0m
+
+[36mmethod      [0m[37mcalls[0m
+[2m  vpapp/src/main/kotlin/BenchBindings9.kt:11[0m
+

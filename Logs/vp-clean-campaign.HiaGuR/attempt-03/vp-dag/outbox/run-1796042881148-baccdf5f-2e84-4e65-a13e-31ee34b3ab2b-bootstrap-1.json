@@ -1,0 +1,39 @@
+{
+  "run_id": "run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b",
+  "node": "bootstrap",
+  "attempt_id": "run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b:bootstrap:1",
+  "status": "waiting_external",
+  "wait": {
+    "kind": "image_read",
+    "image": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r03/.hometrans-image-probe/image_probe.png",
+    "state": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r03/.hometrans-image-probe/image_probe.state.json",
+    "prompt": "Use your file-read tool to open /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r03/.hometrans-image-probe/image_probe.png and look at it. It shows one 4-digit number. Reply with only that number. If you cannot see image content, reply NO_IMAGE. Do not run scripts, do not read any other file, do not spawn agents.",
+    "probe_dir": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r03/.hometrans-image-probe",
+    "reply_file": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r03/.hometrans-image-probe/reply.txt",
+    "instructions": "Use one throwaway foreground sub-agent with the prompt verbatim. Do not read the image in primary. Put its raw reply or tool error in answer.reply.",
+    "answer_schema": {
+      "attempt_id": "run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b:bootstrap:1",
+      "reply": "raw sub-agent reply or error"
+    },
+    "answer": {
+      "command": "/opt/homebrew/Cellar/node@24/24.19.0/bin/node",
+      "args": [
+        "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-app-migrate/scripts/dag_production_executor.mjs",
+        "answer",
+        "--request",
+        "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-03/vp-dag/attempts/run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b-bootstrap-1.request.json",
+        "--answer",
+        "<answer.json>"
+      ],
+      "then": "dag_runner.mjs complete --state <DAG_STATE> --attempt-id <attempt_id> --result-file <result_path>"
+    },
+    "node": "bootstrap",
+    "attempt_id": "run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b:bootstrap:1",
+    "request_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-03/vp-dag/attempts/run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b-bootstrap-1.request.json",
+    "executor": "/opt/homebrew/Cellar/node@24/24.19.0/bin/node",
+    "executor_script": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-app-migrate/scripts/dag_production_executor.mjs",
+    "result_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-03/vp-dag/attempts/run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b-bootstrap-1.result.json"
+  },
+  "request_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-03/vp-dag/attempts/run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b-bootstrap-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-03/vp-dag/attempts/run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b-bootstrap-1.result.json"
+}

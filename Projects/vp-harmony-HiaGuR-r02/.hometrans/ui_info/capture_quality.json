@@ -1,0 +1,222 @@
+{
+  "ui_info": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/ui_info",
+  "generated_by": "capture_verify.mjs",
+  "thresholds": {
+    "min_ink": 0.002,
+    "sparse_ink": 0.03
+  },
+  "summary": {
+    "pages": 2,
+    "accepted": 2,
+    "rejected": 0,
+    "level_rich": 2,
+    "level_sparse": 0,
+    "level_none": 0,
+    "duplicate_frames": 0,
+    "error_frames": 0
+  },
+  "pages": [
+    {
+      "page_id": "page_0001_MainActivity",
+      "verdict": "accepted",
+      "level": "rich",
+      "reasons": [],
+      "frame": "screenshot.png",
+      "ink_ratio": 0.53838,
+      "bg_ratio": 0.42675,
+      "frames": [
+        {
+          "file": "screenshot.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.53838,
+          "dhash": "01351d0901000300"
+        },
+        {
+          "file": "screenshot_scroll_1.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.55592,
+          "dhash": "0115110901010300"
+        },
+        {
+          "file": "screenshot_scroll_10.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.55833,
+          "dhash": "0109090101010300"
+        },
+        {
+          "file": "screenshot_scroll_11.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.54463,
+          "dhash": "0011250909010300"
+        },
+        {
+          "file": "screenshot_scroll_12.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.55598,
+          "dhash": "0901010909010300"
+        },
+        {
+          "file": "screenshot_scroll_13.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.56058,
+          "dhash": "0901015715210300"
+        },
+        {
+          "file": "screenshot_scroll_14.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.54775,
+          "dhash": "0901005727410300"
+        },
+        {
+          "file": "screenshot_scroll_15.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.55828,
+          "dhash": "ab01952b09090300"
+        },
+        {
+          "file": "screenshot_scroll_16.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.55263,
+          "dhash": "0109190101090300"
+        },
+        {
+          "file": "screenshot_scroll_17.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.5665,
+          "dhash": "0101011111010300"
+        },
+        {
+          "file": "screenshot_scroll_18.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.55428,
+          "dhash": "0101014b01010300"
+        },
+        {
+          "file": "screenshot_scroll_19.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.56732,
+          "dhash": "016701096d010300"
+        },
+        {
+          "file": "screenshot_scroll_2.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.54282,
+          "dhash": "01150d0901010300"
+        },
+        {
+          "file": "screenshot_scroll_20.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.56579,
+          "dhash": "01554b0901010300"
+        },
+        {
+          "file": "screenshot_scroll_3.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.53465,
+          "dhash": "012d3d0901010300"
+        },
+        {
+          "file": "screenshot_scroll_4.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.51667,
+          "dhash": "0119090901010300"
+        },
+        {
+          "file": "screenshot_scroll_5.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.5364,
+          "dhash": "015d350911010300"
+        },
+        {
+          "file": "screenshot_scroll_6.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.5602,
+          "dhash": "012b1d0901010300"
+        },
+        {
+          "file": "screenshot_scroll_7.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.57067,
+          "dhash": "013d2d0911010300"
+        },
+        {
+          "file": "screenshot_scroll_8.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.54507,
+          "dhash": "010d090911010300"
+        },
+        {
+          "file": "screenshot_scroll_9.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.55274,
+          "dhash": "0117150911010300"
+        }
+      ],
+      "usable_frames": [
+        "screenshot.png",
+        "screenshot_scroll_1.png",
+        "screenshot_scroll_10.png",
+        "screenshot_scroll_11.png",
+        "screenshot_scroll_12.png",
+        "screenshot_scroll_13.png",
+        "screenshot_scroll_14.png",
+        "screenshot_scroll_15.png",
+        "screenshot_scroll_16.png",
+        "screenshot_scroll_17.png",
+        "screenshot_scroll_18.png",
+        "screenshot_scroll_19.png",
+        "screenshot_scroll_2.png",
+        "screenshot_scroll_20.png",
+        "screenshot_scroll_3.png",
+        "screenshot_scroll_4.png",
+        "screenshot_scroll_5.png",
+        "screenshot_scroll_6.png",
+        "screenshot_scroll_7.png",
+        "screenshot_scroll_8.png",
+        "screenshot_scroll_9.png"
+      ]
+    },
+    {
+      "page_id": "page_0002_ApiActivity",
+      "verdict": "accepted",
+      "level": "rich",
+      "reasons": [],
+      "frame": "screenshot.png",
+      "ink_ratio": 0.16908,
+      "bg_ratio": 0.82352,
+      "frames": [
+        {
+          "file": "screenshot.png",
+          "verdict": "accepted",
+          "level": "rich",
+          "ink_ratio": 0.16908,
+          "dhash": "000000100100d100"
+        }
+      ],
+      "usable_frames": [
+        "screenshot.png"
+      ]
+    }
+  ]
+}

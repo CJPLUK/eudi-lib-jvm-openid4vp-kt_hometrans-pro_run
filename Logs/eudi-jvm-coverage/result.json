@@ -1,0 +1,176 @@
+{
+  "openid4vp": {
+    "api_assertions": {
+      "total": 1210,
+      "passed": 452,
+      "failed": 0,
+      "untested": 758
+    },
+    "jacoco": {
+      "INSTRUCTION": {
+        "covered": 14350,
+        "total": 19291,
+        "percent": 74.39
+      },
+      "BRANCH": {
+        "covered": 1212,
+        "total": 2085,
+        "percent": 58.13
+      },
+      "LINE": {
+        "covered": 2349,
+        "total": 2882,
+        "percent": 81.51
+      },
+      "COMPLEXITY": {
+        "covered": 1120,
+        "total": 2029,
+        "percent": 55.2
+      },
+      "METHOD": {
+        "covered": 774,
+        "total": 969,
+        "percent": 79.88
+      },
+      "CLASS": {
+        "covered": 243,
+        "total": 304,
+        "percent": 79.93
+      }
+    },
+    "tests": {
+      "library": {
+        "tests": 162,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "app": {
+        "tests": 450,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "android": {
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    "strict_gate": "failed_incomplete_api_assertions",
+    "untested_by_kind": {
+      "constructor": 82,
+      "get": 165,
+      "function": 511
+    },
+    "untested_by_file": {
+      "AuthorizationRequestResolver.kt": 294,
+      "Config.kt": 192,
+      "DCQL.kt": 119,
+      "Types.kt": 94,
+      "ResponseDispatching.kt": 33,
+      "ClaimPath.kt": 21,
+      "ErrorDispatcher.kt": 3,
+      "X509SubjectAlternativeName.kt": 2
+    },
+    "api_report": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/build/reports/public-api/cases.json",
+    "jacoco_report": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/build/reports/jacoco/publicApiCodeCoverage/html/index.html",
+    "apk": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/build/outputs/apk/debug/vpapp-debug.apk",
+    "apk_sha256": "775925395446be81496f13de3a46fd5d248b3f64bd384d0c2e806fb76bfa40fd"
+  },
+  "openid4vci": {
+    "api_assertions": {
+      "total": 1931,
+      "passed": 505,
+      "failed": 0,
+      "untested": 1426
+    },
+    "jacoco": {
+      "INSTRUCTION": {
+        "covered": 25218,
+        "total": 36712,
+        "percent": 68.69
+      },
+      "BRANCH": {
+        "covered": 1732,
+        "total": 3346,
+        "percent": 51.76
+      },
+      "LINE": {
+        "covered": 3797,
+        "total": 4589,
+        "percent": 82.74
+      },
+      "COMPLEXITY": {
+        "covered": 1651,
+        "total": 3331,
+        "percent": 49.56
+      },
+      "METHOD": {
+        "covered": 1184,
+        "total": 1652,
+        "percent": 71.67
+      },
+      "CLASS": {
+        "covered": 417,
+        "total": 504,
+        "percent": 82.74
+      }
+    },
+    "tests": {
+      "library": {
+        "tests": 216,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 4
+      },
+      "app": {
+        "tests": 489,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "android": {
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    "strict_gate": "failed_incomplete_api_assertions",
+    "untested_by_kind": {
+      "constructor": 153,
+      "get": 353,
+      "function": 920
+    },
+    "untested_by_file": {
+      "CredentialConfiguration.kt": 230,
+      "Config.kt": 216,
+      "Issuance.kt": 174,
+      "CredentialOffer.kt": 146,
+      "CredentialIssuerMetadataResolver.kt": 141,
+      "Types.kt": 92,
+      "ClientAttestation.kt": 76,
+      "KeyAttestationJWT.kt": 59,
+      "CredentialReusePolicy.kt": 58,
+      "DeferredIssuer.kt": 50,
+      "AuthorizeIssuance.kt": 47,
+      "NotifyIssuer.kt": 30,
+      "QueryForDeferredCredential.kt": 28,
+      "ClaimPath.kt": 21,
+      "Serialization.kt": 14,
+      "IssuanceRequestJsonMapper.kt": 11,
+      "DPoP.kt": 9,
+      "Issuer.kt": 9,
+      "NonceEndpointClient.kt": 7,
+      "Signers.kt": 6,
+      "AuthorizationServerMetadataResolver.kt": 1,
+      "RefreshAccessToken.kt": 1
+    },
+    "api_report": "/Volumes/AndroidDev/Projects/eudi-openid4vci-bench/vciapp/build/reports/public-api/cases.json",
+    "jacoco_report": "/Volumes/AndroidDev/Projects/eudi-openid4vci-bench/vciapp/build/reports/jacoco/publicApiCodeCoverage/html/index.html",
+    "apk": "/Volumes/AndroidDev/Projects/eudi-openid4vci-bench/vciapp/build/outputs/apk/debug/vciapp-debug.apk",
+    "apk_sha256": "2ac9894d4a1e9ef35c23a4e64c8b2a15b6bce8f3de0fec44d0d8e8ea9ad66868"
+  }
+}

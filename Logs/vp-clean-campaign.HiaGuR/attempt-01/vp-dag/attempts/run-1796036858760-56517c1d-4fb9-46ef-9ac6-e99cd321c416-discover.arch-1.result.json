@@ -1,0 +1,12 @@
+{
+  "attempt_id": "run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416:discover.arch:1",
+  "status": "failed",
+  "reason": "Step 8 validate_data_docs.mjs exit 2: preferences_empty_state_contract; invented_preferences_content. inspection.json reports storage_presence.preferences=false and preference_stores=[], but vpapp/src/main/kotlin/Activities.kt:29,38-41,46,70-71 implements catalog/search_query persistence. Source-reviewed preferences_design.md preserves this real behavior. Immutable inspection and read-only skills prevent resolving the validator contradiction within this run. Evidence: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/data_validation_report.json; storage_source_conflict.md; source_homegraph/docs/ApiWorkbench.md. G9 scaffold and G10 smoke not run because validation did not pass.",
+  "details": {
+    "attempt_id": "run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416:discover.arch:1",
+    "ok": false,
+    "set_vars": {},
+    "reason": "Step 8 validate_data_docs.mjs exit 2: preferences_empty_state_contract; invented_preferences_content. inspection.json reports storage_presence.preferences=false and preference_stores=[], but vpapp/src/main/kotlin/Activities.kt:29,38-41,46,70-71 implements catalog/search_query persistence. Source-reviewed preferences_design.md preserves this real behavior. Immutable inspection and read-only skills prevent resolving the validator contradiction within this run. Evidence: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/data_validation_report.json; storage_source_conflict.md; source_homegraph/docs/ApiWorkbench.md. G9 scaffold and G10 smoke not run because validation did not pass.",
+    "note": "Step 8 validate_data_docs.mjs exit 2: preferences_empty_state_contract; invented_preferences_content. inspection.json reports storage_presence.preferences=false and preference_stores=[], but vpapp/src/main/kotlin/Activities.kt:29,38-41,46,70-71 implements catalog/search_query persistence. Source-reviewed preferences_design.md preserves this real behavior. Immutable inspection and read-only skills prevent resolving the validator contradiction within this run. Evidence: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/data_validation_report.json; storage_source_conflict.md; source_homegraph/docs/ApiWorkbench.md. G9 scaffold and G10 smoke not run because validation did not pass."
+  }
+}

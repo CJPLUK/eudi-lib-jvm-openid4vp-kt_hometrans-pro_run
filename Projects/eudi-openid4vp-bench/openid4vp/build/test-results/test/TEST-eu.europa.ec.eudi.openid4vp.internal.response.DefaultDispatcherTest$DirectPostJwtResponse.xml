@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="... as an ecrypted direct post (direct_post.jwt)" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-30T12:36:07.776Z" hostname="local-user" time="0.032">
+  <properties/>
+  <testcase name="unencrypted errors are sent when using direct_post_jwt()" classname="eu.europa.ec.eudi.openid4vp.internal.response.DefaultDispatcherTest$DirectPostJwtResponse" time="0.002"/>
+  <testcase name="verifier rejection with redirect_uri is reported as Rejected carrying the redirect_uri()" classname="eu.europa.ec.eudi.openid4vp.internal.response.DefaultDispatcherTest$DirectPostJwtResponse" time="0.004"/>
+  <testcase name="support dcql vp_token()" classname="eu.europa.ec.eudi.openid4vp.internal.response.DefaultDispatcherTest$DirectPostJwtResponse" time="0.004"/>
+  <testcase name="if response type direct_post jwt, JWE should be returned if only encryption info specified()" classname="eu.europa.ec.eudi.openid4vp.internal.response.DefaultDispatcherTest$DirectPostJwtResponse" time="0.006"/>
+  <testcase name="client metadata does not match with wallet's supported algorithms()" classname="eu.europa.ec.eudi.openid4vp.internal.response.DefaultDispatcherTest$DirectPostJwtResponse" time="0.001"/>
+  <testcase name="support vp_token with multiple verifiable presentations()" classname="eu.europa.ec.eudi.openid4vp.internal.response.DefaultDispatcherTest$DirectPostJwtResponse" time="0.009"/>
+  <testcase name="if response direct_post jwt with encryption required, negative consensus must be dispatched in response()" classname="eu.europa.ec.eudi.openid4vp.internal.response.DefaultDispatcherTest$DirectPostJwtResponse" time="0.003"/>
+  <testcase name="verifier rejection without redirect_uri is reported as Rejected with null redirect_uri()" classname="eu.europa.ec.eudi.openid4vp.internal.response.DefaultDispatcherTest$DirectPostJwtResponse" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

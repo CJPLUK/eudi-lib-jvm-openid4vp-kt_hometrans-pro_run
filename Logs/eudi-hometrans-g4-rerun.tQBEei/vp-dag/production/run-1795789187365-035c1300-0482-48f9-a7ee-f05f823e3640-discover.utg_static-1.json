@@ -1,0 +1,15 @@
+{
+  "schema": "a2h-production-attempt/v1",
+  "run_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640",
+  "node": "discover.utg_static",
+  "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:discover.utg_static:1",
+  "cursor": 0,
+  "vars": {},
+  "history": [],
+  "wait": null,
+  "phase": "actions",
+  "preflight_passed": false,
+  "updated_at": "2026-11-27T14:27:28.595Z",
+  "before_run_cursor": 0,
+  "before_run_done": true
+}

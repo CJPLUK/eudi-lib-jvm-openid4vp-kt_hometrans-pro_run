@@ -1,0 +1,120 @@
+Ensure the project source is trusted before proceeding.
+Auto-selected module: vpworkbench
+Auto-selected device: Mate 80 Pro (127.0.0.1:5555)
+
+[ohpm install] Running...
+ohpm INFO: MetaDataFetcher fetching meta info of package '@ohos/hypium' from https://ohpm.openharmony.cn/ohpm/
+ohpm INFO: MetaDataFetcher fetching meta info of package '@ohos/hamock' from https://ohpm.openharmony.cn/ohpm/
+ohpm INFO: fetch meta info of package '@ohos/hamock' success https://ohpm.openharmony.cn/ohpm/@ohos/hamock
+ohpm INFO: fetch meta info of package '@ohos/hypium' success https://ohpm.openharmony.cn/ohpm/@ohos/hypium
+[32minstall completed in 1s 300ms[39m
+
+[hvigor sync] Running...
+> hvigor [32mhvigor client: Starting hvigor daemon.[39m
+> hvigor [32mHvigor Daemon started in 179 ms[39m
+> hvigor [32mFinished :vpworkbench:clean... after 1 ms [39m
+> hvigor [32mFinished :apiworkbench:clean... after 1 ms [39m
+> hvigor [32mFinished :presentationprotocol:clean... after 1 ms [39m
+> hvigor [32mFinished :runtimeservices:clean... after 1 ms [39m
+> hvigor [32mFinished ::clean... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:init... after 1 ms [39m
+> hvigor [32mFinished :apiworkbench:init... after 1 ms [39m
+> hvigor [32mFinished :presentationprotocol:init... after 1 ms [39m
+> hvigor [32mFinished :runtimeservices:init... after 1 ms [39m
+> hvigor [32mFinished ::init... after 1 ms [39m
+
+[hvigor build] Running...
+> hvigor [32mFinished :vpworkbench:default@PreBuild... after 59 ms [39m
+> hvigor [32mFinished :apiworkbench:default@PreBuild... after 20 ms [39m
+> hvigor [32mFinished :runtimeservices:default@PreBuild... after 6 ms [39m
+> hvigor [32mFinished :presentationprotocol:default@PreBuild... after 3 ms [39m
+> hvigor [32mFinished :vpworkbench:default@CreateModuleInfo... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@GenerateMetadata... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@PreCheckSyscap... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@GeneratePkgContextInfo... after 2 ms [39m
+> hvigor [32mFinished :vpworkbench:default@GeneratePkgSdkInfo... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@ProcessIntegratedHsp... after 1 ms [39m
+> hvigor [32mFinished :runtimeservices:default@CreateHarBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :runtimeservices:default@ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :runtimeservices:default@MergeProfile... after 2 ms [39m
+> hvigor [32mFinished :vpworkbench:default@SyscapTransform... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@ProcessRouterMap... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@ProcessShareConfig... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@ProcessStartupConfig... after 2 ms [39m
+> hvigor [32mFinished :apiworkbench:default@CreateHarBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :presentationprotocol:default@CreateHarBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :runtimeservices:default@BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :apiworkbench:default@MergeProfile... after 1 ms [39m
+> hvigor [32mFinished :presentationprotocol:default@MergeProfile... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@GenerateLoaderJson... after 3 ms [39m
+> hvigor [32mFinished :vpworkbench:default@CreateBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :apiworkbench:default@ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :presentationprotocol:default@ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :runtimeservices:default@BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@MergeProfile... after 1 ms [39m
+> hvigor [32mFinished :apiworkbench:default@BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :presentationprotocol:default@BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :runtimeservices:default@ProcessLibs... after 2 ms [39m
+> hvigor [32mFinished :vpworkbench:default@MakePackInfo... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@ProcessProfile... after 59 ms [39m
+> hvigor [32mFinished :vpworkbench:default@ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :runtimeservices:default@DoNativeStrip... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@ProcessResource... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :apiworkbench:default@BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mFinished :presentationprotocol:default@BuildNativeWithNinja... after 1 ms [39m
+> hvigor [33mWARN: Warning: 'page_text_font_size' conflict, first declared.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/products/vpworkbench/src/main/resources/base/element/float.json
+but declared again.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/features/apiworkbench/src/main/resources/base/element/float.json
+Warning: 'page_text_font_size' conflict, first declared.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/products/vpworkbench/src/main/resources/base/element/float.json
+but declared again.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/features/presentationprotocol/src/main/resources/base/element/float.json
+Warning: 'page_show' conflict, first declared.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/features/apiworkbench/src/main/resources/base/element/string.json
+but declared again.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/features/presentationprotocol/src/main/resources/base/element/string.json
+Warning: 'page_text_font_size' conflict, first declared.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/products/vpworkbench/src/main/resources/base/element/float.json
+but declared again.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/common/runtimeservices/src/main/resources/base/element/float.json
+Warning: 'page_show' conflict, first declared.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/features/apiworkbench/src/main/resources/base/element/string.json
+but declared again.
+at /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/common/runtimeservices/src/main/resources/base/element/string.json
+[39m
+> hvigor [32mFinished :vpworkbench:default@CompileResource... after 273 ms [39m
+> hvigor [32mFinished :apiworkbench:default@ProcessLibs... after 1 ms [39m
+> hvigor [32mFinished :presentationprotocol:default@ProcessLibs... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@BuildJS... after 1 ms [39m
+> hvigor [32mFinished :apiworkbench:default@DoNativeStrip... after 1 ms [39m
+> hvigor [32mFinished :presentationprotocol:default@DoNativeStrip... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@ProcessLibs... after 2 ms [39m
+> hvigor [32mFinished :vpworkbench:default@DoNativeStrip... after 3 ms [39m
+> hvigor [32mFinished :vpworkbench:default@CacheNativeLibs... after 3 ms [39m
+> hvigor [32mFinished :vpworkbench:default@CompileArkTS... after 1 s 883 ms [39m
+> hvigor [32mFinished :vpworkbench:default@GeneratePkgModuleJson... after 5 ms [39m
+> hvigor [32mFinished :vpworkbench:default@ProcessCompiledResources... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@PackageHap... after 221 ms [39m
+> hvigor [32mFinished :vpworkbench:default@PackingCheck... after 2 ms [39m
+> hvigor [33mWARN: Will skip sign 'hos_hap'. No signingConfigs profile is configured in current project.
+             If needed, configure the signingConfigs in /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/build-profile.json5.[39m
+> hvigor [32mFinished :vpworkbench:default@SignHap... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:default@CollectDebugSymbol... after 1 ms [39m
+> hvigor [32mFinished :vpworkbench:assembleHap... after 1 ms [39m
+> hvigor [32mBUILD SUCCESSFUL in 3 s 202 ms [39m
+
+Merged central compile_commands.json for C++ language server.
+
+Build completed successfully.
+
+Installing artifacts to device 127.0.0.1:5555...
+Launching com.example.vpharmonyhiagurr02/ApplicationAbility...
+
+Application 'com.example.vpharmonyhiagurr02': start ability successfully.
+Smoke: PASS
+
+New cli version 1.3.13-alpha available, run `devecocli update` to update
+New docs version 1.3.13-alpha available, run `devecocli docs update` to upgrade

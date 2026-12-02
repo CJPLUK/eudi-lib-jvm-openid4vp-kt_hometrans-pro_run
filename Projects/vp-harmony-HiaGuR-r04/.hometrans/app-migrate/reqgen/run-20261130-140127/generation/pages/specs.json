@@ -1,0 +1,19 @@
+{
+  "specs": [
+    {
+      "so-id": 1,
+      "path": "./g01-vpapp/真实公开目录与保存搜索-SPEC.md",
+      "deps": [],
+      "spec_id": "activity:MainActivity",
+      "content_sha256": "6a1dd290de22251b2365461089426f680dba225b0e402a0f555eed447e45bd29"
+    },
+    {
+      "so-id": 2,
+      "path": "./g01-vpapp/真实公开调用与凭证协议执行-SPEC.md",
+      "deps": [],
+      "spec_id": "activity:ApiActivity",
+      "content_sha256": "e9129b4ddedbfb519461973a7c32cb268dde99b608bfddc67a6958c210f6160b"
+    }
+  ],
+  "completeness": "complete"
+}

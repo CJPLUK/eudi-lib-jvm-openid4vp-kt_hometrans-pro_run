@@ -1,0 +1,2 @@
+phase plan: 2 nodes across 1 phase(s)
+  [AUTO    ] P0_fresh          2 nodes  — reachable on a fresh install — no state change

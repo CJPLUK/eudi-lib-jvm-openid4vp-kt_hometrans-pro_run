@@ -1,0 +1,208 @@
+[2026-11-30T11:05:43+00:00] 日志  OpenID4VP · HomeTransPro · 等待本次 Runner 事件
+[2026-11-30T11:06:07.260902+00:00] 启动准备  已核对恢复适配器指纹，并复制、逐文件校验 147 个源码和测试输入；正在禁用构建缓存并全量编译。
+[2026-11-30T11:07:38.423441+00:00] 启动准备  独立模拟器已还原全新状态，本轮源码 APK 和设备按钮回归通过。正在启动 HomeTransPro 原生 full 运行。
+[2026-11-30T11:07:39+00:00] Runner  run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416  running  bootstrap
+[2026-11-30T11:07:39+00:00] 节点  bootstrap  running
+[2026-11-30T11:07:42+00:00] Runner  run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416  waiting_external  bootstrap
+[2026-11-30T11:07:42+00:00] 节点  bootstrap  waiting_external
+[2026-11-30T11:07:48.619655+00:00] 工作流  我先读取本轮 Runner 的 presentation 与恢复版编排文档，按原生请求接续 VP，并持续用中文报告实际进度。
+[2026-11-30T11:07:50.525631+00:00] 执行  exit=0  /bin/zsh -lc 'cat /Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-01/vp-runner-start.json'
+[2026-11-30T11:07:50.560140+00:00] 执行  exit=0  /bin/zsh -lc 'cat skills/a2h-app-migrate/SKILL.md'
+[2026-11-30T11:07:50+00:00] Token  宿主已上报 20,007
+[2026-11-30T11:07:53.884371+00:00] 执行  exit=0  /bin/zsh -lc 'cat skills/a2h-app-migrate/references/workflow.yaml'
+[2026-11-30T11:07:53.929209+00:00] 执行  exit=0  /bin/zsh -lc 'rg --files /Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-01/vp-dag/attempts'
+[2026-11-30T11:07:58.083171+00:00] 执行  exit=0  /bin/zsh -lc 'cat /Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-01/vp-dag/attempts/*request.json'
+[2026-11-30T11:07:58.125938+00:00] 执行  exit=0  /bin/zsh -lc "sed -n '275,330p' skills/a2h-app-migrate/references/workflow.yaml"
+[2026-11-30T11:08:02.017993+00:00] 工作流  迁移进度
+
+1. 架构设计
+2. 页面关系
+3. 界面转换
+4. 功能清单
+5. 模块介绍
+6. 业务逻辑
+7. 迁移报告
+[2026-11-30T11:08:03.048996+00:00] 执行  exit=0  /bin/zsh -lc 'cat /Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-01/vp-dag/attempts/*result.json'
+[2026-11-30T11:08:09.960578+00:00] 执行  exit=0  /bin/zsh -lc "rg --files /Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-01 | rg 'preflight|bootstrap|stdout'"
+[2026-11-30T11:08:14.363671+00:00] 执行  exit=0  /bin/zsh -lc 'cat /Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-01/vp-dag/production/preflight-report.md'
+[2026-11-30T11:08:14.682441+00:00] 工作流  1545
+[2026-11-30T11:08:20+00:00] Token  宿主已上报 399,260
+[2026-11-30T11:08:37.646377+00:00] 工作流  ### 路径
+
+| Check | Resolved Value | Status | Notes |
+|--------|--------|------|------|
+| ANDROID | `/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01` | ✅ | Gradle project root; applicationId=eu.eudi.bench.openid4vp; rootProject=eudi-openid4vp-bench |
+| HMOS | `/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01` | ⚠️ | directory does not exist; discover.arch will scaffold it (new-project mode) |
+| WORK | `/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/app-migrate` | ✅ | writable (probed at existing ancestor /Volumes/AndroidDev/Projects; target directory not created); ⚠ new-project mode: this directory is created after discover.arch creates the shell; holds UTG/REQ/SPEC pipeline outputs |
+| PAGES_JSON | `/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/ui_info/pages.json` | ⏳ | to be produced by ui.batch Step 3.3 (default ${UI_INFO_ROOT}/pages.json) |
+| SPECS_JSON | `` | ⏳ | to be produced by enrich.spec_gen (default ${SPEC_DIR}/specs.json) |
+
+### 工具链与配置
+
+| Check | Resolved Value | Status | Notes |
+|--------|--------|------|------|
+| INTERACTION_MODE | `auto` | ✅ | auto: all gates auto-confirmed (INTERACTIVE_GATES forced empty) |
+| Node.js | `/opt/homebrew/bin/node` | ✅ | v24.19.0 |
+| npm | `/opt/homebrew/bin/npm` | ✅ | 11.17.0 |
+| git | `/opt/homebrew/bin/git` | ✅ | git version 2.54.0 |
+| HMOS git repo root | `/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01` | ⏳ | HMOS does not exist yet; discover.arch runs git init when it creates the shell |
+| devecocli | `/Volumes/AndroidDev/Tooling/global/bin/devecocli` | ✅ | 1.3.12 |
+| devecocli docs | `devecocli docs search` | ✅ | local doc index available |
+| homegraph | `/Volumes/AndroidDev/Tooling/global/bin/homegraph` | ✅ | 1.6.4 |
+| homecheck (a2h-spec-design-pipeline static check ≥ 2.0.0-next.0) | `/Volumes/AndroidDev/Tooling/global/bin/homecheck` | ✅ | homecheck 2.0.0; rule sets @arkui-semantic-correctness / @correctness available |
+| DEVECO_HOME | `/Applications/DevEco-Studio.app/Contents` | ✅ | DevEco directory layout OK (env:DEVECO_HOME) |
+| hdc device | `/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains/hdc` | ✅ | 1 HarmonyOS emulator(s) |
+| emulator network | `hdc -t 127.0.0.1:5555 shell ping` | ✅ | 127.0.0.1:5555 can reach the public network (223.5.5.5 replied) |
+| SOURCE_KIND | `android` | ✅ | Android Gradle |
+| APP_MODULE | `:vpapp` | ✅ | specified by the user |
+| APK_PATH | `/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/vpapp/build/outputs/apk/debug/vpapp-debug.apk` | ✅ | APK readable (24.1 MB) |
+| SKILLS_ROOT | `/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills` | ✅ | contains the 12 leaf skills needed this round |
+| adb device | `/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-01/device-bin/adb` | ✅ | emulator-5680 (1 online; adb from PATH) |
+| aapt | `/Volumes/AndroidDev/SDK/build-tools/36.0.0/aapt` | ✅ | ui.batch Step 3.2 reads the package name / launch Activity (dump badging) |
+
+我已采用本轮恢复版 a2h-app-migrate skill，后续按其原生回调推进。
+[2026-11-30T11:08:42.348574+00:00] 执行  exit=0  /bin/zsh -lc "python3 - <<'PY'
+[2026-11-30T11:08:42.717919+00:00] 执行  exit=0  /bin/zsh -lc 'node skills/a2h-app-migrate/scripts/dag_production_executor.mjs answer --request /Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-01/vp-dag/attempts/run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416-bootstrap-1.request.json --answer /Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-01/bootstrap-image-answer.json'
+[2026-11-30T11:08:49+00:00] Runner  run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416  running  discover.android_index
+[2026-11-30T11:08:49+00:00] 节点  bootstrap  done
+[2026-11-30T11:08:49+00:00] 节点  discover.android_index  running
+[2026-11-30T11:08:51+00:00] Token  宿主已上报 511,419
+[2026-11-30T11:08:52+00:00] Runner  run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416  waiting_external  discover.arch
+[2026-11-30T11:08:52+00:00] 节点  discover.android_index  done
+[2026-11-30T11:08:52+00:00] 节点  discover.arch  waiting_external
+[2026-11-30T11:08:52.751723+00:00] 执行  exit=1  /bin/zsh -lc 'node skills/a2h-app-migrate/scripts/dag_runner.mjs complete --state /Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-01/vp-dag/dag-run-state.json --attempt-id run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416:bootstrap:1 --result-file /Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-01/vp-dag/attempts/run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416-bootstrap-1.result.json'
+[2026-11-30T11:08:52.751723+00:00] 命令输出  {"schema":"a2h-dag-run/v1","run_id":"run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416","status":"waiting_external","current_node":"discover.arch","profile":"full","error":null,"nodes":{"bootstrap":{"status":"done","attempt_count":1,"current_attempt_id":"run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416:bootstrap:1"},"boot.workspace":{"status":"pending","attempt_count":0,"current_attempt_id":null},"discover.android_index":{"status":"done","attempt_count":1,"current_attempt_id":"run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416:discover.android_index:1"},"discover.utg_static":{"status":"pending","attempt_count":0,"current_attempt_id":null},"discover.arch":{"status":"waiting_external","attempt_count":1,"current_attempt_id":"run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416:discover.arch:1"},"review.arch":{"status":"pending","attempt_count":0,"current_attempt_id":null},"discover.utg_snapshot":{"status":"pending","attempt_count":0,"current_attempt_id":null},"discover.feature_scope":{"status":"pending","attempt_count":0,"current_attempt_id":null},"enrich.spec_gen":{"status":"pending","attempt_count":0,"current_attempt_id":null},"review.spec_gen":{"status":"pending","attempt_count":0,"current_attempt_id":null},"ui.batch":{"status":"pending","attempt_count":0,"current_attempt_id":null},"review.ui_batch":{"status":"pending","attempt_count":0,"current_attempt_id":null},"enrich.module_docs":{"status":"pending","attempt_count":0,"current_attempt_id":null},"barrier.l2_enrich":{"status":"pending","attempt_count":0,"current_attempt_id":null},"adopt.signing":{"status":"pending","attempt_count":0,"current_attempt_id":null},"adopt.specs_json":{"status":"pending","attempt_count":0,"current_attempt_id":null},"logic.spec_pipeline":{"status":"pending","attempt_count":0,"current_attempt_id":null},"logic.finalize":{"status":"pending","attempt_count":0,"current_attempt_id":null}},"ledger_commit":null,"updated_at":"2026-11-30T11:08:52.742Z","presentation":{"checklist":["discover.arch","discover.utg_static","ui.batch","enrich.spec_gen","enrich.module_docs","logic.spec_pipeline","logic.finalize"],"events":[{"node":"bootstrap","user_facing":{"announce":"fail_only","name":"启动检查","done":"启动检查通过，按你选的方式开始迁移。","failed":"启动检查没通过：{reason}。按上面的检查表改完再重跑。"},"kind":"terminal","status":"done","attempt_id":"run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416:bootstrap:1","evidence":{"actions":15,"preflight_passed":true}},{"node":"discover.android_index","user_facing":{"announce":"fail_only","name":"代码索引","done":"安卓工程的代码索引已就绪。后面整理页面关系和写功能清单都会用它。","failed":"安卓工程的代码索引没建起来：{reason}。页面关系和功能清单都要读它，所以先停在这里。"},"kind":"terminal","status":"done","attempt_id":"run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416:discover.android_index:1","evidence":{"kind":"script"}},{"node":"discover.arch","user_facing":{"announce":"always","name":"工程架构","doing":"正在搭建鸿蒙工程，并写出工程怎么拆、数据怎么存、偏好怎么存。","done":"鸿蒙工程和三份架构说明已经写好，分别说明工程怎么拆、数据怎么存、偏好怎么存。文件在鸿蒙工程的 .hometrans 目录。没有缺项。接下来可以看这三份说明。","failed":"鸿蒙工程或架构说明没写完：{reason}。界面转换和写功能清单都会停在这里。","reused":"这轮没有重做架构，沿用已有的鸿蒙工程和三份架构说明。","skipped":"这轮不做架构生成。"},"kind":"doing","status":"waiting_external","attempt_id":"run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416:discover.arch:1"}]},"exit_code":1}
+[2026-11-30T11:08:58.367058+00:00] 工作流  迁移进度
+
+1. 工程架构（进行中）
+2. 页面关系
+3. 界面转换
+4. 功能清单
+5. 模块介绍
+6. 业务逻辑
+7. 迁移报告
+
+正在搭建鸿蒙工程，并写出工程怎么拆、数据怎么存、偏好怎么存。
+[2026-11-30T11:08:59.921250+00:00] 执行  exit=0  /bin/zsh -lc 'cat /Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-01/vp-dag/attempts/*discover.arch-1.result.json'
+[2026-11-30T11:08:59.965388+00:00] 执行  exit=0  /bin/zsh -lc 'cat skills/a2h-arch-generate/SKILL.md'
+[2026-11-30T11:09:06.341216+00:00] 执行  exit=0  /bin/zsh -lc 'homegraph --version'
+[2026-11-30T11:09:06.415389+00:00] 执行  exit=0  /bin/zsh -lc 'node skills/a2h-arch-generate/scripts/inspect_and_route.mjs /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01 --target-project-dir /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01'
+[2026-11-30T11:09:11.675210+00:00] 执行  exit=0  /bin/zsh -lc 'node skills/a2h-arch-generate/scripts/create_project.mjs --output-root /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01'
+[2026-11-30T11:09:11.713570+00:00] 执行  exit=0  /bin/zsh -lc 'cat skills/a2h-arch-generate/references/source-ecosystems.md'
+[2026-11-30T11:09:17.795327+00:00] 执行  exit=0  /bin/zsh -lc 'node skills/a2h-arch-generate/scripts/inspect_project.mjs /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01 --scope full --follow-source true --layered-architecture true --app-module :vpapp --target-project-dir /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01'
+[2026-11-30T11:09:17.829594+00:00] 执行  exit=0  /bin/zsh -lc 'cat skills/a2h-arch-generate/references/homegraph-workflow.md'
+[2026-11-30T11:09:17.862854+00:00] 执行  exit=0  /bin/zsh -lc 'cat skills/a2h-arch-generate/references/clustering-guidance.md'
+[2026-11-30T11:09:21+00:00] Token  宿主已上报 830,743
+[2026-11-30T11:09:23.304058+00:00] 执行  exit=0  /bin/zsh -lc 'mkdir -p /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/source_homegraph
+[2026-11-30T11:09:23.337048+00:00] 执行  exit=0  /bin/zsh -lc 'cat /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/inspection.json'
+[2026-11-30T11:09:30.130354+00:00] 执行  exit=0  /bin/zsh -lc 'node skills/a2h-arch-generate/scripts/extract_core_components.mjs /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/source_homegraph/core_facts.json --out /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/source_homegraph/potential_core_components.txt'
+[2026-11-30T11:09:30.166660+00:00] 执行  exit=0  /bin/zsh -lc 'cat skills/a2h-arch-generate/references/module-evidence-subagent.md'
+[2026-11-30T11:09:30.213207+00:00] 执行  exit=0  /bin/zsh -lc 'rg --files /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/vpapp/src/main /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/api/openid4vp'
+[2026-11-30T11:09:35.518224+00:00] 执行  exit=0  /bin/zsh -lc 'cat /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/source_homegraph/potential_core_components.txt'
+[2026-11-30T11:09:35.558197+00:00] 执行  exit=0  /bin/zsh -lc "sed -n '1,240p' /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/vpapp/src/main/kotlin/Activities.kt"
+[2026-11-30T11:09:42.009207+00:00] 执行  exit=0  /bin/zsh -lc "python3 - <<'PY'
+[2026-11-30T11:09:42.046921+00:00] 执行  exit=0  /bin/zsh -lc 'cat skills/a2h-arch-generate/references/transformation-model.md skills/a2h-arch-generate/references/scope-policy.md skills/a2h-arch-generate/references/artifact-contracts.generate.md'
+[2026-11-30T11:09:51+00:00] Token  宿主已上报 1,144,505
+[2026-11-30T11:09:57.367247+00:00] 执行  exit=0  /bin/zsh -lc "python3 - <<'PY'
+[2026-11-30T11:09:57.406362+00:00] 执行  exit=0  /bin/zsh -lc 'cat skills/a2h-arch-generate/references/harmony-target-architecture.md skills/a2h-arch-generate/references/arkts-mvvm-v2.md skills/a2h-arch-generate/references/bpta-layered-architecture-design.md skills/a2h-arch-generate/references/database-schema-recovery.md skills/a2h-arch-generate/references/semantic-review.md'
+[2026-11-30T11:10:11.142173+00:00] 执行  exit=0  /bin/zsh -lc 'cat skills/a2h-arch-generate/references/module-evidence-subagent.md skills/a2h-arch-generate/references/clustering-guidance.md skills/a2h-arch-generate/references/homegraph-workflow.md'
+[2026-11-30T11:10:11.208532+00:00] 执行  exit=0  /bin/zsh -lc "python3 - <<'PY'
+[2026-11-30T11:10:16.858150+00:00] 执行  exit=0  /bin/zsh -lc "homegraph explore -p /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01 'bench.openid4vp.ui::MainActivity'"
+[2026-11-30T11:10:17.163860+00:00] 执行  exit=0  /bin/zsh -lc "homegraph callees -p /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01 'bench.openid4vp.ui::ApiActivity::onCreate'"
+[2026-11-30T11:10:21+00:00] Token  宿主已上报 1,768,073
+[2026-11-30T11:10:23.037683+00:00] 执行  exit=0  /bin/zsh -lc 'cat skills/a2h-arch-generate/references/module-evidence-subagent.md skills/a2h-arch-generate/references/clustering-guidance.md skills/a2h-arch-generate/references/homegraph-workflow.md'
+[2026-11-30T11:10:23.161875+00:00] 执行  exit=0  /bin/zsh -lc 'homegraph explore --help'
+[2026-11-30T11:10:24.944055+00:00] 执行  exit=0  /bin/zsh -lc 'cat skills/a2h-arch-generate/references/module-evidence-subagent.md skills/a2h-arch-generate/references/clustering-guidance.md skills/a2h-arch-generate/references/homegraph-workflow.md'
+[2026-11-30T11:10:25.066521+00:00] 执行  exit=0  /bin/zsh -lc 'homegraph explore --help'
+[2026-11-30T11:10:25.988891+00:00] 执行  exit=0  /bin/zsh -lc 'cat skills/a2h-coldstart-smoke-gate/SKILL.md'
+[2026-11-30T11:10:26.032540+00:00] 执行  exit=0  /bin/zsh -lc 'cat skills/a2h-arch-generate/references/arkts-mvvm-v2.md'
+[2026-11-30T11:10:26.070913+00:00] 执行  exit=0  /bin/zsh -lc "sed -n '1,240p' skills/a2h-arch-generate/scripts/validate_data_docs.mjs"
+[2026-11-30T11:10:27.240580+00:00] 执行  exit=0  /bin/zsh -lc "homegraph explore -p /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01 'bench.openid4vp.ui::ApiActivity::onCreate'"
+[2026-11-30T11:10:27.564248+00:00] 执行  exit=0  /bin/zsh -lc "homegraph explore -p /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01 'bench.openid4vp.runtime::Inputs'"
+[2026-11-30T11:10:27.871780+00:00] 执行  exit=0  /bin/zsh -lc "homegraph explore -p /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01 'eu.europa.ec.eudi.openid4vp::BenchBindings0::calls'"
+[2026-11-30T11:10:28.301592+00:00] 执行  exit=0  /bin/zsh -lc "homegraph explore -p /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01 'bench.openid4vp.runtime::Catalog'"
+[2026-11-30T11:10:28.967533+00:00] 执行  exit=0  /bin/zsh -lc "homegraph explore -p /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01 'eu.europa.ec.eudi.openid4vp::OpenId4Vp' --max-files 2"
+[2026-11-30T11:10:29.250583+00:00] 执行  exit=0  /bin/zsh -lc "homegraph callers -p /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01 'eu.europa.ec.eudi.openid4vp::OpenId4Vp'"
+[2026-11-30T11:10:33.809142+00:00] 执行  exit=0  /bin/zsh -lc "rg -n 'unexpected|preference|storage_presence' skills/a2h-arch-generate/scripts/validate_data_docs.mjs | tail -45"
+[2026-11-30T11:10:33.847295+00:00] 执行  exit=0  /bin/zsh -lc "sed -n '1,140p' skills/a2h-arch-generate/scripts/resolve_android_stores.mjs"
+[2026-11-30T11:10:41.091960+00:00] 执行  exit=0  /bin/zsh -lc "sed -n '1,260p' /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt"
+[2026-11-30T11:10:41.140836+00:00] 执行  exit=0  /bin/zsh -lc "sed -n '1,260p' /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt"
+[2026-11-30T11:10:46.884968+00:00] 执行  exit=0  /bin/zsh -lc "python3 - <<'PY'
+[2026-11-30T11:10:51.875175+00:00] 执行  exit=0  /bin/zsh -lc "python3 - <<'PY'
+[2026-11-30T11:10:51+00:00] Token  宿主已上报 3,123,915
+[2026-11-30T11:10:56.906842+00:00] 执行  exit=0  /bin/zsh -lc 'homegraph explore -p /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01 DefaultRequestResolverOverHttp --max-files 1'
+[2026-11-30T11:10:58.207809+00:00] 执行  exit=0  /bin/zsh -lc 'homegraph explore -p /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01 RequestAuthenticator --max-files 1'
+[2026-11-30T11:10:59.328347+00:00] 执行  exit=0  /bin/zsh -lc 'homegraph explore -p /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01 RequestFetcher --max-files 1'
+[2026-11-30T11:11:05.330170+00:00] 执行  exit=0  /bin/zsh -lc "python3 - <<'PY'
+[2026-11-30T11:11:09.264322+00:00] 执行  exit=0  /bin/zsh -lc "python3 - <<'PY'
+[2026-11-30T11:11:10.375382+00:00] 执行  exit=2  /bin/zsh -lc "python3 - <<'PY'
+[2026-11-30T11:11:10.375382+00:00] 命令输出  {"validation_status": "incomplete", "report": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/architecture_validation_report.json", "errors": 28, "warnings": 8}
+[2026-11-30T11:11:10.983505+00:00] 执行  exit=2  /bin/zsh -lc 'node skills/a2h-arch-generate/scripts/validate_data_docs.mjs --inspection /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/inspection.json --database-doc /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/database_design.md --preferences-doc /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/preferences_design.md --report /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/data_validation_report.json'
+[2026-11-30T11:11:10.983505+00:00] 命令输出  {"validation_status": "incomplete", "report": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/data_validation_report.json", "errors": 2, "warnings": 0}
+[2026-11-30T11:11:16.528573+00:00] 执行  exit=0  /bin/zsh -lc 'homegraph explore -p /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01 OpenId4VPConfig --max-files 1'
+[2026-11-30T11:11:17.220966+00:00] 执行  exit=0  /bin/zsh -lc 'homegraph explore -p /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01 RequestObjectValidator --max-files 1'
+[2026-11-30T11:11:17.267589+00:00] 执行  exit=0  /bin/zsh -lc 'cat /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/source_homegraph/query_response_evidence/DefaultDispatcherOverHttp.txt /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/source_homegraph/query_response_evidence/DefaultDCApiResponseBuilder.txt /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/source_homegraph/query_response_evidence/ResponseEncryption.txt'
+[2026-11-30T11:11:17.359198+00:00] 执行  exit=0  /bin/zsh -lc 'cat /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/source_homegraph/query_response_evidence/CredentialQuery.txt /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/source_homegraph/query_response_evidence/ClaimsQuery.txt /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/source_homegraph/query_response_evidence/DCQLId.txt'
+[2026-11-30T11:11:18.035898+00:00] 执行  exit=0  /bin/zsh -lc 'cat /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/data_validation_report.json /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/architecture_validation_report.json'
+[2026-11-30T11:11:21.140939+00:00] 执行  exit=0  /bin/zsh -lc "sed -n '79,150p' /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01/vpapp/src/main/kotlin/Activities.kt
+[2026-11-30T11:11:22+00:00] Token  宿主已上报 4,586,116
+[2026-11-30T11:11:24.265621+00:00] 执行  exit=0  /bin/zsh -lc 'homegraph callees -p /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01 DefaultRequestResolverOverHttp.resolveRequestUri'
+[2026-11-30T11:11:24.922648+00:00] 执行  exit=0  /bin/zsh -lc 'homegraph explore -p /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01 DefaultRequestResolverOverDCApi --max-files 1'
+[2026-11-30T11:11:25.709369+00:00] 执行  exit=0  /bin/zsh -lc 'homegraph explore -p /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01 JarJwtSignatureVerifier --max-files 1'
+[2026-11-30T11:11:27.329831+00:00] 执行  exit=0  /bin/zsh -lc "python3 - <<'PY'
+[2026-11-30T11:11:28.877194+00:00] 执行  exit=2  /bin/zsh -lc "python3 - <<'PY'
+[2026-11-30T11:11:28.877194+00:00] 命令输出  {"validation_status": "incomplete", "report": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/architecture_validation_report.json", "errors": 33, "warnings": 8}
+[2026-11-30T11:11:32.045912+00:00] 执行  exit=0  /bin/zsh -lc "python3 - <<'PY'
+[2026-11-30T11:11:33.039673+00:00] 执行  exit=0  /bin/zsh -lc "python3 - <<'PY'
+[2026-11-30T11:11:34.700666+00:00] 执行  exit=0  /bin/zsh -lc "rg -n 'function parse|tree|root' skills/a2h-arch-generate/scripts/validate_architecture_docs.mjs | head -45"
+[2026-11-30T11:11:38.734643+00:00] 执行  exit=0  /bin/zsh -lc 'homegraph explore -p /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01 RegistrationCertificatePolicyEvaluator --max-files 1'
+[2026-11-30T11:11:39.163140+00:00] 执行  exit=0  /bin/zsh -lc 'homegraph explore -p /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01 ResponseEncryptionConfiguration --max-files 1'
+[2026-11-30T11:11:39.617018+00:00] 执行  exit=0  /bin/zsh -lc 'homegraph explore -p /Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01 JwsJson --max-files 1'
+[2026-11-30T11:11:42.109650+00:00] 执行  exit=0  /bin/zsh -lc 'cat /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/source_homegraph/query_response_evidence/ClaimPath.txt /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/source_homegraph/query_response_evidence/CredentialSets.txt'
+[2026-11-30T11:11:43.116223+00:00] 执行  exit=0  /bin/zsh -lc "python3 - <<'PY'
+[2026-11-30T11:11:43.249746+00:00] 工作流  {"ok":true,"modules":[{"name":"ApiWorkbench","doc":"docs/ApiWorkbench.md","components":49,"degraded":false}]}
+[2026-11-30T11:11:51.471533+00:00] 执行  exit=0  /bin/zsh -lc "python3 - <<'PY'
+[2026-11-30T11:11:52+00:00] Token  宿主已上报 6,242,292
+[2026-11-30T11:11:54.455176+00:00] 执行  exit=0  /bin/zsh -lc "python3 - <<'PY'
+[2026-11-30T11:11:59.324790+00:00] 执行  exit=0  /bin/zsh -lc "python3 - <<'PY'
+[2026-11-30T11:12:04.438772+00:00] 执行  exit=0  /bin/zsh -lc "ps -Ao pid,ppid,args | rg 'python3 -|homegraph (explore|callers|callees|impact)'"
+[2026-11-30T11:12:11.593190+00:00] 执行  exit=143  /bin/zsh -lc "python3 - <<'PY'
+[2026-11-30T11:12:11.593190+00:00] 命令输出  50
+100
+150
+200
+[2026-11-30T11:12:11.668727+00:00] 执行  exit=0  /bin/zsh -lc "kill -TERM 35725
+[2026-11-30T11:12:17.933140+00:00] 执行  exit=0  /bin/zsh -lc "python3 - <<'PY'
+[2026-11-30T11:12:19.816800+00:00] 执行  exit=0  /bin/zsh -lc "python3 - <<'PY'
+[2026-11-30T11:12:22.535052+00:00] 工作流  {"ok":false,"failed":"PresentationRequests","reason":"按宿主指令停止：架构数据校验 exit 2，preferences_empty_state_contract / invented_preferences_content。已保存 202/427 个 component 的实际 HomeGraph 查询证据及 request_evidence/incomplete-state.json；未生成模块文档，未改源码、inspection 或工具。"}
+[2026-11-30T11:12:22+00:00] Token  宿主已上报 7,403,634
+[2026-11-30T11:12:25+00:00] Runner  run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416  failed  discover.arch
+[2026-11-30T11:12:25+00:00] 节点  discover.arch  failed  Step 8 validate_data_docs.mjs exit 2: preferences_empty_state_contract; invented_preferences_content. inspection.json reports storage_presence.preferences=false and preference_stores=[], but vpapp/src/main/kotlin/Activities.kt:29,38-41,46,70-71 implements catalog/search_query persistence. Source-reviewed preferences_design.md preserves this real behavior. Immutable inspection and read-only skills prevent resolving the validator contradiction within this run. Evidence: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/data_validation_report.json; storage_source_conflict.md; source_homegraph/docs/ApiWorkbench.md. G9 scaffold and G10 smoke not run because validation did not pass.
+[2026-11-30T11:12:25+00:00] Runner 错误  HARD_STOP Step 8 validate_data_docs.mjs exit 2: preferences_empty_state_contract; invented_preferences_content. inspection.json reports storage_presence.preferences=false and preference_stores=[], but vpapp/src/main/kotlin/Activities.kt:29,38-41,46,70-71 implements catalog/search_query persistence. Source-reviewed preferences_design.md preserves this real behavior. Immutable inspection and read-only skills prevent resolving the validator contradiction within this run. Evidence: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/data_validation_report.json; storage_source_conflict.md; source_homegraph/docs/ApiWorkbench.md. G9 scaffold and G10 smoke not run because validation did not pass.
+[2026-11-30T11:12:25.238310+00:00] 执行  exit=4  /bin/zsh -lc 'node skills/a2h-app-migrate/scripts/dag_runner.mjs complete --state /Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-01/vp-dag/dag-run-state.json --attempt-id run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416:discover.arch:1 --result-file /Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-01/vp-dag/attempts/run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416-discover.arch-1.result.json'
+[2026-11-30T11:12:25.238310+00:00] 命令输出  {"schema":"a2h-dag-run/v1","run_id":"run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416","status":"failed","current_node":"discover.arch","profile":"full","error":{"code":"HARD_STOP","message":"Step 8 validate_data_docs.mjs exit 2: preferences_empty_state_contract; invented_preferences_content. inspection.json reports storage_presence.preferences=false and preference_stores=[], but vpapp/src/main/kotlin/Activities.kt:29,38-41,46,70-71 implements catalog/search_query persistence. Source-reviewed preferences_design.md preserves this real behavior. Immutable inspection and read-only skills prevent resolving the validator contradiction within this run. Evidence: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/data_validation_report.json; storage_source_conflict.md; source_homegraph/docs/ApiWorkbench.md. G9 scaffold and G10 smoke not run because validation did not pass.","node":"discover.arch","ledger_started":false,"hint":"本轮在 boot.workspace 提交 run_start 前就 hard_stop，ledger 里没有本轮记录。修复原因后用新的 DAG 控制目录重新 run，不要用 run --resume-from（它会按上一轮或空的 ledger 规划续跑）。"},"nodes":{"bootstrap":{"status":"done","attempt_count":1,"current_attempt_id":"run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416:bootstrap:1"},"boot.workspace":{"status":"pending","attempt_count":0,"current_attempt_id":null},"discover.android_index":{"status":"done","attempt_count":1,"current_attempt_id":"run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416:discover.android_index:1"},"discover.utg_static":{"status":"pending","attempt_count":0,"current_attempt_id":null},"discover.arch":{"status":"failed","reason":"Step 8 validate_data_docs.mjs exit 2: preferences_empty_state_contract; invented_preferences_content. inspection.json reports storage_presence.preferences=false and preference_stores=[], but vpapp/src/main/kotlin/Activities.kt:29,38-41,46,70-71 implements catalog/search_query persistence. Source-reviewed preferences_design.md preserves this real behavior. Immutable inspection and read-only skills prevent resolving the validator contradiction within this run. Evidence: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/data_validation_report.json; storage_source_conflict.md; source_homegraph/docs/ApiWorkbench.md. G9 scaffold and G10 smoke not run because validation did not pass.","attempt_count":1,"current_attempt_id":"run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416:discover.arch:1"},"review.arch":{"status":"pending","attempt_count":0,"current_attempt_id":null},"discover.utg_snapshot":{"status":"pending","attempt_count":0,"current_attempt_id":null},"discover.feature_scope":{"status":"pending","attempt_count":0,"current_attempt_id":null},"enrich.spec_gen":{"status":"pending","attempt_count":0,"current_attempt_id":null},"review.spec_gen":{"status":"pending","attempt_count":0,"current_attempt_id":null},"ui.batch":{"status":"pending","attempt_count":0,"current_attempt_id":null},"review.ui_batch":{"status":"pending","attempt_count":0,"current_attempt_id":null},"enrich.module_docs":{"status":"pending","attempt_count":0,"current_attempt_id":null},"barrier.l2_enrich":{"status":"pending","attempt_count":0,"current_attempt_id":null},"adopt.signing":{"status":"pending","attempt_count":0,"current_attempt_id":null},"adopt.specs_json":{"status":"pending","attempt_count":0,"current_attempt_id":null},"logic.spec_pipeline":{"status":"pending","attempt_count":0,"current_attempt_id":null},"logic.finalize":{"status":"pending","attempt_count":0,"current_attempt_id":null}},"ledger_commit":null,"updated_at":"2026-11-30T11:12:25.210Z","presentation":{"checklist":["discover.arch","discover.utg_static","ui.batch","enrich.spec_gen","enrich.module_docs","logic.spec_pipeline","logic.finalize"],"events":[{"node":"discover.arch","user_facing":{"announce":"always","name":"工程架构","doing":"正在搭建鸿蒙工程，并写出工程怎么拆、数据怎么存、偏好怎么存。","done":"鸿蒙工程和三份架构说明已经写好，分别说明工程怎么拆、数据怎么存、偏好怎么存。文件在鸿蒙工程的 .hometrans 目录。没有缺项。接下来可以看这三份说明。","failed":"鸿蒙工程或架构说明没写完：{reason}。界面转换和写功能清单都会停在这里。","reused":"这轮没有重做架构，沿用已有的鸿蒙工程和三份架构说明。","skipped":"这轮不做架构生成。"},"kind":"terminal","status":"failed","reason":"Step 8 validate_data_docs.mjs exit 2: preferences_empty_state_contract; invented_preferences_content. inspection.json reports storage_presence.preferences=false and preference_stores=[], but vpapp/src/main/kotlin/Activities.kt:29,38-41,46,70-71 implements catalog/search_query persistence. Source-reviewed preferences_design.md preserves this real behavior. Immutable inspection and read-only skills prevent resolving the validator contradiction within this run. Evidence: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/data_validation_report.json; storage_source_conflict.md; source_homegraph/docs/ApiWorkbench.md. G9 scaffold and G10 smoke not run because validation did not pass.","attempt_id":"run-1796036858760-56517c1d-4fb9-46ef-9ac6-e99cd321c416:discover.arch:1"}]},"exit_code":4}
+[2026-11-30T11:12:26.303566+00:00] 执行  exit=0  /bin/zsh -lc "python3 - <<'PY'
+[2026-11-30T11:12:31.507961+00:00] 工作流  迁移进度
+
+1. 工程架构（失败）
+2. 页面关系
+3. 界面转换
+4. 功能清单
+5. 模块介绍
+6. 业务逻辑
+7. 迁移报告
+
+鸿蒙工程或架构说明没写完：数据校验退出码为 2，检查器认定不存在偏好存储，但实际源码实现了 `catalog/search_query` 的保存与恢复。界面转换和写功能清单都会停在这里。
+[2026-11-30T11:12:35.461953+00:00] 工作流  本轮 Runner 已终止：`failed / HARD_STOP`，节点为 `discover.arch`。
+
+实际源码包含 `catalog/search_query` 持久化，但检查器判为无偏好存储，导致数据校验退出码 2：
+
+- `preferences_empty_state_contract`
+- `invented_preferences_content`
+
+证据见[校验报告](/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/data_validation_report.json)和[Runner 状态](/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-01/vp-dag/dag-run-state.json)。
+
+已停在原处，未启动第二个 run、未修改工具或 Android 源码。G4、快照恢复、UI 与协议逻辑验收均未进入，不能确认通过。
+[2026-11-30T11:12:35.489864+00:00] 宿主  {'time': '2026-11-30T11:12:35.489864+00:00', 'stop': 'failed', 'error': {'code': 'HARD_STOP', 'message': 'Step 8 validate_data_docs.mjs exit 2: preferences_empty_state_contract; invented_preferences_content. inspection.json reports storage_presence.preferences=false and preference_stores=[], but vpapp/src/main/kotlin/Activities.kt:29,38-41,46,70-71 implements catalog/search_query persistence. Source-reviewed preferences_design.md preserves this real behavior. Immutable inspection and read-only skills prevent resolving the validator contradiction within this run. Evidence: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r01/.hometrans/arch_generate/data_validation_report.json; storage_source_conflict.md; source_homegraph/docs/ApiWorkbench.md. G9 scaffold and G10 smoke not run because validation did not pass.', 'node': 'discover.arch', 'ledger_started': False, 'hint': '本轮在 boot.workspace 提交 run_start 前就 hard_stop，ledger 里没有本轮记录。修复原因后用新的 DAG 控制目录重新 run，不要用 run --resume-from（它会按上一轮或空的 ledger 规划续跑）。'}, 'turn': {'id': '01a22c23-a545-7a33-863a-ab73f0b4f854', 'status': 'completed', 'error': None}}
+[2026-11-30T11:12:53+00:00] Token  宿主已上报 7,946,407
+本轮结束。偏好读取适配已由原生检查器独立验证，第 2 轮日志目录为 ../attempt-02。

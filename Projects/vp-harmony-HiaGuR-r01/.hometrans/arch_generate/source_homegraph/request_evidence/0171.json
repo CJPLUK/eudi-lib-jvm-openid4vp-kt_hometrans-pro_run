@@ -1,0 +1,25 @@
+{
+  "component": "eu.europa.ec.eudi.openid4vp::SupportedTransactionDataType",
+  "queries": {
+    "explore": {
+      "exit_code": 0,
+      "stdout": "HomeGraph project root: `/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01`\nPaths below are repo-relative to that root. Pass them to Read/Grep as-is, or join as `<root>/<relative>` (use `/`). Do not invent experiment/result directory prefixes.\n\n**Exploration: eu.europa.ec.eudi.openid4vp::SupportedTransactionDataType**\n\n> **Coarse locate complete.** Treat Source + trail as already Read for these symbols. Answer from them; Avoid duplicate reads of unchanged ranges; ONE narrow Grep is OK only for residual literals / unindexed wiring — not a repo-wide storm.\n\nLocal-symbol focus: **1** seed(s) — compact explore (definition + edge trail, no related-file dump).\n\n**Text usage sites** (no call-edge indexed for these names — scanned in-repo)\n\n- `openid4vp` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt:16  `package eu.europa.ec.eudi.openid4vp`\n- `openid4vp` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt:26  `import eu.europa.ec.eudi.openid4vp.OpenId4VPConfig.Companion.SelfIssued`\n- `openid4vp` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt:27  `import eu.europa.ec.eudi.openid4vp.ResponseEncryptionConfiguration.NotSupported`\n- `openid4vp` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt:28  `import eu.europa.ec.eudi.openid4vp.dcql.DCQL`\n- `europa` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt:16  `package eu.europa.ec.eudi.openid4vp`\n- `europa` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt:26  `import eu.europa.ec.eudi.openid4vp.OpenId4VPConfig.Companion.SelfIssued`\n- `europa` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt:27  `import eu.europa.ec.eudi.openid4vp.ResponseEncryptionConfiguration.NotSupported`\n- `europa` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt:28  `import eu.europa.ec.eudi.openid4vp.dcql.DCQL`\n- `ec` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt:16  `package eu.europa.ec.eudi.openid4vp`\n- `ec` — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt:26  `import eu.europa.ec.eudi.openid4vp.OpenId4VPConfig.Companion.SelfIssued`\n\n> These lines are the in-repo **call/filter sites** for the named member. use the evidence shown from them + Source — Avoid duplicate reads of unchanged ranges;\n\n**Source digests**\n\n> The displayed source ranges are available as evidence. Inspect omitted ranges or changed files when needed; avoid repeating unchanged ranges.\n\n**`openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt`** — SupportedTransactionDataType(interface)\n```kotlin\n\n178\t * A type of Transaction Data supported by the Wallet.\n179\t */\n180\tsealed interface SupportedTransactionDataType {\n181\t    val type: TransactionDataType\n182\t\n183\t    data class SdJwtVc(\n184\t        override val type: TransactionDataType,\n185\t        val hashAlgorithms: Set<HashAlgorithm>,\n186\t    ) : SupportedTransactionDataType {\n187\t        init {\n188\t            require(hashAlgorithms.isNotEmpty()) { \"hashAlgorithms cannot be empty\" }\n189\t            require(HashAlgorithm.SHA_256 in hashAlgorithms) { \"'${HashAlgorithm.SHA_256.name}' must be a supported hash algorithm\" }\n190\t        }\n191\t    }\n192\t\n193\t    data class MsoMdoc(\n194\t        override val type: TransactionDataType,\n195\t    ) : SupportedTransactionDataType\n196\t}\n197\t\n198\t/**\n```\n\n---\n> **Compact local explore complete — use the evidence shown.** Avoid duplicate reads of unchanged ranges;\n\n\nHomeGraph status=full — complete and up to date.\n",
+      "stderr": ""
+    },
+    "callers": {
+      "exit_code": 0,
+      "stdout": "\u001b[34mℹ\u001b[0m No callers found for \"eu.europa.ec.eudi.openid4vp::SupportedTransactionDataType\"\n",
+      "stderr": ""
+    },
+    "callees": {
+      "exit_code": 0,
+      "stdout": "\u001b[34mℹ\u001b[0m No callees found for \"eu.europa.ec.eudi.openid4vp::SupportedTransactionDataType\"\n",
+      "stderr": ""
+    },
+    "impact": {
+      "exit_code": 0,
+      "stdout": "\u001b[1m\nImpact of changing \"eu.europa.ec.eudi.openid4vp::SupportedTransactionDataType\" — 4 affected symbols:\n\u001b[0m\n\u001b[36mopenid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt\u001b[0m\n  \u001b[2minterface   \u001b[0mSupportedTransactionDataType\u001b[2m:180\u001b[0m\n  \u001b[2mfield       \u001b[0mtype\u001b[2m:181\u001b[0m\n  \u001b[2mclass       \u001b[0mSdJwtVc\u001b[2m:183\u001b[0m\n  \u001b[2mclass       \u001b[0mMsoMdoc\u001b[2m:193\u001b[0m\n\n",
+      "stderr": ""
+    }
+  }
+}

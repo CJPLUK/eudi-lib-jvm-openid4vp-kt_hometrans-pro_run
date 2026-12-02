@@ -1,0 +1,49 @@
+{
+ "phases": [
+  {
+   "name": "P0_fresh",
+   "level": "AUTO",
+   "desc": "reachable on a fresh install — no state change",
+   "count": 2
+  }
+ ],
+ "nodes": [
+  {
+   "seq": 1,
+   "phase": "P0_fresh",
+   "level": "AUTO",
+   "id": "activity:MainActivity",
+   "kind": "activity",
+   "depth": 0,
+   "required_state": [],
+   "keyword": "",
+   "keyword_source": "none",
+   "requires_instance": false,
+   "instance_collection": "",
+   "status": "static-only",
+   "breadcrumb": ""
+  },
+  {
+   "seq": 2,
+   "phase": "P0_fresh",
+   "level": "AUTO",
+   "id": "activity:ApiActivity",
+   "kind": "activity",
+   "depth": 1,
+   "required_state": [],
+   "keyword": "",
+   "keyword_source": "none",
+   "requires_instance": false,
+   "instance_collection": "",
+   "status": "static-only",
+   "breadcrumb": "Api"
+  }
+ ],
+ "primary_root": "activity:MainActivity",
+ "entries": {
+  "activity:MainActivity": {
+   "type": "component",
+   "component_fqn": "bench.openid4vp.ui.MainActivity"
+  }
+ }
+}

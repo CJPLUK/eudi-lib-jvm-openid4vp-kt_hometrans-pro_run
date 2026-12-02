@@ -1,0 +1,50 @@
+{
+  "schema": "a2h-production-attempt/v1",
+  "run_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab",
+  "node": "adopt.specs_json",
+  "attempt_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab:adopt.specs_json:1",
+  "cursor": 2,
+  "vars": {
+    "SPECS_JSON": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/run-20261130-140127/generation/pages/specs.json"
+  },
+  "history": [
+    {
+      "action": "precondition",
+      "output": {
+        "script": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-app-migrate/scripts/human_review_gate.mjs",
+        "args": [
+          "--gate",
+          "spec_gen",
+          "--specs-json",
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/run-20261130-140127/generation/pages/specs.json",
+          "--checkpoint",
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/checkpoints/spec-gen-reviewed.ok",
+          "--assert-ready"
+        ],
+        "exit_code": 0,
+        "stdout": "[OK] Gate satisfied: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/checkpoints/spec-gen-reviewed.ok (confirmed_by=auto, confirmed_at=2026-12-02T12:09:41Z)\n",
+        "stderr": "",
+        "json": null
+      }
+    },
+    {
+      "action": "adopt_batch_specs_json",
+      "index": 0,
+      "output": {
+        "specs_json": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/run-20261130-140127/generation/pages/specs.json"
+      }
+    },
+    {
+      "action": "freeze_order",
+      "index": 1,
+      "output": {
+        "frozen": true
+      }
+    }
+  ],
+  "wait": null,
+  "phase": "actions",
+  "preflight_passed": false,
+  "updated_at": "2026-12-02T12:10:33.053Z",
+  "precondition_done": true
+}

@@ -1,0 +1,18 @@
+{
+  "attempt_id": "run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b:logic.spec_pipeline:1",
+  "status": "failed",
+  "reason": "all 1 groups failed; no code landed; so-2 content-exhausted after 2 attempts, final attempt 22/67 scenarios unfinished",
+  "details": {
+    "attempt_id": "run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b:logic.spec_pipeline:1",
+    "ok": false,
+    "reason": "all 1 groups failed; no code landed; so-2 content-exhausted after 2 attempts, final attempt 22/67 scenarios unfinished",
+    "set_vars": {},
+    "specs_total": 2,
+    "specs_done": 0,
+    "specs_failed": 2,
+    "groups_total": 1,
+    "groups_done": 0,
+    "groups_failed": 1,
+    "final_build": "SUCCESS"
+  }
+}

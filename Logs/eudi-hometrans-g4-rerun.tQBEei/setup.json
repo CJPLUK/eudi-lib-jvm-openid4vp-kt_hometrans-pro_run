@@ -1,0 +1,37 @@
+{
+  "tool_revision": "f38be1519b73bb7f5a68894e649ae21cdf410d27",
+  "skills_root": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills",
+  "patched_files_verified": 20,
+  "projects": {
+    "vp": {
+      "variables": {
+        "ANDROID": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench",
+        "HMOS": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei",
+        "APK_PATH": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/build/outputs/apk/debug/vpapp-debug.apk",
+        "APP_MODULE": ":vpapp",
+        "ADB_SERIAL": "emulator-5556",
+        "INTERACTION_MODE": "auto",
+        "INTERACTIVE_GATES": "",
+        "REUSE_ALL": "false",
+        "SKILLS_ROOT": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills"
+      },
+      "apk_sha256": "776f06dea46e5cac47b886cb6f7a64f3fb1d578dd5eb3f62a8857f41841f5dfe",
+      "dag_dir": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag"
+    },
+    "vci": {
+      "variables": {
+        "ANDROID": "/Volumes/AndroidDev/Projects/eudi-openid4vci-bench",
+        "HMOS": "/Volumes/AndroidDev/Projects/eudi-openid4vci-harmony-g4-tQBEei",
+        "APK_PATH": "/Volumes/AndroidDev/Projects/eudi-openid4vci-bench/vciapp/build/outputs/apk/debug/vciapp-debug.apk",
+        "APP_MODULE": ":vciapp",
+        "ADB_SERIAL": "emulator-5556",
+        "INTERACTION_MODE": "auto",
+        "INTERACTIVE_GATES": "",
+        "REUSE_ALL": "false",
+        "SKILLS_ROOT": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills"
+      },
+      "apk_sha256": "d37871108af06936db4d8da0791656ed7db9c31a7a85951ff0cc9c3d037ac05c",
+      "dag_dir": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vci-dag"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "case": "with_quotes",
+    "rc": 0,
+    "stderr": "",
+    "count": "",
+    "marker": false
+  },
+  {
+    "case": "without_quotes",
+    "rc": 0,
+    "stderr": "",
+    "count": "1210",
+    "marker": false
+  },
+  {
+    "case": "shell_v2",
+    "rc": 0,
+    "stderr": "",
+    "count": "1210",
+    "marker": true
+  }
+]

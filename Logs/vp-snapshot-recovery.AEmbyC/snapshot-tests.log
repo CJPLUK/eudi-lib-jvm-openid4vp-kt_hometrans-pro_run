@@ -1,0 +1,34 @@
+snapshot /var/folders/local/temp/T/snapint-LqrMuX/snap/fresh.tar: bad tar header at byte 512; moved to /var/folders/local/temp/T/snapint-LqrMuX/snap/fresh.tar.corrupt-1795801164352, taking it again
+▶ tarProblem
+  ✔ a whole archive passes and must hold the wanted dirs (0.683709ms)
+  ✔ stderr inside the stream, junk and truncation are rejected (0.184791ms)
+  ✔ a stream cut on a header boundary is truncated, whatever `want` is (0.146375ms)
+  ✔ a file path is checked from its headers alone (1.032708ms)
+✔ tarProblem (2.682209ms)
+▶ snapshot_app_data / restore_app_data
+  ✔ tars only the dirs the app has, with stderr kept out of the stream (84.137666ms)
+  ✔ archives every data entry by default (cache and lib left out); clear_dirs all clears the same (232.482375ms)
+  ✔ restore unpacks into a staging dir first; an unpack tar did not finish removes no app data (122.460416ms)
+  ✔ a polluted stream is refused and nothing is written (84.877ms)
+  ✔ a corrupt archive is refused before clear_dirs wipes the app data (0.883458ms)
+  ✔ a whole archive is restored as before (136.26175ms)
+✔ snapshot_app_data / restore_app_data (661.369292ms)
+▶ restore_app_data on a real shell
+  ✔ clear_dirs [] or a partial list: an archived dir replaces the one on the device, never nests inside it (544.688958ms)
+  ✔ a device-side tar that fails leaves the app data as it was and no staging behind (158.180625ms)
+  ✔ an unpack that times out is an AdapterError and removes the staging dir (1264.147583ms)
+✔ restore_app_data on a real shell (1967.136292ms)
+▶ d_prereqs snapshot with a corrupt fresh.tar
+  ✔ moves it aside and takes it again from cleared data (15.259625ms)
+✔ d_prereqs snapshot with a corrupt fresh.tar (15.31775ms)
+▶ a kept fixture archive that is corrupt
+  ✔ is moved aside and the fixture writes it again (0.6005ms)
+✔ a kept fixture archive that is corrupt (0.638166ms)
+ℹ tests 15
+ℹ suites 5
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2735.88225

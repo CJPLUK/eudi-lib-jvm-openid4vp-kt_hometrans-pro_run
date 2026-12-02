@@ -1,0 +1,28 @@
+{
+  "attempt_id": "run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b:discover.arch:1",
+  "file_id": "run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b-discover.arch-1",
+  "node": "discover.arch",
+  "index": 1,
+  "generation": 0,
+  "status": "done",
+  "started_at": "2026-11-30T12:49:16.831Z",
+  "request_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-03/vp-dag/attempts/run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b-discover.arch-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-03/vp-dag/attempts/run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b-discover.arch-1.result.json",
+  "attempt_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-03/vp-dag/attempts/run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b-discover.arch-1.attempt.json",
+  "updated_at": "2026-11-30T12:55:32.092Z",
+  "stdout": "",
+  "stderr": "",
+  "result": {
+    "attempt_id": "run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b:discover.arch:1",
+    "status": "done",
+    "evidence": {
+      "host": {
+        "attempt_id": "run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b:discover.arch:1",
+        "ok": true,
+        "set_vars": {},
+        "note": "generate completed; architecture/data validation passed; scaffold verified; cold-start Smoke: PASS; G11 cleaned intermediates; summary .hometrans/arch-run-summary.json"
+      }
+    }
+  },
+  "outbox_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-03/vp-dag/outbox/run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b-discover.arch-1.json"
+}

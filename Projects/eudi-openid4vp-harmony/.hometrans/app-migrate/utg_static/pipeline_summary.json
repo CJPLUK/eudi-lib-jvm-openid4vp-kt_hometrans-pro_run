@@ -1,0 +1,124 @@
+{
+  "project": "/Volumes/AndroidDev/Projects/eudi-bench",
+  "package": "eu.eudi.bench.openid4vci",
+  "signals": {
+    "registry": "api-tools/src/main/kotlin/bench/tools/ApiInventory.kt:49"
+  },
+  "phase": "awaiting_answers",
+  "stages": [
+    {
+      "stage": "manifest",
+      "returncode": 0,
+      "why": "always (bootstrap)",
+      "signals": [
+        "appended 4 nodes -> /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/.hometrans/app-migrate/utg_static",
+        "[manifest] activities=4 starters=0 excluded=0"
+      ]
+    },
+    {
+      "stage": "adapter_nav",
+      "returncode": 0,
+      "why": "adapter item click edges",
+      "signals": [
+        "[adapter_nav] scanned 134 source files",
+        "[adapter_nav] appended 0 nodes, 0 edges -> /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/.hometrans/app-migrate/utg_static",
+        "[adapter_nav] stats: {'adapters': 0, 'pattern1_navs': 0, 'pattern2_navs': 0, 'no_usage': 0, 'edges_emitted': 0}"
+      ]
+    },
+    {
+      "stage": "viewpage_nav",
+      "returncode": 0,
+      "why": "view-swap dispatch table @ api-tools/src/main/kotlin/bench/tools/ApiInventory.kt:49",
+      "signals": [
+        "appended 0 nodes, 0 edges -> /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/.hometrans/app-migrate/utg_static",
+        "[viewpage_nav] tables=0 pages=0 click_sites=0 tap_edges=0 default_edges=0"
+      ]
+    },
+    {
+      "stage": "activity_nav",
+      "returncode": 0,
+      "why": "always (>1 Activity)",
+      "signals": [
+        "# 2 OS-mediated entry point(s) dropped (not click paths): ['ButtonInstrumentedTest.everyCatalogEntryAppearsAsButton->MainActivity [constructed-not-dispatched]', 'ButtonInstrumentedTest.runButtonInvokesLibraryConstructor->ApiActivity [constructed-not-dispatched]']",
+        "# 5 launch site(s) with class-literal evidence -> 3 edge(s) (3 direct, 0 via 0 wrapper fn / 0 result contract)",
+        "[activity_nav] sites=5 edges=3 dropped=2 result_launch=0 dup_callee_names=0 ambiguous_hops=0"
+      ]
+    },
+    {
+      "stage": "starter_nav",
+      "returncode": 0,
+      "why": "always when starters.jsonl is non-empty",
+      "signals": [
+        "appended 0 nodes, 0 edges -> /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony/.hometrans/app-migrate/utg_static",
+        "[starter_nav] starters_bridged=0 sites=0 nodes=0 edges=0"
+      ]
+    },
+    {
+      "stage": "assemble",
+      "returncode": 0,
+      "why": "always",
+      "signals": []
+    },
+    {
+      "stage": "preference_widgets",
+      "returncode": 0,
+      "why": "Preference XML pages, AFTER assemble",
+      "signals": []
+    },
+    {
+      "stage": "activity_widgets",
+      "returncode": 0,
+      "why": "always (Activity nodes are invisible to both widget extractors)",
+      "signals": [
+        "[activity_widgets] nodes=0 widgets=0 planned=0 no_source=4 rejected=0"
+      ]
+    },
+    {
+      "stage": "assemble",
+      "returncode": 0,
+      "why": "refresh utg.json with the post-assemble stamps above",
+      "signals": []
+    },
+    {
+      "stage": "view_interactions-extract",
+      "returncode": 0,
+      "why": "inventory View click bindings, including in-place UI changes",
+      "signals": [
+        "[view_interactions] interactions=6 prescreened_action=0 ownerless=6 unreachable=0 factory_expanded=0 review_required=0 covered_by_existing_edges=0"
+      ]
+    },
+    {
+      "stage": "audit",
+      "returncode": 0,
+      "why": "mandatory",
+      "signals": [
+        "[audit] nodes=4 edges=3 orphans=3 (non-entry 1) kind_unknown=0 unlabelled_edges=3",
+        "[audit] by_kind={'activity': 4}",
+        "[audit] by_mechanism={'startActivity-explicit': 3}",
+        "[audit] by_provenance={'static:homegraph': 3}",
+        "[audit] interactions=0 unresolved_interactions=0 ownerless_interactions=6 interaction_review=pending",
+        "[audit] INFO: Non-entry nodes with no inbound edge: activity:bench.openid4vp.ui.ApiActivity",
+        "[audit] WARN: 3/3 edges carry no on-screen label (100%). Dynamic exploration navigates by label, so these edges are not actionable. Check that label resolution covered this project's label sources (menu XML android:title, layout contentDescription/text, manifest android:label)."
+      ]
+    },
+    {
+      "stage": "click_paths",
+      "returncode": 0,
+      "why": "always, BEFORE nl_hints",
+      "signals": []
+    },
+    {
+      "stage": "state_guard-extract",
+      "returncode": 0,
+      "why": "model-assisted pass 2: pages phase 1 left undecided",
+      "signals": []
+    },
+    {
+      "stage": "nl_hints-extract",
+      "returncode": 0,
+      "why": "steps whose label is a code name / gesture is unclear",
+      "signals": []
+    }
+  ],
+  "lang": "en"
+}

@@ -1,0 +1,32 @@
+{
+  "time": "2026-11-27T17:47:42.194907+00:00",
+  "run_id": "run-1795801637805-e55b117c-cd03-45a7-bfa1-bbd10d7747ad",
+  "runner_status": "waiting_external",
+  "root": null,
+  "scope": "Workflow root thread and its recursively related workers; cumulative totals counted once per thread. Cached input is included in input.",
+  "session_count": 0,
+  "usage": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_output_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "total_tokens": 0,
+    "uncached_input_tokens": 0
+  },
+  "input_tokens": 0,
+  "cached_input_tokens": 0,
+  "output_tokens": 0,
+  "reasoning_output_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "total_tokens": 0,
+  "uncached_input_tokens": 0,
+  "per_session": {},
+  "event_source_differences": [],
+  "unlinked_host_threads": [],
+  "host_stopped": true,
+  "host_last_message": {
+    "time": "2026-11-27T17:47:42.170789+00:00",
+    "stop": "宿主在启动检查处停止。当前侧对话不能调用原流程要求的一次性前台子代理。Runner 保留 waiting_external，可由支持该能力的常驻宿主接手。"
+  }
+}

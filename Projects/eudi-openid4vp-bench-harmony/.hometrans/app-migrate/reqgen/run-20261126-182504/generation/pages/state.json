@@ -1,0 +1,23 @@
+{
+  "plan_version": "p-b75daf04",
+  "groups": [
+    [
+      "g01-vpapp",
+      {
+        "state": "failed",
+        "attempt": 3,
+        "retryBudgetBase": 0,
+        "token": "1fdfe0",
+        "expectedSpecIds": [
+          "activity:MainActivity",
+          "activity:ApiActivity"
+        ],
+        "publishedSpecIds": [],
+        "orphanReason": null,
+        "orphanAt": null,
+        "lastProofAt": "2026-11-26T18:39:36.955Z",
+        "claimedAt": "2026-11-26T18:39:07.020Z"
+      }
+    ]
+  ]
+}

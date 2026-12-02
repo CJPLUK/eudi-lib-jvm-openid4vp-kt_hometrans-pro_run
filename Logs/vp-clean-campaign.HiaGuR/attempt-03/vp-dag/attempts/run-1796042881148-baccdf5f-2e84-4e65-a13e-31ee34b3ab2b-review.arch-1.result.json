@@ -1,0 +1,10 @@
+{
+  "attempt_id": "run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b:review.arch:1",
+  "status": "done",
+  "evidence": {
+    "gate": "arch",
+    "confirmed_by": "auto",
+    "upstream_failed": false,
+    "output": "[OK] Wrote arch review checkpoint: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/app-migrate/checkpoints/arch-reviewed.ok"
+  }
+}

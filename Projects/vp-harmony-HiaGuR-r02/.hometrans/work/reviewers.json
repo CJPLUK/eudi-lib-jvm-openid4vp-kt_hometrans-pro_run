@@ -1,0 +1,32 @@
+{
+ "resources": {
+  "kind": "skill-agent",
+  "answers": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/work/resources.report.md",
+  "bound_at": 1796037926.179,
+  "session": "/root/ui_resources"
+ },
+ "view_interactions_part0": {
+  "kind": "reviewer",
+  "answers": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/utg_static/view_interactions_answers.part0.json",
+  "bound_at": 1796037957.74,
+  "session": "/root/utg_view_review"
+ },
+ "nl_hints_part0": {
+  "kind": "reviewer",
+  "answers": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/utg_static/nl_hints_answers.part0.json",
+  "bound_at": 1796037957.806,
+  "session": "/root/utg_hint_review"
+ },
+ "wiring": {
+  "kind": "skill-agent",
+  "answers": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/work/wiring.report.md",
+  "bound_at": 1796038765.321,
+  "session": "/root/ui_wiring"
+ },
+ "verify": {
+  "kind": "skill-agent",
+  "answers": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/work/verify.report.md",
+  "bound_at": 1796038985.967,
+  "session": "/root/ui_verify"
+ }
+}

@@ -1,0 +1,12 @@
+
+Vector → SVG fidelity check (static)
+  android res    : /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/work/resource_convert/decoded/res
+  harmony media  : /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/products/apitest/src/main/resources/base/media
+  vectors found  : 1
+  pairs compared : 1
+  errors         : 0
+  warnings       : 0
+
+  All 1 compared vectors are semantically faithful.
+
+  JSON report: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/work/resource_convert/fidelity.json

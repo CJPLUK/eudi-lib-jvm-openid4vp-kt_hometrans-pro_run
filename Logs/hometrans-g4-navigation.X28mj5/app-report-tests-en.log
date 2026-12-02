@@ -1,0 +1,23 @@
+[test-i18n] staged a2h-app-migrate into build-lang/en-g4-app
+[test-i18n] running 1 file(s)
+✔ logic.finalize records the source/target/trigger check from this run's coverage report (0.487666ms)
+✔ logic.finalize skips the build when the pipeline already built green (0.340333ms)
+✔ logic.finalize never leaves uncommitted build fixes behind (0.144917ms)
+✔ logic.finalize does not report a previous round's pipeline state when the logic lane was skipped (0.167916ms)
+✔ logic.finalize does not build-fix or commit while pipeline groups are unfinished (M4) (0.223542ms)
+✔ check_spec_pipeline_done: exit 1 has one meaning, handled by when it is called (8.914417ms)
+✔ logic.finalize reports the feature list without describing its gaps (0.315458ms)
+✔ the incremental scope section is the one exception: scope pages with no SPEC are still listed (0.318667ms)
+✔ the page-specgen leaf keeps its gaps out of the app-migrate report (1.092416ms)
+✔ logic.finalize leaves terminal recording and DAG certification to the Runner (0.171583ms)
+✔ review.spec_gen: rerun says plainly that it does not refreeze the UTG snapshot (N12) (0.089708ms)
+✔ gates: rewind clears the producer's runner.reuse_if instead of conflating reuse with skip_if (L5) (0.1475ms)
+✔ ui-only keeps logic.finalize so soft_continue failures still get a report (L5) (0.108458ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 98.183042

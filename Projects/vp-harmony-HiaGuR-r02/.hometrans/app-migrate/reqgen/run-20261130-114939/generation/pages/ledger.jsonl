@@ -1,0 +1,16 @@
+{"ev":"plan","ledger_version":2,"plan_version":"p-97acdd00","groups":[{"group_id":"g01-vpapp","kind":"page","pages":["activity:ApiActivity","activity:MainActivity"],"spec_ids":["activity:MainActivity","activity:ApiActivity"]}],"t":"2026-11-30T11:49:59.697Z"}
+{"ev":"claim","group":"g01-vpapp","attempt":1,"token":"6fc4b7","t":"2026-11-30T11:50:22.193Z"}
+{"ev":"confirm","group":"g01-vpapp","attempt":1,"token":"6fc4b7","agent_id":"/root/spec_vpapp","t":"2026-11-30T11:50:49.917Z"}
+{"ev":"start","group":"g01-vpapp","attempt":1,"token":"6fc4b7","t":"2026-11-30T11:50:55.179Z"}
+{"ev":"beat","group":"g01-vpapp","attempt":1,"token":"6fc4b7","t":"2026-11-30T11:53:08.501Z"}
+{"ev":"beat","group":"g01-vpapp","attempt":1,"token":"6fc4b7","t":"2026-11-30T11:54:27.322Z"}
+{"ev":"beat","group":"g01-vpapp","attempt":1,"token":"6fc4b7","t":"2026-11-30T11:58:15.829Z"}
+{"ev":"beat","group":"g01-vpapp","attempt":1,"token":"6fc4b7","t":"2026-11-30T12:01:49.761Z"}
+{"ev":"abandon","group":"g01-vpapp","attempt":1,"reason":"precheck-failed","failure_reason":"G4: edge activity:MainActivity → activity:ApiActivity in scenario 6: step navigates to a different destination; G4: interaction 输入搜索 not found in page record; G2: scenario 39 的契约事实未融入步骤：endpoints/source: 实际加密","t":"2026-11-30T12:05:04.157Z"}
+{"t":"2026-11-30T12:05:27.596Z","ev":"retry","group":"g01-vpapp","attempt":1,"force":false}
+{"ev":"claim","group":"g01-vpapp","attempt":2,"token":"6b66a3","t":"2026-11-30T12:05:39.241Z"}
+{"ev":"confirm","group":"g01-vpapp","attempt":2,"token":"6b66a3","agent_id":"/root/spec_vpapp","t":"2026-11-30T12:06:02.714Z"}
+{"ev":"start","group":"g01-vpapp","attempt":2,"token":"6b66a3","t":"2026-11-30T12:06:06.763Z"}
+{"ev":"beat","group":"g01-vpapp","attempt":2,"token":"6b66a3","t":"2026-11-30T12:07:55.666Z"}
+{"ev":"submit","group":"g01-vpapp","attempt":2,"token":"6b66a3","spec_id":"activity:MainActivity","page":"activity:MainActivity","t":"2026-11-30T12:08:10.730Z"}
+{"ev":"submit","group":"g01-vpapp","attempt":2,"token":"6b66a3","spec_id":"activity:ApiActivity","page":"activity:ApiActivity","t":"2026-11-30T12:08:10.760Z"}

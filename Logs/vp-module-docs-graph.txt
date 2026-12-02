@@ -1,0 +1,115 @@
+HomeGraph project root: `/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony`
+Paths below are repo-relative to that root. Pass them to Read/Grep as-is, or join as `<root>/<relative>` (use `/`). Do not invent experiment/result directory prefixes.
+
+**ArkTS evidence packs**
+
+> **Partial locator** — explicit gaps below.
+
+Complete declarations preserve internal branches. Enclosing callers and runtime order/value flow are not proven. Retrieval is not task completion.
+
+Path goal: structure; search direction: either; stop: no_path_in_scope. Static paths do not prove runtime behavior.
+
+### features/apibench/src/main/ets/viewmodel/ApiViewModel.ets:3-70 — complete declaration; file-fingerprint=2532:05560751051347c2
+
+```arkts
+
+3	@ObservedV2
+4	export class ApiViewModel {
+5	  @Trace title: string = '';
+6	  @Trace signature: string = '';
+7	  @Trace source: string = '';
+8	  @Trace parameterDescription: string = '';
+9	  @Trace input: string = '';
+10	  @Trace output: string = '';
+11	  @Trace running: boolean = false;
+12	
+13	  load(id: string): boolean {
+14	    const api: ApiEntry | undefined = findApiEntry(id);
+15	    if (!api) {
+16	      return false;
+17	    }
+18	    this.title = api.title;
+19	    this.signature = api.signature;
+20	    this.source = `源码：${api.source}`;
+21	    const types = JSON.parse(api.parameters) as Record<string, string>;
+22	    const descriptions: string[] = [];
+23	    const fields: string[] = [];
+24	    Object.keys(types).forEach((key: string) => {
+25	      const type: string = types[key];
+26	      descriptions.push(`${key}: ${type}`);
+27	      fields.push(`    ${JSON.stringify(key)}: ${this.sampleValue(key, type)}`);
+28	    });
+29	    this.parameterDescription = `参数与类型：\n${descriptions.join('\n')}`;
+30	    this.input = fields.length > 0 ? `{\n${fields.join(',\n')}\n}` : '{}';
+31	    this.output = '';
+32	    this.running = false;
+33	    return true;
+34	  }
+35	
+36	  // Activities.kt:69-80: preserve receiver precedence, nullable, string, boolean,
+37	  // integer and collection defaults for every selected API, not just openid4vp_145.
+38	  private sampleValue(key: string, type: string): string {
+39	    if (key === '_receiver' || key === '_extension') {
+40	      return '{"$ref":"@1"}';
+41	    }
+42	    if (type.trim().endsWith('?')) { return 'null'; }
+43	    if (type.startsWith('String')) { return '""'; }
+44	    if (type.startsWith('Boolean')) { return 'false'; }
+45	    if (type.startsWith('Int') || type.startsWith('Long')) { return '1'; }
+46	    if (type.startsWith('List') || type.startsWith('Set') || type.startsWith('Collection')) { return '[]'; }
+47	    return '{}';
+48	  }
+49	
+50	  async run(): Promise<void> {
+51	    if (this.running) { return; }
+52	    this.running = true;
+53	    this.output = '运行中…';
+54	    try {
+55	      const parsed = JSON.parse(this.input) as Record<string, string>;
+56	      if (parsed === null || Array.isArray(parsed) || typeof parsed !== 'object') {
+57	        this.output = '调用失败：参数必须是 JSON 对象';
+58	        return;
+59	      }
+60	      // TODO(data-layer): bind the selected API to ArkTS execution, 30s timeout,
+61	      // cancellation and shared Values references. Never fabricate library results.
+62	      await Promise.resolve();
+63	      this.output = '此 API 暂不可运行。';
+64	    } catch (error) {
+65	      this.output = '调用失败：JSON 参数格式无效';
+66	    } finally {
+67	      this.running = false;
+68	    }
+69	  }
+70	}
+
+```
+
+### features/apibench/src/main/ets/viewmodel/MainViewModel.ets:4-20 — complete declaration; file-fingerprint=635:4546e39142a995ce
+
+```arkts
+
+4	@ObservedV2
+5	export class MainViewModel {
+6	  @Trace query: string = '';
+7	  @Trace entries: ApiEntry[] = getApiCatalog();
+8	
+9	  @Computed
+10	  get visibleEntries(): ApiEntry[] {
+11	    const filter: string = this.query.toLowerCase();
+12	    return this.entries.filter((item: ApiEntry) =>
+13	      item.title.toLowerCase().includes(filter) || item.id.toLowerCase().includes(filter));
+14	  }
+15	
+16	  @Computed
+17	  get countLabel(): string {
+18	    return `公开可调用项：${this.entries.length}；当前显示：${this.visibleEntries.length}`;
+19	  }
+20	}
+
+```
+
+**Gaps — inspect only the missing evidence needed for the task**
+
+- unindexed_connection: structure path: MainViewModel @ features/apibench/src/main/ets/viewmodel/MainViewModel.ets:4 → ApiViewModel @ features/apibench/src/main/ets/viewmodel/ApiViewModel.ets:3. Next anchor: features/apibench/src/main/ets/viewmodel/ApiViewModel.ets:3.
+
+HomeGraph status=full — complete and up to date.

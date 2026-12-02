@@ -1,0 +1,3 @@
+# 2 OS-mediated entry point(s) dropped (not click paths): ['ButtonInstrumentedTest.everyCatalogEntryAppearsAsButton->MainActivity [constructed-not-dispatched]', 'ButtonInstrumentedTest.runButtonInvokesLibraryConstructor->ApiActivity [constructed-not-dispatched]']
+# 5 launch site(s) with class-literal evidence -> 3 edge(s) (3 direct, 0 via 0 wrapper fn / 0 result contract)
+[activity_nav] sites=5 edges=3 dropped=2 result_launch=0 dup_callee_names=0 ambiguous_hops=0

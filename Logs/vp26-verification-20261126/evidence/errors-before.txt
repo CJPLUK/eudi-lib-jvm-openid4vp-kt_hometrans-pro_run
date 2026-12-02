@@ -1,0 +1,43 @@
+11-26 14:08:04.922   860   922 E C01810/SA_CLIENT: GetSaWrap SA:65962 not start
+11-26 14:08:04.966   471 16190 E C02d66/XPerf: [InquiryOhImpl::ExtractStringValue] Canonical FilePath: /sys/class/ithermal/lpm/lpm_freq failed.
+11-26 14:08:04.966   471 16190 E C02d66/XPerf: [InquiryOhImpl::ExtractStringValue] Canonical FilePath: /sys/class/power_supply/Battery/status failed.
+11-26 14:08:05.255   502  2075 E C01707/CONCUR: [Interface] task 2075 apply qos failed, errno = 4
+11-26 14:08:05.255   502  2075 E C01611/QosManager: QosManager: Failed to set thread QoS to QOS_USER_INTERACTIVE, ret: -1
+11-26 14:08:05.256   502  2075 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+11-26 14:08:05.256   502  2075 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+11-26 14:08:05.256   502  2075 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200df764,ret:1001,uri:******icIconInfo
+11-26 14:08:05.256   502  2075 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200df764, uri:******icIconInfo
+11-26 14:08:05.257  1415  1415 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+11-26 14:08:05.322   818  1133 E C01336/AMS: [a92ab53d454eb1f, f58f7a, 0] [start_ability_utils.cpp290]extensionInfo empty
+11-26 14:08:05.322   818  1133 E C01342/ServiceExt: [a92ab53d454eb1f, f58f7a, 0] [ABMS5868]generate request error
+11-26 14:08:05.323   523  8586 E C02300/FenceExtension: [(DoConnect:153)]CONNECT_ABILITY_FAILED,ret:2097152
+11-26 14:08:05.323   818  1133 E C01336/AMS: [a92ab63d454ee16, 6809ff, 0] [start_ability_utils.cpp290]extensionInfo empty
+11-26 14:08:05.323   818  1133 E C01342/ServiceExt: [a92ab63d454ee16, 6809ff, 0] [ABMS5868]generate request error
+11-26 14:08:05.323   523  8586 E C02300/FenceExtension: [(DoConnect:153)]CONNECT_ABILITY_FAILED,ret:2097152
+11-26 14:08:06.263   502  2075 E C01707/CONCUR: [Interface] task 2075 apply qos failed, errno = 4
+11-26 14:08:06.263   502  2075 E C01611/QosManager: QosManager: Failed to set thread QoS to QOS_USER_INTERACTIVE, ret: -1
+11-26 14:08:06.263   502  2075 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+11-26 14:08:06.263   502  2075 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+11-26 14:08:06.263   502  2075 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200df764,ret:1001,uri:******icIconInfo
+11-26 14:08:06.263   502  2075 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200df764, uri:******icIconInfo
+11-26 14:08:06.263  1415  1415 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+11-26 14:08:07.232   298  7435 E C01f04/TelephonySubsystem: GetSimAccountInfo fail!
+11-26 14:08:07.272   502  2075 E C01707/CONCUR: [Interface] task 2075 apply qos failed, errno = 4
+11-26 14:08:07.272   502  2075 E C01611/QosManager: QosManager: Failed to set thread QoS to QOS_USER_INTERACTIVE, ret: -1
+11-26 14:08:07.272   502  2075 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+11-26 14:08:07.272   502  2075 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+11-26 14:08:07.272   502  2075 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200df764,ret:1001,uri:******icIconInfo
+11-26 14:08:07.272   502  2075 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200df764, uri:******icIconInfo
+11-26 14:08:07.273  1415  1415 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+11-26 14:08:08.139   860   922 E C01810/SA_CLIENT: GetSaWrap SA:65962 not start
+11-26 14:08:08.281   502  2075 E C01707/CONCUR: [Interface] task 2075 apply qos failed, errno = 4
+11-26 14:08:08.281   502  2075 E C01611/QosManager: QosManager: Failed to set thread QoS to QOS_USER_INTERACTIVE, ret: -1
+11-26 14:08:08.282   502  2075 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+11-26 14:08:08.282   502  2075 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+11-26 14:08:08.282   502  2075 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200df764,ret:1001,uri:******icIconInfo
+11-26 14:08:08.282   502  2075 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200df764, uri:******icIconInfo
+11-26 14:08:08.282  1415  1415 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+
+
+New cli version 1.3.13-alpha available, run `devecocli update` to update
+New docs version 1.3.13-alpha available, run `devecocli docs update` to upgrade

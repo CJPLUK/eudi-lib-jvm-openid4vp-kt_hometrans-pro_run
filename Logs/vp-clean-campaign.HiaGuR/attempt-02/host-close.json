@@ -1,0 +1,119 @@
+{
+  "root": "01a22c2b-84a3-7860-8aa0-f54737a84a5b",
+  "threads": {
+    "01a22c2b-84a3-7860-8aa0-f54737a84a5b": {
+      "state": "idle",
+      "turn/started": "01a22c7b-63e2-73a2-a736-35d404b106f7",
+      "turn/completed": "01a22c7b-63e2-73a2-a736-35d404b106f7"
+    },
+    "01a22c2b-ebeb-7770-93ed-60e87a9a6bbe": {
+      "state": "notLoaded",
+      "turn/started": "01a22c2b-ec0b-7bf3-85fc-710a394fbd6e",
+      "turn/completed": "01a22c2b-ec0b-7bf3-85fc-710a394fbd6e"
+    },
+    "01a22c2d-6b5e-7982-8d92-e0bf20797547": {
+      "state": "notLoaded",
+      "turn/started": "01a22c2f-05bc-7530-a60e-5a079b480e89",
+      "turn/completed": "01a22c2f-05bc-7530-a60e-5a079b480e89"
+    },
+    "01a22c2d-889e-7141-ae6f-ce57ca15d118": {
+      "state": "notLoaded",
+      "turn/started": "01a22c2d-88b7-7793-873a-65d37cbb94b1",
+      "turn/completed": "01a22c2d-88b7-7793-873a-65d37cbb94b1"
+    },
+    "01a22c2d-a139-7fc2-8dc0-d6edc588c338": {
+      "state": "notLoaded",
+      "turn/started": "01a22c2d-a14c-7682-9b2e-eedb8098b4d5",
+      "turn/completed": "01a22c2d-a14c-7682-9b2e-eedb8098b4d5"
+    },
+    "01a22c31-d3ca-75f2-8f19-65377de2dbfc": {
+      "state": "notLoaded",
+      "turn/started": "01a22c34-261c-7420-b47f-cb7b818cce40",
+      "turn/completed": "01a22c34-261c-7420-b47f-cb7b818cce40"
+    },
+    "01a22c32-017a-7a31-8a75-9180c2ab0495": {
+      "state": "notLoaded",
+      "turn/started": "01a22c34-33e2-7010-af2a-5c2d89295499",
+      "turn/completed": "01a22c34-33e2-7010-af2a-5c2d89295499"
+    },
+    "01a22c33-3b0d-7fd1-8fc8-07757e9a7500": {
+      "state": "notLoaded",
+      "turn/started": "01a22c33-3b28-7181-89e8-7bb3603056e0",
+      "turn/completed": "01a22c33-3b28-7181-89e8-7bb3603056e0"
+    },
+    "01a22c33-be4a-7a73-bdb2-225d6b33032b": {
+      "state": "notLoaded",
+      "turn/started": "01a22c33-be68-7980-bd79-47a659d8f23e",
+      "turn/completed": "01a22c33-be68-7980-bd79-47a659d8f23e"
+    },
+    "01a22c38-8d81-7810-ae46-e4cc6a6cea81": {
+      "state": "notLoaded",
+      "turn/started": "01a22c3b-a40b-7e91-b5df-e22d4cb4e00c",
+      "turn/completed": "01a22c3b-a40b-7e91-b5df-e22d4cb4e00c"
+    },
+    "01a22c38-9a27-7c92-8a24-f899e0859c06": {
+      "state": "notLoaded",
+      "turn/started": "01a22c39-1519-71e0-96ac-3d79c3d10c79",
+      "turn/completed": "01a22c39-1519-71e0-96ac-3d79c3d10c79"
+    },
+    "01a22c40-95d7-7af1-903e-c8e34cc8d97a": {
+      "state": "notLoaded",
+      "turn/started": "01a22c40-95f9-7613-a5e8-741ce2795035",
+      "turn/completed": "01a22c40-95f9-7613-a5e8-741ce2795035"
+    },
+    "01a22c43-f1dc-77a0-a70e-08d8398ec05f": {
+      "state": "notLoaded",
+      "turn/started": "01a22c43-f1fc-70d0-8170-e18005cfb077",
+      "turn/completed": "01a22c43-f1fc-70d0-8170-e18005cfb077"
+    },
+    "01a22c4b-00b5-77a1-b525-9566a9e115c1": {
+      "state": "notLoaded",
+      "turn/started": "01a22c58-f104-7f20-90df-80667faf0ba1",
+      "turn/completed": "01a22c58-f104-7f20-90df-80667faf0ba1"
+    },
+    "01a22c66-be4e-7712-a7a4-dbab6e4f475c": {
+      "state": "notLoaded",
+      "turn/started": "01a22c66-be60-77e1-a643-98ba0056967e",
+      "turn/completed": "01a22c66-be60-77e1-a643-98ba0056967e"
+    },
+    "01a22c66-f334-7eb2-aa24-08088a6ef33f": {
+      "state": "idle",
+      "turn/started": "01a22c7a-8eee-7d11-81d6-8ff1f41cd7b2",
+      "turn/completed": "01a22c7a-8eee-7d11-81d6-8ff1f41cd7b2"
+    },
+    "01a22c6b-b149-7a80-971b-c982ef3c5962": {
+      "state": "idle",
+      "turn/started": "01a22c6b-b15e-7471-b8b7-25d38513acd1",
+      "turn/completed": "01a22c6b-b15e-7471-b8b7-25d38513acd1"
+    },
+    "01a22c71-cd55-7a91-acb4-4c27f4ab5f55": {
+      "state": "idle",
+      "turn/started": "01a22c71-cd70-72b3-869e-7b313874a3c3",
+      "turn/completed": "01a22c71-cd70-72b3-869e-7b313874a3c3"
+    }
+  },
+  "run_id": "run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d",
+  "runner_status": "waiting_external",
+  "runner_node": "logic.spec_pipeline",
+  "native_group_state": "failed",
+  "native_reason": "chunk:g1c2 content-exhausted; B2 check_permissions.ts exit2",
+  "waveLog": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/wave_1/wave.log",
+  "verified_at": "2026-11-30T12:46:40.058550+00:00",
+  "closed_at": "2026-11-30T12:46:40.495260+00:00",
+  "server_pid": 48555,
+  "host_pid": 46939,
+  "observer_pid": 46938,
+  "usage": {
+    "input_tokens": 159228332,
+    "cached_input_tokens": 157254144,
+    "output_tokens": 242784,
+    "reasoning_output_tokens": 45579,
+    "cache_write_input_tokens": 0,
+    "total_tokens": 159471116,
+    "uncached_input_tokens": 1974188
+  },
+  "host_last_message": {
+    "time": "2026-11-30T12:46:40.068731+00:00",
+    "end": "app-server closed stdout"
+  }
+}

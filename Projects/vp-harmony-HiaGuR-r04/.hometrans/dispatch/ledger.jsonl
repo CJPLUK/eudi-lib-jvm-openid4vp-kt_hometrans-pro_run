@@ -1,0 +1,4 @@
+{"t":"2026-12-02T12:11:52.942Z","runId":"r-ce84ff","ev":"plan","planVersion":"p-r-ce84ff","wave":1,"concurrency":10,"groupIds":["1"],"units":["chunk:g1c1","chunk:g1c2"],"host":"opencode"}
+{"t":"2026-12-02T12:12:05.984Z","runId":"r-ce84ff","ev":"group-worktree","group":"1","wtGen":0,"base":"12e0fc05bcfeebb7680a100e09f7b0dcde2f8849","worktree":"/Volumes/AndroidDev/Projects/wt/vp-harmony-HiaGuR-r04/g1r0","branch":"specpipe/g1r0"}
+{"t":"2026-12-02T12:12:06.223Z","runId":"r-ce84ff","ev":"claim","unit":"chunk:g1c1","group":"1","phase":"chunk","attempt":1,"claimGen":"2026-12-02T12:12:06.223Z-0cb9","token":"c89844","wtGen":0,"worktree":"/Volumes/AndroidDev/Projects/wt/vp-harmony-HiaGuR-r04/g1r0","branch":"specpipe/g1r0","baseHead":"12e0fc05bcfeebb7680a100e09f7b0dcde2f8849","baseDirty":[]}
+{"t":"2026-12-02T12:12:15.956Z","runId":"r-ce84ff","unit":"chunk:g1c1","ev":"intent","claimGen":"2026-12-02T12:12:06.223Z-0cb9","token":"c89844"}

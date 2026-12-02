@@ -1,0 +1,7 @@
+{
+  "ok": true,
+  "verdict": "PASS",
+  "rounds": 1,
+  "evidence": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/arch-smoke.log",
+  "fix_commits": []
+}

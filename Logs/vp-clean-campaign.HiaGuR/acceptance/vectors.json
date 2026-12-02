@@ -1,0 +1,73 @@
+{
+  "android_source": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/src/androidTest/kotlin/bench/tests/ButtonInstrumentedTest.kt",
+  "source_sha256": "61e7fafc457d7412f98268127c8c22e3be8943f96c4f66b5ef72aa5713f5e6e4",
+  "dcql": {
+    "credentials": [
+      {
+        "id": "residency",
+        "format": "dc+sd-jwt",
+        "meta": {
+          "vct_values": [
+            "urn:example:residency"
+          ]
+        },
+        "multiple": true,
+        "claims": [
+          {
+            "id": "region",
+            "path": [
+              "addresses",
+              null,
+              "region"
+            ],
+            "values": [
+              "GB",
+              true
+            ]
+          }
+        ],
+        "claim_sets": [
+          [
+            "region"
+          ]
+        ]
+      },
+      {
+        "id": "licence",
+        "format": "mso_mdoc",
+        "meta": {
+          "doctype_value": "org.iso.18013.5.1.mDL"
+        }
+      }
+    ],
+    "credential_sets": [
+      {
+        "options": [
+          [
+            "residency"
+          ],
+          [
+            "licence"
+          ]
+        ],
+        "required": false
+      }
+    ]
+  },
+  "jwks": {
+    "keys": [
+      {
+        "kty": "EC",
+        "crv": "P-256",
+        "kid": "button-key",
+        "x": "IUgdbL2ZXd4dFZjvo4CcmRY3VjNx3yPwS8mnG_c1HXU",
+        "y": "BGoBt5PeEB6yqXAjdldt-9Ierx0f9VzxLJrD5Br2r1Q"
+      }
+    ]
+  },
+  "signed_current": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJ1dHRvbi1rZXkiLCJ0eXAiOiJvYXV0aC1hdXRoei1yZXErand0In0.eyJpc3MiOiJidXR0b24tdmVyaWZpZXIiLCJjbGllbnRfaWQiOiJidXR0b24tdmVyaWZpZXIiLCJpYXQiOjE3OTU3MDUxOTUsImV4cCI6MTc5NTcwNTI2MCwibm9uY2UiOiJidXR0b24tbm9uY2UtNjE3IiwicmVzcG9uc2VfdHlwZSI6InZwX3Rva2VuIiwicmVzcG9uc2VfbW9kZSI6ImRjX2FwaSIsImV4cGVjdGVkX29yaWdpbnMiOlsiaHR0cHM6Ly92ZXJpZmllci5leGFtcGxlIl0sImRjcWxfcXVlcnkiOnsiY3JlZGVudGlhbHMiOlt7ImlkIjoiaWRlbnRpdHkiLCJmb3JtYXQiOiJkYytzZC1qd3QiLCJtZXRhIjp7InZjdF92YWx1ZXMiOlsidXJuOmV4YW1wbGU6aWRlbnRpdHkiXX19XX19.zbnhG_ulm84la1ydFXKpRYZ8mRJSJ1aFfTCsT_NU8QlfBTSiv1WAsbLLh8rfLRIQivzuUiNnrdc53CrYNbiktQ",
+  "signed_wrong_key": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJ1dHRvbi1rZXkiLCJ0eXAiOiJvYXV0aC1hdXRoei1yZXErand0In0.eyJpc3MiOiJidXR0b24tdmVyaWZpZXIiLCJjbGllbnRfaWQiOiJidXR0b24tdmVyaWZpZXIiLCJpYXQiOjE3OTU3MDUxOTUsImV4cCI6MTc5NTcwNTI2MCwibm9uY2UiOiJidXR0b24tbm9uY2UtNjE3IiwicmVzcG9uc2VfdHlwZSI6InZwX3Rva2VuIiwicmVzcG9uc2VfbW9kZSI6ImRjX2FwaSIsImV4cGVjdGVkX29yaWdpbnMiOlsiaHR0cHM6Ly92ZXJpZmllci5leGFtcGxlIl0sImRjcWxfcXVlcnkiOnsiY3JlZGVudGlhbHMiOlt7ImlkIjoiaWRlbnRpdHkiLCJmb3JtYXQiOiJkYytzZC1qd3QiLCJtZXRhIjp7InZjdF92YWx1ZXMiOlsidXJuOmV4YW1wbGU6aWRlbnRpdHkiXX19XX19.dnUvc9zYlKWS_0JL30cOCRURhI8mkaEOxgKqnQaHn-hu-w7dl3NjIPynOiLp2y-cDPUCSRDMKVrmxVvpWK4yHg",
+  "clock": "2026-11-26T15:00:00Z",
+  "client": "button-verifier",
+  "origin": "https://verifier.example"
+}

@@ -1,0 +1,79 @@
+{
+ "harmony": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02",
+ "uiModule": "products/vpworkbench",
+ "dryRun": false,
+ "android": {
+  "icon": "@drawable/ic_bench_launcher",
+  "roundIcon": "",
+  "label": "@string/app_name"
+ },
+ "resolved": {
+  "iconName": "ic_bench_launcher",
+  "appIcon": "$media:ic_bench_launcher_layered_image",
+  "appLabel": "$string:app_name",
+  "labelName": "app_name",
+  "labelValue": "EUDI openid4vp Bench",
+  "labelQualifiers": [
+   "base"
+  ],
+  "startWindowIcon": "$media:ic_bench_launcher_foreground_layer",
+  "startWindowBackground": "$color:bench_launcher_background",
+  "adaptiveIcon": true
+ },
+ "patches": [
+  {
+   "file": "AppScope/app.json5",
+   "key": "icon",
+   "newValue": "$media:ic_bench_launcher_layered_image",
+   "oldValue": "$media:layered_image",
+   "changed": true,
+   "alreadySet": false
+  },
+  {
+   "file": "AppScope/app.json5",
+   "key": "label",
+   "newValue": "$string:app_name",
+   "oldValue": "$string:app_name",
+   "changed": false,
+   "alreadySet": true
+  },
+  {
+   "file": "products/vpworkbench/src/main/module.json5",
+   "key": "icon",
+   "newValue": "$media:ic_bench_launcher_layered_image",
+   "oldValue": "$media:layered_image",
+   "changed": true,
+   "alreadySet": false
+  },
+  {
+   "file": "products/vpworkbench/src/main/module.json5",
+   "key": "label",
+   "newValue": "$string:app_name",
+   "oldValue": "$string:ApplicationAbility_label",
+   "changed": true,
+   "alreadySet": false
+  },
+  {
+   "file": "products/vpworkbench/src/main/module.json5",
+   "key": "startWindowIcon",
+   "newValue": "$media:ic_bench_launcher_foreground_layer",
+   "oldValue": "$media:startIcon",
+   "changed": true,
+   "alreadySet": false
+  },
+  {
+   "file": "products/vpworkbench/src/main/module.json5",
+   "key": "startWindowBackground",
+   "newValue": "$color:bench_launcher_background",
+   "oldValue": "$color:start_window_background",
+   "changed": true,
+   "alreadySet": false
+  }
+ ],
+ "appScopeFilesWritten": [
+  "AppScope/resources/base/media/ic_bench_launcher_layered_image.json",
+  "AppScope/resources/base/media/bench_launcher_background_bg.svg",
+  "AppScope/resources/base/media/ic_bench_launcher_foreground_layer.svg"
+ ],
+ "warnings": []
+}

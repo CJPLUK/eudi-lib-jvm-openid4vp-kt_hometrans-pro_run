@@ -1,0 +1,20 @@
+{
+  "attempt_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab:barrier.l2_enrich:1",
+  "file_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab-barrier.l2_enrich-1",
+  "node": "barrier.l2_enrich",
+  "index": 1,
+  "generation": 0,
+  "status": "done",
+  "started_at": "2026-12-02T12:09:41.889Z",
+  "request_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-05/vp-dag/attempts/run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab-barrier.l2_enrich-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-05/vp-dag/attempts/run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab-barrier.l2_enrich-1.result.json",
+  "attempt_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-05/vp-dag/attempts/run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab-barrier.l2_enrich-1.attempt.json",
+  "updated_at": "2026-12-02T12:09:41.890Z",
+  "result": {
+    "status": "done",
+    "attempt_id": "run-1796213299352-950b5c9b-4acd-4067-95bb-eb6becbe35ab:barrier.l2_enrich:1",
+    "evidence": {
+      "all_needs_terminal": true
+    }
+  }
+}

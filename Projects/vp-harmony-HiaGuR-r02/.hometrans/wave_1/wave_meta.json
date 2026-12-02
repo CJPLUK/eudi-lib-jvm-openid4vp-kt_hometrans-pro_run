@@ -1,0 +1,23 @@
+{
+  "wave": 1,
+  "wave_base": "1c5e0878162f698291ef5b78c1312c93d33c09db",
+  "groups": [
+    1
+  ],
+  "engine": {
+    "android": {
+      "path": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r02",
+      "initialized": true,
+      "degraded": true,
+      "reason": "source-readonly: reused current-run Android index; query Activities verified; no write/sync per user"
+    },
+    "hmos": {
+      "path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02",
+      "initialized": true,
+      "lastIndexed": "2026-11-30T12:09:28.632Z",
+      "fileCount": 50,
+      "degraded": false,
+      "reason": null
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "schema": "utg-predicates-worklist/1",
+  "question": "Each item is one requirement a static plan put pages behind. Answer every item by its `key` with verdict 'predicate' and `clauses`: [{page, rule?}], where `page` is a page id (prefer `candidate_pages`, pages the device already showed) and `rule` is {all|any|none: [selector]} with selectors of `resource_name` (an id from that page's `widget_ids` or `captured_ids`) and/or `text` / `content_desc` (from its `texts` or `captured_texts`). The requirement holds in a data state when one clause matches a capture of its page there; a clause without `rule` means the page rendering at all proves it. Choose evidence that is on screen ONLY when the requirement holds: for a non-empty list, an id of a row (from `captured_ids`), never the list container or an empty-state view (a container id is there when the list is empty too; `hidden_ids` often holds the empty-state placeholder, usable under `none`). Answer verdict 'unevaluable' with `why` when no screen shows the requirement (a code branch with no visible effect). Pages in `pages_behind` already count as evidence when they render; do not repeat them as clauses.",
+  "count": 0,
+  "items": []
+}

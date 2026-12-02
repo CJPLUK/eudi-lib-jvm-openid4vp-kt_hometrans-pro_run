@@ -1,0 +1,14 @@
+{
+  "schema": "resume_summary/v1",
+  "node": "enrich.spec_gen",
+  "node_status": "done",
+  "run_at": "2026-11-30T13:12:28.872Z",
+  "at": "2026-11-30T14:28:49.603Z",
+  "source": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/run-20261130-140127/generation/pages/specs.json",
+  "ok": true,
+  "run_dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/run-20261130-140127",
+  "specs_json": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/run-20261130-140127/generation/pages/specs.json",
+  "spec_count": 2,
+  "completeness": "complete",
+  "incomplete": null
+}

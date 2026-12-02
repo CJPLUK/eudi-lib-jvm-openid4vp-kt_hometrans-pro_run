@@ -1,0 +1,1 @@
+{"component": "AuthorizationResponse::encryptData", "command": "callers", "exit": 0, "stdout": "\u001b[1m\nCallers of \"AuthorizationResponse::encryptData\" (1):\n\u001b[0m\n\u001b[36mmethod      \u001b[0m\u001b[37mdoAssemble\u001b[0m\n\u001b[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDCApiResponseBuilder.kt:49\u001b[0m\n\n", "stderr": ""}

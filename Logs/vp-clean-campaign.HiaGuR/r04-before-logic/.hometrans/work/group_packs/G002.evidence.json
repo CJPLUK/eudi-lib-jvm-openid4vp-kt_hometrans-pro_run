@@ -1,0 +1,58 @@
+{
+ "entries": [
+  {
+   "page_dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0002_ApiActivity",
+   "node": "activity:ApiActivity",
+   "relation": "anchor",
+   "tier": "captured",
+   "label": "ApiActivity",
+   "capture": {
+    "page_id": "page_0002_ApiActivity",
+    "verdict": "accepted",
+    "level": "rich",
+    "reasons": [],
+    "frame": "screenshot.png",
+    "ink_ratio": {
+     "value": 0.16261
+    },
+    "bg_ratio": {
+     "value": 0.82975
+    },
+    "frames": [
+     {
+      "file": "screenshot.png",
+      "verdict": "accepted",
+      "level": "rich",
+      "ink_ratio": {
+       "value": 0.16261
+      },
+      "dhash": "0000000a00000000"
+     }
+    ],
+    "usable_frames": [
+     "screenshot.png"
+    ],
+    "written_at": "2026-11-30T13:20:31.938Z"
+   },
+   "scroll": {
+    "frames": 0,
+    "completeness": "no-container",
+    "scrollers": 0,
+    "gap": false,
+    "degraded": false,
+    "verdict": "ok"
+   },
+   "frames": [
+    {
+     "view_xml": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0002_ApiActivity/view.xml",
+     "screenshot": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0002_ApiActivity/screenshot.png",
+     "blocked": null
+    }
+   ],
+   "missing": [],
+   "measure_summary": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info/page_0002_ApiActivity/measure_summary.txt",
+   "density": 2.625
+  }
+ ],
+ "uncaptured": []
+}

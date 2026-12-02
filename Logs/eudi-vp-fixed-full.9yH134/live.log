@@ -1,0 +1,6 @@
+[2026-11-27T17:47:09+00:00] 日志  OpenID4VP · HomeTransPro · 等待本次 Runner 事件
+[2026-11-27T17:47:18+00:00] Runner  run-1795801637805-e55b117c-cd03-45a7-bfa1-bbd10d7747ad  running  bootstrap
+[2026-11-27T17:47:18+00:00] 节点  bootstrap  running
+[2026-11-27T17:47:20+00:00] Runner  run-1795801637805-e55b117c-cd03-45a7-bfa1-bbd10d7747ad  waiting_external  bootstrap
+[2026-11-27T17:47:20+00:00] 节点  bootstrap  waiting_external
+[2026-11-27T17:47:42.170789+00:00] 宿主  {'time': '2026-11-27T17:47:42.170789+00:00', 'stop': '宿主在启动检查处停止。当前侧对话不能调用原流程要求的一次性前台子代理。Runner 保留 waiting_external，可由支持该能力的常驻宿主接手。', 'wait_kind': 'image_read', 'native_instructions': 'Use one throwaway foreground sub-agent with the prompt verbatim. Do not read the image in primary. Put its raw reply or tool error in answer.reply.', 'reason_source': 'side conversation host capability'}

@@ -1,0 +1,56 @@
+{
+  "schema": "a2h-production-attempt/v1",
+  "run_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8",
+  "node": "discover.utg_snapshot",
+  "attempt_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8:discover.utg_snapshot:1",
+  "cursor": 1,
+  "vars": {},
+  "history": [
+    {
+      "action": "precondition",
+      "output": {
+        "script": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-app-migrate/scripts/human_review_gate.mjs",
+        "args": [
+          "--gate",
+          "arch",
+          "--hmos",
+          "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY",
+          "--checkpoint",
+          "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/app-migrate/checkpoints/arch-reviewed.ok",
+          "--assert-ready"
+        ],
+        "exit_code": 0,
+        "stdout": "[OK] Gate satisfied: /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/app-migrate/checkpoints/arch-reviewed.ok (confirmed_by=auto, confirmed_at=2026-11-27T17:17:47Z)\n",
+        "stderr": "",
+        "json": null
+      }
+    },
+    {
+      "action": "ensure_utg_snapshot",
+      "index": 0,
+      "output": {
+        "script": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-app-migrate/scripts/ensure_utg_snapshot.mjs",
+        "args": [
+          "--from",
+          "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/app-migrate/utg_static",
+          "--to",
+          "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/app-migrate/utg_snapshot"
+        ],
+        "exit_code": 0,
+        "stdout": "{\"action\":\"copied\",\"reason\":\"missing\",\"from_digest\":\"29a2e1905fd41b0f48ea4e77b19b24a9ae84e2738f97775f3847872e91807937\",\"to_digest\":\"29a2e1905fd41b0f48ea4e77b19b24a9ae84e2738f97775f3847872e91807937\"}\n",
+        "stderr": "",
+        "json": {
+          "action": "copied",
+          "reason": "missing",
+          "from_digest": "29a2e1905fd41b0f48ea4e77b19b24a9ae84e2738f97775f3847872e91807937",
+          "to_digest": "29a2e1905fd41b0f48ea4e77b19b24a9ae84e2738f97775f3847872e91807937"
+        }
+      }
+    }
+  ],
+  "wait": null,
+  "phase": "actions",
+  "preflight_passed": false,
+  "updated_at": "2026-11-27T17:17:47.258Z",
+  "precondition_done": true
+}

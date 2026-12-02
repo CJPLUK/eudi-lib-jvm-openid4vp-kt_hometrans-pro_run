@@ -1,0 +1,176 @@
+HomeGraph project root: `/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04`
+Paths below are repo-relative to that root. Pass them to Read/Grep as-is, or join as `<root>/<relative>` (use `/`). Do not invent experiment/result directory prefixes.
+
+**Resource hits** (element/string.json — searchable literals, no graph edges)
+- `features/apiconsole/src/main/resources/base/element/string.json:8` — "EUDI OpenID4VP API 测试" → `vp_catalog_title` · bound `features/apiconsole/src/main/ets/pages/MainPage.ets:36` · Grep `$r('app.string.vp_catalog_title')` in `.ets`
+- `features/apiconsole/src/main/resources/base/element/string.json:12` — "每个按钮调用对应的真实公开 API。输入支持 JSON；前次调用产生的 @编号可通过 {\"$ref\":\"@1\"} 传入。网络请求只在点击相关 API 后执行。" → `vp_catalog_description` · bound `features/apiconsole/src/main/ets/pages/MainPage.ets:40` · Grep `$r('app.string.vp_catalog_description')` in `.ets`
+- `features/apiconsole/src/main/resources/base/element/string.json:16` — "搜索类型、方法或 API 编号" → `vp_catalog_search_hint` · bound `features/apiconsole/src/main/ets/pages/MainPage.ets:44` · Grep `$r('app.string.vp_catalog_search_hint')` in `.ets`
+
+> **Located** — exact anchor declaration(s) are in this reply. Reuse them; Avoid duplicate reads of unchanged ranges; Runtime behavior may still need validation after edits.
+
+**Exploration: ApiViewModel ApiExecutor DeferredApiExecutor Catalog**
+
+Found 33 symbols across 2 files.
+
+**Anchors**
+
+- `features/apiconsole/src/main/ets/model/ApiCall.ets` — `ApiExecutor`(interface:15), `DeferredApiExecutor`(class:20), `ApiParameter`(interface:2), `execute`(method:1)
+- `features/apiconsole/src/main/ets/viewmodel/ApiViewModel.ets` — `ApiViewModel`(class:11), `Get-parameterLabel`(method:21), `Get-serializerFactory`(method:26), `initialize`(method:31)
+- `features/apiconsole/src/main/ets/model/Catalog.ets` — `Catalog`(class:15), `find`(method:30), `%AM0$find`(method:30), `constructor`(method:1)
+- `features/apiconsole/src/main/ets/model/Catalog0.ets` — `CATALOG_0`(constant:3)
+- `features/apiconsole/src/main/ets/model/Catalog1.ets` — `CATALOG_1`(constant:3)
+- `features/apiconsole/src/main/ets/model/Catalog2.ets` — `CATALOG_2`(constant:3)
+- `features/apiconsole/src/main/ets/model/Catalog3.ets` — `CATALOG_3`(constant:3)
+
+> Body digests only for the top **2** file(s) below; remaining anchors are path-only.
+
+**Source digests**
+
+> The displayed source ranges are available as evidence. Inspect omitted ranges or changed files when needed; avoid repeating unchanged ranges.
+
+**`features/apiconsole/src/main/ets/model/ApiCall.ets`** — ApiExecutor(interface), DeferredApiExecutor(class), ApiParameter(interface), execute(method), cancel(method), +3 more
+
+```arkts
+1	// Runtime.kt:25: UI metadata is independent of the deferred protocol executor.
+2	export interface ApiParameter { name: string; type: string; }
+3	export class ApiCall {
+4	  id: string;
+5	  title: string;
+6	  signature: string;
+7	  source: string;
+8	  parameters: string;
+9	  parameterTypes: ApiParameter[];
+10	  constructor(id: string, title: string, signature: string, source: string, parameters: string, parameterTypes: ApiParameter[]) {
+11	    this.id = id; this.title = title; this.signature = signature;
+12	    this.source = source; this.parameters = parameters; this.parameterTypes = parameterTypes;
+13	  }
+14	}
+15	export interface ApiExecutor {
+16	  execute(api: ApiCall, input: string): Promise<string>;
+17	  // Activities.kt:78,115: the protocol implementation must abort its current task.
+18	  cancel(): void;
+19	}
+20	export class DeferredApiExecutor implements ApiExecutor {
+21	  async execute(api: ApiCall, input: string): Promise<string> {
+22	    // TODO(logic): inject the migrated public-API implementation at the native logic phase.
+23	    throw new Error(`deferred:logic — ${api.id} 的真实公开 API 实现尚未接入`);
+24	  }
+25	  cancel(): void {
+26	    // No underlying task exists: this executor rejects before starting any protocol call.
+27	    // The native logic phase supplies an executor whose cancel() aborts real work.
+28	  }
+29	}
+30	
+```
+
+**`features/apiconsole/src/main/ets/viewmodel/ApiViewModel.ets`** — constructor(method), ApiParameter(type_of), ApiViewModel(returns), ApiExecutionTimeoutError(class), ApiExecutionTimeoutError(returns), +18 more
+
+```arkts
+1	import { ApiCall, ApiExecutor, DeferredApiExecutor } from '../model/ApiCall';
+2	import { Catalog } from '../model/Catalog';
+3	
+4	export class ApiExecutionTimeoutError extends Error {
+5	  constructor() {
+6	    super('公开 API 调用超过 30000ms');
+7	    this.name = 'ApiExecutionTimeoutError';
+8	  }
+9	}
+10	
+11	@ObservedV2
+12	export class ApiViewModel {
+13	  @Trace api: ApiCall | undefined = undefined;
+14	  @Trace input: string = '{}';
+15	  @Trace running: boolean = false;
+16	  @Trace output: string = '';
+17	  private executor: ApiExecutor = new DeferredApiExecutor();
+18	  private generation: number = 0;
+19	  private timeoutId: number = -1;
+20	
+21	  @Computed
+22	  get parameterLabel(): string {
+23	    return '参数与类型：\n' + (this.api?.parameterTypes.map(parameter => `${parameter.name}: ${parameter.type}`).join('\n') ?? '');
+24	  }
+25	
+26	  @Computed
+27	  get serializerFactory(): boolean {
+28	    return this.api?.title.endsWith('.serializer()') ?? false;
+29	  }
+30	
+31	  initialize(id: string | undefined, executor: ApiExecutor): boolean {
+32	    this.dispose();
+33	    this.executor = executor;
+34	    if (id === undefined) { return false; }
+35	    this.api = Catalog.find(id);
+36	    this.output = '';
+37	    this.running = false;
+38	    const api = this.api;
+39	    if (api === undefined) { throw new Error(`No API matches api_id: ${id}`); }
+40	    const fields: string[] = [];
+41	    api.parameterTypes.forEach(parameter => {
+42	      let value = '{}';
+43	      const type = parameter.type.trim();
+44	      if (parameter.name === '_receiver' || parameter.name === '_extension') { value = '{\n        "$ref": "@1"\n    }'; }
+45	      else if (type.endsWith('?')) { value = 'null'; }
+46	      else if (type.startsWith('String')) { value = '""'; }
+47	      else if (type.startsWith('Boolean')) { value = 'false'; }
+48	      else if (type.startsWith('Int') || type.startsWith('Long')) { value = '1'; }
+49	      else if (type.startsWith('List') || type.startsWith('Set') || type.startsWith('Collection')) { value = '[]'; }
+50	      fields.push(`    ${JSON.stringify(parameter.name)}: ${value}`);
+51	    });
+52	    this.input = fields.length === 0 ? '{}' : `{\n${fields.join(',\n')}\n}`;
+53	    return true;
+54	  }
+55	
+56	  async run(): Promise<void> {
+57	    const api = this.api;
+58	    if (this.running || api === undefined) { return; }
+59	    const generation = ++this.generation;
+60	    this.running = true;
+61	    this.output = '运行中…';
+62	    try {
+63	      const parsed = JSON.parse(this.input) as Object;
+64	      if (parsed === null || typeof parsed !== 'object' || Array.isArray(parsed)) {
+65	        throw new Error('参数 JSON 必须是对象');
+66	      }
+67	      const timeout = new Promise<string>((_resolve, reject) => {
+68	        this.timeoutId = setTimeout(() => {
+69	          // Activities.kt:115: cancellation belongs to the real executor, not the UI token.
+70	          this.executor.cancel();
+71	          reject(new ApiExecutionTimeoutError());
+72	        }, 30000);
+73	      });
+74	      // Real executor owns object handles, public API invocation and serializer round trips.
+75	      const result = await Promise.race([this.executor.execute(api, this.input), timeout]);
+76	      if (generation === this.generation) { this.output = `调用完成\n${result}`; }
+77	    } catch (error) {
+78	      if (generation === this.generation) {
+79	        const failure = error as Error;
+80	        this.output = `调用失败：${failure.name}\n${failure.message}\n${(failure.stack ?? '').split('\n').slice(0, 8).join('\n')}`;
+81	      }
+82	    } finally {
+83	      if (generation === this.generation) {
+84	        this.clearTimeout();
+85	        this.running = false;
+86	      }
+87	    }
+88	  }
+89	
+90	  private clearTimeout(): void {
+91	    if (this.timeoutId !== -1) { clearTimeout(this.timeoutId); this.timeoutId = -1; }
+92	  }
+93	
+94	  dispose(): void {
+95	    // Activities.kt:78: cancel both UI delivery and the executor's current operation.
+96	    ++this.generation;
+97	    this.clearTimeout();
+98	    if (this.running) { this.executor.cancel(); }
+99	    this.running = false;
+100	  }
+101	}
+102	
+```
+
+
+> Retrieval returned the evidence shown above. Check missing requirements, continue the requested edits, and verify the resulting code.
+
+HomeGraph status=full — complete and up to date.

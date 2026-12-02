@@ -1,0 +1,20 @@
+{
+ "name": "fixture_server",
+ "argv": [
+  "node",
+  "d_prereqs.mjs",
+  "serve",
+  "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/utg_explore/fixtures",
+  "--config",
+  "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/utg_explore/config.json"
+ ],
+ "cwd": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-utg-explorer/scripts",
+ "log": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/jobs/fixture_server.log",
+ "started_at": 1796044683.288,
+ "pid": 67535,
+ "state": "stopped",
+ "exit_code": 143,
+ "ended_at": 1796044822.118,
+ "service": true,
+ "child_pid": 67542
+}

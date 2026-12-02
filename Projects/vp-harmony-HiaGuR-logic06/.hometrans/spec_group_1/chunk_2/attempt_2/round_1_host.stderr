@@ -1,0 +1,15 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Missing expected exception.
+    at file:///Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/spec_group_1/chunk_2/attempt_2/host-check/check.ts:57:87 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: undefined,
+  expected: /real failure/,
+  operator: 'throws',
+  diff: 'simple'
+}
+
+Node.js v24.19.0

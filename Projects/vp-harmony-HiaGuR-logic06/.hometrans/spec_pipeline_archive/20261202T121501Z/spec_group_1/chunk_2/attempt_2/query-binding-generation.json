@@ -1,0 +1,39 @@
+{
+  "source_rows": 221,
+  "generated": 219,
+  "unsupported": [
+    {
+      "id": 658,
+      "title": "ClaimPathSerializer.serialize()",
+      "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:231",
+      "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimPathSerializer.`serialize`(i.value<Encoder>(\"encoder\"), i.value<eu.europa.ec.eudi.openid4vp.dcql.ClaimPath>(\"value\"))"
+    },
+    {
+      "id": 659,
+      "title": "ClaimPathSerializer.deserialize()",
+      "source": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:239",
+      "expr": "eu.europa.ec.eudi.openid4vp.dcql.ClaimPathSerializer.`deserialize`(i.value<Decoder>(\"decoder\"))"
+    }
+  ],
+  "constructors": [
+    "Format",
+    "ClaimPath",
+    "ArrayElement",
+    "Claim",
+    "DCQL",
+    "Credentials",
+    "CredentialSets",
+    "TrustedAuthorityType",
+    "TrustedAuthority",
+    "QueryId",
+    "CredentialQuery",
+    "ClaimSet",
+    "CredentialSetQuery",
+    "CredentialQueryIds",
+    "ClaimId",
+    "ClaimsQuery",
+    "DCQLMetaSdJwtVcExtensions",
+    "MsoMdocDocType",
+    "DCQLMetaMsoMdocExtensions"
+  ]
+}

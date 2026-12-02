@@ -1,0 +1,24 @@
+[1m
+Callers of "responseWith" (7):
+[0m
+[36mmethod      [0m[37massembleResponse[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDCApiResponseBuilder.kt:27[0m
+
+[36mmethod      [0m[37mpost[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt:40[0m
+
+[36mmethod      [0m[37mencodeRedirectURI[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt:148[0m
+
+[36mfunction    [0m[37mtest[0m
+[2m  openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponseBuilderTest.kt:105[0m
+
+[36mmethod      [0m[37mpost[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt:49[0m
+
+[36mmethod      [0m[37mencodeRedirectURI[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt:157[0m
+
+[36mmethod      [0m[37mresponseWith[0m
+[2m  openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ErrorResponse.kt:24[0m
+

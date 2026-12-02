@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "hometrans_directory": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans",
+  "modules": [
+    {
+      "path": "common",
+      "module_design_path": "common/module_design.md",
+      "module_structure_tree": "./\n└── platform/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "common/platform",
+      "module_design_path": "common/platform/module_design.md",
+      "module_structure_tree": "./\n├── BuildProfile.ets\n├── Index.ets\n└── src/\n    └── main/\n        └── ets/\n            └── components/",
+      "semantic_source_files": [
+        "./BuildProfile.ets",
+        "./Index.ets"
+      ]
+    },
+    {
+      "path": "common/platform/src",
+      "module_design_path": "common/platform/src/module_design.md",
+      "module_structure_tree": "./\n└── main/\n    └── ets/\n        └── components/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "common/platform/src/main",
+      "module_design_path": "common/platform/src/main/module_design.md",
+      "module_structure_tree": "./\n└── ets/\n    └── components/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "common/platform/src/main/ets",
+      "module_design_path": "common/platform/src/main/ets/module_design.md",
+      "module_structure_tree": "./\n├── components/\n├── preferences/\n├── security/\n└── transport/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "common/platform/src/main/ets/components",
+      "module_design_path": "common/platform/src/main/ets/components/module_design.md",
+      "module_structure_tree": "./\n└── MainPage.ets",
+      "semantic_source_files": [
+        "./MainPage.ets"
+      ]
+    },
+    {
+      "path": "features",
+      "module_design_path": "features/module_design.md",
+      "module_structure_tree": "./\n├── apiconsole/\n└── presentation/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "features/apiconsole",
+      "module_design_path": "features/apiconsole/module_design.md",
+      "module_structure_tree": "./\n├── BuildProfile.ets\n├── Index.ets\n└── src/\n    └── main/\n        └── ets/\n            ├── components/\n            ├── model/\n            ├── pages/\n            └── viewmodel/",
+      "semantic_source_files": [
+        "./BuildProfile.ets",
+        "./Index.ets"
+      ]
+    },
+    {
+      "path": "features/apiconsole/src",
+      "module_design_path": "features/apiconsole/src/module_design.md",
+      "module_structure_tree": "./\n└── main/\n    └── ets/\n        ├── components/\n        ├── model/\n        ├── pages/\n        └── viewmodel/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "features/apiconsole/src/main",
+      "module_design_path": "features/apiconsole/src/main/module_design.md",
+      "module_structure_tree": "./\n└── ets/\n    ├── components/\n    ├── model/\n    ├── pages/\n    └── viewmodel/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "features/apiconsole/src/main/ets",
+      "module_design_path": "features/apiconsole/src/main/ets/module_design.md",
+      "module_structure_tree": "./\n├── catalog/\n├── components/\n├── invocation/\n├── model/\n├── pages/\n├── session/\n└── viewmodel/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "features/apiconsole/src/main/ets/components",
+      "module_design_path": "features/apiconsole/src/main/ets/components/module_design.md",
+      "module_structure_tree": "./\n└── MainPage.ets",
+      "semantic_source_files": [
+        "./MainPage.ets"
+      ]
+    },
+    {
+      "path": "features/apiconsole/src/main/ets/model",
+      "module_design_path": "features/apiconsole/src/main/ets/model/module_design.md",
+      "module_structure_tree": "./\n├── ApiCall.ets\n├── Catalog.ets\n├── Catalog0.ets\n├── Catalog1.ets\n├── Catalog10.ets\n├── Catalog11.ets\n├── Catalog2.ets\n├── Catalog3.ets\n├── Catalog4.ets\n├── Catalog5.ets\n├── Catalog6.ets\n├── Catalog7.ets\n├── Catalog8.ets\n└── Catalog9.ets",
+      "semantic_source_files": [
+        "./ApiCall.ets",
+        "./Catalog.ets",
+        "./Catalog0.ets",
+        "./Catalog1.ets",
+        "./Catalog10.ets",
+        "./Catalog11.ets",
+        "./Catalog2.ets",
+        "./Catalog3.ets",
+        "./Catalog4.ets",
+        "./Catalog5.ets",
+        "./Catalog6.ets",
+        "./Catalog7.ets",
+        "./Catalog8.ets",
+        "./Catalog9.ets"
+      ]
+    },
+    {
+      "path": "features/apiconsole/src/main/ets/pages",
+      "module_design_path": "features/apiconsole/src/main/ets/pages/module_design.md",
+      "module_structure_tree": "./\n├── ApiPage.ets\n└── MainPage.ets",
+      "semantic_source_files": [
+        "./ApiPage.ets",
+        "./MainPage.ets"
+      ]
+    },
+    {
+      "path": "features/apiconsole/src/main/ets/viewmodel",
+      "module_design_path": "features/apiconsole/src/main/ets/viewmodel/module_design.md",
+      "module_structure_tree": "./\n├── ApiViewModel.ets\n└── MainViewModel.ets",
+      "semantic_source_files": [
+        "./ApiViewModel.ets",
+        "./MainViewModel.ets"
+      ]
+    },
+    {
+      "path": "features/presentation",
+      "module_design_path": "features/presentation/module_design.md",
+      "module_structure_tree": "./\n├── BuildProfile.ets\n├── Index.ets\n└── src/\n    └── main/\n        └── ets/\n            └── components/",
+      "semantic_source_files": [
+        "./BuildProfile.ets",
+        "./Index.ets"
+      ]
+    },
+    {
+      "path": "features/presentation/src",
+      "module_design_path": "features/presentation/src/module_design.md",
+      "module_structure_tree": "./\n└── main/\n    └── ets/\n        └── components/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "features/presentation/src/main",
+      "module_design_path": "features/presentation/src/main/module_design.md",
+      "module_structure_tree": "./\n└── ets/\n    └── components/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "features/presentation/src/main/ets",
+      "module_design_path": "features/presentation/src/main/ets/module_design.md",
+      "module_structure_tree": "./\n├── components/\n├── model/\n├── query/\n├── request/\n└── response/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "features/presentation/src/main/ets/components",
+      "module_design_path": "features/presentation/src/main/ets/components/module_design.md",
+      "module_structure_tree": "./\n└── MainPage.ets",
+      "semantic_source_files": [
+        "./MainPage.ets"
+      ]
+    },
+    {
+      "path": "products",
+      "module_design_path": "products/module_design.md",
+      "module_structure_tree": "./\n└── apitest/\n    └── src/\n        └── main/\n            └── ets/\n                ├── applicationability/\n                └── pages/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "products/apitest",
+      "module_design_path": "products/apitest/module_design.md",
+      "module_structure_tree": "./\n└── src/\n    └── main/\n        └── ets/\n            ├── applicationability/\n            └── pages/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "products/apitest/src",
+      "module_design_path": "products/apitest/src/module_design.md",
+      "module_structure_tree": "./\n└── main/\n    └── ets/\n        ├── applicationability/\n        └── pages/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "products/apitest/src/main",
+      "module_design_path": "products/apitest/src/main/module_design.md",
+      "module_structure_tree": "./\n└── ets/\n    ├── applicationability/\n    └── pages/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "products/apitest/src/main/ets",
+      "module_design_path": "products/apitest/src/main/ets/module_design.md",
+      "module_structure_tree": "./\n├── application/\n├── applicationability/\n└── pages/",
+      "semantic_source_files": []
+    },
+    {
+      "path": "products/apitest/src/main/ets/applicationability",
+      "module_design_path": "products/apitest/src/main/ets/applicationability/module_design.md",
+      "module_structure_tree": "./\n└── ApplicationAbility.ets",
+      "semantic_source_files": [
+        "./ApplicationAbility.ets"
+      ]
+    },
+    {
+      "path": "products/apitest/src/main/ets/pages",
+      "module_design_path": "products/apitest/src/main/ets/pages/module_design.md",
+      "module_structure_tree": "./\n├── ApiPage.ets\n└── Index.ets",
+      "semantic_source_files": [
+        "./ApiPage.ets",
+        "./Index.ets"
+      ]
+    }
+  ],
+  "content_scan_resolution": {
+    "requires_user_input": false,
+    "target_directory": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06",
+    "build_profile_path": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/build-profile.json5",
+    "content_scan_directories": [
+      "products/apitest",
+      "features/apiconsole",
+      "features/presentation",
+      "common/platform"
+    ],
+    "resolution": "build_profile_modules"
+  },
+  "scope_mode": "project-source",
+  "module_update_plan_path": "module_update_plan.json"
+}

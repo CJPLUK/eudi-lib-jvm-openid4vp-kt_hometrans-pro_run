@@ -1,0 +1,47 @@
+{
+  "run": "attempt-04",
+  "entry_node": "activity:MainActivity",
+  "groups": 2,
+  "captured": 2,
+  "source_only": 0,
+  "attached": 0,
+  "skipped": 0,
+  "parent_review": {
+    "entry_correct": "Launcher MainActivity source manifest and captured title agree",
+    "warning_groups": [],
+    "spurious_after_chains": [],
+    "ui_module": "products/apitest",
+    "target_module": "features/apiconsole",
+    "architecture_reason": "product entry composes HAR catalog/invocation UI"
+  },
+  "capture_gate": {
+    "exit_code": 0,
+    "status": "DEGRADED",
+    "scroll_gap": 0,
+    "scroll_truncated": [
+      "page_0001_MainActivity"
+    ],
+    "frames": 20,
+    "waiver_created": false,
+    "below_fold": "Use actual full 1210-item catalog source; no end-of-scroll claim"
+  },
+  "snapshot_restoration": {
+    "initial": "empty=true, no initial archive; native restore clears data",
+    "fresh_archive": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/utg_explore/snapshots/fresh.tar",
+    "fresh_restorable": true,
+    "restore_initial_round1": "stage-end ok=true at1796044800.1023672",
+    "restore_initial_round2": "stage-end ok=true at1796044806.753648",
+    "evidence": [
+      "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/utg_explore/states.json",
+      "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/utg_explore/cycle_progress.jsonl"
+    ]
+  },
+  "navigation": {
+    "source": "activity:MainActivity",
+    "target": "activity:ApiActivity",
+    "trigger": "onClick@vpapp/src/main/kotlin/Activities.kt:59",
+    "actual_action": "click_point on catalog row RequestValidationError.UnsupportedClientIdPrefix / openid4vp_144",
+    "source_target_verified": "capture report 1/1 static edges; metadata came_from and exact-activity mapping",
+    "g4": "pending SPEC-stage G4; runtime capture evidence alone does not claim G4 pass"
+  }
+}

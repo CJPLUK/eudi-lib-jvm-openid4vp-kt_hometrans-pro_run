@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="eu.europa.ec.eudi.openid4vp.internal.response.AuthorizationResponseBuilderTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-30T12:36:07.580Z" hostname="local-user" time="0.004">
+  <properties/>
+  <testcase name="when direct_post jwt, builder should return DirectPostJwt with response encryption parameters of correct type()" classname="eu.europa.ec.eudi.openid4vp.internal.response.AuthorizationResponseBuilderTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

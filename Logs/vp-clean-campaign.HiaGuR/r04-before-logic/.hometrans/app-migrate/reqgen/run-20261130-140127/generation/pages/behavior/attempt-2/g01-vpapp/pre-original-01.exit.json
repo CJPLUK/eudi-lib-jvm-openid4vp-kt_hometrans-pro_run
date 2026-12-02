@@ -1,0 +1,1 @@
+{"command": ["node", "scripts/behavior-audit.mjs", "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/run-20261130-140127/generation/pages", "pre", "g01-vpapp", "--attempt", "2"], "exit_code": 0}

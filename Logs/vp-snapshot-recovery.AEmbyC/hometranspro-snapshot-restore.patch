@@ -1,0 +1,142 @@
+--- a/skills/a2h-utg-explorer/scripts/utg_explorer/adapters.mjs
++++ b/skills/a2h-utg-explorer/scripts/utg_explorer/adapters.mjs
+@@ -1451,7 +1451,7 @@
+       const archive = pathStr(get(action, 'archive', ''));
+       if (!truthy(pkg) || !pIsFile(archive)) { throw new AdapterError('restore_app_data requires config.package and an existing archive'); }
+       // Checked before clear_dirs wipes anything: a corrupt archive restores only up to its bad
+-      // header, and exec-in reports success either way.
++      // header. Keep this check ahead of all device-side changes.
+       const data = readBytes(archive);
+       const bad = tarProblem(data);
+       if (bad) { throw new AdapterError(`restore_app_data failed: ${bad} in ${archive}; delete it so it is taken again`); }
+@@ -1461,18 +1461,18 @@
+         .filter((d) => reFullmatch(pyRe('[\\w.-]+'), pyStr(d)));
+       // Unpacked into a staging dir first and swapped in only then: removing the data before an unpack
+       // that times out (a few hundred MB on command_timeout) left the device with no data at all.
+-      // exec-in does not return the device-side tar's status, so tar itself leaves a sentinel next to the
+-      // staging dir when it exits 0: a partial unpack (disk full, a bad block) has none and is discarded.
++      // The remote shell marks a complete unpack only after tar succeeds. A partial unpack is discarded.
+       const stage = RESTORE_STAGE;
+       const ok = `${RESTORE_STAGE}.ok`;
+-      const runAs = (script) => [...this.adb, 'shell', `run-as ${shlexQuote(pkg)} sh -c ${shlexQuote(script)}`];
++      const runAs = (script, ...shellOptions) => [...this.adb, 'shell', ...shellOptions, `run-as ${shlexQuote(pkg)} sh -c ${shlexQuote(script)}`];
+       const discard = () => { try { this._run(runAs(`rm -rf ${stage} ${ok}`)); } catch { /* best effort */ } };
+       this._run(runAs(`rm -rf ${stage} ${ok} && mkdir ${stage}`));
+       // config.restore_base_timeout (default 30 s) plus 1 s per 2 MB, never below command_timeout
+       const unpackS = Math.max(this.timeout, toFloat(get(this.config, 'restore_base_timeout', 30)) + data.length / (2 * 1024 * 1024));
+       let proc;
+       try {
+-        proc = subprocessRun([...this.adb, 'exec-in', 'run-as', pkg, 'sh', '-c', shlexQuote(`cd ${stage} && tar -xf - && touch ../${ok}`)],
++        // shell -T preserves binary stdin and waits for the remote command to finish.
++        proc = subprocessRun(runAs(`cd ${stage} && tar -xf - && touch ../${ok}`, '-T'),
+           { input: data, timeout: unpackS });
+       } catch (e) {
+         discard();
+--- a/skills/a2h-utg-explorer/scripts/tests/snapshot_integrity.test.mjs
++++ b/skills/a2h-utg-explorer/scripts/tests/snapshot_integrity.test.mjs
+@@ -50,7 +50,7 @@
+ 
+ /**
+  * DeviceAdapter whose adb is a node script: logs argv, answers `ls -a`, emits `stream` for exec-out.
+- * `unpacks`: exec-in stands for a tar that finished, so the next `ls -a` shows its sentinel.
++ * `unpacks`: the binary shell command finishes tar, so the next `ls -a` shows its sentinel.
+  */
+ function fakeDevice(root, { present = 'databases\nfiles\n', stream = tinyTar(), unpacks = false } = {}) {
+   const log = path.join(root, 'adb.log'); const out = path.join(root, 'stream.bin'); fs.writeFileSync(out, stream);
+@@ -60,7 +60,7 @@
+ const a = process.argv.slice(2).filter((x, i, all) => !(x === '-s' || all[i - 1] === '-s'));
+ fs.appendFileSync(${JSON.stringify(log)}, JSON.stringify(a) + '\\n');
+ if (a[0] === 'exec-out') { process.stdout.write(fs.readFileSync(${JSON.stringify(out)})); }
+-else if (a[0] === 'exec-in') { fs.writeFileSync(${JSON.stringify(path.join(root, 'restored.bin'))}, fs.readFileSync(0)); if (${unpacks}) { fs.writeFileSync(${JSON.stringify(flag)}, ''); } }
++else if (a[0] === 'shell' && a[1] === '-T') { fs.writeFileSync(${JSON.stringify(path.join(root, 'restored.bin'))}, fs.readFileSync(0)); if (${unpacks}) { fs.writeFileSync(${JSON.stringify(flag)}, ''); } }
+ else if (a.join(' ').includes('ls -a')) { process.stdout.write(${JSON.stringify(present)} + (fs.existsSync(${JSON.stringify(flag)}) ? '.utg_restore.ok\\n' : '')); }
+ `);
+   const snap = path.join(root, 'snap'); fs.mkdirSync(snap, { recursive: true });
+@@ -95,14 +95,14 @@
+   });
+ 
+   test('restore unpacks into a staging dir first; an unpack tar did not finish removes no app data', () => {
+-    const { dev, snap, calls } = fakeDevice(root);  // its exec-in runs no tar: no sentinel
++    const { dev, snap, calls } = fakeDevice(root);  // its binary shell runs no tar: no sentinel
+     const archive = path.join(snap, 'fresh.tar'); fs.writeFileSync(archive, tinyTar());
+     assert.throws(() => dev.act({ type: 'restore_app_data', archive, clear_dirs: ['databases', 'files'] }),
+       (e) => e instanceof AdapterError && /before any app data was removed/.test(e.message));
+     const shells = calls().filter((c) => c[0] === 'shell').map((c) => c[1]);
+     assert.ok(!shells.some((c) => /rm -rf (?:'?databases|'?files)/.test(c)), JSON.stringify(shells));
+-    const exec = calls().find((c) => c[0] === 'exec-in');
+-    assert.match(exec.join(' '), /cd \.utg_restore && tar -xf - && touch \.\.\/\.utg_restore\.ok/);
++    const unpack = calls().find((c) => c[0] === 'shell' && c[1] === '-T');
++    assert.deepEqual(unpack, ['shell', '-T', "run-as p sh -c 'cd .utg_restore && tar -xf - && touch ../.utg_restore.ok'"]);
+   });
+ 
+   test('a polluted stream is refused and nothing is written', () => {
+@@ -130,7 +130,7 @@
+ 
+ /**
+  * A device whose run-as commands really run: `sh` in a temp dir that stands for the app's data dir,
+- * `tar` unpacking the archive exec-in streams. `tarFails`: the device-side tar exits non-zero.
++ * `tar` unpacking the archive streamed on stdin. `tarFails`: the device-side tar exits non-zero.
+  */
+ function shellDevice(root, { tarFails = false } = {}) {
+   const data = path.join(root, 'data'); fs.mkdirSync(data, { recursive: true });
+@@ -139,7 +139,10 @@
+ import * as fs from 'node:fs';
+ const a = process.argv.slice(2).filter((x, i, all) => !(x === '-s' || all[i - 1] === '-s'));
+ const sh = (cmd, input) => { const r = spawnSync('sh', ['-c', cmd], { cwd: ${JSON.stringify(data)}, input, encoding: input ? undefined : 'utf8' }); process.stdout.write(r.stdout ?? ''); process.stderr.write(r.stderr ?? ''); process.exitCode = r.status; };
+-if (a[0] === 'exec-in') { const cmd = a.slice(3).join(' '); sh(${tarFails} ? 'cat > /dev/null; false' : cmd, fs.readFileSync(0)); }
++if (a[0] === 'shell' && a[1] === '-T') {
++  if (a.length !== 3 || !a[2].startsWith('run-as p ')) process.exit(2);
++  sh(${tarFails} ? 'cat > /dev/null; false' : a[2].slice('run-as p '.length), fs.readFileSync(0));
++}
+ else if (a[0] === 'shell') { const c = a.slice(1).join(' '); if (c.startsWith('run-as p ')) { sh(c.slice('run-as p '.length)); } }
+ `);
+   const snap = path.join(root, 'snap'); fs.mkdirSync(snap, { recursive: true });
+@@ -198,7 +201,7 @@
+     const slow = path.join(root, 'slow.mjs');
+     fs.writeFileSync(slow, `import { spawnSync } from 'node:child_process';
+ const a = process.argv.slice(2);
+-if (a.includes('exec-in')) { setTimeout(() => {}, 60000); } else { const r = spawnSync(process.execPath, [${JSON.stringify(real[1])}, ...a], { stdio: 'inherit' }); process.exitCode = r.status; }
++if (a.includes('-T')) { setTimeout(() => {}, 60000); } else { const r = spawnSync(process.execPath, [${JSON.stringify(real[1])}, ...a], { stdio: 'inherit' }); process.exitCode = r.status; }
+ `);
+     dev.adb = [process.execPath, slow, '-s', 's'];
+     dev.timeout = 1;
+--- a/skills/a2h-utg-explorer/references/architecture.md
++++ b/skills/a2h-utg-explorer/references/architecture.md
+@@ -48,7 +48,7 @@
+ 
+ 另外两项（同样默认开启，可单独关闭）：
+ 
+-- `"adb_persistent_shell": true`：所有 `_shell` 命令（dumpsys、input、am）复用一个常驻 `adb shell`，每条命令从约 160ms 降到约 15–20ms。退出码和 stderr 的报错方式不变；shell 断开或超时报为可重试的设备错误，下次调用自动重连。`exec-out`/`exec-in`/`pull` 仍单独起进程。
++- `"adb_persistent_shell": true`：所有 `_shell` 命令（dumpsys、input、am）复用一个常驻 `adb shell`，每条命令从约 160ms 降到约 15–20ms。退出码和 stderr 的报错方式不变；shell 断开或超时报为可重试的设备错误，下次调用自动重连。`exec-out`/`shell -T`/`pull` 仍单独起进程。
+ - `"settle_mode": "stable"`（仅 u2 后端）：动作后不再固定睡 `settle_seconds`，而是轮询当前窗口控件树，连续两次相同即返回；`settle_seconds` 仍是上限。`settle_min_seconds`（默认 0.1）是最短等待，`settle_poll_seconds`（默认 0.05）是轮询间隔。控件树不变但画面仍在变化的动画（纯绘制、视频）检测不到，需要时调大 `settle_min_seconds`。
+ 
+ 实测（Anki 首页，打开菜单 / 返回交替 10 步，`settle_seconds=0.8`，每步含前后观察）：adb 7.03s → u2 1.96s → 加常驻 shell 1.37s → 再加 stable 0.84s，各配置判定结果一致。
+@@ -248,7 +248,7 @@
+ 运行器新增的动作：
+ - `key`：白名单按键；
+ - `snapshot_app_data`：只能写入 `config.snapshot_dir`。
+-- `restore_app_data`：先校验归档，不完整时直接报错，不清空设备数据（`adb exec-in` 不回传设备端 tar 的退出码）。基础快照 `fresh.tar` 由 `d_prereqs.mjs snapshot` 在 `pm clear` 之后生成，生成前用户原有数据已由 `d_prereqs.mjs initial` 归档为 `initial.tar`；原有数据无法归档时（无 `run-as`）`config.user_state_protected` 为真，`clear_app_data` / `restore_app_data` 一律拒绝，`fresh` 不生成。
++- `restore_app_data`：先校验归档，不完整时直接报错，保留设备数据。恢复通过 `adb shell -T` 将归档解包到暂存目录，检查远端退出状态和完成标记后才替换应用文件。基础快照 `fresh.tar` 由 `d_prereqs.mjs snapshot` 在 `pm clear` 之后生成，生成前用户原有数据已由 `d_prereqs.mjs initial` 归档为 `initial.tar`；原有数据无法归档时（无 `run-as`）`config.user_state_protected` 为真，`clear_app_data` / `restore_app_data` 一律拒绝，`fresh` 不生成。
+ 
+ `report.md` 新增两节：
+ - **运行器能力缺口**：审阅方证明边存在，但运行器在自身规则内做不到，比如时间窗口短于一次观察；
+--- a/i18n/skills/a2h-utg-explorer/references/architecture.md
++++ b/i18n/skills/a2h-utg-explorer/references/architecture.md
+@@ -48,7 +48,7 @@
+ 
+ The other two (also on by default, each can be turned off independently):
+ 
+-- `"adb_persistent_shell": true`: all `_shell` commands (dumpsys, input, am) reuse one resident `adb shell`, cutting each command from about 160ms to about 15–20ms. Exit codes and stderr error reporting are unchanged; a disconnected or timed-out shell is reported as a retryable device error and reconnects automatically on the next call. `exec-out`/`exec-in`/`pull` still spawn their own processes.
++- `"adb_persistent_shell": true`: all `_shell` commands (dumpsys, input, am) reuse one resident `adb shell`, cutting each command from about 160ms to about 15–20ms. Exit codes and stderr error reporting are unchanged; a disconnected or timed-out shell is reported as a retryable device error and reconnects automatically on the next call. `exec-out`/`shell -T`/`pull` still spawn their own processes.
+ - `"settle_mode": "stable"` (u2 backend only): instead of sleeping a fixed `settle_seconds` after an action, it polls the current window's widget tree and returns once two consecutive dumps are identical; `settle_seconds` remains the upper bound. `settle_min_seconds` (default 0.1) is the minimum wait and `settle_poll_seconds` (default 0.05) the poll interval. Animations that change the picture but not the widget tree (pure drawing, video) cannot be detected; raise `settle_min_seconds` when needed.
+ 
+ Measured (Anki home page, 10 steps alternating open-menu / back, `settle_seconds=0.8`, each step including before/after observations): adb 7.03s → u2 1.96s → plus persistent shell 1.37s → plus stable 0.84s, with identical judgments across all configurations.
+@@ -248,7 +248,7 @@
+ New runner actions:
+ - `key`: whitelisted keys;
+ - `snapshot_app_data`: may only write to `config.snapshot_dir`.
+-- `restore_app_data`: verifies the archive first and errors out directly if it is incomplete, without clearing device data (`adb exec-in` does not return the device-side tar's exit code). The base snapshot `fresh.tar` is produced by `d_prereqs.mjs snapshot` after `pm clear`; before that, `d_prereqs.mjs initial` has archived the user's own data as `initial.tar`. When that data cannot be archived (no `run-as`), `config.user_state_protected` is true, every `clear_app_data` / `restore_app_data` is refused, and no `fresh` is taken.
++- `restore_app_data`: verifies the archive first and errors out directly if it is incomplete, preserving device data. Restore uses `adb shell -T` to unpack into a staging directory and checks both the remote exit status and the completion marker before replacing the app's files. The base snapshot `fresh.tar` is produced by `d_prereqs.mjs snapshot` after `pm clear`; before that, `d_prereqs.mjs initial` has archived the user's own data as `initial.tar`. When that data cannot be archived (no `run-as`), `config.user_state_protected` is true, every `clear_app_data` / `restore_app_data` is refused, and no `fresh` is taken.
+ 
+ `report.md` gains two sections:
+ - **Runner capability gaps**: the reviewer proved the edge exists, but the runner cannot do it within its own rules, e.g. a time window shorter than one observation;

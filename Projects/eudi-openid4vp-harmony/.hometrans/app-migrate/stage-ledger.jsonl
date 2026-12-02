@@ -1,0 +1,6 @@
+{"event":"run_start","profile":"full","from_node":"bootstrap","resume":false,"spec_engine":"page-specgen","at":"2026-11-23T11:12:54.673Z"}
+{"event":"node","node":"bootstrap","status":"done","at":"2026-11-23T11:12:54.741Z"}
+{"event":"node","node":"discover.android_index","status":"done","at":"2026-11-23T11:12:54.766Z"}
+{"event":"node","node":"discover.arch","status":"done","at":"2026-11-23T11:12:54.793Z"}
+{"event":"node","node":"boot.workspace","status":"done","at":"2026-11-23T11:12:54.818Z"}
+{"event":"node","node":"discover.utg_static","status":"failed","reason":"Scope mismatch: expected OpenID4VP/:vpapp but static driver detected eu.eudi.bench.openid4vci, merged both apps and misattributed VP navigation; phase B not run; workflow hard stop.","at":"2026-11-23T11:16:11.262Z"}

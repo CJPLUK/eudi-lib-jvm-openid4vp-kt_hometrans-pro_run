@@ -1,0 +1,8 @@
+{"time": "2026-11-26T18:13:32.565108+00:00", "type": "confirmed", "scope": "two complete Android applications", "cleanup": "permanent", "mode": "auto"}
+{"time": "2026-11-26T18:13:32.740962+00:00", "type": "previous_output_deleted", "protocol": "vp", "path": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-harmony"}
+{"time": "2026-11-26T18:13:32.947106+00:00", "type": "previous_output_deleted", "protocol": "vci", "path": "/Volumes/AndroidDev/Projects/eudi-openid4vci-bench-harmony"}
+{"time": "2026-11-26T18:13:32.948693+00:00", "type": "workflow_started", "protocol": "vp", "pid": 4159}
+{"time": "2026-11-26T19:00:55.709727+00:00", "type": "workflow_process_exited", "protocol": "vp", "exit_code": 0}
+{"time": "2026-11-26T19:00:55.712878+00:00", "type": "workflow_started", "protocol": "vci", "pid": 76960}
+{"time": "2026-11-26T19:39:37.849471+00:00", "type": "workflow_process_exited", "protocol": "vci", "exit_code": 0}
+{"time": "2026-11-26T19:39:37.850161+00:00", "type": "launcher_exited"}

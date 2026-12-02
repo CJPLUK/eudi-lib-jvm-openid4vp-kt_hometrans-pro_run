@@ -1,0 +1,14 @@
+{
+ "features/apiworkbench/src/main/ets/model/ApiCatalogModel.ets,features/apiworkbench/src/main/ets/pages/MainPage.ets,features/apiworkbench/src/main/ets/viewmodel/MainViewModel.ets": {
+  "1": {
+   "features/apiworkbench/src/main/ets/pages/MainPage.ets": "373dacd57315afb39bb37464aa44f1d9ffc8214d",
+   "features/apiworkbench/src/main/ets/viewmodel/MainViewModel.ets": "96bd87e4d61e8397c8a947bf21216d15993cea3e",
+   "features/apiworkbench/src/main/ets/model/ApiCatalogModel.ets": "fd76f3655306193e08ba452ff6daac3d7fd5185f"
+  },
+  "2": {
+   "features/apiworkbench/src/main/ets/pages/MainPage.ets": "373dacd57315afb39bb37464aa44f1d9ffc8214d",
+   "features/apiworkbench/src/main/ets/viewmodel/MainViewModel.ets": "96bd87e4d61e8397c8a947bf21216d15993cea3e",
+   "features/apiworkbench/src/main/ets/model/ApiCatalogModel.ets": "8c67e53896826940b45ff021219c3b06daad935e"
+  }
+ }
+}

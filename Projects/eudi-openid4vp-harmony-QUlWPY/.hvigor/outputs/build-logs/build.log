@@ -1,0 +1,1689 @@
+[2026-11-27T17:15:29.546] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-11-27T17:15:29.558] [DEBUG] debug-file - env: daemon=true
+[2026-11-27T17:15:29.547] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  modelVersion: '6.1.1',
+  dependencies: {},
+  execution: {},
+  logging: {},
+  debugging: {},
+  nodeOptions: {}
+}
+[2026-11-27T17:15:29.801] [DEBUG] debug-file - hvigor java daemon: Starting java daemon. jvmXmxValue=512m, jarPath=/Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/lib/hvigor-java-daemon.jar
+[2026-11-27T17:15:29.802] [DEBUG] debug-file - hvigor java daemon: Read cache file, 
+    port=45050, pid=59943, sessionId exists=true
+[2026-11-27T17:15:29.802] [DEBUG] debug-file - hvigor java daemon: Killing existing java daemon by pid=59943
+[2026-11-27T17:15:29.906] [DEBUG] debug-file - session manager: set active socket. socketId=BKjLXaOjP41ZzP6lAAAB
+[2026-11-27T17:15:29.963] [DEBUG] debug-file - hvigor java daemon: tryConnect success
+[2026-11-27T17:15:30.119] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-11-27T17:15:30.121] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-11-27T17:15:30.121] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-11-27T17:15:30.122] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-11-27T17:15:30.123] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-11-27T17:15:30.124] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-11-27T17:15:30.127] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-11-27T17:15:30.127] [DEBUG] debug-file - Since current hvigor version 6.24.4 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-11-27T17:15:30.128] [DEBUG] debug-file - Cache service initialization finished in 1 ms 
+[2026-11-27T17:15:30.128] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/hvigorfile.ts
+[2026-11-27T17:15:30.741] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-27T17:15:30.741] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-27T17:15:30.741] [DEBUG] debug-file - Starting plugin build process
+[2026-11-27T17:15:30.741] [DEBUG] debug-file - App plugin prepare start...
+[2026-11-27T17:15:30.742] [DEBUG] debug-file - App plugin prepare end...
+[2026-11-27T17:15:30.742] [DEBUG] debug-file - App plugin creating...
+[2026-11-27T17:15:30.818] [DEBUG] debug-file - App plugin register hook start...
+[2026-11-27T17:15:30.818] [DEBUG] debug-file - App plugin register hook end...
+[2026-11-27T17:15:30.818] [DEBUG] debug-file - Plugin build process completed
+[2026-11-27T17:15:30.819] [DEBUG] debug-file - Start initialize project's product build option map with build mode debug.
+[2026-11-27T17:15:30.819] [DEBUG] debug-file - Picking option from product 'default' with build mode 'debug'.
+[2026-11-27T17:15:30.819] [DEBUG] debug-file - Product 'default' build option initialized
+[2026-11-27T17:15:30.819] [DEBUG] debug-file - End initialize project's product build option map with build mode 'debug'.
+[2026-11-27T17:15:30.819] [DEBUG] debug-file - Obtain build option for product 'default'in this build.
+[2026-11-27T17:15:30.825] [DEBUG] debug-file - No signingConfig found, initRemoteHspCache failed.
+[2026-11-27T17:15:30.825] [DEBUG] debug-file - Local scan or download HarmonyOS sdk components toolchains,ets,js,native,previewer
+[2026-11-27T17:15:30.827] [DEBUG] debug-file - Local scan or download hmscore sdk components toolchains,ets,native
+[2026-11-27T17:15:30.828] [DEBUG] debug-file - Start recording SDK configuration permission data.
+[2026-11-27T17:15:30.844] [DEBUG] debug-file - Sdk init in 19 ms 
+[2026-11-27T17:15:30.846] [DEBUG] debug-file - Project task initialization takes 2 ms 
+[2026-11-27T17:15:30.846] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-27T17:15:30.846] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/hvigorfile.ts
+[2026-11-27T17:15:30.846] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/hvigorfile.ts
+[2026-11-27T17:15:30.846] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/hvigorfile.ts
+[2026-11-27T17:15:30.850] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-27T17:15:30.850] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-27T17:15:30.850] [DEBUG] debug-file - Starting plugin build process
+[2026-11-27T17:15:30.850] [DEBUG] debug-file - Hap plugin creating...
+[2026-11-27T17:15:30.850] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-27T17:15:30.856] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=vpbench, buildMode=debug
+[2026-11-27T17:15:30.857] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:30.857] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:30.857] [DEBUG] debug-file - Module 'vpbench' target 'default' build option initialized
+[2026-11-27T17:15:30.857] [DEBUG] debug-file - Module 'vpbench' target 'ohosTest' build option initialized
+[2026-11-27T17:15:30.857] [DEBUG] debug-file - End initialize module-target build option map, moduleName=vpbench
+[2026-11-27T17:15:30.857] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=vpbench, buildMode=release
+[2026-11-27T17:15:30.857] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:30.857] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:30.857] [DEBUG] debug-file - Module 'vpbench' target 'default' build option initialized
+[2026-11-27T17:15:30.857] [DEBUG] debug-file - Module 'vpbench' target 'ohosTest' build option initialized
+[2026-11-27T17:15:30.857] [DEBUG] debug-file - End initialize module-target build option map, moduleName=vpbench
+[2026-11-27T17:15:30.857] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=vpbench, buildMode=debug
+[2026-11-27T17:15:30.858] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:30.858] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:30.858] [DEBUG] debug-file - Module 'vpbench' target 'default' build option initialized
+[2026-11-27T17:15:30.858] [DEBUG] debug-file - Module 'vpbench' target 'ohosTest' build option initialized
+[2026-11-27T17:15:30.858] [DEBUG] debug-file - End initialize module-target build option map, moduleName=vpbench
+[2026-11-27T17:15:30.858] [DEBUG] debug-file - Obtain build option for module 'vpbench' target 'default'in this build.
+[2026-11-27T17:15:30.860] [DEBUG] debug-file - Module vpbench task initialization takes 2 ms 
+[2026-11-27T17:15:30.860] [DEBUG] debug-file - Hap plugin register hook start...
+[2026-11-27T17:15:30.860] [DEBUG] debug-file - Hap plugin register hook end...
+[2026-11-27T17:15:30.860] [DEBUG] debug-file - Plugin build process completed
+[2026-11-27T17:15:30.860] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-27T17:15:30.860] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/hvigorfile.ts
+[2026-11-27T17:15:30.860] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/hvigorfile.ts
+[2026-11-27T17:15:30.860] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/hvigorfile.ts
+[2026-11-27T17:15:30.864] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-27T17:15:30.864] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-27T17:15:30.864] [DEBUG] debug-file - Starting plugin build process
+[2026-11-27T17:15:30.864] [DEBUG] debug-file - Har plugin creating...
+[2026-11-27T17:15:30.864] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-27T17:15:30.879] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=apiexplorer, buildMode=debug
+[2026-11-27T17:15:30.879] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:30.880] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:30.880] [DEBUG] debug-file - Module 'apiexplorer' target 'default' build option initialized
+[2026-11-27T17:15:30.880] [DEBUG] debug-file - Module 'apiexplorer' target 'ohosTest' build option initialized
+[2026-11-27T17:15:30.880] [DEBUG] debug-file - End initialize module-target build option map, moduleName=apiexplorer
+[2026-11-27T17:15:30.880] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=apiexplorer, buildMode=release
+[2026-11-27T17:15:30.880] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:30.880] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:30.880] [DEBUG] debug-file - Module 'apiexplorer' target 'default' build option initialized
+[2026-11-27T17:15:30.880] [DEBUG] debug-file - Module 'apiexplorer' target 'ohosTest' build option initialized
+[2026-11-27T17:15:30.880] [DEBUG] debug-file - End initialize module-target build option map, moduleName=apiexplorer
+[2026-11-27T17:15:30.880] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=apiexplorer, buildMode=debug
+[2026-11-27T17:15:30.880] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:30.880] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:30.880] [DEBUG] debug-file - Module 'apiexplorer' target 'default' build option initialized
+[2026-11-27T17:15:30.880] [DEBUG] debug-file - Module 'apiexplorer' target 'ohosTest' build option initialized
+[2026-11-27T17:15:30.880] [DEBUG] debug-file - End initialize module-target build option map, moduleName=apiexplorer
+[2026-11-27T17:15:30.880] [DEBUG] debug-file - Obtain build option for module 'apiexplorer' target 'default'in this build.
+[2026-11-27T17:15:30.881] [DEBUG] debug-file - Module apiexplorer task initialization takes 1 ms 
+[2026-11-27T17:15:30.881] [DEBUG] debug-file - Har plugin register hook start...
+[2026-11-27T17:15:30.881] [DEBUG] debug-file - Har plugin register hook end...
+[2026-11-27T17:15:30.881] [DEBUG] debug-file - Plugin build process completed
+[2026-11-27T17:15:30.881] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-27T17:15:30.881] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/hvigorfile.ts
+[2026-11-27T17:15:30.881] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/hvigorfile.ts
+[2026-11-27T17:15:30.881] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/hvigorfile.ts
+[2026-11-27T17:15:30.883] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-27T17:15:30.883] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-27T17:15:30.883] [DEBUG] debug-file - Starting plugin build process
+[2026-11-27T17:15:30.883] [DEBUG] debug-file - Har plugin creating...
+[2026-11-27T17:15:30.884] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-27T17:15:30.884] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=presentation, buildMode=debug
+[2026-11-27T17:15:30.884] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:30.884] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:30.884] [DEBUG] debug-file - Module 'presentation' target 'default' build option initialized
+[2026-11-27T17:15:30.884] [DEBUG] debug-file - Module 'presentation' target 'ohosTest' build option initialized
+[2026-11-27T17:15:30.884] [DEBUG] debug-file - End initialize module-target build option map, moduleName=presentation
+[2026-11-27T17:15:30.884] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=presentation, buildMode=release
+[2026-11-27T17:15:30.884] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:30.885] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:30.885] [DEBUG] debug-file - Module 'presentation' target 'default' build option initialized
+[2026-11-27T17:15:30.885] [DEBUG] debug-file - Module 'presentation' target 'ohosTest' build option initialized
+[2026-11-27T17:15:30.885] [DEBUG] debug-file - End initialize module-target build option map, moduleName=presentation
+[2026-11-27T17:15:30.885] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=presentation, buildMode=debug
+[2026-11-27T17:15:30.885] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:30.885] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:30.885] [DEBUG] debug-file - Module 'presentation' target 'default' build option initialized
+[2026-11-27T17:15:30.885] [DEBUG] debug-file - Module 'presentation' target 'ohosTest' build option initialized
+[2026-11-27T17:15:30.885] [DEBUG] debug-file - End initialize module-target build option map, moduleName=presentation
+[2026-11-27T17:15:30.885] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-27T17:15:30.885] [DEBUG] debug-file - Module presentation task initialization takes 1 ms 
+[2026-11-27T17:15:30.885] [DEBUG] debug-file - Har plugin register hook start...
+[2026-11-27T17:15:30.885] [DEBUG] debug-file - Har plugin register hook end...
+[2026-11-27T17:15:30.885] [DEBUG] debug-file - Plugin build process completed
+[2026-11-27T17:15:30.885] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-27T17:15:30.885] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/hvigorfile.ts
+[2026-11-27T17:15:30.885] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/hvigorfile.ts
+[2026-11-27T17:15:30.885] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/hvigorfile.ts
+[2026-11-27T17:15:30.888] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-27T17:15:30.888] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-27T17:15:30.888] [DEBUG] debug-file - Starting plugin build process
+[2026-11-27T17:15:30.888] [DEBUG] debug-file - Har plugin creating...
+[2026-11-27T17:15:30.888] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-27T17:15:30.888] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=securetransport, buildMode=debug
+[2026-11-27T17:15:30.888] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:30.889] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:30.889] [DEBUG] debug-file - Module 'securetransport' target 'default' build option initialized
+[2026-11-27T17:15:30.889] [DEBUG] debug-file - Module 'securetransport' target 'ohosTest' build option initialized
+[2026-11-27T17:15:30.889] [DEBUG] debug-file - End initialize module-target build option map, moduleName=securetransport
+[2026-11-27T17:15:30.889] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=securetransport, buildMode=release
+[2026-11-27T17:15:30.889] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:30.889] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:30.889] [DEBUG] debug-file - Module 'securetransport' target 'default' build option initialized
+[2026-11-27T17:15:30.889] [DEBUG] debug-file - Module 'securetransport' target 'ohosTest' build option initialized
+[2026-11-27T17:15:30.889] [DEBUG] debug-file - End initialize module-target build option map, moduleName=securetransport
+[2026-11-27T17:15:30.889] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=securetransport, buildMode=debug
+[2026-11-27T17:15:30.889] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:30.889] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:30.889] [DEBUG] debug-file - Module 'securetransport' target 'default' build option initialized
+[2026-11-27T17:15:30.889] [DEBUG] debug-file - Module 'securetransport' target 'ohosTest' build option initialized
+[2026-11-27T17:15:30.889] [DEBUG] debug-file - End initialize module-target build option map, moduleName=securetransport
+[2026-11-27T17:15:30.889] [DEBUG] debug-file - Obtain build option for module 'securetransport' target 'default'in this build.
+[2026-11-27T17:15:30.889] [DEBUG] debug-file - Module securetransport task initialization takes 1 ms 
+[2026-11-27T17:15:30.890] [DEBUG] debug-file - Har plugin register hook start...
+[2026-11-27T17:15:30.890] [DEBUG] debug-file - Har plugin register hook end...
+[2026-11-27T17:15:30.890] [DEBUG] debug-file - Plugin build process completed
+[2026-11-27T17:15:30.890] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-27T17:15:30.890] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/hvigorfile.ts
+[2026-11-27T17:15:30.890] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/hvigorfile.ts
+[2026-11-27T17:15:30.927] [DEBUG] debug-file - hvigorfile, resolve hvigorfile dependencies in 38 ms 
+[2026-11-27T17:15:30.927] [DEBUG] debug-file - project has submodules:vpbench,apiexplorer,presentation,securetransport
+[2026-11-27T17:15:30.927] [DEBUG] debug-file - module:apiexplorer no need to execute packageHap
+[2026-11-27T17:15:30.927] [DEBUG] debug-file - module:presentation no need to execute packageHap
+[2026-11-27T17:15:30.927] [DEBUG] debug-file - module:securetransport no need to execute packageHap
+[2026-11-27T17:15:30.928] [DEBUG] debug-file - start to load updatedOhPackageInfo to the disk
+[2026-11-27T17:15:30.929] [DEBUG] debug-file - load to the disk finished
+[2026-11-27T17:15:30.929] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-27T17:15:30.931] [DEBUG] debug-file - Module eudi-openid4vp-harmony-QUlWPY Collected Dependency: 
+[2026-11-27T17:15:30.931] [DEBUG] debug-file - Module eudi-openid4vp-harmony-QUlWPY's total dependency: 0
+[2026-11-27T17:15:30.931] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-27T17:15:30.933] [DEBUG] debug-file - Module vpbench Collected Dependency: /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer,/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation,/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport
+[2026-11-27T17:15:30.933] [DEBUG] debug-file - Module vpbench's total dependency: 3
+[2026-11-27T17:15:30.934] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-27T17:15:30.934] [DEBUG] debug-file - Module apiexplorer Collected Dependency: /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport
+[2026-11-27T17:15:30.934] [DEBUG] debug-file - Module apiexplorer's total dependency: 1
+[2026-11-27T17:15:30.934] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-27T17:15:30.935] [DEBUG] debug-file - Module presentation Collected Dependency: /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport
+[2026-11-27T17:15:30.935] [DEBUG] debug-file - Module presentation's total dependency: 1
+[2026-11-27T17:15:30.935] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-27T17:15:30.935] [DEBUG] debug-file - Module securetransport Collected Dependency: 
+[2026-11-27T17:15:30.935] [DEBUG] debug-file - Module securetransport's total dependency: 0
+[2026-11-27T17:15:30.935] [DEBUG] debug-file - Configuration phase cost:808 ms 
+[2026-11-27T17:15:30.937] [DEBUG] debug-file - Configuration task cost before running: 813 ms 
+[2026-11-27T17:15:30.937] [DEBUG] debug-file - Executing task :vpbench:clean
+[2026-11-27T17:15:30.937] [DEBUG] debug-file - clean: Worker pool is inactive.
+[2026-11-27T17:15:30.937] [DEBUG] debug-file - vpbench : clean cost memory 0.0811614990234375
+[2026-11-27T17:15:30.937] [DEBUG] debug-file - runTaskFromQueue task cost before running: 814 ms 
+[2026-11-27T17:15:30.937] [INFO] debug-file - Finished :vpbench:clean... after 1 ms 
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - Executing task :apiexplorer:clean
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - clean: Worker pool is inactive.
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - apiexplorer : clean cost memory 0.03159332275390625
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - runTaskFromQueue task cost before running: 814 ms 
+[2026-11-27T17:15:30.938] [INFO] debug-file - Finished :apiexplorer:clean... after 1 ms 
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - Executing task :presentation:clean
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - clean: Worker pool is inactive.
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - presentation : clean cost memory 0.03156280517578125
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - runTaskFromQueue task cost before running: 814 ms 
+[2026-11-27T17:15:30.938] [INFO] debug-file - Finished :presentation:clean... after 1 ms 
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - Executing task :securetransport:clean
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - clean: Worker pool is inactive.
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - securetransport : clean cost memory 0.0314788818359375
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - runTaskFromQueue task cost before running: 815 ms 
+[2026-11-27T17:15:30.938] [INFO] debug-file - Finished :securetransport:clean... after 1 ms 
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - Executing task ::clean
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - clean: Worker pool is inactive.
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - eudi-openid4vp-harmony-QUlWPY : clean cost memory 0.02568817138671875
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - runTaskFromQueue task cost before running: 815 ms 
+[2026-11-27T17:15:30.938] [INFO] debug-file - Finished ::clean... after 1 ms 
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - Executing task :vpbench:init
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - vpbench : init cost memory 0.01507568359375
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - runTaskFromQueue task cost before running: 815 ms 
+[2026-11-27T17:15:30.938] [INFO] debug-file - Finished :vpbench:init... after 1 ms 
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - Executing task :apiexplorer:init
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - apiexplorer : init cost memory 0.01294708251953125
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - runTaskFromQueue task cost before running: 815 ms 
+[2026-11-27T17:15:30.938] [INFO] debug-file - Finished :apiexplorer:init... after 1 ms 
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - Executing task :presentation:init
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - presentation : init cost memory 0.0129547119140625
+[2026-11-27T17:15:30.938] [DEBUG] debug-file - runTaskFromQueue task cost before running: 815 ms 
+[2026-11-27T17:15:30.939] [INFO] debug-file - Finished :presentation:init... after 1 ms 
+[2026-11-27T17:15:30.939] [DEBUG] debug-file - Executing task :securetransport:init
+[2026-11-27T17:15:30.939] [DEBUG] debug-file - securetransport : init cost memory 0.012969970703125
+[2026-11-27T17:15:30.939] [DEBUG] debug-file - runTaskFromQueue task cost before running: 815 ms 
+[2026-11-27T17:15:30.939] [INFO] debug-file - Finished :securetransport:init... after 1 ms 
+[2026-11-27T17:15:30.939] [DEBUG] debug-file - Executing task ::init
+[2026-11-27T17:15:30.939] [DEBUG] debug-file - eudi-openid4vp-harmony-QUlWPY : init cost memory 0.0142364501953125
+[2026-11-27T17:15:30.939] [DEBUG] debug-file - runTaskFromQueue task cost before running: 815 ms 
+[2026-11-27T17:15:30.939] [INFO] debug-file - Finished ::init... after 1 ms 
+[2026-11-27T17:15:30.940] [DEBUG] debug-file - Obtain build option for module 'vpbench' target 'default'in this build.
+[2026-11-27T17:15:30.940] [DEBUG] debug-file - Obtain build option for module 'vpbench' target 'ohosTest'in this build.
+[2026-11-27T17:15:30.940] [DEBUG] debug-file - Obtain build option for module 'apiexplorer' target 'default'in this build.
+[2026-11-27T17:15:30.940] [DEBUG] debug-file - Obtain build option for module 'apiexplorer' target 'ohosTest'in this build.
+[2026-11-27T17:15:30.940] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-27T17:15:30.940] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'ohosTest'in this build.
+[2026-11-27T17:15:30.940] [DEBUG] debug-file - Obtain build option for module 'securetransport' target 'default'in this build.
+[2026-11-27T17:15:30.941] [DEBUG] debug-file - Obtain build option for module 'securetransport' target 'ohosTest'in this build.
+[2026-11-27T17:15:30.944] [DEBUG] debug-file - Cleanup worker 0.
+[2026-11-27T17:15:30.944] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-11-27T17:15:30.944] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-11-27T17:15:30.944] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-11-27T17:15:30.944] [DEBUG] debug-file - Cleanup worker 1.
+[2026-11-27T17:15:30.944] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-11-27T17:15:30.944] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-11-27T17:15:30.944] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-11-27T17:15:30.945] [DEBUG] debug-file - hvigor build process will be closed.
+[2026-11-27T17:15:31.004] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-11-27T17:15:31.005] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-11-27T17:15:31.026] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-11-27T17:15:31.026] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-11-27T17:15:31.026] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-11-27T17:15:31.026] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-11-27T17:15:31.224] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-11-27T17:15:31.230] [DEBUG] debug-file - env: daemon=true
+[2026-11-27T17:15:31.224] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  modelVersion: '6.1.1',
+  dependencies: {},
+  execution: {},
+  logging: {},
+  debugging: {},
+  nodeOptions: {}
+}
+[2026-11-27T17:15:31.351] [DEBUG] debug-file - session manager: set active socket. socketId=zgiQS5MnGn0RE_CpAAAD
+[2026-11-27T17:15:31.352] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-11-27T17:15:31.353] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-11-27T17:15:31.355] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-11-27T17:15:31.355] [DEBUG] debug-file - Cache service initialization finished in 1 ms 
+[2026-11-27T17:15:31.355] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/hvigorfile.ts
+[2026-11-27T17:15:31.357] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-27T17:15:31.357] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-27T17:15:31.357] [DEBUG] debug-file - Starting plugin build process
+[2026-11-27T17:15:31.357] [DEBUG] debug-file - App plugin prepare start...
+[2026-11-27T17:15:31.357] [DEBUG] debug-file - App plugin prepare end...
+[2026-11-27T17:15:31.357] [DEBUG] debug-file - App plugin creating...
+[2026-11-27T17:15:31.359] [DEBUG] debug-file - App plugin register hook start...
+[2026-11-27T17:15:31.359] [DEBUG] debug-file - App plugin register hook end...
+[2026-11-27T17:15:31.359] [DEBUG] debug-file - Plugin build process completed
+[2026-11-27T17:15:31.359] [DEBUG] debug-file - Start initialize project's product build option map with build mode debug.
+[2026-11-27T17:15:31.359] [DEBUG] debug-file - Picking option from product 'default' with build mode 'debug'.
+[2026-11-27T17:15:31.359] [DEBUG] debug-file - Product 'default' build option initialized
+[2026-11-27T17:15:31.359] [DEBUG] debug-file - End initialize project's product build option map with build mode 'debug'.
+[2026-11-27T17:15:31.359] [DEBUG] debug-file - Obtain build option for product 'default'in this build.
+[2026-11-27T17:15:31.362] [DEBUG] debug-file - No signingConfig found, initRemoteHspCache failed.
+[2026-11-27T17:15:31.362] [DEBUG] debug-file - Start recording SDK configuration permission data.
+[2026-11-27T17:15:31.372] [DEBUG] debug-file - Sdk init in 11 ms 
+[2026-11-27T17:15:31.373] [DEBUG] debug-file - Project task initialization takes 1 ms 
+[2026-11-27T17:15:31.373] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-27T17:15:31.373] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/hvigorfile.ts
+[2026-11-27T17:15:31.373] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/hvigorfile.ts
+[2026-11-27T17:15:31.373] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/hvigorfile.ts
+[2026-11-27T17:15:31.375] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-27T17:15:31.375] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-27T17:15:31.375] [DEBUG] debug-file - Starting plugin build process
+[2026-11-27T17:15:31.375] [DEBUG] debug-file - Hap plugin creating...
+[2026-11-27T17:15:31.375] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-27T17:15:31.376] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=vpbench, buildMode=debug
+[2026-11-27T17:15:31.376] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:31.376] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:31.376] [DEBUG] debug-file - Module 'vpbench' target 'default' build option initialized
+[2026-11-27T17:15:31.376] [DEBUG] debug-file - Module 'vpbench' target 'ohosTest' build option initialized
+[2026-11-27T17:15:31.376] [DEBUG] debug-file - End initialize module-target build option map, moduleName=vpbench
+[2026-11-27T17:15:31.376] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=vpbench, buildMode=release
+[2026-11-27T17:15:31.376] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:31.376] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:31.376] [DEBUG] debug-file - Module 'vpbench' target 'default' build option initialized
+[2026-11-27T17:15:31.376] [DEBUG] debug-file - Module 'vpbench' target 'ohosTest' build option initialized
+[2026-11-27T17:15:31.376] [DEBUG] debug-file - End initialize module-target build option map, moduleName=vpbench
+[2026-11-27T17:15:31.376] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=vpbench, buildMode=debug
+[2026-11-27T17:15:31.376] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:31.376] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:31.376] [DEBUG] debug-file - Module 'vpbench' target 'default' build option initialized
+[2026-11-27T17:15:31.376] [DEBUG] debug-file - Module 'vpbench' target 'ohosTest' build option initialized
+[2026-11-27T17:15:31.376] [DEBUG] debug-file - End initialize module-target build option map, moduleName=vpbench
+[2026-11-27T17:15:31.376] [DEBUG] debug-file - Obtain build option for module 'vpbench' target 'default'in this build.
+[2026-11-27T17:15:31.377] [DEBUG] debug-file - Module vpbench task initialization takes 1 ms 
+[2026-11-27T17:15:31.377] [DEBUG] debug-file - Hap plugin register hook start...
+[2026-11-27T17:15:31.377] [DEBUG] debug-file - Hap plugin register hook end...
+[2026-11-27T17:15:31.377] [DEBUG] debug-file - Plugin build process completed
+[2026-11-27T17:15:31.377] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-27T17:15:31.377] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/hvigorfile.ts
+[2026-11-27T17:15:31.377] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/hvigorfile.ts
+[2026-11-27T17:15:31.377] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/hvigorfile.ts
+[2026-11-27T17:15:31.378] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-27T17:15:31.378] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-27T17:15:31.378] [DEBUG] debug-file - Starting plugin build process
+[2026-11-27T17:15:31.378] [DEBUG] debug-file - Har plugin creating...
+[2026-11-27T17:15:31.379] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-27T17:15:31.379] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=apiexplorer, buildMode=debug
+[2026-11-27T17:15:31.379] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:31.379] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:31.379] [DEBUG] debug-file - Module 'apiexplorer' target 'default' build option initialized
+[2026-11-27T17:15:31.379] [DEBUG] debug-file - Module 'apiexplorer' target 'ohosTest' build option initialized
+[2026-11-27T17:15:31.379] [DEBUG] debug-file - End initialize module-target build option map, moduleName=apiexplorer
+[2026-11-27T17:15:31.379] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=apiexplorer, buildMode=release
+[2026-11-27T17:15:31.379] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:31.379] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:31.379] [DEBUG] debug-file - Module 'apiexplorer' target 'default' build option initialized
+[2026-11-27T17:15:31.379] [DEBUG] debug-file - Module 'apiexplorer' target 'ohosTest' build option initialized
+[2026-11-27T17:15:31.379] [DEBUG] debug-file - End initialize module-target build option map, moduleName=apiexplorer
+[2026-11-27T17:15:31.379] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=apiexplorer, buildMode=debug
+[2026-11-27T17:15:31.379] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:31.379] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:31.380] [DEBUG] debug-file - Module 'apiexplorer' target 'default' build option initialized
+[2026-11-27T17:15:31.380] [DEBUG] debug-file - Module 'apiexplorer' target 'ohosTest' build option initialized
+[2026-11-27T17:15:31.380] [DEBUG] debug-file - End initialize module-target build option map, moduleName=apiexplorer
+[2026-11-27T17:15:31.380] [DEBUG] debug-file - Obtain build option for module 'apiexplorer' target 'default'in this build.
+[2026-11-27T17:15:31.381] [DEBUG] debug-file - Module apiexplorer task initialization takes 1 ms 
+[2026-11-27T17:15:31.381] [DEBUG] debug-file - Har plugin register hook start...
+[2026-11-27T17:15:31.381] [DEBUG] debug-file - Har plugin register hook end...
+[2026-11-27T17:15:31.381] [DEBUG] debug-file - Plugin build process completed
+[2026-11-27T17:15:31.381] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-27T17:15:31.381] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/hvigorfile.ts
+[2026-11-27T17:15:31.381] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/hvigorfile.ts
+[2026-11-27T17:15:31.381] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/hvigorfile.ts
+[2026-11-27T17:15:31.385] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-27T17:15:31.385] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-27T17:15:31.385] [DEBUG] debug-file - Starting plugin build process
+[2026-11-27T17:15:31.385] [DEBUG] debug-file - Har plugin creating...
+[2026-11-27T17:15:31.385] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-27T17:15:31.386] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=presentation, buildMode=debug
+[2026-11-27T17:15:31.386] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:31.386] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:31.386] [DEBUG] debug-file - Module 'presentation' target 'default' build option initialized
+[2026-11-27T17:15:31.386] [DEBUG] debug-file - Module 'presentation' target 'ohosTest' build option initialized
+[2026-11-27T17:15:31.386] [DEBUG] debug-file - End initialize module-target build option map, moduleName=presentation
+[2026-11-27T17:15:31.386] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=presentation, buildMode=release
+[2026-11-27T17:15:31.386] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:31.386] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:31.386] [DEBUG] debug-file - Module 'presentation' target 'default' build option initialized
+[2026-11-27T17:15:31.386] [DEBUG] debug-file - Module 'presentation' target 'ohosTest' build option initialized
+[2026-11-27T17:15:31.386] [DEBUG] debug-file - End initialize module-target build option map, moduleName=presentation
+[2026-11-27T17:15:31.386] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=presentation, buildMode=debug
+[2026-11-27T17:15:31.386] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:31.386] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:31.386] [DEBUG] debug-file - Module 'presentation' target 'default' build option initialized
+[2026-11-27T17:15:31.386] [DEBUG] debug-file - Module 'presentation' target 'ohosTest' build option initialized
+[2026-11-27T17:15:31.386] [DEBUG] debug-file - End initialize module-target build option map, moduleName=presentation
+[2026-11-27T17:15:31.386] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-27T17:15:31.387] [DEBUG] debug-file - Module presentation task initialization takes 1 ms 
+[2026-11-27T17:15:31.387] [DEBUG] debug-file - Har plugin register hook start...
+[2026-11-27T17:15:31.387] [DEBUG] debug-file - Har plugin register hook end...
+[2026-11-27T17:15:31.387] [DEBUG] debug-file - Plugin build process completed
+[2026-11-27T17:15:31.387] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-27T17:15:31.387] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/hvigorfile.ts
+[2026-11-27T17:15:31.387] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/hvigorfile.ts
+[2026-11-27T17:15:31.387] [DEBUG] debug-file - hvigorfile, resolving /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/hvigorfile.ts
+[2026-11-27T17:15:31.389] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2026-11-27T17:15:31.389] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-11-27T17:15:31.389] [DEBUG] debug-file - Starting plugin build process
+[2026-11-27T17:15:31.389] [DEBUG] debug-file - Har plugin creating...
+[2026-11-27T17:15:31.389] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/hooks/cangjie-register.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/strategy/stage-init-strategy.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/abstract-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/builder/app-plugin-builder.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/src/plugin/factory/plugin-factory.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor-ohos-plugin/index.js
+- /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/hvigorfile.ts
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/internal/lifecycle/configuration.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/boot/index.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/cluster/worker-process-lifecycle.js
+- /Applications/DevEco-Studio.app/Contents/tools/hvigor/hvigor/src/base/daemon/process/daemon-process-boot-script.js
+[2026-11-27T17:15:31.389] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=securetransport, buildMode=debug
+[2026-11-27T17:15:31.389] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:31.389] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:31.389] [DEBUG] debug-file - Module 'securetransport' target 'default' build option initialized
+[2026-11-27T17:15:31.389] [DEBUG] debug-file - Module 'securetransport' target 'ohosTest' build option initialized
+[2026-11-27T17:15:31.389] [DEBUG] debug-file - End initialize module-target build option map, moduleName=securetransport
+[2026-11-27T17:15:31.389] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=securetransport, buildMode=release
+[2026-11-27T17:15:31.389] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:31.389] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:31.389] [DEBUG] debug-file - Module 'securetransport' target 'default' build option initialized
+[2026-11-27T17:15:31.390] [DEBUG] debug-file - Module 'securetransport' target 'ohosTest' build option initialized
+[2026-11-27T17:15:31.390] [DEBUG] debug-file - End initialize module-target build option map, moduleName=securetransport
+[2026-11-27T17:15:31.390] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=securetransport, buildMode=debug
+[2026-11-27T17:15:31.390] [DEBUG] debug-file - Target 'default' config initialized
+[2026-11-27T17:15:31.390] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2026-11-27T17:15:31.390] [DEBUG] debug-file - Module 'securetransport' target 'default' build option initialized
+[2026-11-27T17:15:31.390] [DEBUG] debug-file - Module 'securetransport' target 'ohosTest' build option initialized
+[2026-11-27T17:15:31.390] [DEBUG] debug-file - End initialize module-target build option map, moduleName=securetransport
+[2026-11-27T17:15:31.390] [DEBUG] debug-file - Obtain build option for module 'securetransport' target 'default'in this build.
+[2026-11-27T17:15:31.390] [DEBUG] debug-file - Module securetransport task initialization takes 1 ms 
+[2026-11-27T17:15:31.390] [DEBUG] debug-file - Har plugin register hook start...
+[2026-11-27T17:15:31.390] [DEBUG] debug-file - Har plugin register hook end...
+[2026-11-27T17:15:31.390] [DEBUG] debug-file - Plugin build process completed
+[2026-11-27T17:15:31.390] [DEBUG] debug-file - hvigorfile, begin to bind custom plugins...
+[2026-11-27T17:15:31.390] [DEBUG] debug-file - hvigorfile, no custom plugins were found in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/hvigorfile.ts
+[2026-11-27T17:15:31.390] [DEBUG] debug-file - hvigorfile, resolve finished /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/hvigorfile.ts
+[2026-11-27T17:15:31.418] [DEBUG] debug-file - hvigorfile, resolve hvigorfile dependencies in 29 ms 
+[2026-11-27T17:15:31.418] [DEBUG] debug-file - project has submodules:vpbench,apiexplorer,presentation,securetransport
+[2026-11-27T17:15:31.419] [DEBUG] debug-file - module:apiexplorer no need to execute packageHap
+[2026-11-27T17:15:31.419] [DEBUG] debug-file - module:presentation no need to execute packageHap
+[2026-11-27T17:15:31.419] [DEBUG] debug-file - module:securetransport no need to execute packageHap
+[2026-11-27T17:15:31.419] [DEBUG] debug-file - start to load updatedOhPackageInfo to the disk
+[2026-11-27T17:15:31.419] [DEBUG] debug-file - load to the disk finished
+[2026-11-27T17:15:31.419] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-27T17:15:31.420] [DEBUG] debug-file - Module eudi-openid4vp-harmony-QUlWPY Collected Dependency: 
+[2026-11-27T17:15:31.420] [DEBUG] debug-file - Module eudi-openid4vp-harmony-QUlWPY's total dependency: 0
+[2026-11-27T17:15:31.420] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-27T17:15:31.421] [DEBUG] debug-file - Module vpbench Collected Dependency: /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer,/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation,/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport
+[2026-11-27T17:15:31.421] [DEBUG] debug-file - Module vpbench's total dependency: 3
+[2026-11-27T17:15:31.421] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-27T17:15:31.421] [DEBUG] debug-file - Module apiexplorer Collected Dependency: /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport
+[2026-11-27T17:15:31.421] [DEBUG] debug-file - Module apiexplorer's total dependency: 1
+[2026-11-27T17:15:31.421] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-27T17:15:31.422] [DEBUG] debug-file - Module presentation Collected Dependency: /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport
+[2026-11-27T17:15:31.422] [DEBUG] debug-file - Module presentation's total dependency: 1
+[2026-11-27T17:15:31.422] [DEBUG] debug-file - Start to initialize dependency information.
+[2026-11-27T17:15:31.422] [DEBUG] debug-file - Module securetransport Collected Dependency: 
+[2026-11-27T17:15:31.422] [DEBUG] debug-file - Module securetransport's total dependency: 0
+[2026-11-27T17:15:31.422] [DEBUG] debug-file - Configuration phase cost:68 ms 
+[2026-11-27T17:15:31.423] [DEBUG] debug-file - Configuration task cost before running: 70 ms 
+[2026-11-27T17:15:31.424] [DEBUG] debug-file - Executing task :vpbench:default@PreBuild
+[2026-11-27T17:15:31.426] [DEBUG] debug-file - Task 'vpbench:default@PreBuild' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.482] [DEBUG] debug-file - current product is not Atomic service.
+[2026-11-27T17:15:31.482] [DEBUG] debug-file - Use tool [darwin: JAVA_HOME, CLASSPATH]
+ [
+  { JAVA_HOME: '/Volumes/AndroidDev/JDKs/temurin17/Contents/Home' },
+  { CLASSPATH: undefined }
+]
+[2026-11-27T17:15:31.482] [DEBUG] debug-file - Use tool [darwin: NODE_HOME]
+ [ { NODE_HOME: undefined } ]
+[2026-11-27T17:15:31.482] [DEBUG] debug-file - vpbench : default@PreBuild cost memory 7.559394836425781
+[2026-11-27T17:15:31.482] [DEBUG] debug-file - runTaskFromQueue task cost before running: 129 ms 
+[2026-11-27T17:15:31.483] [INFO] debug-file - Finished :vpbench:default@PreBuild... after 58 ms 
+[2026-11-27T17:15:31.483] [DEBUG] debug-file - Executing task :apiexplorer:default@PreBuild
+[2026-11-27T17:15:31.484] [DEBUG] debug-file - Task 'apiexplorer:default@PreBuild' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.493] [DEBUG] debug-file - current product is not Atomic service.
+[2026-11-27T17:15:31.494] [DEBUG] debug-file - Use tool [darwin: JAVA_HOME, CLASSPATH]
+ [
+  { JAVA_HOME: '/Volumes/AndroidDev/JDKs/temurin17/Contents/Home' },
+  { CLASSPATH: undefined }
+]
+[2026-11-27T17:15:31.494] [DEBUG] debug-file - Use tool [darwin: NODE_HOME]
+ [ { NODE_HOME: undefined } ]
+[2026-11-27T17:15:31.502] [DEBUG] debug-file - apiexplorer : default@PreBuild cost memory 5.109535217285156
+[2026-11-27T17:15:31.502] [DEBUG] debug-file - runTaskFromQueue task cost before running: 149 ms 
+[2026-11-27T17:15:31.502] [INFO] debug-file - Finished :apiexplorer:default@PreBuild... after 20 ms 
+[2026-11-27T17:15:31.503] [DEBUG] debug-file - Executing task :securetransport:default@PreBuild
+[2026-11-27T17:15:31.507] [DEBUG] debug-file - Task 'securetransport:default@PreBuild' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.508] [DEBUG] debug-file - current product is not Atomic service.
+[2026-11-27T17:15:31.508] [DEBUG] debug-file - Use tool [darwin: JAVA_HOME, CLASSPATH]
+ [
+  { JAVA_HOME: '/Volumes/AndroidDev/JDKs/temurin17/Contents/Home' },
+  { CLASSPATH: undefined }
+]
+[2026-11-27T17:15:31.508] [DEBUG] debug-file - Use tool [darwin: NODE_HOME]
+ [ { NODE_HOME: undefined } ]
+[2026-11-27T17:15:31.508] [DEBUG] debug-file - securetransport : default@PreBuild cost memory 0.5222091674804688
+[2026-11-27T17:15:31.508] [DEBUG] debug-file - runTaskFromQueue task cost before running: 155 ms 
+[2026-11-27T17:15:31.509] [INFO] debug-file - Finished :securetransport:default@PreBuild... after 6 ms 
+[2026-11-27T17:15:31.509] [DEBUG] debug-file - Executing task :presentation:default@PreBuild
+[2026-11-27T17:15:31.510] [DEBUG] debug-file - Task 'presentation:default@PreBuild' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.511] [DEBUG] debug-file - current product is not Atomic service.
+[2026-11-27T17:15:31.511] [DEBUG] debug-file - Use tool [darwin: JAVA_HOME, CLASSPATH]
+ [
+  { JAVA_HOME: '/Volumes/AndroidDev/JDKs/temurin17/Contents/Home' },
+  { CLASSPATH: undefined }
+]
+[2026-11-27T17:15:31.511] [DEBUG] debug-file - Use tool [darwin: NODE_HOME]
+ [ { NODE_HOME: undefined } ]
+[2026-11-27T17:15:31.511] [DEBUG] debug-file - presentation : default@PreBuild cost memory -9.443206787109375
+[2026-11-27T17:15:31.511] [DEBUG] debug-file - runTaskFromQueue task cost before running: 158 ms 
+[2026-11-27T17:15:31.512] [INFO] debug-file - Finished :presentation:default@PreBuild... after 3 ms 
+[2026-11-27T17:15:31.512] [DEBUG] debug-file - Executing task :vpbench:default@CreateModuleInfo
+[2026-11-27T17:15:31.512] [DEBUG] debug-file - Task 'vpbench:default@CreateModuleInfo' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.512] [DEBUG] debug-file - vpbench : default@CreateModuleInfo cost memory 0.04087066650390625
+[2026-11-27T17:15:31.512] [DEBUG] debug-file - runTaskFromQueue task cost before running: 159 ms 
+[2026-11-27T17:15:31.512] [INFO] debug-file - Finished :vpbench:default@CreateModuleInfo... after 1 ms 
+[2026-11-27T17:15:31.512] [DEBUG] debug-file - Executing task :vpbench:default@GenerateMetadata
+[2026-11-27T17:15:31.513] [DEBUG] debug-file - Task 'vpbench:default@GenerateMetadata' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.513] [DEBUG] debug-file - vpbench : default@GenerateMetadata cost memory 0.073394775390625
+[2026-11-27T17:15:31.513] [DEBUG] debug-file - runTaskFromQueue task cost before running: 160 ms 
+[2026-11-27T17:15:31.513] [INFO] debug-file - Finished :vpbench:default@GenerateMetadata... after 1 ms 
+[2026-11-27T17:15:31.513] [DEBUG] debug-file - Executing task :vpbench:default@PreCheckSyscap
+[2026-11-27T17:15:31.513] [DEBUG] debug-file - vpbench : default@PreCheckSyscap cost memory 0.015838623046875
+[2026-11-27T17:15:31.513] [DEBUG] debug-file - runTaskFromQueue task cost before running: 160 ms 
+[2026-11-27T17:15:31.514] [INFO] debug-file - Finished :vpbench:default@PreCheckSyscap... after 1 ms 
+[2026-11-27T17:15:31.514] [DEBUG] debug-file - Executing task :vpbench:default@GeneratePkgContextInfo
+[2026-11-27T17:15:31.515] [DEBUG] debug-file - Task 'vpbench:default@GeneratePkgContextInfo' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.515] [DEBUG] debug-file - vpbench : default@GeneratePkgContextInfo cost memory 0.422607421875
+[2026-11-27T17:15:31.515] [DEBUG] debug-file - runTaskFromQueue task cost before running: 162 ms 
+[2026-11-27T17:15:31.515] [INFO] debug-file - Finished :vpbench:default@GeneratePkgContextInfo... after 2 ms 
+[2026-11-27T17:15:31.516] [DEBUG] debug-file - Executing task :vpbench:default@GeneratePkgSdkInfo
+[2026-11-27T17:15:31.516] [DEBUG] debug-file - Task 'vpbench:default@GeneratePkgSdkInfo' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.516] [DEBUG] debug-file - vpbench : default@GeneratePkgSdkInfo cost memory 0.142059326171875
+[2026-11-27T17:15:31.516] [DEBUG] debug-file - runTaskFromQueue task cost before running: 163 ms 
+[2026-11-27T17:15:31.516] [INFO] debug-file - Finished :vpbench:default@GeneratePkgSdkInfo... after 1 ms 
+[2026-11-27T17:15:31.517] [DEBUG] debug-file - Executing task :vpbench:default@ProcessIntegratedHsp
+[2026-11-27T17:15:31.517] [DEBUG] debug-file - vpbench : default@ProcessIntegratedHsp cost memory 0.02919769287109375
+[2026-11-27T17:15:31.517] [DEBUG] debug-file - runTaskFromQueue task cost before running: 164 ms 
+[2026-11-27T17:15:31.517] [INFO] debug-file - Finished :vpbench:default@ProcessIntegratedHsp... after 1 ms 
+[2026-11-27T17:15:31.517] [DEBUG] debug-file - Executing task :securetransport:default@CreateHarBuildProfile
+[2026-11-27T17:15:31.517] [DEBUG] debug-file - Task 'securetransport:default@CreateHarBuildProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.518] [DEBUG] debug-file - securetransport : default@CreateHarBuildProfile cost memory 0.04616546630859375
+[2026-11-27T17:15:31.518] [DEBUG] debug-file - runTaskFromQueue task cost before running: 164 ms 
+[2026-11-27T17:15:31.518] [INFO] debug-file - Finished :securetransport:default@CreateHarBuildProfile... after 1 ms 
+[2026-11-27T17:15:31.518] [DEBUG] debug-file - Executing task :securetransport:default@ConfigureCmake
+[2026-11-27T17:15:31.518] [DEBUG] debug-file - securetransport : default@ConfigureCmake cost memory 0.01468658447265625
+[2026-11-27T17:15:31.518] [DEBUG] debug-file - runTaskFromQueue task cost before running: 165 ms 
+[2026-11-27T17:15:31.518] [INFO] debug-file - Finished :securetransport:default@ConfigureCmake... after 1 ms 
+[2026-11-27T17:15:31.518] [DEBUG] debug-file - Executing task :securetransport:default@MergeProfile
+[2026-11-27T17:15:31.518] [DEBUG] debug-file - Task 'securetransport:default@MergeProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.518] [DEBUG] debug-file - Change app api release type with 'Release'
+[2026-11-27T17:15:31.518] [DEBUG] debug-file - Change app compile API version with '6.1.1.125'
+[2026-11-27T17:15:31.519] [DEBUG] debug-file - Change app target API version with '60101024'
+[2026-11-27T17:15:31.519] [DEBUG] debug-file - Change app minimum API version with '60101024'
+[2026-11-27T17:15:31.519] [DEBUG] debug-file - Use cli appEnvironment
+[2026-11-27T17:15:31.519] [DEBUG] debug-file - securetransport : default@MergeProfile cost memory 0.11797332763671875
+[2026-11-27T17:15:31.519] [DEBUG] debug-file - runTaskFromQueue task cost before running: 166 ms 
+[2026-11-27T17:15:31.519] [INFO] debug-file - Finished :securetransport:default@MergeProfile... after 1 ms 
+[2026-11-27T17:15:31.519] [DEBUG] debug-file - Executing task :vpbench:default@SyscapTransform
+[2026-11-27T17:15:31.519] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main/syscap.json' from 'sysCapJsonPath' is not exists, just ignore.
+[2026-11-27T17:15:31.520] [DEBUG] debug-file - Task 'vpbench:default@SyscapTransform' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.520] [DEBUG] debug-file - vpbench : default@SyscapTransform cost memory 0.14208221435546875
+[2026-11-27T17:15:31.520] [DEBUG] debug-file - runTaskFromQueue task cost before running: 167 ms 
+[2026-11-27T17:15:31.520] [INFO] debug-file - Finished :vpbench:default@SyscapTransform... after 1 ms 
+[2026-11-27T17:15:31.520] [DEBUG] debug-file - Executing task :vpbench:default@ProcessRouterMap
+[2026-11-27T17:15:31.521] [DEBUG] debug-file - vpbench : default@ProcessRouterMap cost memory 0.103179931640625
+[2026-11-27T17:15:31.521] [DEBUG] debug-file - runTaskFromQueue task cost before running: 168 ms 
+[2026-11-27T17:15:31.521] [INFO] debug-file - Finished :vpbench:default@ProcessRouterMap... after 1 ms 
+[2026-11-27T17:15:31.521] [DEBUG] debug-file - Executing task :vpbench:default@ProcessShareConfig
+[2026-11-27T17:15:31.522] [DEBUG] debug-file - vpbench : default@ProcessShareConfig cost memory 0.09003448486328125
+[2026-11-27T17:15:31.522] [DEBUG] debug-file - runTaskFromQueue task cost before running: 169 ms 
+[2026-11-27T17:15:31.522] [INFO] debug-file - Finished :vpbench:default@ProcessShareConfig... after 1 ms 
+[2026-11-27T17:15:31.522] [DEBUG] debug-file - Executing task :vpbench:default@ProcessStartupConfig
+[2026-11-27T17:15:31.522] [DEBUG] debug-file - Task 'vpbench:default@ProcessStartupConfig' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.522] [DEBUG] debug-file - vpbench : default@ProcessStartupConfig cost memory 0.11583709716796875
+[2026-11-27T17:15:31.522] [DEBUG] debug-file - runTaskFromQueue task cost before running: 169 ms 
+[2026-11-27T17:15:31.522] [INFO] debug-file - Finished :vpbench:default@ProcessStartupConfig... after 1 ms 
+[2026-11-27T17:15:31.523] [DEBUG] debug-file - Executing task :apiexplorer:default@CreateHarBuildProfile
+[2026-11-27T17:15:31.523] [DEBUG] debug-file - Task 'apiexplorer:default@CreateHarBuildProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.523] [DEBUG] debug-file - apiexplorer : default@CreateHarBuildProfile cost memory 0.0449981689453125
+[2026-11-27T17:15:31.523] [DEBUG] debug-file - runTaskFromQueue task cost before running: 170 ms 
+[2026-11-27T17:15:31.523] [INFO] debug-file - Finished :apiexplorer:default@CreateHarBuildProfile... after 1 ms 
+[2026-11-27T17:15:31.523] [DEBUG] debug-file - Executing task :presentation:default@CreateHarBuildProfile
+[2026-11-27T17:15:31.523] [DEBUG] debug-file - Task 'presentation:default@CreateHarBuildProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.523] [DEBUG] debug-file - presentation : default@CreateHarBuildProfile cost memory 0.0447540283203125
+[2026-11-27T17:15:31.523] [DEBUG] debug-file - runTaskFromQueue task cost before running: 170 ms 
+[2026-11-27T17:15:31.523] [INFO] debug-file - Finished :presentation:default@CreateHarBuildProfile... after 1 ms 
+[2026-11-27T17:15:31.523] [DEBUG] debug-file - Executing task :securetransport:default@BuildNativeWithCmake
+[2026-11-27T17:15:31.523] [DEBUG] debug-file - securetransport : default@BuildNativeWithCmake cost memory 0.0146636962890625
+[2026-11-27T17:15:31.523] [DEBUG] debug-file - runTaskFromQueue task cost before running: 170 ms 
+[2026-11-27T17:15:31.523] [INFO] debug-file - Finished :securetransport:default@BuildNativeWithCmake... after 1 ms 
+[2026-11-27T17:15:31.523] [DEBUG] debug-file - Executing task :apiexplorer:default@MergeProfile
+[2026-11-27T17:15:31.524] [DEBUG] debug-file - Task 'apiexplorer:default@MergeProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.524] [DEBUG] debug-file - Change app api release type with 'Release'
+[2026-11-27T17:15:31.524] [DEBUG] debug-file - Change app compile API version with '6.1.1.125'
+[2026-11-27T17:15:31.524] [DEBUG] debug-file - Change app target API version with '60101024'
+[2026-11-27T17:15:31.524] [DEBUG] debug-file - Change app minimum API version with '60101024'
+[2026-11-27T17:15:31.524] [DEBUG] debug-file - Use cli appEnvironment
+[2026-11-27T17:15:31.524] [DEBUG] debug-file - apiexplorer : default@MergeProfile cost memory 0.1208953857421875
+[2026-11-27T17:15:31.524] [DEBUG] debug-file - runTaskFromQueue task cost before running: 171 ms 
+[2026-11-27T17:15:31.524] [INFO] debug-file - Finished :apiexplorer:default@MergeProfile... after 1 ms 
+[2026-11-27T17:15:31.524] [DEBUG] debug-file - Executing task :presentation:default@MergeProfile
+[2026-11-27T17:15:31.524] [DEBUG] debug-file - Task 'presentation:default@MergeProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.524] [DEBUG] debug-file - Change app api release type with 'Release'
+[2026-11-27T17:15:31.524] [DEBUG] debug-file - Change app compile API version with '6.1.1.125'
+[2026-11-27T17:15:31.524] [DEBUG] debug-file - Change app target API version with '60101024'
+[2026-11-27T17:15:31.524] [DEBUG] debug-file - Change app minimum API version with '60101024'
+[2026-11-27T17:15:31.524] [DEBUG] debug-file - Use cli appEnvironment
+[2026-11-27T17:15:31.525] [DEBUG] debug-file - presentation : default@MergeProfile cost memory 0.1208953857421875
+[2026-11-27T17:15:31.525] [DEBUG] debug-file - runTaskFromQueue task cost before running: 171 ms 
+[2026-11-27T17:15:31.525] [INFO] debug-file - Finished :presentation:default@MergeProfile... after 1 ms 
+[2026-11-27T17:15:31.525] [DEBUG] debug-file - Obtain build option for module 'apiexplorer' target 'default'in this build.
+[2026-11-27T17:15:31.525] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-27T17:15:31.525] [DEBUG] debug-file - Obtain build option for module 'securetransport' target 'default'in this build.
+[2026-11-27T17:15:31.525] [DEBUG] debug-file - Executing task :vpbench:default@GenerateLoaderJson
+[2026-11-27T17:15:31.526] [DEBUG] debug-file - Task 'vpbench:default@GenerateLoaderJson' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.526] [DEBUG] debug-file - Obtain build option for module 'apiexplorer' target 'default'in this build.
+[2026-11-27T17:15:31.526] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-27T17:15:31.526] [DEBUG] debug-file - Obtain build option for module 'securetransport' target 'default'in this build.
+[2026-11-27T17:15:31.526] [DEBUG] debug-file - Obtain build option for module 'apiexplorer' target 'default'in this build.
+[2026-11-27T17:15:31.526] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-27T17:15:31.526] [DEBUG] debug-file - Obtain build option for module 'securetransport' target 'default'in this build.
+[2026-11-27T17:15:31.526] [DEBUG] debug-file - Obtain build option for module 'apiexplorer' target 'default'in this build.
+[2026-11-27T17:15:31.526] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-27T17:15:31.526] [DEBUG] debug-file - Obtain build option for module 'securetransport' target 'default'in this build.
+[2026-11-27T17:15:31.527] [DEBUG] debug-file - Obtain build option for module 'apiexplorer' target 'default'in this build.
+[2026-11-27T17:15:31.527] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-27T17:15:31.527] [DEBUG] debug-file - Obtain build option for module 'securetransport' target 'default'in this build.
+[2026-11-27T17:15:31.527] [DEBUG] debug-file - Obtain build option for module 'apiexplorer' target 'default'in this build.
+[2026-11-27T17:15:31.527] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-27T17:15:31.527] [DEBUG] debug-file - Obtain build option for module 'securetransport' target 'default'in this build.
+[2026-11-27T17:15:31.528] [DEBUG] debug-file - vpbench : default@GenerateLoaderJson cost memory 0.5551681518554688
+[2026-11-27T17:15:31.528] [DEBUG] debug-file - runTaskFromQueue task cost before running: 174 ms 
+[2026-11-27T17:15:31.528] [DEBUG] debug-file - Obtain build option for module 'apiexplorer' target 'default'in this build.
+[2026-11-27T17:15:31.528] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-27T17:15:31.528] [DEBUG] debug-file - Obtain build option for module 'securetransport' target 'default'in this build.
+[2026-11-27T17:15:31.528] [DEBUG] debug-file - Obtain build option for module 'apiexplorer' target 'default'in this build.
+[2026-11-27T17:15:31.528] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-27T17:15:31.528] [DEBUG] debug-file - Obtain build option for module 'securetransport' target 'default'in this build.
+[2026-11-27T17:15:31.528] [INFO] debug-file - Finished :vpbench:default@GenerateLoaderJson... after 3 ms 
+[2026-11-27T17:15:31.528] [DEBUG] debug-file - Executing task :vpbench:default@CreateBuildProfile
+[2026-11-27T17:15:31.528] [DEBUG] debug-file - Task 'vpbench:default@CreateBuildProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.528] [DEBUG] debug-file - vpbench : default@CreateBuildProfile cost memory 0.06569671630859375
+[2026-11-27T17:15:31.528] [DEBUG] debug-file - runTaskFromQueue task cost before running: 175 ms 
+[2026-11-27T17:15:31.528] [INFO] debug-file - Finished :vpbench:default@CreateBuildProfile... after 1 ms 
+[2026-11-27T17:15:31.529] [DEBUG] debug-file - Executing task :apiexplorer:default@ConfigureCmake
+[2026-11-27T17:15:31.529] [DEBUG] debug-file - apiexplorer : default@ConfigureCmake cost memory 0.01457977294921875
+[2026-11-27T17:15:31.529] [DEBUG] debug-file - runTaskFromQueue task cost before running: 176 ms 
+[2026-11-27T17:15:31.529] [INFO] debug-file - Finished :apiexplorer:default@ConfigureCmake... after 1 ms 
+[2026-11-27T17:15:31.529] [DEBUG] debug-file - Executing task :presentation:default@ConfigureCmake
+[2026-11-27T17:15:31.529] [DEBUG] debug-file - presentation : default@ConfigureCmake cost memory 0.01454925537109375
+[2026-11-27T17:15:31.529] [DEBUG] debug-file - runTaskFromQueue task cost before running: 176 ms 
+[2026-11-27T17:15:31.529] [INFO] debug-file - Finished :presentation:default@ConfigureCmake... after 1 ms 
+[2026-11-27T17:15:31.529] [DEBUG] debug-file - Executing task :securetransport:default@BuildNativeWithNinja
+[2026-11-27T17:15:31.529] [DEBUG] debug-file - securetransport : default@BuildNativeWithNinja cost memory 0.02545928955078125
+[2026-11-27T17:15:31.529] [DEBUG] debug-file - runTaskFromQueue task cost before running: 176 ms 
+[2026-11-27T17:15:31.529] [INFO] debug-file - Finished :securetransport:default@BuildNativeWithNinja... after 1 ms 
+[2026-11-27T17:15:31.529] [DEBUG] debug-file - Executing task :vpbench:default@MergeProfile
+[2026-11-27T17:15:31.529] [DEBUG] debug-file - Task 'vpbench:default@MergeProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.529] [DEBUG] debug-file - Change app api release type with 'Release'
+[2026-11-27T17:15:31.529] [DEBUG] debug-file - Change app compile API version with '6.1.1.125'
+[2026-11-27T17:15:31.530] [DEBUG] debug-file - Change app target API version with '60101024'
+[2026-11-27T17:15:31.530] [DEBUG] debug-file - Change app minimum API version with '60101024'
+[2026-11-27T17:15:31.530] [DEBUG] debug-file - Use cli appEnvironment
+[2026-11-27T17:15:31.530] [DEBUG] debug-file - vpbench : default@MergeProfile cost memory 0.21915435791015625
+[2026-11-27T17:15:31.530] [DEBUG] debug-file - runTaskFromQueue task cost before running: 177 ms 
+[2026-11-27T17:15:31.530] [INFO] debug-file - Finished :vpbench:default@MergeProfile... after 1 ms 
+[2026-11-27T17:15:31.530] [DEBUG] debug-file - Executing task :apiexplorer:default@BuildNativeWithCmake
+[2026-11-27T17:15:31.530] [DEBUG] debug-file - apiexplorer : default@BuildNativeWithCmake cost memory 0.01456451416015625
+[2026-11-27T17:15:31.530] [DEBUG] debug-file - runTaskFromQueue task cost before running: 177 ms 
+[2026-11-27T17:15:31.530] [INFO] debug-file - Finished :apiexplorer:default@BuildNativeWithCmake... after 1 ms 
+[2026-11-27T17:15:31.530] [DEBUG] debug-file - Executing task :presentation:default@BuildNativeWithCmake
+[2026-11-27T17:15:31.530] [DEBUG] debug-file - presentation : default@BuildNativeWithCmake cost memory 0.0145721435546875
+[2026-11-27T17:15:31.530] [DEBUG] debug-file - runTaskFromQueue task cost before running: 177 ms 
+[2026-11-27T17:15:31.530] [INFO] debug-file - Finished :presentation:default@BuildNativeWithCmake... after 1 ms 
+[2026-11-27T17:15:31.531] [DEBUG] debug-file - Executing task :securetransport:default@ProcessLibs
+[2026-11-27T17:15:31.531] [DEBUG] debug-file - Worker dispatch failed, running processLibs on main thread.
+[2026-11-27T17:15:31.532] [DEBUG] debug-file - securetransport : default@ProcessLibs cost memory 0.26119232177734375
+[2026-11-27T17:15:31.532] [DEBUG] debug-file - runTaskFromQueue task cost before running: 179 ms 
+[2026-11-27T17:15:31.532] [INFO] debug-file - Finished :securetransport:default@ProcessLibs... after 2 ms 
+[2026-11-27T17:15:31.532] [DEBUG] debug-file - Executing task :vpbench:default@MakePackInfo
+[2026-11-27T17:15:31.532] [DEBUG] debug-file - Module Pack Info:  {
+  summary: {
+    app: { bundleName: 'c***y', bundleType: 'app', version: [Object] },
+    modules: [ [Object] ]
+  },
+  packages: [
+    {
+      deviceType: [Array],
+      moduleType: 'entry',
+      deliveryWithInstall: true,
+      name: 'vpbench-default'
+    }
+  ]
+}
+[2026-11-27T17:15:31.533] [DEBUG] debug-file - vpbench : default@MakePackInfo cost memory 0.16666412353515625
+[2026-11-27T17:15:31.533] [DEBUG] debug-file - runTaskFromQueue task cost before running: 180 ms 
+[2026-11-27T17:15:31.533] [INFO] debug-file - Finished :vpbench:default@MakePackInfo... after 1 ms 
+[2026-11-27T17:15:31.533] [DEBUG] debug-file - Executing task :vpbench:default@ProcessProfile
+[2026-11-27T17:15:31.533] [DEBUG] debug-file - Task 'vpbench:default@ProcessProfile' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.534] [DEBUG] debug-file - [
+  '/Applications/DevEco-Studio.app/Contents/tools/node/bin/node',
+  '/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/ets/build-tools/ets-loader/bin/ark/ts2abc.js',
+  '--target-api-version',
+  '24'
+]
+[2026-11-27T17:15:31.578] [DEBUG] debug-file - 24.0.0.0
+[2026-11-27T17:15:31.579] [DEBUG] debug-file - No need to add fake ui ability because of not in preview process.
+[2026-11-27T17:15:31.579] [DEBUG] debug-file - vpbench : default@ProcessProfile cost memory 0.30875396728515625
+[2026-11-27T17:15:31.579] [DEBUG] debug-file - runTaskFromQueue task cost before running: 226 ms 
+[2026-11-27T17:15:31.579] [INFO] debug-file - Finished :vpbench:default@ProcessProfile... after 46 ms 
+[2026-11-27T17:15:31.579] [DEBUG] debug-file - Executing task :vpbench:default@ConfigureCmake
+[2026-11-27T17:15:31.579] [DEBUG] debug-file - vpbench : default@ConfigureCmake cost memory 0.01462554931640625
+[2026-11-27T17:15:31.579] [DEBUG] debug-file - runTaskFromQueue task cost before running: 226 ms 
+[2026-11-27T17:15:31.579] [INFO] debug-file - Finished :vpbench:default@ConfigureCmake... after 1 ms 
+[2026-11-27T17:15:31.580] [DEBUG] debug-file - Executing task :securetransport:default@DoNativeStrip
+[2026-11-27T17:15:31.580] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/build/default/intermediates/binxo/default' from 'doBinxoNativeLibs' is not exists, just ignore.
+[2026-11-27T17:15:31.580] [DEBUG] debug-file - Task 'securetransport:default@DoNativeStrip' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.580] [DEBUG] debug-file - securetransport : default@DoNativeStrip cost memory 0.0886993408203125
+[2026-11-27T17:15:31.580] [DEBUG] debug-file - runTaskFromQueue task cost before running: 227 ms 
+[2026-11-27T17:15:31.580] [INFO] debug-file - Finished :securetransport:default@DoNativeStrip... after 1 ms 
+[2026-11-27T17:15:31.581] [DEBUG] debug-file - restool module names: vpbench,apiexplorer,presentation,securetransport; moduleName=vpbench, taskName=default@ProcessResource
+[2026-11-27T17:15:31.581] [DEBUG] debug-file - Executing task :vpbench:default@ProcessResource
+[2026-11-27T17:15:31.582] [DEBUG] debug-file - Task 'vpbench:default@ProcessResource' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.582] [DEBUG] debug-file - vpbench : default@ProcessResource cost memory 0.1169586181640625
+[2026-11-27T17:15:31.582] [DEBUG] debug-file - runTaskFromQueue task cost before running: 229 ms 
+[2026-11-27T17:15:31.582] [INFO] debug-file - Finished :vpbench:default@ProcessResource... after 1 ms 
+[2026-11-27T17:15:31.582] [DEBUG] debug-file - Executing task :vpbench:default@BuildNativeWithCmake
+[2026-11-27T17:15:31.582] [DEBUG] debug-file - vpbench : default@BuildNativeWithCmake cost memory 0.0146484375
+[2026-11-27T17:15:31.582] [DEBUG] debug-file - runTaskFromQueue task cost before running: 229 ms 
+[2026-11-27T17:15:31.582] [INFO] debug-file - Finished :vpbench:default@BuildNativeWithCmake... after 1 ms 
+[2026-11-27T17:15:31.582] [DEBUG] debug-file - Executing task :apiexplorer:default@BuildNativeWithNinja
+[2026-11-27T17:15:31.583] [DEBUG] debug-file - apiexplorer : default@BuildNativeWithNinja cost memory 0.02600860595703125
+[2026-11-27T17:15:31.583] [DEBUG] debug-file - runTaskFromQueue task cost before running: 230 ms 
+[2026-11-27T17:15:31.583] [INFO] debug-file - Finished :apiexplorer:default@BuildNativeWithNinja... after 1 ms 
+[2026-11-27T17:15:31.583] [DEBUG] debug-file - Executing task :presentation:default@BuildNativeWithNinja
+[2026-11-27T17:15:31.583] [DEBUG] debug-file - presentation : default@BuildNativeWithNinja cost memory 0.0260467529296875
+[2026-11-27T17:15:31.583] [DEBUG] debug-file - runTaskFromQueue task cost before running: 230 ms 
+[2026-11-27T17:15:31.583] [INFO] debug-file - Finished :presentation:default@BuildNativeWithNinja... after 1 ms 
+[2026-11-27T17:15:31.583] [DEBUG] debug-file - restool module names: vpbench,apiexplorer,presentation,securetransport; moduleName=vpbench, taskName=default@CompileResource
+[2026-11-27T17:15:31.583] [DEBUG] debug-file - Executing task :vpbench:default@CompileResource
+[2026-11-27T17:15:31.584] [DEBUG] debug-file - Use tool [/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains/restool]
+ [
+  '/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains/restool',
+  '-l',
+  '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/resConfig.json'
+]
+[2026-11-27T17:15:31.585] [DEBUG] debug-file - current process  memoryUsage: {
+  rss: 301776896,
+  heapTotal: 183943168,
+  heapUsed: 152865000,
+  external: 3516162,
+  arrayBuffers: 1583494
+} os memoryUsage :15.803680419921875
+[2026-11-27T17:15:31.596] [DEBUG] debug-file - Info: Pack: normal pack mode
+
+[2026-11-27T17:15:31.683] [DEBUG] debug-file - Info: hardware concurrency count is : 10
+Info: thread count is : 10
+
+[2026-11-27T17:15:31.683] [DEBUG] debug-file - Info: thread pool is started
+
+[2026-11-27T17:15:31.684] [DEBUG] debug-file - Info: GenericCompiler::CompileFiles
+
+[2026-11-27T17:15:31.689] [DEBUG] debug-file - Info: GenericCompiler::CompileFiles
+
+[2026-11-27T17:15:31.689] [DEBUG] debug-file - Warning: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main/resources/base/media/background.png' is defined repeatedly.
+Warning: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main/resources/base/media/layered_image.json' is defined repeatedly.
+Warning: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main/resources/base/media/foreground.png' is defined repeatedly.
+
+[2026-11-27T17:15:31.689] [DEBUG] debug-file - Info: GenericCompiler::CompileFiles
+
+[2026-11-27T17:15:31.692] [DEBUG] debug-file - 11-27 17:15:31.692 53367 40876142 E C01400/ImageTranscoderUtils: DecodeToRGBA IN
+
+[2026-11-27T17:15:31.692] [DEBUG] debug-file - 11-27 17:15:31.692 53367 40876142 E C01400/ImageTranscoderUtils: ImageFilter IN /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/AppScope/resources/base/media/background.png
+
+[2026-11-27T17:15:31.715] [DEBUG] debug-file - 11-27 17:15:31.715 53367 40876142 E C01400/ImageTranscoderUtils: DecodeToRGBA IN
+11-27 17:15:31.715 53367 40876142 E C01400/ImageTranscoderUtils: ImageFilter IN /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/AppScope/resources/base/media/foreground.png
+
+[2026-11-27T17:15:31.729] [DEBUG] debug-file - Info: can't scale media json file.
+
+[2026-11-27T17:15:31.729] [DEBUG] debug-file - Warning: The width or height of the png file referenced by the icon exceeds the limit (41 pixels)
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/AppScope/resources/base/media/background.png
+
+[2026-11-27T17:15:31.729] [DEBUG] debug-file - Warning: The width or height of the png file referenced by the icon exceeds the limit (41 pixels)
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/AppScope/resources/base/media/foreground.png
+Warning: /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/AppScope/resources/base/media/layered_image.json is not png format
+
+[2026-11-27T17:15:31.730] [DEBUG] debug-file - Info: restool resources compile success.
+
+[2026-11-27T17:15:31.730] [DEBUG] debug-file - Info: thread pool is stopped
+
+[2026-11-27T17:15:31.732] [WARN] debug-file - Warning: 'page_text_font_size' conflict, first declared.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main/resources/base/element/float.json
+but declared again.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/src/main/resources/base/element/float.json
+Warning: 'page_text_font_size' conflict, first declared.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main/resources/base/element/float.json
+but declared again.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/src/main/resources/base/element/float.json
+Warning: 'page_show' conflict, first declared.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/src/main/resources/base/element/string.json
+but declared again.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/src/main/resources/base/element/string.json
+Warning: 'page_text_font_size' conflict, first declared.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main/resources/base/element/float.json
+but declared again.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/src/main/resources/base/element/float.json
+Warning: 'page_show' conflict, first declared.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/src/main/resources/base/element/string.json
+but declared again.
+at /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/src/main/resources/base/element/string.json
+
+[2026-11-27T17:15:31.732] [DEBUG] debug-file - vpbench : default@CompileResource cost memory 0.6877670288085938
+[2026-11-27T17:15:31.732] [DEBUG] debug-file - runTaskFromQueue task cost before running: 379 ms 
+[2026-11-27T17:15:31.732] [INFO] debug-file - Finished :vpbench:default@CompileResource... after 149 ms 
+[2026-11-27T17:15:31.733] [DEBUG] debug-file - Executing task :apiexplorer:default@ProcessLibs
+[2026-11-27T17:15:31.733] [DEBUG] debug-file - Worker dispatch failed, running processLibs on main thread.
+[2026-11-27T17:15:31.733] [DEBUG] debug-file - apiexplorer : default@ProcessLibs cost memory 0.2586517333984375
+[2026-11-27T17:15:31.733] [DEBUG] debug-file - runTaskFromQueue task cost before running: 380 ms 
+[2026-11-27T17:15:31.733] [INFO] debug-file - Finished :apiexplorer:default@ProcessLibs... after 1 ms 
+[2026-11-27T17:15:31.734] [DEBUG] debug-file - Executing task :presentation:default@ProcessLibs
+[2026-11-27T17:15:31.734] [DEBUG] debug-file - Worker dispatch failed, running processLibs on main thread.
+[2026-11-27T17:15:31.734] [DEBUG] debug-file - presentation : default@ProcessLibs cost memory 0.259063720703125
+[2026-11-27T17:15:31.734] [DEBUG] debug-file - runTaskFromQueue task cost before running: 381 ms 
+[2026-11-27T17:15:31.734] [INFO] debug-file - Finished :presentation:default@ProcessLibs... after 1 ms 
+[2026-11-27T17:15:31.735] [DEBUG] debug-file - Executing task :vpbench:default@CompileArkTS
+[2026-11-27T17:15:31.735] [DEBUG] debug-file - obfuscationOptions: undefined
+[2026-11-27T17:15:31.736] [DEBUG] debug-file - Task 'vpbench:default@CompileArkTS' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.739] [DEBUG] debug-file - build config:
+[2026-11-27T17:15:31.739] [DEBUG] debug-file - {
+  moduleType: 'entry',
+  perf: 0,
+  targetName: '.default',
+  packageManagerType: 'ohpm',
+  localPropertiesPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/local.properties',
+  isPreview: false,
+  isOhosTest: false,
+  isLocalTest: false,
+  buildMode: 'Debug',
+  hotReloadBuild: undefined,
+  watchMode: 'false',
+  aceProfilePath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/resources/base/profile',
+  etsLoaderPath: '/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/ets/build-tools/ets-loader',
+  modulePath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench',
+  testFrameworkPar: {
+    testMode: undefined,
+    coveragePathFilter: undefined,
+    coverageMode: undefined
+  },
+  needCoverageInsert: false,
+  debugLine: false,
+  projectTopDir: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY',
+  compileSdkVersion: 24,
+  compatibleSdkVersion: 24,
+  originCompatibleSdkVersion: '6.1.1(24)',
+  compatibleSdkVersionStage: undefined,
+  bundleName: 'c***y',
+  etsLoaderVersion: '6.1.1.125',
+  etsLoaderReleaseType: 'Release',
+  aotCompileMode: 'type',
+  apPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/modules.ap',
+  entryModuleName: 'vpbench',
+  entryModuleVersion: '1.0.0',
+  entryPackageName: 'vpbench',
+  allModuleNameHash: '11c463d4ec1feea6c1c6ec6bae5d1bb15437f5f5d3a3edd1b961e0364fae109f',
+  externalApiPaths: [ '/Applications/DevEco-Studio.app/Contents/sdk/default/hms/ets' ],
+  compilerTypes: [],
+  isCrossplatform: false,
+  hvigorPluginFile: undefined,
+  compilePluginPath: undefined,
+  buildGeneratedProfilePath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/generated/profile/default',
+  bundleType: 'app',
+  arkTSVersion: undefined,
+  apiVersion: 24,
+  needCompleteSourcesMap: false,
+  isFaMode: false,
+  buildDir: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build',
+  deviceTypes: [ 'phone' ],
+  pkgContextInfo: {
+    apiexplorer: {
+      packageName: 'apiexplorer',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.0',
+      entryPath: 'Index.ets',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    presentation: {
+      packageName: 'presentation',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.0',
+      entryPath: 'Index.ets',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    securetransport: {
+      packageName: 'securetransport',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.0',
+      entryPath: 'Index.ets',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    '@ohos/hypium': {
+      packageName: '@ohos/hypium',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.25',
+      entryPath: 'index.js',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    '@ohos/hamock': {
+      packageName: '@ohos/hamock',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.0',
+      entryPath: 'index.ets',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    vpbench: {
+      packageName: 'vpbench',
+      bundleName: '*****',
+      moduleName: '',
+      version: '',
+      entryPath: 'src/main/',
+      isSO: false,
+      dependencyAlias: ''
+    }
+  },
+  ohPackagePathMap: {},
+  dependencyAliasMap: {},
+  permission: { requestPermissions: undefined, definePermissions: undefined },
+  useGetCurrentBundleName: false,
+  projectArkOption: undefined,
+  sourceMapDir: undefined,
+  branchElimination: false,
+  transformLib: undefined,
+  tsImportSendable: false,
+  resolveConflictMode: true,
+  depName2RootPath: {},
+  depName2DepInfo: {},
+  depName2OhExports: {},
+  rootPathSet: [ '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY' ],
+  useNativeResolver: true,
+  shouldEmitJs: true,
+  useTscResolve: false,
+  singleFileEmit: false,
+  userProjectConfig: {
+    autoLazyImport: false,
+    allowEmptyBundleName: false,
+    reExportCheckMode: 'noCheck',
+    executionMode: 'memory',
+    usePathPlaceholder: false,
+    writeRollupCache: true,
+    isExpandImportEnabled: false,
+    expandImportExclude: '',
+    lazyImportExclude: '',
+    lazyImportInclude: '',
+    ignoreCrossplatformCheck: false,
+    isHarDeduplicateEnabled: false,
+    skipOhModulesLint: false,
+    enableStrictCheckOHModule: false,
+    disableSendableCheckRules: [],
+    useDeclarationFileSignature: false,
+    customizedOptions: undefined,
+    integratedHsp: false,
+    isPreloadSoEnabled: false
+  },
+  executionMode: 'memory',
+  arkCompileCachePath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/cache/default/default@CompileArkTS/esmodule',
+  autoLazyFilter: undefined,
+  isHarDeduplicateEnabled: false,
+  intermediateHarDuplicateDirPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/har_duplicate/default',
+  autoLazyImport: false,
+  allowEmptyBundleName: false,
+  reExportCheckMode: 'noCheck',
+  usePathPlaceholder: false,
+  writeRollupCache: true,
+  isExpandImportEnabled: false,
+  expandImportExclude: '',
+  lazyImportExclude: '',
+  lazyImportInclude: '',
+  ignoreCrossplatformCheck: false,
+  skipOhModulesLint: false,
+  enableStrictCheckOHModule: false,
+  disableSendableCheckRules: [],
+  useDeclarationFileSignature: false,
+  customizedOptions: undefined,
+  integratedHsp: false,
+  isPreloadSoEnabled: false,
+  strictMode: {
+    caseSensitiveCheck: true,
+    useNormalizedOHMUrl: true,
+    noExternalImportByPath: true
+  },
+  useNormalizedOHMUrl: true,
+  caseSensitiveCheck: true,
+  strictCheckerOnly: false,
+  aceModuleJsonPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/ark_module.json',
+  appResource: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/ResourceTable.txt',
+  rawFileResource: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/resources/rawfile',
+  resourceTableHash: 'da4a83a61daa864967817d28b26a4efd12caa44eb8b3bdce0186bcf22109022f',
+  runtimeOS: 'HarmonyOS',
+  sdkInfo: 'false:24:6.1.1.125:Release',
+  aceModuleRoot: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main/ets',
+  compileMode: 'esmodule',
+  aceSuperVisualPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main/supervisual',
+  aceBuildJson: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/loader/default/loader.json',
+  cachePath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/cache/default/default@CompileArkTS/esmodule/debug',
+  aceModuleBuild: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/loader_out/default/ets',
+  supportChunks: true,
+  declaredFilesPath: undefined,
+  shouldCollectDirectImportees: false,
+  isByteCodeHarOptimize: false,
+  expandImportPath: undefined,
+  resourceTableTs: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/generated/r/default/ResourceTable.ts',
+  moduleMetaInfoFiles: [
+    {
+      filePath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/generated/r/default/ResourceTable.ts',
+      ohmurl: '&vpbench/build/generated/r/ResourceTable&'
+    }
+  ],
+  pkgNameToPkgBriefInfo: {
+    apiexplorer: {
+      pkgRoot: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer',
+      pkgName: 'apiexplorer',
+      sourceRoots: [Array],
+      originalSourceRoots: undefined
+    },
+    presentation: {
+      pkgRoot: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation',
+      pkgName: 'presentation',
+      sourceRoots: [Array],
+      originalSourceRoots: undefined
+    },
+    securetransport: {
+      pkgRoot: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport',
+      pkgName: 'securetransport',
+      sourceRoots: [Array],
+      originalSourceRoots: undefined
+    },
+    vpbench: {
+      pkgRoot: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench',
+      originalSourceRoots: undefined,
+      sourceRoots: [Array],
+      pkgName: 'vpbench'
+    }
+  },
+  projectModel: {
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main': {
+      moduleName: 'vpbench',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/.test/default/intermediates/src/ohosTest/ets': {
+      moduleName: 'vpbench_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/ohosTest': {
+      moduleName: 'vpbench_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench': {
+      moduleName: 'vpbench',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/src/main': {
+      moduleName: 'apiexplorer',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/.test/default/intermediates/src/ohosTest/ets': {
+      moduleName: 'apiexplorer_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/src/ohosTest': {
+      moduleName: 'apiexplorer_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer': {
+      moduleName: 'apiexplorer',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/src/main': {
+      moduleName: 'presentation',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/.test/default/intermediates/src/ohosTest/ets': {
+      moduleName: 'presentation_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/src/ohosTest': {
+      moduleName: 'presentation_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation': {
+      moduleName: 'presentation',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/src/main': {
+      moduleName: 'securetransport',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/.test/default/intermediates/src/ohosTest/ets': {
+      moduleName: 'securetransport_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/src/ohosTest': {
+      moduleName: 'securetransport_test',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport': {
+      moduleName: 'securetransport',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY'
+    },
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY': {
+      moduleName: 'eudi-openid4vp-harmony-QUlWPY',
+      modulePkgPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY',
+      belongProjectPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY'
+    }
+  },
+  pkgJsonFileHash: '381d9b81d88f78875f95d9c9db9074f23872372f1fb9ddd4cf0bbb21a2599175',
+  allModulePaths: [
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench',
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer',
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation',
+    '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport'
+  ],
+  routerMap: {},
+  obfuscationOptions: undefined,
+  byteCodeHarToDependencyKeys: undefined,
+  compileBlockPkg: [],
+  mockParams: {
+    decorator: '@MockSetup',
+    packageName: '@ohos/hamock',
+    etsSourceRootPath: 'src/main/ets',
+    mockConfigPath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/mock/mock-config.json5',
+    mockConfigKey2ModuleInfo: {},
+    source2ModuleIdMap: {}
+  },
+  copyCodeResourceEnable: false,
+  copyCodeResourceExcludes: [],
+  copyCodeResourceIncludes: undefined,
+  uiTransformOptimization: false,
+  sdkPath: '/Applications/DevEco-Studio.app/Contents/sdk',
+  needPreloadSoFileSet: {},
+  preloadSoFilePath: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/preload/default/preload.json',
+  useSourceHash: false,
+  localModuleParamMap: {},
+  otherPaths: {
+    'apiexplorer/*': [
+      '../../../../../features/apiexplorer/src/main/*',
+      '../../../../../features/apiexplorer/build/default/generated/profile/default/*'
+    ],
+    'presentation/*': [
+      '../../../../../features/presentation/src/main/*',
+      '../../../../../features/presentation/build/default/generated/profile/default/*'
+    ],
+    'securetransport/*': [
+      '../../../../../common/securetransport/src/main/*',
+      '../../../../../common/securetransport/build/default/generated/profile/default/*'
+    ],
+    'vpbench/*': [ '../*', '../../../build/default/generated/profile/default/*' ]
+  },
+  collectImportersConfig: undefined
+}
+[2026-11-27T17:15:31.740] [DEBUG] debug-file - Compile arkts with external api path: /Applications/DevEco-Studio.app/Contents/sdk/default/hms/ets
+[2026-11-27T17:15:31.740] [DEBUG] debug-file - default@CompileArkTS work[0] is submitted.
+[2026-11-27T17:15:31.740] [DEBUG] debug-file - default@CompileArkTS work[0] is pushed to ready queue.
+[2026-11-27T17:15:31.740] [DEBUG] debug-file - A work dispatched to worker[9] failed because unable to get work from ready queue.
+[2026-11-27T17:15:31.740] [DEBUG] debug-file - A work dispatched to worker[8] failed because unable to get work from ready queue.
+[2026-11-27T17:15:31.740] [DEBUG] debug-file - A work dispatched to worker[7] failed because unable to get work from ready queue.
+[2026-11-27T17:15:31.740] [DEBUG] debug-file - A work dispatched to worker[6] failed because unable to get work from ready queue.
+[2026-11-27T17:15:31.740] [DEBUG] debug-file - A work dispatched to worker[5] failed because unable to get work from ready queue.
+[2026-11-27T17:15:31.740] [DEBUG] debug-file - Create  resident worker with id: 4.
+[2026-11-27T17:15:31.741] [DEBUG] debug-file - default@CompileArkTS work[0] has been dispatched to worker[4].
+[2026-11-27T17:15:31.741] [DEBUG] debug-file - default@CompileArkTS work[0] is dispatched.
+[2026-11-27T17:15:31.741] [DEBUG] debug-file - vpbench : default@CompileArkTS cost memory 2.1986312866210938
+[2026-11-27T17:15:31.741] [DEBUG] debug-file - Executing task :vpbench:default@BuildJS
+[2026-11-27T17:15:31.741] [DEBUG] debug-file - Task 'vpbench:default@BuildJS' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.741] [DEBUG] debug-file - vpbench : default@BuildJS cost memory 0.158599853515625
+[2026-11-27T17:15:31.741] [DEBUG] debug-file - runTaskFromQueue task cost before running: 388 ms 
+[2026-11-27T17:15:31.741] [INFO] debug-file - Finished :vpbench:default@BuildJS... after 1 ms 
+[2026-11-27T17:15:31.742] [DEBUG] debug-file - Executing task :apiexplorer:default@DoNativeStrip
+[2026-11-27T17:15:31.742] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/build/default/intermediates/binxo/default' from 'doBinxoNativeLibs' is not exists, just ignore.
+[2026-11-27T17:15:31.742] [DEBUG] debug-file - Task 'apiexplorer:default@DoNativeStrip' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.744] [DEBUG] debug-file - apiexplorer : default@DoNativeStrip cost memory -10.318000793457031
+[2026-11-27T17:15:31.744] [DEBUG] debug-file - runTaskFromQueue task cost before running: 391 ms 
+[2026-11-27T17:15:31.744] [INFO] debug-file - Finished :apiexplorer:default@DoNativeStrip... after 2 ms 
+[2026-11-27T17:15:31.744] [DEBUG] debug-file - Executing task :presentation:default@DoNativeStrip
+[2026-11-27T17:15:31.744] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/build/default/intermediates/binxo/default' from 'doBinxoNativeLibs' is not exists, just ignore.
+[2026-11-27T17:15:31.744] [DEBUG] debug-file - Task 'presentation:default@DoNativeStrip' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.744] [DEBUG] debug-file - presentation : default@DoNativeStrip cost memory 0.0558929443359375
+[2026-11-27T17:15:31.744] [DEBUG] debug-file - runTaskFromQueue task cost before running: 391 ms 
+[2026-11-27T17:15:31.744] [INFO] debug-file - Finished :presentation:default@DoNativeStrip... after 1 ms 
+[2026-11-27T17:15:31.745] [DEBUG] debug-file - Executing task :vpbench:default@BuildNativeWithNinja
+[2026-11-27T17:15:31.745] [DEBUG] debug-file - vpbench : default@BuildNativeWithNinja cost memory 0.0263824462890625
+[2026-11-27T17:15:31.745] [DEBUG] debug-file - runTaskFromQueue task cost before running: 392 ms 
+[2026-11-27T17:15:31.745] [INFO] debug-file - Finished :vpbench:default@BuildNativeWithNinja... after 1 ms 
+[2026-11-27T17:15:31.745] [DEBUG] debug-file - Executing task :vpbench:default@ProcessLibs
+[2026-11-27T17:15:31.746] [DEBUG] debug-file - Worker dispatch failed, running processLibs on main thread.
+[2026-11-27T17:15:31.746] [DEBUG] debug-file - vpbench : default@ProcessLibs cost memory 0.8482666015625
+[2026-11-27T17:15:31.746] [DEBUG] debug-file - runTaskFromQueue task cost before running: 393 ms 
+[2026-11-27T17:15:31.746] [INFO] debug-file - Finished :vpbench:default@ProcessLibs... after 2 ms 
+[2026-11-27T17:15:31.747] [DEBUG] debug-file - Executing task :vpbench:default@DoNativeStrip
+[2026-11-27T17:15:31.747] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/binxo/default' from 'doBinxoNativeLibs' is not exists, just ignore.
+[2026-11-27T17:15:31.747] [DEBUG] debug-file - Task 'vpbench:default@DoNativeStrip' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.747] [DEBUG] debug-file - vpbench : default@DoNativeStrip cost memory 0.0557708740234375
+[2026-11-27T17:15:31.747] [DEBUG] debug-file - runTaskFromQueue task cost before running: 394 ms 
+[2026-11-27T17:15:31.747] [INFO] debug-file - Finished :vpbench:default@DoNativeStrip... after 1 ms 
+[2026-11-27T17:15:31.747] [DEBUG] debug-file - Executing task :vpbench:default@CacheNativeLibs
+[2026-11-27T17:15:31.747] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/binxo/default' from 'cacheBinxoNativeLibs' is not exists, just ignore.
+[2026-11-27T17:15:31.747] [DEBUG] debug-file - Task 'vpbench:default@CacheNativeLibs' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:31.748] [DEBUG] debug-file - default@CacheNativeLibs work[1] is submitted.
+[2026-11-27T17:15:31.748] [DEBUG] debug-file - default@CacheNativeLibs work[1] is pushed to ready queue.
+[2026-11-27T17:15:31.748] [DEBUG] debug-file - A work dispatched to worker[9] failed because unable to get work from ready queue.
+[2026-11-27T17:15:31.748] [DEBUG] debug-file - Create  resident worker with id: 8.
+[2026-11-27T17:15:31.748] [DEBUG] debug-file - default@CacheNativeLibs work[1] has been dispatched to worker[8].
+[2026-11-27T17:15:31.748] [DEBUG] debug-file - default@CacheNativeLibs work[1] is dispatched.
+[2026-11-27T17:15:31.748] [DEBUG] debug-file - vpbench : default@CacheNativeLibs cost memory 0.17910003662109375
+[2026-11-27T17:15:31.971] [DEBUG] debug-file - worker[8] has one work done.
+[2026-11-27T17:15:31.971] [DEBUG] debug-file - default@CacheNativeLibs work[1] done.
+[2026-11-27T17:15:31.971] [DEBUG] debug-file - A work dispatched to worker[8] failed because unable to get work from ready queue.
+[2026-11-27T17:15:31.971] [INFO] debug-file - Finished :vpbench:default@CacheNativeLibs... after 3 ms 
+[2026-11-27T17:15:33.949] [DEBUG] debug-file - worker[4] has one work done.
+[2026-11-27T17:15:33.949] [DEBUG] debug-file - Ark compile task finished.finished time is 2525298351787500
+[2026-11-27T17:15:33.950] [DEBUG] debug-file - default@CompileArkTS work[0] done.
+[2026-11-27T17:15:33.950] [DEBUG] debug-file - A work dispatched to worker[4] failed because unable to get work from ready queue.
+[2026-11-27T17:15:33.950] [INFO] debug-file - Finished :vpbench:default@CompileArkTS... after 1 s 722 ms 
+[2026-11-27T17:15:33.951] [DEBUG] debug-file - Executing task :vpbench:default@GeneratePkgModuleJson
+[2026-11-27T17:15:33.951] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/preload/default/preload.json' from 'preloadSoJsonPath' is not exists, just ignore.
+[2026-11-27T17:15:33.951] [DEBUG] debug-file - Error occurs while handling @Input 'shouldDeduplicateHar': The "data" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received undefined
+[2026-11-27T17:15:33.951] [DEBUG] debug-file - Task 'vpbench:default@GeneratePkgModuleJson' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:33.951] [DEBUG] debug-file - vpbench : default@GeneratePkgModuleJson cost memory 0.13430023193359375
+[2026-11-27T17:15:33.951] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 598 ms 
+[2026-11-27T17:15:33.951] [INFO] debug-file - Finished :vpbench:default@GeneratePkgModuleJson... after 1 ms 
+[2026-11-27T17:15:33.951] [DEBUG] debug-file - Executing task :vpbench:default@ProcessCompiledResources
+[2026-11-27T17:15:33.951] [DEBUG] debug-file - File: '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/preload/default/preload.json' from 'preloadSoJsonPath' is not exists, just ignore.
+[2026-11-27T17:15:33.952] [DEBUG] debug-file - Task 'vpbench:default@ProcessCompiledResources' cost while wrapping incremental declarations: 1 ms 
+[2026-11-27T17:15:33.952] [DEBUG] debug-file - vpbench : default@ProcessCompiledResources cost memory 0.0582733154296875
+[2026-11-27T17:15:33.952] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 599 ms 
+[2026-11-27T17:15:33.952] [INFO] debug-file - Finished :vpbench:default@ProcessCompiledResources... after 1 ms 
+[2026-11-27T17:15:33.952] [DEBUG] debug-file - Executing task :vpbench:default@PackageHap
+[2026-11-27T17:15:33.953] [DEBUG] debug-file - Use tool [/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains/lib/app_packing_tool.jar]
+ [
+  'java',
+  '-Dfile.encoding=utf-8',
+  '-jar',
+  '/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains/lib/app_packing_tool.jar',
+  '--mode',
+  'hap',
+  '--force',
+  'true',
+  '--lib-path',
+  '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/stripped_native_libs/default',
+  '--json-path',
+  '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/package/default/module.json',
+  '--resources-path',
+  '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/resources',
+  '--index-path',
+  '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/resources.index',
+  '--pack-info-path',
+  '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/outputs/default/pack.info',
+  '--out-path',
+  '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/outputs/default/vpbench-default-unsigned.hap',
+  '--ets-path',
+  '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/loader_out/default/ets',
+  '--pkg-context-path',
+  '/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/loader/default/pkgContextInfo.json'
+]
+[2026-11-27T17:15:33.953] [DEBUG] debug-file - default@PackageHap work[2] is submitted.
+[2026-11-27T17:15:33.953] [DEBUG] debug-file - default@PackageHap work[2] is pushed to ready queue.
+[2026-11-27T17:15:33.953] [DEBUG] debug-file - A work dispatched to worker[9] failed because unable to get work from ready queue.
+[2026-11-27T17:15:33.953] [DEBUG] debug-file - default@PackageHap work[2] has been dispatched to worker[8].
+[2026-11-27T17:15:33.953] [DEBUG] debug-file - default@PackageHap work[2] is dispatched.
+[2026-11-27T17:15:33.954] [DEBUG] debug-file - vpbench : default@PackageHap cost memory 0.3570404052734375
+[2026-11-27T17:15:33.970] [DEBUG] debug-file - current process  memoryUsage: {
+  rss: 739852288,
+  heapTotal: 81821696,
+  heapUsed: 50132456,
+  external: 2211032,
+  arrayBuffers: 57578
+} os memoryUsage :15.830856323242188
+[2026-11-27T17:15:34.214] [DEBUG] debug-file - worker[8] has one work done.
+[2026-11-27T17:15:34.214] [DEBUG] debug-file - default@PackageHap work[2] done.
+[2026-11-27T17:15:34.214] [DEBUG] debug-file - A work dispatched to worker[8] failed because unable to get work from ready queue.
+[2026-11-27T17:15:34.214] [INFO] debug-file - Finished :vpbench:default@PackageHap... after 247 ms 
+[2026-11-27T17:15:34.215] [DEBUG] debug-file - Executing task :vpbench:default@PackingCheck
+[2026-11-27T17:15:34.216] [DEBUG] debug-file - vpbench : default@PackingCheck cost memory 0.3924102783203125
+[2026-11-27T17:15:34.216] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 863 ms 
+[2026-11-27T17:15:34.216] [INFO] debug-file - Finished :vpbench:default@PackingCheck... after 2 ms 
+[2026-11-27T17:15:34.217] [DEBUG] debug-file - Executing task :vpbench:default@SignHap
+[2026-11-27T17:15:34.217] [WARN] debug-file - Will skip sign 'hos_hap'. No signingConfigs profile is configured in current project.
+             If needed, configure the signingConfigs in /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/build-profile.json5.
+[2026-11-27T17:15:34.217] [DEBUG] debug-file - vpbench : default@SignHap cost memory 0.0499267578125
+[2026-11-27T17:15:34.217] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 864 ms 
+[2026-11-27T17:15:34.217] [INFO] debug-file - Finished :vpbench:default@SignHap... after 1 ms 
+[2026-11-27T17:15:34.217] [DEBUG] debug-file - Executing task :vpbench:default@CollectDebugSymbol
+[2026-11-27T17:15:34.217] [DEBUG] debug-file - vpbench : default@CollectDebugSymbol cost memory 0.0927734375
+[2026-11-27T17:15:34.217] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 864 ms 
+[2026-11-27T17:15:34.217] [INFO] debug-file - Finished :vpbench:default@CollectDebugSymbol... after 1 ms 
+[2026-11-27T17:15:34.218] [DEBUG] debug-file - Executing task :vpbench:assembleHap
+[2026-11-27T17:15:34.218] [DEBUG] debug-file - vpbench : assembleHap cost memory 0.0126495361328125
+[2026-11-27T17:15:34.218] [DEBUG] debug-file - runTaskFromQueue task cost before running: 2 s 865 ms 
+[2026-11-27T17:15:34.218] [INFO] debug-file - Finished :vpbench:assembleHap... after 1 ms 
+[2026-11-27T17:15:34.218] [INFO] debug-file - BUILD SUCCESSFUL in 2 s 865 ms 
+[2026-11-27T17:15:34.218] [DEBUG] debug-file - Update task vpbench:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/AppScope/app.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task vpbench:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main/module.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task vpbench:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task vpbench:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task vpbench:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main/resources/base/profile/main_pages.json cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task vpbench:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/hvigor/hvigor-config.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task vpbench:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/mock/mock-config.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task vpbench:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/oh-package.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task vpbench:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/oh-package.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Incremental task vpbench:default@PreBuild post-execution cost:1 ms .
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task apiexplorer:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/AppScope/app.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task apiexplorer:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/src/main/module.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task apiexplorer:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task apiexplorer:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task apiexplorer:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/hvigor/hvigor-config.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task apiexplorer:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/oh-package.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task apiexplorer:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/oh-package.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Incremental task apiexplorer:default@PreBuild post-execution cost:1 ms .
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task securetransport:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/AppScope/app.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task securetransport:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/src/main/module.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task securetransport:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task securetransport:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task securetransport:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/hvigor/hvigor-config.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task securetransport:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/oh-package.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task securetransport:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/oh-package.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Incremental task securetransport:default@PreBuild post-execution cost:1 ms .
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task presentation:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/AppScope/app.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task presentation:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/src/main/module.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task presentation:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task presentation:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task presentation:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/hvigor/hvigor-config.json5 cache by regenerate.
+[2026-11-27T17:15:34.219] [DEBUG] debug-file - Update task presentation:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/oh-package.json5 cache by regenerate.
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Update task presentation:default@PreBuild input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/oh-package.json5 cache by regenerate.
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Incremental task presentation:default@PreBuild post-execution cost:1 ms .
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Update task vpbench:default@CreateModuleInfo output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/generated/profile/default/ModuleInfo.ts cache.
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Incremental task vpbench:default@CreateModuleInfo post-execution cost:1 ms .
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Update task vpbench:default@GenerateMetadata input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main/module.json5 cache by regenerate.
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Update task vpbench:default@GenerateMetadata output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/hap_metadata/default/output_metadata.json cache.
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Incremental task vpbench:default@GenerateMetadata post-execution cost:1 ms .
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Update task vpbench:default@GeneratePkgContextInfo output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/loader/default/pkgContextInfo.json cache.
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Incremental task vpbench:default@GeneratePkgContextInfo post-execution cost:1 ms .
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Update task vpbench:default@GeneratePkgSdkInfo output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/loader/default/pkgSdkInfo.json cache.
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Incremental task vpbench:default@GeneratePkgSdkInfo post-execution cost:1 ms .
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Update task vpbench:default@ProcessIntegratedHsp output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/build/cache/default/integrated_hsp/integratedHspCache.json cache.
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Incremental task vpbench:default@ProcessIntegratedHsp post-execution cost:1 ms .
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Update task securetransport:default@CreateHarBuildProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/AppScope/app.json5 cache by regenerate.
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Update task securetransport:default@CreateHarBuildProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Update task securetransport:default@CreateHarBuildProfile output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/BuildProfile.ets cache.
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Incremental task securetransport:default@CreateHarBuildProfile post-execution cost:1 ms .
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Update task securetransport:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/AppScope/app.json5 cache by regenerate.
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Update task securetransport:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Update task securetransport:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/src/main/module.json5 cache by regenerate.
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Update task securetransport:default@MergeProfile output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/build/default/intermediates/merge_profile/default/module.json cache.
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Incremental task securetransport:default@MergeProfile post-execution cost:1 ms .
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Update task vpbench:default@SyscapTransform input file:/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains/syscap_tool cache by regenerate.
+[2026-11-27T17:15:34.220] [DEBUG] debug-file - Update task vpbench:default@SyscapTransform input file:/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/ets/api/device-define cache by regenerate.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task vpbench:default@SyscapTransform output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/syscap/default/rpcid.sc cache.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Incremental task vpbench:default@SyscapTransform post-execution cost:1 ms .
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task vpbench:default@ProcessRouterMap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/oh-package.json5 cache by regenerate.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task vpbench:default@ProcessRouterMap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/oh-package.json5 cache by regenerate.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task vpbench:default@ProcessRouterMap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main/module.json5 cache by regenerate.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task vpbench:default@ProcessRouterMap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/loader/default/pkgContextInfo.json cache by regenerate.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task vpbench:default@ProcessRouterMap output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/router_map/default/temp-router-map.json cache.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task vpbench:default@ProcessRouterMap output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/router_map/default/loader-router-map.json cache.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Incremental task vpbench:default@ProcessRouterMap post-execution cost:1 ms .
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task vpbench:default@ProcessShareConfig input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/oh-package.json5 cache by regenerate.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task vpbench:default@ProcessShareConfig input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/oh-package.json5 cache by regenerate.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task vpbench:default@ProcessShareConfig input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main/module.json5 cache by regenerate.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task vpbench:default@ProcessShareConfig input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/loader/default/pkgContextInfo.json cache by regenerate.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task vpbench:default@ProcessShareConfig output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/share_config/default/temp-share-config.json cache.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Incremental task vpbench:default@ProcessShareConfig post-execution cost:1 ms .
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task vpbench:default@ProcessStartupConfig input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/loader/default/pkgContextInfo.json cache by regenerate.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task vpbench:default@ProcessStartupConfig output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/startup/default/startup_config.json cache.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Incremental task vpbench:default@ProcessStartupConfig post-execution cost:1 ms .
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task apiexplorer:default@CreateHarBuildProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/AppScope/app.json5 cache by regenerate.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task apiexplorer:default@CreateHarBuildProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task apiexplorer:default@CreateHarBuildProfile output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/BuildProfile.ets cache.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Incremental task apiexplorer:default@CreateHarBuildProfile post-execution cost:1 ms .
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task presentation:default@CreateHarBuildProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/AppScope/app.json5 cache by regenerate.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task presentation:default@CreateHarBuildProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task presentation:default@CreateHarBuildProfile output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/BuildProfile.ets cache.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Incremental task presentation:default@CreateHarBuildProfile post-execution cost:1 ms .
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task apiexplorer:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/AppScope/app.json5 cache by regenerate.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task apiexplorer:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task apiexplorer:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/src/main/module.json5 cache by regenerate.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task apiexplorer:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/build/default/intermediates/merge_profile/default/module.json cache by regenerate.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task apiexplorer:default@MergeProfile output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/build/default/intermediates/merge_profile/default/module.json cache.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Incremental task apiexplorer:default@MergeProfile post-execution cost:1 ms .
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task presentation:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/AppScope/app.json5 cache by regenerate.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task presentation:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.221] [DEBUG] debug-file - Update task presentation:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/src/main/module.json5 cache by regenerate.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task presentation:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/build/default/intermediates/merge_profile/default/module.json cache by regenerate.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task presentation:default@MergeProfile output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/build/default/intermediates/merge_profile/default/module.json cache.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Incremental task presentation:default@MergeProfile post-execution cost:1 ms .
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Obtain build option for module 'apiexplorer' target 'default'in this build.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Obtain build option for module 'presentation' target 'default'in this build.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Obtain build option for module 'securetransport' target 'default'in this build.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task vpbench:default@GenerateLoaderJson input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/mock/mock-config.json5 cache by regenerate.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task vpbench:default@GenerateLoaderJson input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/loader/default/pkgContextInfo.json cache by regenerate.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task vpbench:default@GenerateLoaderJson input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/router_map/default/temp-router-map.json cache by regenerate.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task vpbench:default@GenerateLoaderJson output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/loader/default/loader.json cache.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Incremental task vpbench:default@GenerateLoaderJson post-execution cost:1 ms .
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task vpbench:default@CreateBuildProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/AppScope/app.json5 cache by regenerate.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task vpbench:default@CreateBuildProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task vpbench:default@CreateBuildProfile output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/generated/profile/default/BuildProfile.ets cache.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Incremental task vpbench:default@CreateBuildProfile post-execution cost:1 ms .
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task vpbench:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/AppScope/app.json5 cache by regenerate.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task vpbench:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task vpbench:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main/module.json5 cache by regenerate.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task vpbench:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/build/default/intermediates/merge_profile/default/module.json cache by regenerate.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task vpbench:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/build/default/intermediates/merge_profile/default/module.json cache by regenerate.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task vpbench:default@MergeProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/build/default/intermediates/merge_profile/default/module.json cache by regenerate.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task vpbench:default@MergeProfile output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/merge_profile/default/module.json cache.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Incremental task vpbench:default@MergeProfile post-execution cost:1 ms .
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task securetransport:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task securetransport:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task securetransport:default@ProcessLibs output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/build/default/intermediates/libs/default cache.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Incremental task securetransport:default@ProcessLibs post-execution cost:1 ms .
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task vpbench:default@MakePackInfo input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/AppScope/app.json5 cache by regenerate.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task vpbench:default@MakePackInfo input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main/module.json5 cache by regenerate.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task vpbench:default@MakePackInfo input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task vpbench:default@MakePackInfo output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/outputs/default/pack.info cache.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Incremental task vpbench:default@MakePackInfo post-execution cost:1 ms .
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task vpbench:default@ProcessProfile input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/merge_profile/default/module.json cache by regenerate.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task vpbench:default@ProcessProfile output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/process_profile/default/module.json cache.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Incremental task vpbench:default@ProcessProfile post-execution cost:1 ms .
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task securetransport:default@DoNativeStrip input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Update task securetransport:default@DoNativeStrip output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/build/default/intermediates/stripped_native_libs/default cache.
+[2026-11-27T17:15:34.222] [DEBUG] debug-file - Incremental task securetransport:default@DoNativeStrip post-execution cost:1 ms .
+[2026-11-27T17:15:34.223] [DEBUG] debug-file - Update task vpbench:default@ProcessResource output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/resConfig.json cache.
+[2026-11-27T17:15:34.223] [DEBUG] debug-file - Update task vpbench:default@ProcessResource output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/opt-compression.json cache.
+[2026-11-27T17:15:34.223] [DEBUG] debug-file - Incremental task vpbench:default@ProcessResource post-execution cost:1 ms .
+[2026-11-27T17:15:34.223] [DEBUG] debug-file - Update task vpbench:default@CompileResource input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main/resources cache by regenerate.
+[2026-11-27T17:15:34.223] [DEBUG] debug-file - Update task vpbench:default@CompileResource input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/src/main/resources cache by regenerate.
+[2026-11-27T17:15:34.223] [DEBUG] debug-file - Update task vpbench:default@CompileResource input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/src/main/resources cache by regenerate.
+[2026-11-27T17:15:34.223] [DEBUG] debug-file - Update task vpbench:default@CompileResource input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/src/main/resources cache by regenerate.
+[2026-11-27T17:15:34.223] [DEBUG] debug-file - Update task vpbench:default@CompileResource input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/AppScope/resources cache by regenerate.
+[2026-11-27T17:15:34.223] [DEBUG] debug-file - Update task vpbench:default@CompileResource input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/process_profile/default/module.json cache by regenerate.
+[2026-11-27T17:15:34.223] [DEBUG] debug-file - Update task vpbench:default@CompileResource input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/resConfig.json cache by regenerate.
+[2026-11-27T17:15:34.223] [DEBUG] debug-file - Update task vpbench:default@CompileResource output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default cache.
+[2026-11-27T17:15:34.224] [DEBUG] debug-file - Update task vpbench:default@CompileResource output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/generated/r/default/ResourceTable.h cache.
+[2026-11-27T17:15:34.224] [DEBUG] debug-file - Update task vpbench:default@CompileResource output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/generated/r/default/ResourceTable.ts cache.
+[2026-11-27T17:15:34.224] [DEBUG] debug-file - Update task vpbench:default@CompileResource output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/generated/r/default cache.
+[2026-11-27T17:15:34.224] [DEBUG] debug-file - Incremental task vpbench:default@CompileResource post-execution cost:2 ms .
+[2026-11-27T17:15:34.224] [DEBUG] debug-file - Update task apiexplorer:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.224] [DEBUG] debug-file - Update task apiexplorer:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.224] [DEBUG] debug-file - Update task apiexplorer:default@ProcessLibs output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/build/default/intermediates/libs/default cache.
+[2026-11-27T17:15:34.224] [DEBUG] debug-file - Incremental task apiexplorer:default@ProcessLibs post-execution cost:1 ms .
+[2026-11-27T17:15:34.224] [DEBUG] debug-file - Update task presentation:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.224] [DEBUG] debug-file - Update task presentation:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.224] [DEBUG] debug-file - Update task presentation:default@ProcessLibs output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/build/default/intermediates/libs/default cache.
+[2026-11-27T17:15:34.224] [DEBUG] debug-file - Incremental task presentation:default@ProcessLibs post-execution cost:1 ms .
+[2026-11-27T17:15:34.225] [DEBUG] debug-file - Update task vpbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/loader/default cache by regenerate.
+[2026-11-27T17:15:34.225] [DEBUG] debug-file - Update task vpbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/Index.ets cache by regenerate.
+[2026-11-27T17:15:34.225] [DEBUG] debug-file - Update task vpbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/Index.ets cache by regenerate.
+[2026-11-27T17:15:34.225] [DEBUG] debug-file - Update task vpbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/Index.ets cache by regenerate.
+[2026-11-27T17:15:34.225] [DEBUG] debug-file - Update task vpbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/src/main/ets cache by regenerate.
+[2026-11-27T17:15:34.225] [DEBUG] debug-file - Update task vpbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/src/main/ets cache by regenerate.
+[2026-11-27T17:15:34.225] [DEBUG] debug-file - Update task vpbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/src/main/ets cache by regenerate.
+[2026-11-27T17:15:34.225] [DEBUG] debug-file - Update task vpbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/resources/rawfile cache by regenerate.
+[2026-11-27T17:15:34.225] [DEBUG] debug-file - Update task vpbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/ResourceTable.txt cache by regenerate.
+[2026-11-27T17:15:34.225] [DEBUG] debug-file - Update task vpbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/ark_module.json cache by regenerate.
+[2026-11-27T17:15:34.225] [DEBUG] debug-file - Update task vpbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/resources/base/profile cache by regenerate.
+[2026-11-27T17:15:34.225] [DEBUG] debug-file - Update task vpbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/main/ets cache by regenerate.
+[2026-11-27T17:15:34.225] [DEBUG] debug-file - Update task vpbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/loader/default/pkgContextInfo.json cache by regenerate.
+[2026-11-27T17:15:34.225] [DEBUG] debug-file - Update task vpbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/generated/profile/default/BuildProfile.ets cache by regenerate.
+[2026-11-27T17:15:34.225] [DEBUG] debug-file - Update task vpbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/BuildProfile.ets cache by regenerate.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/BuildProfile.ets cache by regenerate.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/BuildProfile.ets cache by regenerate.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@CompileArkTS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/src/mock/mock-config.json5 cache by regenerate.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@CompileArkTS output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/loader_out/default/ets cache.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Incremental task vpbench:default@CompileArkTS post-execution cost:2 ms .
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@BuildJS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/loader/default cache by regenerate.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@BuildJS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/Index.ets cache by regenerate.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@BuildJS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/Index.ets cache by regenerate.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@BuildJS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/Index.ets cache by regenerate.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@BuildJS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/resources/rawfile cache by regenerate.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@BuildJS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/ResourceTable.txt cache by regenerate.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@BuildJS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/ark_module.json cache by regenerate.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@BuildJS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/resources/base/profile cache by regenerate.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@BuildJS input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/loader/default/pkgContextInfo.json cache by regenerate.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@BuildJS output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/loader_out/default/js cache.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Incremental task vpbench:default@BuildJS post-execution cost:1 ms .
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task apiexplorer:default@DoNativeStrip input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task apiexplorer:default@DoNativeStrip output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/build/default/intermediates/stripped_native_libs/default cache.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Incremental task apiexplorer:default@DoNativeStrip post-execution cost:1 ms .
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task presentation:default@DoNativeStrip input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task presentation:default@DoNativeStrip output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/build/default/intermediates/stripped_native_libs/default cache.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Incremental task presentation:default@DoNativeStrip post-execution cost:1 ms .
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/apiexplorer/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/features/presentation/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/common/securetransport/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@ProcessLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build-profile.json5 cache by regenerate.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@ProcessLibs output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/libs/default cache.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Incremental task vpbench:default@ProcessLibs post-execution cost:1 ms .
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@DoNativeStrip input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-27T17:15:34.226] [DEBUG] debug-file - Update task vpbench:default@DoNativeStrip output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/stripped_native_libs/default cache.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Incremental task vpbench:default@DoNativeStrip post-execution cost:1 ms .
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@CacheNativeLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/stripped_native_libs/default cache by regenerate.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@CacheNativeLibs input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@CacheNativeLibs output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/patch/default/base_native_libs.json cache.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@CacheNativeLibs output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/patch/default/binxo_native_libs.json cache.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Incremental task vpbench:default@CacheNativeLibs post-execution cost:1 ms .
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@GeneratePkgModuleJson input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/module.json cache by regenerate.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@GeneratePkgModuleJson output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/package/default/module.json cache.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Incremental task vpbench:default@GeneratePkgModuleJson post-execution cost:1 ms .
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Incremental task vpbench:default@ProcessCompiledResources post-execution cost:1 ms .
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@PackageHap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/stripped_native_libs/default cache by regenerate.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@PackageHap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/module.json cache by regenerate.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@PackageHap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/resources cache by regenerate.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@PackageHap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/res/default/resources.index cache by regenerate.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@PackageHap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/outputs/default/pack.info cache by regenerate.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@PackageHap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/loader_out/default/ets cache by regenerate.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@PackageHap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/loader/default/pkgContextInfo.json cache by regenerate.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@PackageHap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/loader_out/default/ets/sourceMaps.map cache by regenerate.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@PackageHap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/generated/profile/default/BuildProfile.ets cache by regenerate.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@PackageHap output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/outputs/default/vpbench-default-unsigned.hap cache.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@PackageHap output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/source_map/default/sourceMaps.map cache.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@PackageHap output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/outputs/default/mapping/sourceMaps.map cache.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Incremental task vpbench:default@PackageHap post-execution cost:1 ms .
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@SignHap input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/outputs/default/vpbench-default-unsigned.hap cache by regenerate.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@SignHap output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/outputs/default/vpbench-default-signed.hap cache.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Incremental task vpbench:default@SignHap post-execution cost:1 ms .
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@CollectDebugSymbol input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/loader_out/default/ets/sourceMaps.map cache by regenerate.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@CollectDebugSymbol input file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/intermediates/libs/default cache by regenerate.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Update task vpbench:default@CollectDebugSymbol output file:/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/products/vpbench/build/default/outputs/default/symbol cache.
+[2026-11-27T17:15:34.227] [DEBUG] debug-file - Incremental task vpbench:default@CollectDebugSymbol post-execution cost:1 ms .
+[2026-11-27T17:15:34.234] [DEBUG] debug-file - Cleanup worker 8.
+[2026-11-27T17:15:34.234] [DEBUG] debug-file - Worker 8 has been cleaned up.
+[2026-11-27T17:15:34.234] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-11-27T17:15:34.234] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-11-27T17:15:34.234] [DEBUG] debug-file - hvigor build process will be closed.
+[2026-11-27T17:15:34.235] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-11-27T17:15:34.235] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-11-27T17:15:34.235] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-11-27T17:15:34.235] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-11-27T17:15:34.237] [DEBUG] debug-file - worker[8] exits with exit code 1.

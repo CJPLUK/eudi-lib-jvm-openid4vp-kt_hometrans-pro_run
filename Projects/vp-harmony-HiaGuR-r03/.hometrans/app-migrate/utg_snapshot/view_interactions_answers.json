@@ -1,0 +1,28 @@
+{
+ "items": [
+  {
+   "key": "2df9975bc282ed2ae9c7",
+   "category": "navigation",
+   "reason": "目录按钮的回调通过显式 Intent 将当前 api.id 作为 api_id 传给 ApiActivity 并启动，既有 covered_by 边已完整表达该导航，无额外转换。",
+   "evidence": [
+    "vpapp/src/main/kotlin/Activities.kt:59"
+   ]
+  },
+  {
+   "key": "fd6865f862ac0ffddd0e",
+   "category": "action",
+   "reason": "运行按钮读取 JSON、调用真实 api.run，返回对象存储引用或进行序列化往返，再将成功结果或异常文本写入同一 output 标签；暂时禁用按钮并在 finally 恢复，不挂载新交互面板或形成需单独建模的稳定交互模式。",
+   "evidence": [
+    "vpapp/src/main/kotlin/Activities.kt:109",
+    "vpapp/src/main/kotlin/Activities.kt:112",
+    "vpapp/src/main/kotlin/Activities.kt:115",
+    "vpapp/src/main/kotlin/Activities.kt:118",
+    "vpapp/src/main/kotlin/Activities.kt:120",
+    "vpapp/src/main/kotlin/Activities.kt:124",
+    "vpapp/src/main/kotlin/Activities.kt:127",
+    "vpapp/src/main/kotlin/Activities.kt:128"
+   ]
+  }
+ ],
+ "generated_by": "worklist_parts.mjs merge"
+}

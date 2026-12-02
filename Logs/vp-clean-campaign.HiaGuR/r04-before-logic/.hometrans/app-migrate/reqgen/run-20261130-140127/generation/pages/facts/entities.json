@@ -1,0 +1,1654 @@
+[
+  {
+    "name": "Accepted",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+    "fields": [
+      {
+        "name": "redirectURI",
+        "type": "URI?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "Attestation",
+    "kind": "serializable",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "format",
+        "type": "Format",
+        "nullable": false
+      },
+      {
+        "name": "data",
+        "type": "Data",
+        "nullable": false
+      },
+      {
+        "name": "credentialIds",
+        "type": "CredentialQueryIds?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "AuthorizationPolicyNotMet",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "violation",
+        "type": "RegistrationCertificatePolicy.PolicyViolation",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "AuthorizationRequestException",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "error",
+        "type": "AuthorizationRequestError",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "Both",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+    "fields": [
+      {
+        "name": "post",
+        "type": "Post",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "ClaimsQuery",
+    "kind": "serializable",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+    "fields": [
+      {
+        "name": "id",
+        "type": "ClaimId?",
+        "nullable": true
+      },
+      {
+        "name": "path",
+        "type": "ClaimPath",
+        "nullable": false
+      },
+      {
+        "name": "values",
+        "type": "JsonArray?",
+        "nullable": true
+      },
+      {
+        "name": "intentToRetain",
+        "type": "Boolean?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "ClientMetadataJwksUnparsable",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "cause",
+        "type": "Throwable",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "CredentialQuery",
+    "kind": "serializable",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+    "fields": [
+      {
+        "name": "id",
+        "type": "QueryId",
+        "nullable": false
+      },
+      {
+        "name": "format",
+        "type": "Format",
+        "nullable": false
+      },
+      {
+        "name": "meta",
+        "type": "JsonObject",
+        "nullable": false
+      },
+      {
+        "name": "multiple",
+        "type": "Boolean?",
+        "nullable": true
+      },
+      {
+        "name": "trustedAuthorities",
+        "type": "List<TrustedAuthority>?",
+        "nullable": true
+      },
+      {
+        "name": "requireCryptographicHolderBinding",
+        "type": "Boolean?",
+        "nullable": true
+      },
+      {
+        "name": "claims",
+        "type": "List<ClaimsQuery>?",
+        "nullable": true
+      },
+      {
+        "name": "claimSets",
+        "type": "List<ClaimSet>?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "CredentialSetQuery",
+    "kind": "serializable",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+    "fields": [
+      {
+        "name": "options",
+        "type": "List<CredentialQueryIds>",
+        "nullable": false
+      },
+      {
+        "name": "required",
+        "type": "Boolean?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "DCApi",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt",
+    "fields": [
+      {
+        "name": "data",
+        "type": "AuthorizationResponsePayload",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "DcApiExchangeProtocolNotMatchesReceivedRequest",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "cause",
+        "type": "String",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "DCApiJwt",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt",
+    "fields": [
+      {
+        "name": "data",
+        "type": "AuthorizationResponsePayload",
+        "nullable": false
+      },
+      {
+        "name": "responseEncryptionSpecification",
+        "type": "ResponseEncryptionSpecification?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "DCQL",
+    "kind": "serializable",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+    "fields": [
+      {
+        "name": "credentials",
+        "type": "Credentials",
+        "nullable": false
+      },
+      {
+        "name": "credentialSets",
+        "type": "CredentialSets?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "DCQLMetaMsoMdocExtensions",
+    "kind": "serializable",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+    "fields": [
+      {
+        "name": "doctypeValue",
+        "type": "MsoMdocDocType",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "DCQLMetaSdJwtVcExtensions",
+    "kind": "serializable",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+    "fields": [
+      {
+        "name": "vctValues",
+        "type": "List<String>",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "DecentralizedIdentifier",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "clientId",
+        "type": "URI",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "DecentralizedIdentifier",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+    "fields": [
+      {
+        "name": "lookup",
+        "type": "LookupPublicKeyByDIDUrl",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "DecentralizedIdentifier",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+    "fields": [
+      {
+        "name": "client",
+        "type": "DID",
+        "nullable": false
+      },
+      {
+        "name": "publicKey",
+        "type": "PublicKey",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "DIDResolutionFailed",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "didUrl",
+        "type": "String",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "DiffieHellman",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+    "fields": [
+      {
+        "name": "apu",
+        "type": "Base64URL",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "DirectPost",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt",
+    "fields": [
+      {
+        "name": "responseUri",
+        "type": "URL",
+        "nullable": false
+      },
+      {
+        "name": "data",
+        "type": "AuthorizationResponsePayload",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "DirectPost",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+    "fields": [
+      {
+        "name": "responseURI",
+        "type": "URL",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "DirectPostJwt",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt",
+    "fields": [
+      {
+        "name": "responseUri",
+        "type": "URL",
+        "nullable": false
+      },
+      {
+        "name": "data",
+        "type": "AuthorizationResponsePayload",
+        "nullable": false
+      },
+      {
+        "name": "responseEncryptionSpecification",
+        "type": "ResponseEncryptionSpecification?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "DirectPostJwt",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+    "fields": [
+      {
+        "name": "responseURI",
+        "type": "URL",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "ErrorDispatchDetails",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "responseMode",
+        "type": "ResponseMode",
+        "nullable": false
+      },
+      {
+        "name": "nonce",
+        "type": "String?",
+        "nullable": true
+      },
+      {
+        "name": "state",
+        "type": "String?",
+        "nullable": true
+      },
+      {
+        "name": "clientId",
+        "type": "VerifierId?",
+        "nullable": true
+      },
+      {
+        "name": "responseEncryptionSpecification",
+        "type": "ResponseEncryptionSpecification?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "Expect",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+    "fields": [
+      {
+        "name": "clientPrefix",
+        "type": "ClientIdPrefix",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "Flattened",
+    "kind": "serializable",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt",
+    "fields": [
+      {
+        "name": "header",
+        "type": "JsonObject?",
+        "nullable": true
+      },
+      {
+        "name": "protected",
+        "type": "Base64UrlNoPadding?",
+        "nullable": true
+      },
+      {
+        "name": "payload",
+        "type": "Base64UrlNoPadding",
+        "nullable": false
+      },
+      {
+        "name": "signature",
+        "type": "Base64UrlNoPadding",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "Fragment",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt",
+    "fields": [
+      {
+        "name": "redirectUri",
+        "type": "URI",
+        "nullable": false
+      },
+      {
+        "name": "data",
+        "type": "AuthorizationResponsePayload",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "Fragment",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+    "fields": [
+      {
+        "name": "redirectUri",
+        "type": "URI",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "FragmentJwt",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt",
+    "fields": [
+      {
+        "name": "redirectUri",
+        "type": "URI",
+        "nullable": false
+      },
+      {
+        "name": "data",
+        "type": "AuthorizationResponsePayload",
+        "nullable": false
+      },
+      {
+        "name": "responseEncryptionSpecification",
+        "type": "ResponseEncryptionSpecification?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "FragmentJwt",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+    "fields": [
+      {
+        "name": "redirectUri",
+        "type": "URI",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "General",
+    "kind": "serializable",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt",
+    "fields": [
+      {
+        "name": "payload",
+        "type": "Base64UrlNoPadding",
+        "nullable": false
+      },
+      {
+        "name": "signatures",
+        "type": "List<Signature>",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "Granted",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+    "fields": [
+      {
+        "name": "warnings",
+        "type": "List<PolicyViolation>",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "HttpError",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "cause",
+        "type": "Throwable",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "Invalid",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "error",
+        "type": "AuthorizationRequestError",
+        "nullable": false
+      },
+      {
+        "name": "dispatchDetails",
+        "type": "ErrorDispatchDetails?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "InvalidClientIdPrefix",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "value",
+        "type": "String",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "InvalidClientMetaData",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "cause",
+        "type": "String",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "InvalidDigitalCredentialsQuery",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "cause",
+        "type": "Throwable",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "InvalidIdTokenType",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "value",
+        "type": "String",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "InvalidJarJwt",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "cause",
+        "type": "String",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "InvalidRequest",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt",
+    "fields": [
+      {
+        "name": "error",
+        "type": "AuthorizationRequestError",
+        "nullable": false
+      },
+      {
+        "name": "nonce",
+        "type": "String?",
+        "nullable": true
+      },
+      {
+        "name": "state",
+        "type": "String?",
+        "nullable": true
+      },
+      {
+        "name": "clientId",
+        "type": "VerifierId?",
+        "nullable": true
+      },
+      {
+        "name": "encryptionParameters",
+        "type": "EncryptionParameters?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "InvalidTransactionData",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "cause",
+        "type": "Throwable",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "InvalidVerifierInfo",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "reason",
+        "type": "String",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "MalformedRegistrationCertificate",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "cause",
+        "type": "String",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "MsoMdoc",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+    "fields": [
+      {
+        "name": "type",
+        "type": "TransactionDataType",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "MsoMdoc",
+    "kind": "serializable",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+    "fields": [
+      {
+        "name": "issuerAuthAlgorithms",
+        "type": "List<CoseAlgorithm>?",
+        "nullable": true
+      },
+      {
+        "name": "deviceAuthAlgorithms",
+        "type": "List<CoseAlgorithm>?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "MultiSigned",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/AuthorizationRequest.kt",
+    "fields": [
+      {
+        "name": "jwsJson",
+        "type": "JwsJson.General",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "NoConsensusResponseData",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt",
+    "fields": [
+      {
+        "name": "nonce",
+        "type": "String",
+        "nullable": false
+      },
+      {
+        "name": "state",
+        "type": "String?",
+        "nullable": true
+      },
+      {
+        "name": "clientId",
+        "type": "VerifierId",
+        "nullable": false
+      },
+      {
+        "name": "encryptionParameters",
+        "type": "EncryptionParameters?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "NotGranted",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+    "fields": [
+      {
+        "name": "error",
+        "type": "PolicyViolation",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "OpenId4VPConfig",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+    "fields": [
+      {
+        "name": "issuer",
+        "type": "Issuer?",
+        "nullable": true
+      },
+      {
+        "name": "signedRequestConfiguration",
+        "type": "SignedRequestConfiguration",
+        "nullable": false
+      },
+      {
+        "name": "responseEncryptionConfiguration",
+        "type": "ResponseEncryptionConfiguration",
+        "nullable": false
+      },
+      {
+        "name": "knownDCQLQueriesPerScope",
+        "type": "Map<String, DCQL>",
+        "nullable": false
+      },
+      {
+        "name": "vpFormatsSupported",
+        "type": "VpFormatsSupported",
+        "nullable": false
+      },
+      {
+        "name": "supportedTransactionDataTypes",
+        "type": "List<SupportedTransactionDataType>",
+        "nullable": false
+      },
+      {
+        "name": "clock",
+        "type": "Clock",
+        "nullable": false
+      },
+      {
+        "name": "supportedClientIdPrefixes",
+        "type": "List<SupportedClientIdPrefix>",
+        "nullable": false
+      },
+      {
+        "name": "errorDispatchPolicy",
+        "type": "ErrorDispatchPolicy",
+        "nullable": false
+      },
+      {
+        "name": "registrationCertificatePolicy",
+        "type": "RegistrationCertificatePolicy?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "Origin",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "clientId",
+        "type": "OriginalClientId",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "Origin",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+    "fields": [
+      {
+        "name": "clientId",
+        "type": "OriginalClientId",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "PassByReference",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+    "fields": [
+      {
+        "name": "clientId",
+        "type": "String",
+        "nullable": false
+      },
+      {
+        "name": "jwtURI",
+        "type": "URL",
+        "nullable": false
+      },
+      {
+        "name": "requestURIMethod",
+        "type": "RequestUriMethod?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "PassByValue",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+    "fields": [
+      {
+        "name": "clientId",
+        "type": "String",
+        "nullable": false
+      },
+      {
+        "name": "jwt",
+        "type": "Jwt",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "Plain",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt",
+    "fields": [
+      {
+        "name": "requestObject",
+        "type": "UnvalidatedRequestObject",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "PositiveConsensus",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+    "fields": [
+      {
+        "name": "verifiablePresentations",
+        "type": "VerifiablePresentations",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "Post",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+    "fields": [
+      {
+        "name": "includeWalletMetadata",
+        "type": "Boolean",
+        "nullable": false
+      },
+      {
+        "name": "jarEncryption",
+        "type": "EncryptionRequirement",
+        "nullable": false
+      },
+      {
+        "name": "useWalletNonce",
+        "type": "NonceOption",
+        "nullable": false
+      },
+      {
+        "name": "issuer",
+        "type": "Issuer?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "Preregistered",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "clientId",
+        "type": "OriginalClientId",
+        "nullable": false
+      },
+      {
+        "name": "legalName",
+        "type": "String",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "Preregistered",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+    "fields": [
+      {
+        "name": "clients",
+        "type": "Map<OriginalClientId, PreregisteredClient>",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "Preregistered",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+    "fields": [
+      {
+        "name": "preregisteredClient",
+        "type": "PreregisteredClient",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "PreregisteredClient",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+    "fields": [
+      {
+        "name": "clientId",
+        "type": "OriginalClientId",
+        "nullable": false
+      },
+      {
+        "name": "legalName",
+        "type": "String",
+        "nullable": false
+      },
+      {
+        "name": "jarConfig",
+        "type": "Pair<JWSAlgorithm, JWKSet>?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "Query",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt",
+    "fields": [
+      {
+        "name": "redirectUri",
+        "type": "URI",
+        "nullable": false
+      },
+      {
+        "name": "data",
+        "type": "AuthorizationResponsePayload",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "Query",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+    "fields": [
+      {
+        "name": "redirectUri",
+        "type": "URI",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "QueryJwt",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt",
+    "fields": [
+      {
+        "name": "redirectUri",
+        "type": "URI",
+        "nullable": false
+      },
+      {
+        "name": "data",
+        "type": "AuthorizationResponsePayload",
+        "nullable": false
+      },
+      {
+        "name": "responseEncryptionSpecification",
+        "type": "ResponseEncryptionSpecification?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "QueryJwt",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+    "fields": [
+      {
+        "name": "redirectUri",
+        "type": "URI",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "RedirectUri",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "clientId",
+        "type": "URI",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "RedirectUri",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+    "fields": [
+      {
+        "name": "clientId",
+        "type": "URI",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "RedirectURI",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+    "fields": [
+      {
+        "name": "value",
+        "type": "URI",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "Rejected",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt",
+    "fields": [
+      {
+        "name": "redirectURI",
+        "type": "URI?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "Required",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+    "fields": [
+      {
+        "name": "supportedEncryptionAlgorithms",
+        "type": "List<JWEAlgorithm>",
+        "nullable": false
+      },
+      {
+        "name": "supportedEncryptionMethods",
+        "type": "List<EncryptionMethod>",
+        "nullable": false
+      },
+      {
+        "name": "ephemeralEncryptionKeyCurve",
+        "type": "Curve",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "ResolvedRequestObject",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "client",
+        "type": "Client",
+        "nullable": false
+      },
+      {
+        "name": "responseMode",
+        "type": "ResponseMode",
+        "nullable": false
+      },
+      {
+        "name": "state",
+        "type": "String?",
+        "nullable": true
+      },
+      {
+        "name": "nonce",
+        "type": "String",
+        "nullable": false
+      },
+      {
+        "name": "responseEncryptionSpecification",
+        "type": "ResponseEncryptionSpecification?",
+        "nullable": true
+      },
+      {
+        "name": "vpFormatsSupported",
+        "type": "VpFormatsSupported?",
+        "nullable": true
+      },
+      {
+        "name": "query",
+        "type": "DCQL",
+        "nullable": false
+      },
+      {
+        "name": "transactionData",
+        "type": "List<TransactionData>?",
+        "nullable": true
+      },
+      {
+        "name": "verifierInfo",
+        "type": "VerifierInfo?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "ResponseEncryptionSpecification",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+    "fields": [
+      {
+        "name": "encryptionAlgorithm",
+        "type": "JWEAlgorithm",
+        "nullable": false
+      },
+      {
+        "name": "encryptionMethod",
+        "type": "EncryptionMethod",
+        "nullable": false
+      },
+      {
+        "name": "recipientKey",
+        "type": "JWK",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "SdJwtVc",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+    "fields": [
+      {
+        "name": "type",
+        "type": "TransactionDataType",
+        "nullable": false
+      },
+      {
+        "name": "hashAlgorithms",
+        "type": "Set<HashAlgorithm>",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "SdJwtVc",
+    "kind": "serializable",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+    "fields": []
+  },
+  {
+    "name": "Signed",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/AuthorizationRequest.kt",
+    "fields": [
+      {
+        "name": "jwsJson",
+        "type": "JwsJson.Flattened",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "SignedRequestConfiguration",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+    "fields": [
+      {
+        "name": "supportedAlgorithms",
+        "type": "List<JWSAlgorithm>",
+        "nullable": false
+      },
+      {
+        "name": "supportedRequestUriMethods",
+        "type": "SupportedRequestUriMethods",
+        "nullable": false
+      },
+      {
+        "name": "multiSignedRequestsPolicy",
+        "type": "MultiSignedRequestsPolicy",
+        "nullable": false
+      },
+      {
+        "name": "clockSkew",
+        "type": "Duration",
+        "nullable": false
+      },
+      {
+        "name": "requestObjectAudienceCheckEnabled",
+        "type": "Boolean",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "Success",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "requestObject",
+        "type": "ResolvedRequestObject",
+        "nullable": false
+      },
+      {
+        "name": "policyViolationWarnings",
+        "type": "List<RegistrationCertificatePolicy.PolicyViolation>",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "Success",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt",
+    "fields": [
+      {
+        "name": "verifiablePresentations",
+        "type": "VerifiablePresentations",
+        "nullable": false
+      },
+      {
+        "name": "nonce",
+        "type": "String",
+        "nullable": false
+      },
+      {
+        "name": "state",
+        "type": "String?",
+        "nullable": true
+      },
+      {
+        "name": "clientId",
+        "type": "VerifierId",
+        "nullable": false
+      },
+      {
+        "name": "encryptionParameters",
+        "type": "EncryptionParameters?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "Supported",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+    "fields": [
+      {
+        "name": "supportedAlgorithms",
+        "type": "List<JWEAlgorithm>",
+        "nullable": false
+      },
+      {
+        "name": "supportedMethods",
+        "type": "List<EncryptionMethod>",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "TrustedAuthority",
+    "kind": "serializable",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt",
+    "fields": [
+      {
+        "name": "type",
+        "type": "TrustedAuthorityType",
+        "nullable": false
+      },
+      {
+        "name": "values",
+        "type": "List<String>",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "UnableToFetchRequestObject",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "cause",
+        "type": "Throwable",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "UnknownScope",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "scope",
+        "type": "Scope",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "Unsigned",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/AuthorizationRequest.kt",
+    "fields": [
+      {
+        "name": "requestObject",
+        "type": "UnvalidatedRequestObject",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "UnsupportedClientMetaData",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "value",
+        "type": "String",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "UnsupportedRequestUriMethod",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "method",
+        "type": "RequestUriMethod",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "UnsupportedResponseMode",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "value",
+        "type": "String?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "UnsupportedResponseType",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "value",
+        "type": "String",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "VerifierAttestation",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "clientId",
+        "type": "OriginalClientId",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "VerifierAttestation",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+    "fields": [
+      {
+        "name": "trust",
+        "type": "JWSVerifier",
+        "nullable": false
+      },
+      {
+        "name": "clockSkew",
+        "type": "Duration",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "VerifierAttestation",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+    "fields": [
+      {
+        "name": "clientId",
+        "type": "OriginalClientId",
+        "nullable": false
+      },
+      {
+        "name": "claims",
+        "type": "VerifierAttestationClaims",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "VerifierId",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+    "fields": [
+      {
+        "name": "prefix",
+        "type": "ClientIdPrefix",
+        "nullable": false
+      },
+      {
+        "name": "originalClientId",
+        "type": "OriginalClientId",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "VPConfiguration",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+    "fields": [
+      {
+        "name": "knownDCQLQueriesPerScope",
+        "type": "Map<String, DCQL>",
+        "nullable": false
+      },
+      {
+        "name": "vpFormatsSupported",
+        "type": "VpFormatsSupported",
+        "nullable": false
+      },
+      {
+        "name": "supportedTransactionDataTypes",
+        "type": "List<SupportedTransactionDataType>",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "VpFormatsSupported",
+    "kind": "serializable",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt",
+    "fields": [
+      {
+        "name": "sdJwtVc",
+        "type": "SdJwtVc?",
+        "nullable": true
+      },
+      {
+        "name": "msoMdoc",
+        "type": "MsoMdoc?",
+        "nullable": true
+      }
+    ]
+  },
+  {
+    "name": "X509Hash",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "clientId",
+        "type": "OriginalClientId",
+        "nullable": false
+      },
+      {
+        "name": "cert",
+        "type": "X509Certificate",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "X509Hash",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+    "fields": [
+      {
+        "name": "trust",
+        "type": "X509CertificateTrust",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "X509Hash",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+    "fields": [
+      {
+        "name": "clientId",
+        "type": "OriginalClientId",
+        "nullable": false
+      },
+      {
+        "name": "chain",
+        "type": "List<X509Certificate>",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "X509SanDns",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt",
+    "fields": [
+      {
+        "name": "clientId",
+        "type": "OriginalClientId",
+        "nullable": false
+      },
+      {
+        "name": "cert",
+        "type": "X509Certificate",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "X509SanDns",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt",
+    "fields": [
+      {
+        "name": "trust",
+        "type": "X509CertificateTrust",
+        "nullable": false
+      }
+    ]
+  },
+  {
+    "name": "X509SanDns",
+    "kind": "data-class",
+    "file": "openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt",
+    "fields": [
+      {
+        "name": "clientId",
+        "type": "OriginalClientId",
+        "nullable": false
+      },
+      {
+        "name": "chain",
+        "type": "List<X509Certificate>",
+        "nullable": false
+      }
+    ]
+  }
+]

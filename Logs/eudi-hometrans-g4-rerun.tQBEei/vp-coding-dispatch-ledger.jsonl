@@ -1,0 +1,5 @@
+{"t":"2026-11-27T14:44:31.798Z","runId":"r-4bbefe","ev":"plan","planVersion":"p-r-4bbefe","wave":1,"concurrency":10,"groupIds":["1"],"units":["chunk:g1c1"],"host":"opencode"}
+{"t":"2026-11-27T14:45:03.076Z","runId":"r-4bbefe","ev":"group-worktree","group":"1","wtGen":0,"base":"f27d335125e00325aa867f7e954e322947a3f394","worktree":"/Volumes/AndroidDev/Projects/wt/eudi-openid4vp-harmony-g4-tQBEei/g1r0","branch":"specpipe/g1r0"}
+{"t":"2026-11-27T14:45:03.304Z","runId":"r-4bbefe","ev":"claim","unit":"chunk:g1c1","group":"1","phase":"chunk","attempt":1,"claimGen":"2026-11-27T14:45:03.304Z-6abf","token":"dcef2b","wtGen":0,"worktree":"/Volumes/AndroidDev/Projects/wt/eudi-openid4vp-harmony-g4-tQBEei/g1r0","branch":"specpipe/g1r0","baseHead":"f27d335125e00325aa867f7e954e322947a3f394","baseDirty":[]}
+{"t":"2026-11-27T14:45:32.909Z","runId":"r-4bbefe","unit":"chunk:g1c1","ev":"intent","claimGen":"2026-11-27T14:45:03.304Z-6abf","token":"dcef2b"}
+{"t":"2026-11-27T14:45:46.089Z","runId":"r-4bbefe","unit":"chunk:g1c1","ev":"confirm","claimGen":"2026-11-27T14:45:03.304Z-6abf","token":"dcef2b","session":"/root/vp_logic_chunk"}

@@ -1,0 +1,70 @@
+[2026-11-30T15:11:43.526] [INFO] [35254] [HomeCheck] - [CLI] CLI options: --projectConfigPath /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/homecheck/round_1/projectConfig.json --ruleConfigPath /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/homecheck/round_1/ruleConfig.json --logPath /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/homecheck/round_1/HomeCheck.log --logLevel info
+[2026-11-30T15:11:43.531] [INFO] [35254] [HomeCheck] - [HomecheckEngine] HomeCheck started.
+[2026-11-30T15:11:43.533] [INFO] [35254] [HomeCheck] - [ProjectConfigParser] Project config loaded from /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/homecheck/round_1/projectConfig.json
+[2026-11-30T15:11:43.538] [INFO] [35254] [HomeCheck] - [UnifiedRuleRegistry] Loaded ruleMeta from /Volumes/AndroidDev/Tooling/global/lib/node_modules/homecheck/config/ruleMeta.json
+[2026-11-30T15:11:43.539] [INFO] [35254] [HomeCheck] - [UnifiedRuleRegistry] Loaded ruleSet: 454 rules registered (lazy)
+[2026-11-30T15:11:43.540] [INFO] [35254] [HomeCheck] - [ExtRuleSetLoader] Installing ext ruleSets [@hometrans/migration-rules] in one npm invocation under /var/folders/local/temp/T/hometrans-homecheck/0819bec32d11/round_1/ext
+[2026-11-30T15:11:43.907] [INFO] [35254] [HomeCheck] - [ExtRuleSetLoader] Installed '@hometrans/migration-rules' to /var/folders/local/temp/T/hometrans-homecheck/0819bec32d11/round_1/ext/node_modules/@hometrans/migration-rules
+[2026-11-30T15:11:43.908] [INFO] [35254] [HomeCheck] - [ExtRuleSetLoader] Found ruleMeta.json at /var/folders/local/temp/T/hometrans-homecheck/0819bec32d11/round_1/ext/node_modules/@hometrans/migration-rules/config/ruleMeta.json
+[2026-11-30T15:11:43.908] [INFO] [35254] [HomeCheck] - [UnifiedRuleRegistry] Loaded ruleSet: 457 rules registered (lazy)
+[2026-11-30T15:11:43.908] [INFO] [35254] [HomeCheck] - [ExtRuleSetLoader] Loaded external ruleSet '@hometrans/migration-rules' from /var/folders/local/temp/T/hometrans-homecheck/0819bec32d11/round_1/ext/node_modules/@hometrans/migration-rules/config/ruleSet.json, checkerBaseDir=/var/folders/local/temp/T/hometrans-homecheck/0819bec32d11/round_1/ext/node_modules/@hometrans/migration-rules/lib, ruleMeta=enabled
+[2026-11-30T15:11:43.908] [INFO] [35254] [HomeCheck] - [HomecheckEngine] Ext rule sets loaded
+[2026-11-30T15:11:43.926] [INFO] [35254] [HomeCheck] - [FileRuleMapper] FileRuleMapping: 43 files with applicable rules
+[2026-11-30T15:11:43.926] [INFO] [35254] [HomeCheck] - [HomecheckEngine] Setup done.
+[2026-11-30T15:11:43.929] [INFO] [35254] [HomeCheck] - [SceneBuilder] SceneConfig built
+[2026-11-30T15:11:45.686] [INFO] [35254] [HomeCheck] - [SceneBuilder] Scene built
+[2026-11-30T15:11:45.838] [INFO] [35254] [HomeCheck] - [SceneBuilder] Type inference completed
+[2026-11-30T15:11:45.867] [INFO] [35254] [HomeCheck] - [SceneBuilder] CallGraph built
+[2026-11-30T15:11:45.868] [INFO] [35254] [HomeCheck] - [HomecheckEngine] Scene built (CallGraph registered)
+[2026-11-30T15:11:45.868] [INFO] [35254] [HomeCheck] - [HomecheckEngine] ViewTree eager build skipped (lazy mode)
+[2026-11-30T15:11:45.868] [INFO] [35254] [HomeCheck] - [CheckerScheduler] Scheduled: 43 file units
+[2026-11-30T15:11:45.868] [INFO] [35254] [HomeCheck] - [HomecheckEngine] Scheduled
+[2026-11-30T15:11:45.868] [INFO] [35254] [HomeCheck] - [HomecheckEngine] Scene prepared.
+[2026-11-30T15:11:46.184] [ERROR] [35254] [HomeCheck] - [ReasonsForUserGrantCheck] Invalid requestPermissions
+[2026-11-30T15:11:46.184] [ERROR] [35254] [HomeCheck] - [ReasonsForUserGrantCheck] Invalid requestPermissions
+[2026-11-30T15:11:46.184] [ERROR] [35254] [HomeCheck] - [ReasonsForUserGrantCheck] Invalid requestPermissions
+[2026-11-30T15:11:46.185] [ERROR] [35254] [HomeCheck] - [ReasonsForUserGrantCheck] Invalid requestPermissions
+[2026-11-30T15:11:46.199] [INFO] [35254] [HomeCheck] - [RequestUserAuthorizationSecondTimeCheck] RequestUserAuthorizationSecondTimeCheck: found 0 unique permissions, 0 are user_grant sensitive permissions.
+[2026-11-30T15:11:46.212] [INFO] [35254] [HomeCheck] - [PasteBoardForUserGrantCheck] check: READ_PASTEBOARD not declared, skip.
+[2026-11-30T15:11:46.241] [INFO] [35254] [HomeCheck] - [HomecheckEngine] Execution done. Scene released (post-processing decoupled).
+[2026-11-30T15:11:46.241] [INFO] [35254] [HomeCheck] - [Disable] DisableFilter: 4 files, after filter: 4 files with issues
+[2026-11-30T15:11:46.241] [INFO] [35254] [HomeCheck] - [HomecheckEngine] Disable filter done.
+[2026-11-30T15:11:46.241] [INFO] [35254] [HomeCheck] - [HomecheckEngine] Fix disabled; reports assembled (no fix applied).
+[2026-11-30T15:11:46.242] [INFO] [35254] [HomeCheck] - [Reporter] Report written to /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/homecheck/round_1/report/HomecheckReport.json
+[2026-11-30T15:11:46.242] [INFO] [35254] [HomeCheck] - [HomecheckEngine] Report written.
+[2026-11-30T15:11:46.243] [INFO] [35254] [HomeCheck] - [HomecheckEngine] HomeCheck completed.
+[2026-12-02T13:55:05.947] [INFO] [50378] [HomeCheck] - [CLI] CLI options: --projectConfigPath /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/homecheck/round_1/projectConfig.json --ruleConfigPath /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/homecheck/round_1/ruleConfig.json --logPath /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/homecheck/round_1/HomeCheck.log --logLevel info
+[2026-12-02T13:55:05.953] [INFO] [50378] [HomeCheck] - [HomecheckEngine] HomeCheck started.
+[2026-12-02T13:55:05.956] [INFO] [50378] [HomeCheck] - [ProjectConfigParser] Project config loaded from /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/homecheck/round_1/projectConfig.json
+[2026-12-02T13:55:05.962] [INFO] [50378] [HomeCheck] - [UnifiedRuleRegistry] Loaded ruleMeta from /Volumes/AndroidDev/Tooling/global/lib/node_modules/homecheck/config/ruleMeta.json
+[2026-12-02T13:55:05.963] [INFO] [50378] [HomeCheck] - [UnifiedRuleRegistry] Loaded ruleSet: 454 rules registered (lazy)
+[2026-12-02T13:55:05.963] [INFO] [50378] [HomeCheck] - [ExtRuleSetLoader] Installing ext ruleSets [@hometrans/migration-rules] in one npm invocation under /var/folders/local/temp/T/hometrans-homecheck/661d481472a4/round_1/ext
+[2026-12-02T13:55:06.394] [INFO] [50378] [HomeCheck] - [ExtRuleSetLoader] Installed '@hometrans/migration-rules' to /var/folders/local/temp/T/hometrans-homecheck/661d481472a4/round_1/ext/node_modules/@hometrans/migration-rules
+[2026-12-02T13:55:06.396] [INFO] [50378] [HomeCheck] - [ExtRuleSetLoader] Found ruleMeta.json at /var/folders/local/temp/T/hometrans-homecheck/661d481472a4/round_1/ext/node_modules/@hometrans/migration-rules/config/ruleMeta.json
+[2026-12-02T13:55:06.397] [INFO] [50378] [HomeCheck] - [UnifiedRuleRegistry] Loaded ruleSet: 457 rules registered (lazy)
+[2026-12-02T13:55:06.397] [INFO] [50378] [HomeCheck] - [ExtRuleSetLoader] Loaded external ruleSet '@hometrans/migration-rules' from /var/folders/local/temp/T/hometrans-homecheck/661d481472a4/round_1/ext/node_modules/@hometrans/migration-rules/config/ruleSet.json, checkerBaseDir=/var/folders/local/temp/T/hometrans-homecheck/661d481472a4/round_1/ext/node_modules/@hometrans/migration-rules/lib, ruleMeta=enabled
+[2026-12-02T13:55:06.397] [INFO] [50378] [HomeCheck] - [HomecheckEngine] Ext rule sets loaded
+[2026-12-02T13:55:06.422] [INFO] [50378] [HomeCheck] - [FileRuleMapper] FileRuleMapping: 43 files with applicable rules
+[2026-12-02T13:55:06.423] [INFO] [50378] [HomeCheck] - [HomecheckEngine] Setup done.
+[2026-12-02T13:55:06.426] [INFO] [50378] [HomeCheck] - [SceneBuilder] SceneConfig built
+[2026-12-02T13:55:08.263] [INFO] [50378] [HomeCheck] - [SceneBuilder] Scene built
+[2026-12-02T13:55:08.419] [INFO] [50378] [HomeCheck] - [SceneBuilder] Type inference completed
+[2026-12-02T13:55:08.451] [INFO] [50378] [HomeCheck] - [SceneBuilder] CallGraph built
+[2026-12-02T13:55:08.451] [INFO] [50378] [HomeCheck] - [HomecheckEngine] Scene built (CallGraph registered)
+[2026-12-02T13:55:08.451] [INFO] [50378] [HomeCheck] - [HomecheckEngine] ViewTree eager build skipped (lazy mode)
+[2026-12-02T13:55:08.451] [INFO] [50378] [HomeCheck] - [CheckerScheduler] Scheduled: 43 file units
+[2026-12-02T13:55:08.452] [INFO] [50378] [HomeCheck] - [HomecheckEngine] Scheduled
+[2026-12-02T13:55:08.452] [INFO] [50378] [HomeCheck] - [HomecheckEngine] Scene prepared.
+[2026-12-02T13:55:08.785] [ERROR] [50378] [HomeCheck] - [ReasonsForUserGrantCheck] Invalid requestPermissions
+[2026-12-02T13:55:08.786] [ERROR] [50378] [HomeCheck] - [ReasonsForUserGrantCheck] Invalid requestPermissions
+[2026-12-02T13:55:08.786] [ERROR] [50378] [HomeCheck] - [ReasonsForUserGrantCheck] Invalid requestPermissions
+[2026-12-02T13:55:08.786] [ERROR] [50378] [HomeCheck] - [ReasonsForUserGrantCheck] Invalid requestPermissions
+[2026-12-02T13:55:08.801] [INFO] [50378] [HomeCheck] - [RequestUserAuthorizationSecondTimeCheck] RequestUserAuthorizationSecondTimeCheck: found 0 unique permissions, 0 are user_grant sensitive permissions.
+[2026-12-02T13:55:08.814] [INFO] [50378] [HomeCheck] - [PasteBoardForUserGrantCheck] check: READ_PASTEBOARD not declared, skip.
+[2026-12-02T13:55:08.839] [INFO] [50378] [HomeCheck] - [HomecheckEngine] Execution done. Scene released (post-processing decoupled).
+[2026-12-02T13:55:08.840] [INFO] [50378] [HomeCheck] - [Disable] DisableFilter: 4 files, after filter: 4 files with issues
+[2026-12-02T13:55:08.840] [INFO] [50378] [HomeCheck] - [HomecheckEngine] Disable filter done.
+[2026-12-02T13:55:08.840] [INFO] [50378] [HomeCheck] - [HomecheckEngine] Fix disabled; reports assembled (no fix applied).
+[2026-12-02T13:55:08.841] [INFO] [50378] [HomeCheck] - [Reporter] Report written to /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/homecheck/round_1/report/HomecheckReport.json
+[2026-12-02T13:55:08.841] [INFO] [50378] [HomeCheck] - [HomecheckEngine] Report written.
+[2026-12-02T13:55:08.842] [INFO] [50378] [HomeCheck] - [HomecheckEngine] HomeCheck completed.

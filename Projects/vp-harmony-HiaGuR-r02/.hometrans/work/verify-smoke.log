@@ -1,0 +1,12 @@
+Ensure the project source is trusted before proceeding.
+Auto-selected module: vpworkbench
+Auto-selected device: Mate 80 Pro (127.0.0.1:5555)
+
+Installing artifacts to device 127.0.0.1:5555...
+Launching com.example.vpharmonyhiagurr02/ApplicationAbility...
+
+Application 'com.example.vpharmonyhiagurr02': start ability successfully.
+Smoke: PASS
+
+New cli version 1.3.13-alpha available, run `devecocli update` to update
+New docs version 1.3.13-alpha available, run `devecocli docs update` to upgrade

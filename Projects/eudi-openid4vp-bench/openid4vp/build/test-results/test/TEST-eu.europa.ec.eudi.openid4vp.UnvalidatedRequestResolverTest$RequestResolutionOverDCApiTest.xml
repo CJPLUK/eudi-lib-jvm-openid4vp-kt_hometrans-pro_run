@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="when authorization request comes through DC API channel" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-11-30T12:36:06.341Z" hostname="local-user" time="0.856">
+  <properties/>
+  <testcase name="nonce is mandatory to exist()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverDCApiTest" time="0.005"/>
+  <testcase name="if request is signed, caller info's origin must be one of the expected_origins()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverDCApiTest" time="0.011"/>
+  <testcase name="if request is multi-signed, if no matching client authentication present, resolution fails()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverDCApiTest" time="0.012"/>
+  <testcase name="verifier attestations are parsed correctly()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverDCApiTest" time="0.006"/>
+  <testcase name="if request is multi-signed, client in resolved request object must match wallet's configuration()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverDCApiTest" time="0.011"/>
+  <testcase name="when request is of JWS compact serialization form, it is parsed properly()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverDCApiTest" time="0.004"/>
+  <testcase name="client_id is not mandatory to exist in unsigned request over DC API()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverDCApiTest" time="0.003"/>
+  <testcase name="if exchange protocol is not supported, resolution fails()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverDCApiTest" time="0.002"/>
+  <testcase name="if request is signed and expected_origins is missing, fail resolution with MissingExpectedOrigins()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverDCApiTest" time="0.004"/>
+  <testcase name="response_mode must be dc_api or dc_api jwt()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverDCApiTest" time="0.002"/>
+  <testcase name="and no presentation query passed, resolution fails()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverDCApiTest" time="0.002"/>
+  <testcase name="if request is multi-signed, if no matching expected origin present, resolution fails()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverDCApiTest" time="0.003"/>
+  <testcase name="client_id is ignored if provided in unsigned request()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverDCApiTest" time="0.002"/>
+  <testcase name="if response_mode is dc_api jwt, client metadata must be included in request()" classname="eu.europa.ec.eudi.openid4vp.UnvalidatedRequestResolverTest$RequestResolutionOverDCApiTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

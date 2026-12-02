@@ -1,0 +1,10 @@
+{
+  "attempt_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8:review.ui_batch:1",
+  "status": "done",
+  "evidence": {
+    "gate": "ui_batch",
+    "confirmed_by": "auto",
+    "upstream_failed": true,
+    "output": "[OK] Wrote UI-batch checkpoint (ui_status=failed): /Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/app-migrate/checkpoints/ui-batch-reviewed.ok (page progress: unavailable (batch_progress.json has no pages records))"
+  }
+}

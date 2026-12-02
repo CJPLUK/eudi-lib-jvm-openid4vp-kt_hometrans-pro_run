@@ -1,0 +1,39 @@
+{
+  "protocol": "openid4vp",
+  "application_id": "eu.eudi.bench.openid4vp",
+  "app_module": ":vpapp",
+  "api_buttons": 1210,
+  "missing_bindings": [],
+  "apk": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/build/outputs/apk/debug/vpapp-debug.apk",
+  "apk_sha256": "c657907883c4579f62777fec5e329347c7018809c58bf8f90ae4b7c1e971b547",
+  "apk_inventory_verified": true,
+  "unit_tests": [
+    {
+      "name": "bench.PublicApiTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0",
+      "timestamp": "2026-11-23T12:01:48.035Z",
+      "hostname": "local-user",
+      "time": "0.229"
+    }
+  ],
+  "device_tests": [
+    {
+      "name": "bench.tests.ButtonInstrumentedTest",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "3.567",
+      "timestamp": "2026-11-23T12:01:57",
+      "hostname": "localhost"
+    }
+  ],
+  "upstream": {
+    "url": "https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-openid4vp-kt",
+    "commit": "6b62c5c1bba402ee51bf1f6f1ddbe084e5b6c546"
+  },
+  "source_monorepo_preserved": "/Volumes/AndroidDev/Projects/eudi-bench"
+}

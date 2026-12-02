@@ -1,0 +1,550 @@
+# openid4vp/build.gradle.kts
+	Meta
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::InvalidUseOfBothRequestAndRequestUri
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::InvalidRequestUriMethod
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MissingResponseType
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MissingQuerySource
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MultipleQuerySources
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::InvalidClientId
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::UnsupportedQueryFormats
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::InvalidRedirectUri
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MissingRedirectUri
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MissingResponseUri
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::InvalidResponseUri
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::ResponseUriMustNotBeProvided
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::RedirectUriMustNotBeProvided
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MissingNonce
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MissingScope
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MissingClientId
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::UnsupportedClientIdPrefix
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MissingClientMetadataJwks
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::IdTokenSigningAlgMissing
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::IdTokenEncryptionAlgMissing
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::IdTokenEncryptionMethodMissing
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MissingExpectedOrigins
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::UnexpectedOrigin
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MultiSignedRequestsNotSupported
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::NoMatchingClientPrefixInMultiSignedRequest
+	eu.europa.ec.eudi.openid4vp::ResolutionError::ClientVpFormatsNotSupportedFromWallet
+	eu.europa.ec.eudi.openid4vp::ResolutionError::UnsupportedDcApiExchangeProtocol
+	eu.europa.ec.eudi.openid4vp::AuthorizationPolicyValidationError::AuthorizationPolicyApplicableOnlyForX509HashClient
+	eu.europa.ec.eudi.openid4vp::AuthorizationPolicyValidationError::MissingRequiredRegistrationCertificate
+	eu.europa.ec.eudi.openid4vp::AuthorizationPolicyValidationError::MultipleRegistrationCertificates
+	X509Certificate::legalName
+	JsonObject::hashAlgorithms
+	eu.europa.ec.eudi.openid4vp::TransactionData::SdJwtVc::invoke
+	eu.europa.ec.eudi.openid4vp::TransactionData::MsoMdoc::invoke
+	eu.europa.ec.eudi.openid4vp::VerifierInfo::Attestation::Format::toString
+	eu.europa.ec.eudi.openid4vp::VerifierInfo::Attestation::Data::toString
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::InvalidUseOfBothRequestAndRequestUri::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::InvalidRequestUriMethod::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MissingResponseType::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MissingQuerySource::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MultipleQuerySources::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::InvalidClientId::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::UnsupportedQueryFormats::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::InvalidRedirectUri::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MissingRedirectUri::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MissingResponseUri::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::InvalidResponseUri::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::ResponseUriMustNotBeProvided::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::RedirectUriMustNotBeProvided::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MissingNonce::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MissingScope::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MissingClientId::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::UnsupportedClientIdPrefix::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MissingClientMetadataJwks::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::IdTokenSigningAlgMissing::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::IdTokenEncryptionAlgMissing::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::IdTokenEncryptionMethodMissing::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MissingExpectedOrigins::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::UnexpectedOrigin::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::MultiSignedRequestsNotSupported::readResolve
+	eu.europa.ec.eudi.openid4vp::RequestValidationError::NoMatchingClientPrefixInMultiSignedRequest::readResolve
+	eu.europa.ec.eudi.openid4vp::ResolutionError::ClientVpFormatsNotSupportedFromWallet::readResolve
+	eu.europa.ec.eudi.openid4vp::ResolutionError::UnsupportedDcApiExchangeProtocol::readResolve
+	eu.europa.ec.eudi.openid4vp::AuthorizationPolicyValidationError::AuthorizationPolicyApplicableOnlyForX509HashClient::readResolve
+	eu.europa.ec.eudi.openid4vp::AuthorizationPolicyValidationError::MissingRequiredRegistrationCertificate::readResolve
+	eu.europa.ec.eudi.openid4vp::AuthorizationPolicyValidationError::MultipleRegistrationCertificates::readResolve
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt
+	eu.europa.ec.eudi.openid4vp::SupportedClientIdPrefix::Preregistered
+	eu.europa.ec.eudi.openid4vp::SupportedClientIdPrefix::RedirectUri
+	eu.europa.ec.eudi.openid4vp::SupportedClientIdPrefix::DecentralizedIdentifier
+	eu.europa.ec.eudi.openid4vp::SupportedClientIdPrefix::VerifierAttestation
+	eu.europa.ec.eudi.openid4vp::SupportedClientIdPrefix::X509SanDns
+	eu.europa.ec.eudi.openid4vp::SupportedClientIdPrefix::X509Hash
+	eu.europa.ec.eudi.openid4vp::SupportedTransactionDataType::SdJwtVc
+	eu.europa.ec.eudi.openid4vp::SupportedTransactionDataType::MsoMdoc
+	eu.europa.ec.eudi.openid4vp::ResponseEncryptionConfiguration::NotSupported
+	eu.europa.ec.eudi.openid4vp::NonceOption::DoNotUse
+	eu.europa.ec.eudi.openid4vp::EncryptionRequirement::NotRequired
+	eu.europa.ec.eudi.openid4vp::SupportedRequestUriMethods::Get
+	eu.europa.ec.eudi.openid4vp::MultiSignedRequestsPolicy::NotSupported
+	eu.europa.ec.eudi.openid4vp::EncryptionRequirement::NotRequired::readResolve
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Format.kt
+	eu.europa.ec.eudi.openid4vp::Format::toString
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/OpenId4Vp.kt
+	eu.europa.ec.eudi.openid4vp::OpenId4Vp::OverRedirects
+	eu.europa.ec.eudi.openid4vp::OpenId4Vp::OverDcAPI
+	eu.europa.ec.eudi.openid4vp::OpenId4Vp::overRedirects::resolveRequestUri
+	eu.europa.ec.eudi.openid4vp::OpenId4Vp::overDcApi::resolveRequestObject
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/ResponseDispatching.kt
+	eu.europa.ec.eudi.openid4vp::Consensus::NegativeConsensus
+	eu.europa.ec.eudi.openid4vp::Consensus::NegativeConsensus::readResolve
+	eu.europa.ec.eudi.openid4vp::DCApiResponseBuilder::assembleResponse
+	eu.europa.ec.eudi.openid4vp::DCApiResponseBuilder::assembleErrorResponse
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt
+	eu.europa.ec.eudi.openid4vp::ETSI119472Part2
+	eu.europa.ec.eudi.openid4vp::ETSI119475
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt
+	eu.europa.ec.eudi.openid4vp::ResponseMode::DCApi
+	eu.europa.ec.eudi.openid4vp::ResponseMode::DCApiJwt
+	eu.europa.ec.eudi.openid4vp::VpFormatsSupported::MsoMdoc
+	eu.europa.ec.eudi.openid4vp::ResponseMode::DCApi::readResolve
+	eu.europa.ec.eudi.openid4vp::ResponseMode::DCApiJwt::readResolve
+	eu.europa.ec.eudi.openid4vp::HashAlgorithm::toString
+	eu.europa.ec.eudi.openid4vp::TransactionDataType::toString
+	eu.europa.ec.eudi.openid4vp::CoseAlgorithm::toString
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt
+	eu.europa.ec.eudi.openid4vp.dcql::ClaimPathElement::AllArrayElements
+	eu.europa.ec.eudi.openid4vp.dcql::ClaimPath::toString
+	eu.europa.ec.eudi.openid4vp.dcql::ClaimPath::plus
+	eu.europa.ec.eudi.openid4vp.dcql::ClaimPath::plus
+	eu.europa.ec.eudi.openid4vp.dcql::ClaimPath::contains
+	eu.europa.ec.eudi.openid4vp.dcql::ClaimPath::allArrayElements
+	eu.europa.ec.eudi.openid4vp.dcql::ClaimPath::arrayElement
+	eu.europa.ec.eudi.openid4vp.dcql::ClaimPath::parent
+	eu.europa.ec.eudi.openid4vp.dcql::ClaimPath::component1
+	eu.europa.ec.eudi.openid4vp.dcql::ClaimPath::component2
+	eu.europa.ec.eudi.openid4vp.dcql::ClaimPath::claim
+	eu.europa.ec.eudi.openid4vp.dcql::ClaimPathElement::AllArrayElements::toString
+	eu.europa.ec.eudi.openid4vp.dcql::ClaimPathElement::ArrayElement::toString
+	eu.europa.ec.eudi.openid4vp.dcql::ClaimPathElement::Claim::toString
+	eu.europa.ec.eudi.openid4vp.dcql::ClaimPathElement::contains
+	ClaimPathElement::toJson
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQL.kt
+	eu.europa.ec.eudi.openid4vp.dcql::DCQLId
+	eu.europa.ec.eudi.openid4vp.dcql::metaAs
+	eu.europa.ec.eudi.openid4vp.dcql::Credentials::toString
+	eu.europa.ec.eudi.openid4vp.dcql::Credentials::invoke
+	eu.europa.ec.eudi.openid4vp.dcql::CredentialSets::toString
+	eu.europa.ec.eudi.openid4vp.dcql::CredentialSets::invoke
+	eu.europa.ec.eudi.openid4vp.dcql::TrustedAuthorityType::toString
+	eu.europa.ec.eudi.openid4vp.dcql::TrustedAuthority::authorityKeyIdentifiers
+	eu.europa.ec.eudi.openid4vp.dcql::TrustedAuthority::trustedLists
+	eu.europa.ec.eudi.openid4vp.dcql::TrustedAuthority::federatedEntities
+	eu.europa.ec.eudi.openid4vp.dcql::QueryId::toString
+	List::ensureValid
+	List::ensureValid
+	eu.europa.ec.eudi.openid4vp.dcql::CredentialQueryIds::toString
+	List::ensureValid
+	eu.europa.ec.eudi.openid4vp.dcql::ClaimId::toString
+	eu.europa.ec.eudi.openid4vp.dcql::MsoMdocDocType::toString
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/DID.kt
+	eu.europa.ec.eudi.openid4vp.internal::DID::toString
+	eu.europa.ec.eudi.openid4vp.internal::DID::parse
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/JWSAlgorithmSerializer.kt
+	eu.europa.ec.eudi.openid4vp.internal::JWSAlgorithmSerializer::serialize
+	eu.europa.ec.eudi.openid4vp.internal::JWSAlgorithmSerializer::deserialize
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/Json.kt
+	Map::toJsonObject
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/RFC7515Spec.kt
+	eu.europa.ec.eudi.openid4vp.internal::JwsJson::General
+	eu.europa.ec.eudi.openid4vp.internal::JwsJsonSerializer
+	eu.europa.ec.eudi.openid4vp.internal::Base64UrlNoPaddingSerializer
+	eu.europa.ec.eudi.openid4vp.internal::JwsJsonSerializer::selectDeserializer
+	eu.europa.ec.eudi.openid4vp.internal::Base64UrlNoPaddingSerializer::deserialize
+	eu.europa.ec.eudi.openid4vp.internal::Base64UrlNoPaddingSerializer::serialize
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/X509SubjectAlternativeName.kt
+	X509Certificate::sanOfUniformResourceIdentifier
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/AuthorizationRequest.kt
+	eu.europa.ec.eudi.openid4vp.internal.request::ReceivedRequest::Signed::invoke
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt
+	eu.europa.ec.eudi.openid4vp.internal.request::resolveCommonGround
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverDCApi.kt
+	eu.europa.ec.eudi.openid4vp.internal.request::DefaultRequestResolverOverDCApi::invoke
+	DCApiExchangeProtocol::assertMatches
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt
+	eu.europa.ec.eudi.openid4vp.internal.request::dispatchErrorDetailsOrNull
+	eu.europa.ec.eudi.openid4vp.internal.request::TransactionDataTO::toString
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RegistrationCertificatePolicyEvaluator.kt
+	eu.europa.ec.eudi.openid4vp.internal.request::invoke
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt
+	eu.europa.ec.eudi.openid4vp.internal.request::AuthenticatedClient::Preregistered
+	eu.europa.ec.eudi.openid4vp.internal.request::AuthenticatedClient::RedirectUri
+	eu.europa.ec.eudi.openid4vp.internal.request::AuthenticatedClient::DecentralizedIdentifier
+	eu.europa.ec.eudi.openid4vp.internal.request::AuthenticatedClient::VerifierAttestation
+	eu.europa.ec.eudi.openid4vp.internal.request::AuthenticatedClient::X509SanDns
+	eu.europa.ec.eudi.openid4vp.internal.request::AuthenticatedClient::X509Hash
+	eu.europa.ec.eudi.openid4vp.internal.request::AuthenticatedClient::Origin
+	eu.europa.ec.eudi.openid4vp.internal.request::RequestAuthenticator::invoke
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt
+	eu.europa.ec.eudi.openid4vp.internal.response::AuthorizationResponsePayload::Success
+	eu.europa.ec.eudi.openid4vp.internal.response::AuthorizationResponsePayload::NoConsensusResponseData
+	eu.europa.ec.eudi.openid4vp.internal.response::AuthorizationResponsePayload::InvalidRequest
+	eu.europa.ec.eudi.openid4vp.internal.response::AuthorizationResponse::DirectPost
+	eu.europa.ec.eudi.openid4vp.internal.response::AuthorizationResponse::DirectPostJwt
+	eu.europa.ec.eudi.openid4vp.internal.response::AuthorizationResponse::Query
+	eu.europa.ec.eudi.openid4vp.internal.response::AuthorizationResponse::QueryJwt
+	eu.europa.ec.eudi.openid4vp.internal.response::AuthorizationResponse::Fragment
+	eu.europa.ec.eudi.openid4vp.internal.response::AuthorizationResponse::FragmentJwt
+	ResolvedRequestObject::responseWith
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt
+	eu.europa.ec.eudi.openid4vp.internal.response::DirectPostForm
+	eu.europa.ec.eudi.openid4vp.internal.response::DirectPostJwtForm
+	QueryJwt::encodeRedirectURI
+	FragmentJwt::encodeRedirectURI
+# openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt
+	eu.europa.ec.eudi.openid4vp.internal.response::JwtPayloadFactory
+# openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/ClientTest.kt
+	eu.europa.ec.eudi.openid4vp::ClientTest
+	eu.europa.ec.eudi.openid4vp::ClientTest::`legal name`
+# openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/ConfigTests.kt
+	eu.europa.ec.eudi.openid4vp::ConfigTests
+	eu.europa.ec.eudi.openid4vp::ConfigTests::`SupportedVpFormats requires at least one SupportedVpFormat`
+	eu.europa.ec.eudi.openid4vp::ConfigTests::`if jar config for multi-signed requests is MultiSignedRequestsPolicy_ExpectPrefix it must include a supported scheme`
+	eu.europa.ec.eudi.openid4vp::ConfigTests::`if pre-registered client's jar config contains private keys configuration fails`
+	eu.europa.ec.eudi.openid4vp::ConfigTests::`SignedRequestConfiguration clockSkew must not exceed 60 seconds`
+	eu.europa.ec.eudi.openid4vp::ConfigTests::`VerifierAttestation clockSkew must not exceed 60 seconds`
+	eu.europa.ec.eudi.openid4vp::ConfigTests::`ResponseEncryptionConfiguration_Supported rejects RSA1_5`
+	eu.europa.ec.eudi.openid4vp::ConfigTests::`ResponseEncryptionConfiguration_Supported rejects RSA_OAEP`
+	eu.europa.ec.eudi.openid4vp::ConfigTests::`ResponseEncryptionConfiguration_Supported accepts RSA_OAEP_256`
+	eu.europa.ec.eudi.openid4vp::ConfigTests::`ResponseEncryptionConfiguration_Supported accepts ECDH_ES`
+	eu.europa.ec.eudi.openid4vp::ConfigTests::`ResponseEncryptionConfiguration_Supported rejects empty algorithms`
+	eu.europa.ec.eudi.openid4vp::ConfigTests::`ResponseEncryptionConfiguration_Supported rejects empty methods`
+	eu.europa.ec.eudi.openid4vp::ConfigTests::`fails when using request uri method post, wallet metadata, and no issuer`
+# openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/Example.kt
+	eu.europa.ec.eudi.openid4vp::WalletResponse
+	eu.europa.ec.eudi.openid4vp::main
+# openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/HttpClient.kt
+	eu.europa.ec.eudi.openid4vp::SslSettings
+	eu.europa.ec.eudi.openid4vp::createHttpClient
+# openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/TestUtilities.kt
+	eu.europa.ec.eudi.openid4vp::TestUtilities
+	eu.europa.ec.eudi.openid4vp::validateChain
+# openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/TransactionDataTest.kt.kt
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest::setup
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest::teardown
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest::`if transaction_data contains non base64url encoded values, resolution fails`
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest::`if transaction_data contains non JsonObject values, resolution fails`
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest::`if transaction_data contains no type, resolution fails`
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest::`if transaction_data contains non-string type, resolution fails`
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest::`if transaction_data contains unsupported type, resolution fails`
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest::`if transaction_data contains no credential_ids, resolution fails`
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest::`if transaction_data contains non-string credential_ids, resolution fails`
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest::`if transaction_data contains credential_ids that don't match inputdescriptor ids, resolution fails`
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest::`if transaction_data contains credential_ids that don't match query ids, resolution fails`
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest::`if transaction_data contains credential_ids that have different format, resolution fails`
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest::`if transaction_data contains non-list transaction_data_hashes_alg, resolution fails`
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest::`if transaction_data contains non-string transaction_data_hashes_alg, resolution fails`
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest::`if transaction_data contains unsupported transaction_data_hashes_alg, resolution fails`
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest::`if transaction_data is valid, when using dcql, resolution succeeds`
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest::`if transaction_data is valid, resolution succeeds`
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest::`if transaction_data is valid, and contains no transaction_data_hashes_alg, resolution succeeds`
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest::`if transaction_data is valid, and contains transaction_data_hashes_alg without sha-256, resolution succeeds`
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest::`if sd-jwt-vc transaction_data type is not supported, resolution fails`
+	eu.europa.ec.eudi.openid4vp::TransactionDataTest::`if mso-mdoc transaction_data type is not supported, resolution fails`
+# openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/UnvalidatedRequestResolverTest.kt
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverDCApiTest
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::setup
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::teardown
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`vp token auth request`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`if response_mode does not require encryption, related client_metadata are not mandatory to be provided`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`JAR auth request, request passed as JWT, verified with pre-registered client prefix`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`JAR auth request, request passed as JWT, verified with x509_san_dns prefix`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`JAR auth request, request passed as JWT, verified with x509_hash prefix`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`invalid client metadata - no vp_formats`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`if no common ground on wallet and verifier vp_formats resolution fails with ClientVpFormatsNotSupportedFromWallet`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`if no common ground between wallet and verifier on non query requested vp_formats resolution succeeds`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`if no client metadata provided no vpFormats are included in the resolved authorization request`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`common ground on dc+sd-jwt vp_format includes only common algorithms`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`common ground on msoMdoc vp_format includes only common algorithms`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`response type provided is miss-spelled`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`nonce validation`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`if client_id is missing reject the request`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`error dispatch with non-HTTPS response_uri should be non-dispatchable`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`error dispatch with non-HTTPS redirect_uri should be non-dispatchable`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`error dispatch with both redirect_uri and response_uri should be non-dispatchable`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`error dispatch with valid HTTPS URI should be dispatchable under AllClients policy`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`error dispatch with client URI mismatch should be non-dispatchable`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`resolution success with client id prefix redirect_uri, response mode fragment and no redirect_uri`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`resolution failure with client id prefix redirect_uri, response mode fragment and redirect_uri mismatch`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`resolution success with client id prefix redirect_uri, response mode direct_post and no response_uri`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverRedirectsTest::`resolution failure with client id prefix redirect_uri, response mode direct_post and response_uri mismatch`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverDCApiTest::`nonce is mandatory to exist`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverDCApiTest::`response_mode must be dc_api or dc_api jwt`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverDCApiTest::`and no presentation query passed, resolution fails`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverDCApiTest::`if response_mode is dc_api jwt, client metadata must be included in request`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverDCApiTest::`if exchange protocol is not supported, resolution fails`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverDCApiTest::`client_id is ignored if provided in unsigned request`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverDCApiTest::`client_id is not mandatory to exist in unsigned request over DC API`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverDCApiTest::`verifier attestations are parsed correctly`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverDCApiTest::`when request is of JWS compact serialization form, it is parsed properly`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverDCApiTest::`if request is signed and expected_origins is missing, fail resolution with MissingExpectedOrigins`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverDCApiTest::`if request is signed, caller info's origin must be one of the expected_origins`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverDCApiTest::`if request is multi-signed, client in resolved request object must match wallet's configuration`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverDCApiTest::`if request is multi-signed, if no matching client authentication present, resolution fails`
+	eu.europa.ec.eudi.openid4vp::UnvalidatedRequestResolverTest::RequestResolutionOverDCApiTest::`if request is multi-signed, if no matching expected origin present, resolution fails`
+# openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/VerifierInfoTest.kt
+	eu.europa.ec.eudi.openid4vp::VerifierInfoTest
+	eu.europa.ec.eudi.openid4vp::VerifierInfoTest::testParsing
+# openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/WrprcTest.kt
+	eu.europa.ec.eudi.openid4vp::WrprcTest
+	eu.europa.ec.eudi.openid4vp::WrprcTest::WrpRcVerificationRedirectsTest
+	eu.europa.ec.eudi.openid4vp::WrprcTest::WrpRcVerificationDCApiTest
+	eu.europa.ec.eudi.openid4vp::toVerifierInfoTO
+	eu.europa.ec.eudi.openid4vp::WrprcTest::WrpRcVerificationRedirectsTest::setup
+	eu.europa.ec.eudi.openid4vp::WrprcTest::WrpRcVerificationRedirectsTest::teardown
+	eu.europa.ec.eudi.openid4vp::WrprcTest::WrpRcVerificationRedirectsTest::`and registration policy is not set, requests without WRPRC can be resolved`
+	eu.europa.ec.eudi.openid4vp::WrprcTest::WrpRcVerificationRedirectsTest::`and registration policy is set, requests without WRPRC cannot be resolved`
+	eu.europa.ec.eudi.openid4vp::WrprcTest::WrpRcVerificationRedirectsTest::`and wrprc policy evaluation has violation warnings, resolution succeeds and warnings are reflected in Resolution`
+	eu.europa.ec.eudi.openid4vp::WrprcTest::WrpRcVerificationRedirectsTest::`and wrprc policy evaluation fails, resolution fails with AuthorizationPolicyNotMet`
+	eu.europa.ec.eudi.openid4vp::WrprcTest::WrpRcVerificationDCApiTest::`and registration policy is not set, requests without WRPRC can be resolved`
+	eu.europa.ec.eudi.openid4vp::WrprcTest::WrpRcVerificationDCApiTest::`and registration policy is set, requests without WRPRC cannot be resolved`
+	eu.europa.ec.eudi.openid4vp::WrprcTest::WrpRcVerificationDCApiTest::`and wrprc policy evaluation has violation warnings, resolution succeeds and warnings are reflected in Resolution`
+	eu.europa.ec.eudi.openid4vp::WrprcTest::WrpRcVerificationDCApiTest::`and wrprc policy evaluation fails, resolution fails with AuthorizationPolicyNotMet`
+# openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQLParseTest.kt
+	eu.europa.ec.eudi.openid4vp.dcql::DCQLParseTest
+	eu.europa.ec.eudi.openid4vp.dcql::DCQLParseTest::whenMsoMdocNamespaceMissingAnExceptionIsRaised
+	eu.europa.ec.eudi.openid4vp.dcql::DCQLParseTest::whenMsoMdocClaimNameMissingAnExceptionIsRaised
+	eu.europa.ec.eudi.openid4vp.dcql::DCQLParseTest::whenIntentToRetainIsUsedWithNonMsoMdocFormatsAnExceptionIsRaised
+	eu.europa.ec.eudi.openid4vp.dcql::DCQLParseTest::test01
+	eu.europa.ec.eudi.openid4vp.dcql::DCQLParseTest::test02
+	eu.europa.ec.eudi.openid4vp.dcql::DCQLParseTest::test03
+	eu.europa.ec.eudi.openid4vp.dcql::DCQLParseTest::test04
+	eu.europa.ec.eudi.openid4vp.dcql::DCQLParseTest::test05
+# openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/dcql/DCQLRulesTest.kt
+	eu.europa.ec.eudi.openid4vp.dcql::DCQLRulesTest
+	eu.europa.ec.eudi.openid4vp.dcql::DCQLRulesTest::credentialQueryIdMustBeNonEemptyStringAlphanumericUnderscoreOrHyphen
+	eu.europa.ec.eudi.openid4vp.dcql::DCQLRulesTest::whenCredentialsIsEmptyAnExceptionIsRaised
+	eu.europa.ec.eudi.openid4vp.dcql::DCQLRulesTest::whenCredentialsContainsEntriesWithTheSameIdAnExceptionIsRaised
+	eu.europa.ec.eudi.openid4vp.dcql::DCQLRulesTest::whenCredentialsSetIsEmptyAnExceptionIsRaised
+	eu.europa.ec.eudi.openid4vp.dcql::DCQLRulesTest::whenClaimSetsIsPresentAndAClaimHasNoIdAnExceptionIsRaised
+# openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/DIDTest.kt
+	eu.europa.ec.eudi.openid4vp.internal::DIDTest
+	eu.europa.ec.eudi.openid4vp.internal::DIDTest::`valid should DIDs should be parsed`
+	eu.europa.ec.eudi.openid4vp.internal::DIDTest::`invalid should DIDs should not be parsed`
+	eu.europa.ec.eudi.openid4vp.internal::DIDTest::`valid should DIDs should not be parsed as DIDURLs`
+	eu.europa.ec.eudi.openid4vp.internal::DIDTest::`valid should DID URLSs should be parsed as DIDURLs`
+# openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RegistrationCertificatePolicyEvaluatorTest.kt
+	eu.europa.ec.eudi.openid4vp.internal.request::RegistrationCertificatePolicyEvaluatorTest
+	eu.europa.ec.eudi.openid4vp.internal.request::RegistrationCertificatePolicyEvaluatorTest::`evaluate returns Granted when client is not X509Hash`
+	eu.europa.ec.eudi.openid4vp.internal.request::RegistrationCertificatePolicyEvaluatorTest::`evaluate throws MissingRequiredRegistrationCertificate when client is X509Hash and verifierInfo is null`
+	eu.europa.ec.eudi.openid4vp.internal.request::RegistrationCertificatePolicyEvaluatorTest::`evaluate throws MissingRequiredRegistrationCertificate when client is X509Hash and WRPRC is missing`
+	eu.europa.ec.eudi.openid4vp.internal.request::RegistrationCertificatePolicyEvaluatorTest::`evaluate throws MultipleRegistrationCertificates when more than one registration certificates are provided`
+	eu.europa.ec.eudi.openid4vp.internal.request::RegistrationCertificatePolicyEvaluatorTest::`evaluate throws MalformedRegistrationCertificate when WRPRC is passed as Attestation with credentialIds not null`
+	eu.europa.ec.eudi.openid4vp.internal.request::RegistrationCertificatePolicyEvaluatorTest::`evaluate calls policy and returns its result when everything is valid`
+# openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticatorTest.kt
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorCommonTest
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingRedirectUriTest
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingPreRegisteredClientTest
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingDIDTest
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingVerifierAttestationTest
+	eu.europa.ec.eudi.openid4vp.internal.request::RequestAuthenticatorOverDCApiTest
+	eu.europa.ec.eudi.openid4vp.internal.request::RequestAuthenticatorOverDCApiTest::AuthenticatorCommonTest
+	eu.europa.ec.eudi.openid4vp.internal.request::RequestAuthenticatorOverDCApiTest::ClientAuthenticatorMultiSignedRequestsTest
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingVerifierAttestationTest::`if JAR contains an attestation from an untrusted issuer, authentication fails`::verify
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorCommonTest::`if client_id is missing, authentication fails`
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorCommonTest::`if 'origin' is used as a client id prefix, authentication fails`
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingRedirectUriTest::`if request is not signed, authentication succeeds`
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingRedirectUriTest::`if  request is signed, authentication fails`
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingRedirectUriTest::`if  redirect_uri is insecure, authentication fails`
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingPreRegisteredClientTest::`if request is signed by a pre-registered client, authentication succeeds`
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingPreRegisteredClientTest::`if client_id contains colon char and is not one of the known prefixes, fallback to pre-registered client prefix`
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingDIDTest::`if request is not signed, authentication fails`
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingDIDTest::`if kid JOSE HEADER is missing, authentication fails`
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingDIDTest::`if kid JOSE HEADER is not a DID URL, authentication fails`
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingDIDTest::`if kid JOSE HEADER is DID URL but not a sub-resource of client_id, authentication fails`
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingDIDTest::`if kid extends victim DID identifier, authentication fails`
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingDIDTest::`if kid uses registrable name extension of victim DID, authentication fails`
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingDIDTest::`if resolution fails, authentication fails`
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingDIDTest::`if resolution succeeds, authentication succeeds`
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingVerifierAttestationTest::`if request is unsigned, authentication fails`
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingVerifierAttestationTest::`if JAR is missing the jwt JOSE header, authentication fails`
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingVerifierAttestationTest::`if JAR contains an attestation from a trusted issuer, authentication succeeds`
+	eu.europa.ec.eudi.openid4vp.internal.request::ClientAuthenticatorOverHTTPTest::ClientAuthenticatorWhenUsingVerifierAttestationTest::`if JAR contains an attestation from an untrusted issuer, authentication fails`
+	eu.europa.ec.eudi.openid4vp.internal.request::RequestAuthenticatorOverDCApiTest::AuthenticatorCommonTest::`if request is unsinged the resolved client must be Origin`
+	eu.europa.ec.eudi.openid4vp.internal.request::RequestAuthenticatorOverDCApiTest::ClientAuthenticatorMultiSignedRequestsTest::`if expected scheme is found request client is properly authenticated`
+	eu.europa.ec.eudi.openid4vp.internal.request::RequestAuthenticatorOverDCApiTest::ClientAuthenticatorMultiSignedRequestsTest::`if request expected scheme is not found in request fail`
+	eu.europa.ec.eudi.openid4vp.internal.request::RequestAuthenticatorOverDCApiTest::ClientAuthenticatorMultiSignedRequestsTest::`can create a multi-signed request`
+# openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestFetcherTest.kt
+	eu.europa.ec.eudi.openid4vp.internal.request::RequestFetcherTest
+	eu.europa.ec.eudi.openid4vp.internal.request::RequestFetcherTest::`request uri method post - fetching fails on error`
+	eu.europa.ec.eudi.openid4vp.internal.request::RequestFetcherTest::`request uri method post - fails on audience mismatch`
+	eu.europa.ec.eudi.openid4vp.internal.request::RequestFetcherTest::`request uri method post - fetch signed request object`
+	eu.europa.ec.eudi.openid4vp.internal.request::RequestFetcherTest::`request uri method post - fetch signed request object on audience mismatch with check disabled`
+	eu.europa.ec.eudi.openid4vp.internal.request::RequestFetcherTest::`request uri method post - decryption fails when jar is not encrypted with jwk in jwks`
+	eu.europa.ec.eudi.openid4vp.internal.request::RequestFetcherTest::`request uri method post - fetch encrypted and signed request object`
+# openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/WalletMetaDataTest.kt
+	eu.europa.ec.eudi.openid4vp.internal.request::WalletMetaDataTest
+	eu.europa.ec.eudi.openid4vp.internal.request::WalletMetaDataTest::`test with jar encryption`
+	eu.europa.ec.eudi.openid4vp.internal.request::WalletMetaDataTest::`test without jar encryption`
+	eu.europa.ec.eudi.openid4vp.internal.request::WalletMetaDataTest::`when clientId permits signed Request Objects, request_object_signing_alg_values_supported MUST be included`
+	eu.europa.ec.eudi.openid4vp.internal.request::WalletMetaDataTest::`when clientId does not permit signed Request Objects, request_object_signing_alg_values_supported MUST NOT be included`
+# openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponseBuilderTest.kt
+	eu.europa.ec.eudi.openid4vp.internal.response::AuthorizationResponseBuilderTest
+	JWKSet::toJsonObject
+	eu.europa.ec.eudi.openid4vp.internal.response::AuthorizationResponseBuilderTest::`when direct_post jwt, builder should return DirectPostJwt with response encryption parameters of correct type`
+# openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponseDispatcherTest.kt
+	eu.europa.ec.eudi.openid4vp.internal.response::AuthorizationResponseDispatcherTest
+	eu.europa.ec.eudi.openid4vp.internal.response::AuthorizationResponseDispatcherTest::ErrorDispatch
+	eu.europa.ec.eudi.openid4vp.internal.response::AuthorizationResponseDispatcherTest::`dispatch vp_token with direct post`
+	eu.europa.ec.eudi.openid4vp.internal.response::AuthorizationResponseDispatcherTest::ErrorDispatch::`with direct post`
+	eu.europa.ec.eudi.openid4vp.internal.response::AuthorizationResponseDispatcherTest::ErrorDispatch::`with direct post jwt`
+	eu.europa.ec.eudi.openid4vp.internal.response::AuthorizationResponseDispatcherTest::ErrorDispatch::`with query`
+	eu.europa.ec.eudi.openid4vp.internal.response::AuthorizationResponseDispatcherTest::ErrorDispatch::`with query jwt`
+	eu.europa.ec.eudi.openid4vp.internal.response::AuthorizationResponseDispatcherTest::ErrorDispatch::`with fragment`
+	eu.europa.ec.eudi.openid4vp.internal.response::AuthorizationResponseDispatcherTest::ErrorDispatch::`with fragment jwt`
+# openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::DirectPostJwtResponse
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::QueryResponse
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::FragmentResponse
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::DcApiResponse
+	JWKSet::toJsonObject
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::DirectPostJwtResponse::`client metadata does not match with wallet's supported algorithms`
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::DirectPostJwtResponse::`if response type direct_post jwt, JWE should be returned if only encryption info specified`
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::DirectPostJwtResponse::`if response direct_post jwt with encryption required, negative consensus must be dispatched in response`
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::DirectPostJwtResponse::`support vp_token with multiple verifiable presentations`
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::DirectPostJwtResponse::`support dcql vp_token`
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::DirectPostJwtResponse::`verifier rejection with redirect_uri is reported as Rejected carrying the redirect_uri`
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::DirectPostJwtResponse::`verifier rejection without redirect_uri is reported as Rejected with null redirect_uri`
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::DirectPostJwtResponse::`unencrypted errors are sent when using direct_post_jwt`
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::QueryResponse::`when no consensus, redirect_uri must contain an error query parameter`
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::QueryResponse::`when invalid request, redirect_uri must contain an error query parameter`
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::QueryResponse::`when query_jwt with encryption and negative consensus, redirect_uri must contain error ACCESS_DENIED in response`
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::QueryResponse::`unencrypted errors are sent when using query_jwt`
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::FragmentResponse::`when no consensus, fragment must contain an error`
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::FragmentResponse::`when invalid request, fragment must contain an error`
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::FragmentResponse::`when fragment_jwt with encryption and negative consensus, redirect_uri must contain ACCESS_DENIED in response`
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::FragmentResponse::`unencrypted errors are sent when using fragment_jwt`
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::DcApiResponse::`if response mode is dc_api, positive consensus is assembled as vp_token JsonObject`
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::DcApiResponse::`if response mode is dc_api jwt, positive consensus is assembled as an encrypted response embedded in JsonObject`
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::DcApiResponse::`if response dc_api, negative consensus is assembled as JsonObject`
+	eu.europa.ec.eudi.openid4vp.internal.response::DefaultDispatcherTest::DcApiResponse::`dc api errors are assembled as json objects`
+# vpapp/src/androidTest/kotlin/bench/tests/ButtonInstrumentedTest.kt
+	bench.tests::ButtonInstrumentedTest
+	bench.tests::ButtonInstrumentedTest::runFromButton::beforeTextChanged
+	bench.tests::ButtonInstrumentedTest::runFromButton::onTextChanged
+	bench.tests::ButtonInstrumentedTest::runFromButton::afterTextChanged
+	bench.tests::ButtonInstrumentedTest::everyCatalogEntryAppearsAsButton
+	bench.tests::ButtonInstrumentedTest::runButtonInvokesLibraryConstructor
+	bench.tests::ButtonInstrumentedTest::dcqlSerializerButtonRoundTripsNestedQuery
+	bench.tests::ButtonInstrumentedTest::dcqlSerializerButtonDisplaysReferenceAndSyntaxErrors
+	bench.tests::ButtonInstrumentedTest::signedDcApiButtonsValidateTrustedAndUntrustedSignatures
+	bench.tests::ButtonInstrumentedTest::startWithFreshCatalogPreferences
+	bench.tests::ButtonInstrumentedTest::restoreCatalogPreferences
+	bench.tests::ButtonInstrumentedTest::catalogRestoresSearchOnNextLaunch
+# vpapp/src/main/kotlin/Activities.kt
+	bench.openid4vp.ui::MainActivity::onCreate::beforeTextChanged
+	bench.openid4vp.ui::MainActivity::onCreate::onTextChanged
+	bench.openid4vp.ui::MainActivity::onCreate::afterTextChanged
+# vpapp/src/main/kotlin/BenchBindings0.kt
+	eu.europa.ec.eudi.openid4vp::BenchBindings0
+	eu.europa.ec.eudi.openid4vp::BenchBindings0::calls
+# vpapp/src/main/kotlin/BenchBindings1.kt
+	eu.europa.ec.eudi.openid4vp::BenchBindings1
+	eu.europa.ec.eudi.openid4vp::BenchBindings1::calls
+# vpapp/src/main/kotlin/BenchBindings10.kt
+	eu.europa.ec.eudi.openid4vp.internal::BenchBindings10
+	eu.europa.ec.eudi.openid4vp.internal::BenchBindings10::calls
+# vpapp/src/main/kotlin/BenchBindings11.kt
+	eu.europa.ec.eudi.openid4vp.internal.request::BenchBindings11
+	eu.europa.ec.eudi.openid4vp.internal.request::BenchBindings11::calls
+# vpapp/src/main/kotlin/BenchBindings2.kt
+	eu.europa.ec.eudi.openid4vp::BenchBindings2
+	eu.europa.ec.eudi.openid4vp::BenchBindings2::calls
+# vpapp/src/main/kotlin/BenchBindings3.kt
+	eu.europa.ec.eudi.openid4vp::BenchBindings3
+	eu.europa.ec.eudi.openid4vp::BenchBindings3::calls
+# vpapp/src/main/kotlin/BenchBindings4.kt
+	eu.europa.ec.eudi.openid4vp::BenchBindings4
+	eu.europa.ec.eudi.openid4vp::BenchBindings4::calls
+# vpapp/src/main/kotlin/BenchBindings5.kt
+	eu.europa.ec.eudi.openid4vp::BenchBindings5
+	eu.europa.ec.eudi.openid4vp::BenchBindings5::calls
+# vpapp/src/main/kotlin/BenchBindings6.kt
+	eu.europa.ec.eudi.openid4vp::BenchBindings6
+	eu.europa.ec.eudi.openid4vp::BenchBindings6::calls
+# vpapp/src/main/kotlin/BenchBindings7.kt
+	eu.europa.ec.eudi.openid4vp::BenchBindings7
+	eu.europa.ec.eudi.openid4vp::BenchBindings7::calls
+# vpapp/src/main/kotlin/BenchBindings8.kt
+	eu.europa.ec.eudi.openid4vp.dcql::BenchBindings8
+	eu.europa.ec.eudi.openid4vp.dcql::BenchBindings8::calls
+# vpapp/src/main/kotlin/BenchBindings9.kt
+	eu.europa.ec.eudi.openid4vp.dcql::BenchBindings9
+	eu.europa.ec.eudi.openid4vp.dcql::BenchBindings9::calls
+# vpapp/src/main/kotlin/Runtime.kt
+	bench.openid4vp.runtime::Inputs::callback
+# vpapp/src/test/kotlin/bench/ClaimBindingTests.kt
+	bench::ClaimBindingTests
+	bench::BindingSession::serializer::serialize
+	bench::BindingSession::serializer::deserialize
+	bench::BindingSession::close
+	bench::ClaimBindingTests::`openid4vp_633 openid4vp_634 openid4vp_635 openid4vp_636 openid4vp_637 openid4vp_638 openid4vp_639 openid4vp_640 openid4vp_641 openid4vp_645 openid4vp_654 openid4vp_655 exact claim path operations`
+	bench::ClaimBindingTests::`openid4vp_658 openid4vp_659 JSON shape`
+# vpapp/src/test/kotlin/bench/FixtureContracts.kt
+	bench::FixtureContracts
+	bench::FixtureContracts::verifiesBinding
+	bench::FixtureContracts::cases
+	bench::Fixtures::jwt
+# vpapp/src/test/kotlin/bench/ModelFixtures.kt
+	bench::modelFixtures
+# vpapp/src/test/kotlin/bench/P1PresentationContractsTest.kt
+	bench::P1PresentationContractsTest
+	bench::P1PresentationContractsTest::`openid4vp_43 openid4vp_44 openid4vp_45 openid4vp_54 openid4vp_61 transaction data wire and rejection`
+	bench::P1PresentationContractsTest::`openid4vp_303 openid4vp_317 openid4vp_326 openid4vp_327 openid4vp_328 openid4vp_585 encryption configuration`
+	bench::P1PresentationContractsTest::`openid4vp_330 openid4vp_353 openid4vp_383 openid4vp_405 openid4vp_406 openid4vp_412 request and wallet configuration`
+	bench::P1PresentationContractsTest::`openid4vp_674 openid4vp_685 openid4vp_698 openid4vp_721 openid4vp_723 openid4vp_728 openid4vp_736 openid4vp_745 openid4vp_759 openid4vp_760 rejects invalid DCQL`
+# vpapp/src/test/kotlin/bench/P1PresentationProtocolTest.kt
+	bench::P1PresentationProtocolTest
+	bench::P1PresentationProtocolTest::openid4vp_244_fetchesGetAndPostAndRejectsInvalidSignedRequest
+	bench::P1PresentationProtocolTest::`openid4vp_245 openid4vp_421 parses DC API and enforces configured formats`
+	bench::P1PresentationProtocolTest::`openid4vp_409 openid4vp_410 openid4vp_411 openid4vp_439 openid4vp_440 openid4vp_441 openid4vp_442 openid4vp_443 dispatches complete positive and error payloads`
+# vpapp/src/test/kotlin/bench/PresentationBindingTest.kt
+	bench::PresentationBindingTest
+	bench::PresentationBindingTest::openid4vp_36_certificateCommonName
+	bench::PresentationBindingTest::openid4vp_37_omissionUsesLibraryDefaultAndExplicitCallbackStillWorks
+# vpapp/src/test/kotlin/bench/PresentationOperationsTest.kt
+	bench::PresentationOperationsTest
+	bench::PresentationOperationsTest::`openid4vp_282 openid4vp_283 openid4vp_344 openid4vp_345 openid4vp_540 openid4vp_542 openid4vp_552 client and request methods`
+	bench::PresentationOperationsTest::`openid4vp_214 openid4vp_215 openid4vp_229 openid4vp_230 resolution failures and success callback`
+	bench::PresentationOperationsTest::`openid4vp_254 openid4vp_255 openid4vp_372 openid4vp_774 openid4vp_775 forwards certificate and DID inputs`
+	bench::PresentationOperationsTest::`openid4vp_43 openid4vp_44 openid4vp_45 openid4vp_54 openid4vp_61 openid4vp_83 transaction and verifier data`
+	bench::PresentationOperationsTest::`openid4vp_692 openid4vp_693 openid4vp_694 trusted authority factory types`
+	bench::PresentationOperationsTest::`openid4vp_671 openid4vp_674 openid4vp_677 openid4vp_719 openid4vp_720 openid4vp_723 openid4vp_726 openid4vp_727 openid4vp_738 openid4vp_741 openid4vp_756 openid4vp_757 openid4vp_758 openid4vp_759 openid4vp_760 openid4vp_761 validates DCQL references and formats`
+	bench::PresentationOperationsTest::`openid4vp_409 openid4vp_410 openid4vp_411 openid4vp_439 openid4vp_440 openid4vp_441 openid4vp_442 openid4vp_443 response dispatch`
+# vpapp/src/test/kotlin/bench/PublicApiTest.kt
+	bench::PublicApiTest
+	bench::PublicApiTest::eachButtonHasUniqueCallable
+	bench::PublicApiTest::formatConstructorAndGetterInvokeLibrary
+	bench::PublicApiTest::publicObjectsAreUsableAsInterfaceInputs
+	bench::PublicApiTest::queryIdValidatesRealInput
+# vpapp/src/test/kotlin/bench/PublicModelTest.kt
+	bench::PublicModelTest
+	bench::PublicModelTest::exercisesPublicModel
+	bench::PublicModelTest::cases
+# vpapp/src/test/kotlin/bench/PublicSurfaceTest.kt
+	bench::CatalogInventoryTest
+	bench::PublicSurfaceTest
+	bench::CatalogInventoryTest::compiledCatalogMatchesReleaseInventory
+	bench::PublicSurfaceTest::exercisesPublicDeclaration
+	bench::PublicSurfaceTest::cases
+# vpapp/src/test/kotlin/bench/RequestResolutionBindingTest.kt
+	bench::RequestResolutionBindingTest
+	bench::RequestResolutionBindingTest::`openid4vp_420 openid4vp_244 resolves local presentation request`
+	bench::RequestResolutionBindingTest::`openid4vp_421 openid4vp_245 rejects unsupported DC API protocol`
+	bench::RequestResolutionBindingTest::`openid4vp_521 openid4vp_522 openid4vp_523 openid4vp_524 openid4vp_526 openid4vp_528 scope contract`
+# vpapp/src/test/kotlin/bench/SerializerFactoryTest.kt
+	bench::SerializerFactoryTest
+	bench::SerializerFactoryTest::encodesDecodesAndRejectsInvalidInput
+	bench::SerializerFactoryTest::cases
+# vpapp/src/test/kotlin/bench/SignedDcApiBindingTest.kt
+	bench::SignedDcApiBindingTest
+	bench::SignedDcApiBindingTest::`openid4vp_245 openid4vp_421 signed DC API validates origins signature and validity`

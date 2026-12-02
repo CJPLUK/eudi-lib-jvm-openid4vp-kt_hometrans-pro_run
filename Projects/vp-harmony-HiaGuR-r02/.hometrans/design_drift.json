@@ -1,0 +1,16 @@
+{
+  "schema": "design-drift/1",
+  "baseline": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r02/.hometrans/arch_baseline/project_design.md",
+  "drift": [
+    {
+      "module": "features/presentationprotocol",
+      "kind": "empty_design_module",
+      "design": "接受重定向 URI 或数字凭据请求，读取配置并抓取请求对象，校验客户端、签名、元数据、nonce、查询格式、事务数据和注册证书策略，产出已解析请求或具体协议错误。; 根据用户同意或拒绝及已解析请求组装响应，实施所需签名和加密，通过重定向、HTTP 提交或数字凭据通道输出响应；支持错误分派。; 表达 DCQL 凭据查询、凭据集合、声明路径和可信颁发机构约束，校验标识与结构，提供解析和序列化能力。"
+    },
+    {
+      "module": "common/runtimeservices",
+      "kind": "empty_design_module",
+      "design": "提供由显式 API 调用触发的 HTTP 通信及按请求 URL 匹配的可复现响应，保留状态码、响应体与网络失败。; 为协议提供安全随机、Base64URL、JWK、签名验证、证书解析与响应加密能力。; 使用 HarmonyOS Preferences 的 catalog 命名空间保存 search_query 字符串，首次默认为空，应用重启后恢复检索条件。"
+    }
+  ]
+}

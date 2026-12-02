@@ -1,0 +1,23 @@
+{
+  "specs": [
+    {
+      "so-id": 1,
+      "path": "./g01-vpapp/公开调用目录与实时搜索-SPEC.md",
+      "deps": []
+    },
+    {
+      "so-id": 2,
+      "path": "./g01-vpapp/公开调用参数执行与真实结果-SPEC.md",
+      "deps": []
+    }
+  ],
+  "completeness": "incomplete-known",
+  "incomplete": {
+    "failedShards": [
+      "g01-vpapp"
+    ],
+    "unresolvedReasonCodes": [
+      "group-failed"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "a2h-production-attempt/v1",
+  "run_id": "run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d",
+  "node": "discover.android_index",
+  "attempt_id": "run-1796037375847-8e060b71-8721-4232-ac30-83e6b23f651d:discover.android_index:1",
+  "cursor": 1,
+  "vars": {},
+  "history": [
+    {
+      "action": "ensure_android_index",
+      "index": 0,
+      "output": {
+        "script": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-app-migrate/scripts/android_index.mjs",
+        "args": [
+          "--android",
+          "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r02"
+        ],
+        "exit_code": 0,
+        "stdout": "{\"ok\":true,\"actions\":[\"init\",\"sync\"],\"state\":\"complete\",\"files\":98}\n",
+        "stderr": "",
+        "json": {
+          "ok": true,
+          "actions": [
+            "init",
+            "sync"
+          ],
+          "state": "complete",
+          "files": 98
+        }
+      }
+    }
+  ],
+  "wait": null,
+  "phase": "actions",
+  "preflight_passed": false,
+  "updated_at": "2026-11-30T11:17:05.787Z"
+}

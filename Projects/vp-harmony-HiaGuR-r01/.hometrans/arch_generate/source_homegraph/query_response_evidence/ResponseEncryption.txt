@@ -1,0 +1,163 @@
+HomeGraph project root: `/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01`
+Paths below are repo-relative to that root. Pass them to Read/Grep as-is, or join as `<root>/<relative>` (use `/`). Do not invent experiment/result directory prefixes.
+
+**Exploration: ResponseEncryption**
+
+Found 24 symbols across 2 files.
+
+**Anchors**
+
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt` — `responseEncryptionSpecification`(function:154), `responseEncryptionMethodsSupported`(function:109), `validateClientMetaData`(method:36), `eu.europa.ec.eudi.openid4vp.internal.request`(namespace:16)
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt` — `responseEncryptionSpecification`(method:359), `uriMatchesClient`(function:246), `eu.europa.ec.eudi.openid4vp.internal.request`(namespace:16), `dispatchErrorDetailsOrNull`(function:340)
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Specs.kt` — `OpenId4VPSpec`(class:21)
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ResponseEncryption.kt` — `canBeUsed`(method:143), `EncrypterFactory`(class:123), `ResponseEncryption.kt`(file:1), `encrypt`(method:42)
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/AuthorizationResponse.kt` — `responseWith`(method:264), `responseWith`(method:297), `responsePayload`(method:272), `eu.europa.ec.eudi.openid4vp.internal.response`(namespace:16)
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherOverHttp.kt` — `post`(method:40), `encodeRedirectURI`(method:148), `DefaultDispatcherOverHttp`(class:36), `doPost`(method:58)
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/ErrorResponse.kt` — `responseWith`(method:24), `responseWith`(function:39), `eu.europa.ec.eudi.openid4vp.internal.response`(namespace:16)
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Types.kt` — `ResponseMode`(interface:222), `Query`(class:227), `QueryJwt`(class:231), `Fragment`(class:239)
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt` — `eu.europa.ec.eudi.openid4vp`(namespace:16), `AuthorizationRequestError`(interface:369), `ErrorDispatchDetails`(class:686), `RequestValidationError`(interface:378)
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/ResultOps.kt` — `ensure`(function:27), `ensureNotNull`(function:38), `eu.europa.ec.eudi.openid4vp.internal`(namespace:16)
+
+> Body digests only for the top **2** file(s) below; remaining anchors are path-only.
+
+**Source digests**
+
+> The displayed source ranges are available as evidence. Inspect omitted ranges or changed files when needed; avoid repeating unchanged ranges.
+
+**`openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/ClientMetaDataValidator.kt`** — ensure(calls), OpenId4VPSpec(references), calls(calls), eu.europa.ec.eudi.openid4vp.internal.request(namespace), eu.europa.ec.eudi.openid4vp(imports), +18 more
+
+```kotlin
+16	package eu.europa.ec.eudi.openid4vp.internal.request
+17	
+18	import com.nimbusds.jose.EncryptionMethod
+19	import com.nimbusds.jose.JWSAlgorithm
+20	import com.nimbusds.jose.jwk.JWK
+21	import com.nimbusds.jose.jwk.JWKSet
+22	import eu.europa.ec.eudi.openid4vp.*
+23	import eu.europa.ec.eudi.openid4vp.RequestValidationError.UnsupportedClientMetaData
+24	import eu.europa.ec.eudi.openid4vp.dcql.DCQL
+25	import eu.europa.ec.eudi.openid4vp.internal.ensure
+26	import eu.europa.ec.eudi.openid4vp.internal.ensureNotNull
+27	import eu.europa.ec.eudi.openid4vp.internal.jsonSupport
+28	import eu.europa.ec.eudi.openid4vp.internal.response.EncrypterFactory
+29	import io.ktor.client.*
+30	import io.ktor.client.call.*
+31	import io.ktor.client.request.*
+32	import kotlinx.serialization.json.JsonObject
+33	import java.text.ParseException
+34	
+35	internal object ClientMetaDataValidator {
+36	    @Throws(AuthorizationRequestException::class)
+37	    fun validateClientMetaData(
+38	        unvalidated: UnvalidatedClientMetaData,
+39	        responseMode: ResponseMode,
+40	        query: DCQL?,
+
+... (gap) ...
+
+66	                        .filterNot { it.keyID.isNullOrBlank() || it.algorithm?.name.isNullOrBlank() }
+67	
+68	                responseEncryptionSpecification(
+69	                    responseEncryptionConfiguration,
+70	                    verifierCandidateEncryptionKeys,
+71	                    verifierSupportedEncryptionMethods
+72	                        ?: setOf(EncryptionMethod.parse(OpenId4VPSpec.RESPONSE_ENCRYPTION_METHODS_SUPPORTED_DEFAULT)),
+73	                )
+74	            }
+75	
+76	        val vpFormatsSupported =
+77	            if (null != query)
+78	                vpFormats(unvalidated, query, walletSupportedVpFormats)
+79	            else
+80	                unvalidated.vpFormatsSupported
+81	
+82	        return ValidatedClientMetaData(responseEncryptionSpecification, vpFormatsSupported)
+83	    }
+84	}
+85	
+86	private fun jwks(unvalidated: UnvalidatedClientMetaData): JWKSet? {
+87	    fun JsonObject.asJWKSet(): JWKSet =
+88	        try {
+89	            JWKSet.parse(jsonSupport.encodeToString(this))
+90	        } catch (ex: ParseException) {
+```
+
+**`openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt`** — calls(calls), dispatchErrorDetailsOrNull(function), runCatchingCancellable(calls), eu.europa.ec.eudi.openid4vp.internal.request(namespace), eu.europa.ec.eudi.openid4vp(imports), +15 more
+> ⚠ Filename does not match primary declaration: file `DefaultRequestResolverOverHttp` vs `VerifierInfoTO` — prefer the declaration name for edits and follow-up queries.
+
+```kotlin
+14	 * limitations under the License.
+15	 */
+16	package eu.europa.ec.eudi.openid4vp.internal.request
+17	
+18	import eu.europa.ec.eudi.openid4vp.*
+19	import eu.europa.ec.eudi.openid4vp.internal.JwsJson
+20	import eu.europa.ec.eudi.openid4vp.internal.decodePayloadAs
+21	import eu.europa.ec.eudi.openid4vp.internal.ensure
+22	import eu.europa.ec.eudi.openid4vp.internal.jsonSupport
+23	import eu.europa.ec.eudi.openid4vp.internal.request.UnvalidatedRequest.JwtSecured.PassByReference
+24	import eu.europa.ec.eudi.openid4vp.internal.request.UnvalidatedRequest.JwtSecured.PassByValue
+
+... (gap) ...
+
+340	private fun dispatchErrorDetailsOrNull(
+341	    unvalidatedRequest: UnvalidatedRequestObject,
+342	    client: AuthenticatedClient?,
+343	    openId4VPConfig: OpenId4VPConfig,
+344	): ErrorDispatchDetails? {
+345	    return unvalidatedRequest.responseMode(client)?.let { responseMode ->
+346	        if (client != null && !uriMatchesClient(responseMode, client)) return null
+347	        val responseEncryptionSpecification =
+348	            unvalidatedRequest.responseEncryptionSpecification(openId4VPConfig, responseMode)
+349	        ErrorDispatchDetails(
+350	            responseMode = responseMode,
+351	            nonce = unvalidatedRequest.nonce,
+352	            state = unvalidatedRequest.state,
+353	            clientId = unvalidatedRequest.clientId?.let { VerifierId.parse(it).getOrNull() },
+354	            responseEncryptionSpecification = responseEncryptionSpecification.getOrNull(),
+355	        )
+356	    }
+357	}
+358	
+359	private fun UnvalidatedRequestObject.responseEncryptionSpecification(
+360	    openId4VPConfig: OpenId4VPConfig,
+361	    responseMode: ResponseMode,
+362	): Result<ResponseEncryptionSpecification?> =
+363	    runCatchingCancellable {
+364	        clientMetaData?.let {
+
+... (gap) ...
+
+395	                null
+396	            }
+397	        }
+398	
+399	    fun redirectUri(): URI? =
+400	        when {
+401	            null != redirectUri -> {
+402	                redirectUri.asHttpsURI().getOrNull()
+403	            }
+404	
+405	            client is AuthenticatedClient.RedirectUri -> {
+406	                client.clientId
+407	                    .toString()
+408	                    .asHttpsURI()
+409	                    .getOrNull()
+410	            }
+411	
+412	            else -> {
+413	                null
+414	            }
+415	        }
+416	
+417	    return when (responseMode) {
+418	        "direct_post" -> {
+419	            if (redirectUri != null)
+```
+
+
+> Some file sections were trimmed for size. For a specific symbol you still need, run another `homegraph_explore` with its exact name — line-numbered source, cheaper and more complete than Read.
+
+> Retrieval returned the evidence shown above. Check missing requirements, continue the requested edits, and verify the resulting code.
+
+HomeGraph status=full — complete and up to date.

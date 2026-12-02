@@ -1,0 +1,131 @@
+{
+  "page_id": "activity:MainActivity",
+  "spec_id": "activity:MainActivity",
+  "title": "公开能力浏览搜索与详情导航",
+  "summary": "测试应用为凭证展示协议库的每一项公开可调用能力提供独立按钮。用户可以按名称或编号即时筛选全部能力，查看总量和匹配量，再进入所选能力的参数详情。目录加载与搜索均不执行协议网络请求，返回后保留原目录筛选状态。",
+  "discovery_digest": "aed3f7399cae3175e441b2495bed86c378251e12a843bb175af3141264bb7bdb",
+  "scenarios": [
+    {
+      "title": "启动应用展示全部公开能力按钮",
+      "steps": [
+        "启动应用后，显示标题“EUDI OpenID4VP API 测试”和公开能力输入说明。",
+        "按打包目录的原始顺序，为全部 1210 项公开可调用能力各展示一个按钮，按钮显示名称和编号。",
+        "显示“公开可调用项：1210；当前显示：1210”，只加载目录，不执行协议网络请求。"
+      ]
+    },
+    {
+      "title": "输入搜索文字即时筛选匹配能力",
+      "steps": [
+        "在目录页输入搜索文字，按名称或 API 编号进行不区分大小写的包含匹配，不裁剪输入的首尾空白。",
+        "每次文字变化都重新生成匹配项按钮，沿用目录原始顺序。",
+        "总数保持 1210，当前显示数量随本次匹配结果变化。"
+      ]
+    },
+    {
+      "title": "搜索无匹配项显示零项结果",
+      "steps": [
+        "在目录页输入搜索文字，使用一个名称与编号均不包含的搜索内容。",
+        "移除先前展示的能力按钮，显示“公开可调用项：1210；当前显示：0”。"
+      ]
+    },
+    {
+      "title": "清空搜索内容恢复完整能力目录",
+      "steps": [
+        "在已筛选的目录页清空搜索文字。",
+        "空文字匹配全部能力名称，重新展示 1210 个能力按钮和完整数量。"
+      ]
+    },
+    {
+      "title": "点击能力按钮进入对应参数详情",
+      "steps": [
+        "在目录页点击任一能力按钮，将该条目的 api_id 传给参数详情。",
+        "打开对应参数页，显示所选能力名称、签名、源码位置和输入参数说明。"
+      ]
+    },
+    {
+      "title": "从参数页返回保留原目录筛选",
+      "steps": [
+        "在已输入搜索文字的目录页打开一项能力的参数页。",
+        "使用返回操作关闭参数页，重新看到原目录页及原有搜索文字和匹配按钮。"
+      ]
+    }
+  ],
+  "coverage": {
+    "edges": [
+      {
+        "item": "activity:ApiActivity",
+        "by_scenario": 5
+      }
+    ],
+    "widgets": [],
+    "interactions": [
+      {
+        "item": "vpapp/src/main/kotlin/Activities.kt:54",
+        "by_scenario": 2
+      }
+    ],
+    "excluded": [],
+    "behaviors": [
+      {
+        "assertion_id": "ba_b61cbdd0463fc83d056256ef99eb918b2944b2b88a0263dfe591447605ef1df7",
+        "status": "specified",
+        "scenario": 1,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_b91ab4b500143f751b38a410f187b75750540b6449e45b566415a0fc70f4bf68",
+        "status": "specified",
+        "scenario": 2,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "assertion_id": "ba_a3721c6d76973ba02ec64390189aa06cab3512bb90df553a95b7e9d518d1de09",
+        "status": "specified",
+        "scenario": 3,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_dd23dda0e3717652da29bf31594ac4c65bd5be7b9589523b046b3f84a6749561",
+        "status": "specified",
+        "scenario": 4,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_90d3eb0af77268613f7dd8364ad387f408162ace184b06efa7e2a6b7e27eaf2a",
+        "status": "specified",
+        "scenario": 5,
+        "steps": [
+          1,
+          2
+        ]
+      },
+      {
+        "assertion_id": "ba_05d2ea35db8eedc2ab769e40d0e46f343380b58fde9ab345dc5f8be8faa8c405",
+        "status": "specified",
+        "scenario": 6,
+        "steps": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "anchors": [
+    "vpapp/src/main/kotlin/Activities.kt:58",
+    "vpapp/src/main/kotlin/Catalog.kt:1"
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "run_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a",
+  "node": "review.ui_batch",
+  "node_id": "review.ui_batch",
+  "node_definition": {
+    "id": "review.ui_batch",
+    "lane": "enrich",
+    "type": "adopt",
+    "runner": {
+      "action": "production",
+      "kind": "gate",
+      "gate": "ui_batch",
+      "checkpoint": "${CHECKPOINT_DIR}/ui-batch-reviewed.ok",
+      "rewind_to": "ui.batch",
+      "rewind_clear_vars": [
+        "REUSE_UI_BATCH"
+      ]
+    },
+    "needs": [
+      "ui.batch"
+    ],
+    "human_gate": true,
+    "user_facing": {
+      "announce": "always",
+      "name": "看一遍转好的界面",
+      "ask": "请看转好的界面和转换记录，里面有处理了多少页、哪些页失败、编译和打开应用的结果。回复「确认」后继续。",
+      "ask_failed": "界面转换没有做完：{reason}。回复「放弃界面，继续」会接着写业务逻辑。回复「重跑」会从断点接着转页面。",
+      "auto": "界面转换结果已按自动模式确认。",
+      "done": "界面转换结果已确认。",
+      "failed": "界面转换结果还没确认：{reason}。没确认之前不会进入后面的汇合。"
+    },
+    "before_run": [
+      {
+        "run_capture_audit": {
+          "script": "${SKILLS_ROOT}/a2h-batch-ui-align/scripts/capture_audit.mjs",
+          "runner": "node",
+          "args": "${UI_INFO_ROOT} --json ${UI_INFO_ROOT}/capture_audit.json",
+          "exit_0": "无硬证据缺口（表头 DEGRADED = 只有部分滚动记录 / 豁免，照常继续，数字写进 user_facing 那句话）",
+          "exit_1": "有硬证据缺口：记下 stdout 的缺口清单，照常跑 run_human_review_gate（确认时记 ui_status=evidence_gaps，流水线继续）",
+          "exit_2": "UI_INFO_ROOT 不存在 / 不可读（ui.batch 没走到抓取）：跳过，交给 run_human_review_gate 或 on_upstream_failed"
+        }
+      }
+    ],
+    "gate_checkpoint": "${CHECKPOINT_DIR}/ui-batch-reviewed.ok",
+    "writes": {
+      "checkpoint": "${CHECKPOINT_DIR}/ui-batch-reviewed.ok"
+    },
+    "actions": [
+      {
+        "run_human_review_gate": {
+          "script": "${SKILLS_ROOT}/a2h-app-migrate/scripts/human_review_gate.mjs",
+          "runner": "node",
+          "args": "--gate ui_batch --hmos ${HMOS} --ui-info-root ${UI_INFO_ROOT} --checkpoint ${CHECKPOINT_DIR}/ui-batch-reviewed.ok [--write-confirmed --confirmed-by auto 当 ${INTERACTION_MODE} == auto 或 ${INTERACTIVE_GATES} 不含 review.ui_batch]",
+          "on_upstream_failed": "--gate ui_batch --hmos ${HMOS} --ui-info-root ${UI_INFO_ROOT} --checkpoint ${CHECKPOINT_DIR}/ui-batch-reviewed.ok --upstream-failed --reason <原因> [--write-confirmed --confirmed-by auto 同上条件]"
+        }
+      }
+    ],
+    "success": [
+      {
+        "any": [
+          {
+            "file_exists": "${CHECKPOINT_DIR}/ui-batch-reviewed.ok"
+          },
+          {
+            "skipped": true
+          }
+        ]
+      }
+    ],
+    "invoke": "按 policy.human_gate_protocol。上游失败（--upstream-failed，或闸门脚本 exit 2）改发 user_facing.ask_failed，不发 ask。\n脚本只认本轮的 batch_report.md（pages.json 不算），batch_progress.json 有 pending 页即 exit 2；\n通过时会打印页面统计（done / failed）、失败页、构建与冒烟摘要——这些数字写进 user_facing 那句话，interactive 时给用户看。\n可以附上这些路径：\n  - ${UI_INFO_ROOT}/pages.json\n  - ${HMOS}/.hometrans/batch_report.md\n  - ${HMOS}/.hometrans/batch_progress.json\n`重跑` → 先置 REUSE_UI_BATCH=false，回到 ui.batch。\n── UI 链路失败（ui.batch failed，或上面 exit 2）──\n改跑 on_upstream_failed 那条命令，把失败原因原样给用户：\n  `放弃 UI，继续` → 加 `--write-confirmed --confirmed-by user` 再跑一次，checkpoint 记 ui_status=failed，流水线继续；\n  `重跑` → 先置 REUSE_UI_BATCH=false，回到 ui.batch（skill 按 batch_progress.json 断点续跑）。\nauto / 不在白名单：直接 --write-confirmed --confirmed-by auto，不停等。\n── 抓取证据审计有硬缺口 ──\n不 hard_stop，不走 on_upstream_failed。脚本 stderr 打 [WARN] 缺口清单，interactive 时审阅页多一节「Capture evidence gaps」。\nauto / 不在白名单：照常 --write-confirmed --confirmed-by auto，checkpoint 记 ui_status=evidence_gaps（不是 ok，也不是 failed），\n流水线继续，最终报告列出缺口。interactive：把缺口清单给用户，`确认` 同样记 evidence_gaps；`重跑` 先补抓再回来，修复步骤：\n  滚动记录假完成 / 缺失 → capture_fast.mjs（hybrid 页）或 explorer 扫屏补帧；\n  空白帧 → capture_verify.mjs <ui_info> --write 后重抓，或降为 source-only；\n  pages.json / manifest 缺行 → 重跑 build_conversion_set.mjs。\n部分滚动记录（truncated / not-swept / no-effect 等）只是 DEGRADED，照常记 ok。\n"
+  },
+  "node_state": {
+    "status": "running",
+    "attempt_count": 1,
+    "current_attempt_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a:review.ui_batch:1",
+    "reason": "",
+    "generation": 0
+  },
+  "runner": {
+    "action": "production",
+    "kind": "gate",
+    "gate": "ui_batch",
+    "checkpoint": "${CHECKPOINT_DIR}/ui-batch-reviewed.ok",
+    "rewind_to": "ui.batch",
+    "rewind_clear_vars": [
+      "REUSE_UI_BATCH"
+    ]
+  },
+  "invoke": "按 policy.human_gate_protocol。上游失败（--upstream-failed，或闸门脚本 exit 2）改发 user_facing.ask_failed，不发 ask。\n脚本只认本轮的 batch_report.md（pages.json 不算），batch_progress.json 有 pending 页即 exit 2；\n通过时会打印页面统计（done / failed）、失败页、构建与冒烟摘要——这些数字写进 user_facing 那句话，interactive 时给用户看。\n可以附上这些路径：\n  - ${UI_INFO_ROOT}/pages.json\n  - ${HMOS}/.hometrans/batch_report.md\n  - ${HMOS}/.hometrans/batch_progress.json\n`重跑` → 先置 REUSE_UI_BATCH=false，回到 ui.batch。\n── UI 链路失败（ui.batch failed，或上面 exit 2）──\n改跑 on_upstream_failed 那条命令，把失败原因原样给用户：\n  `放弃 UI，继续` → 加 `--write-confirmed --confirmed-by user` 再跑一次，checkpoint 记 ui_status=failed，流水线继续；\n  `重跑` → 先置 REUSE_UI_BATCH=false，回到 ui.batch（skill 按 batch_progress.json 断点续跑）。\nauto / 不在白名单：直接 --write-confirmed --confirmed-by auto，不停等。\n── 抓取证据审计有硬缺口 ──\n不 hard_stop，不走 on_upstream_failed。脚本 stderr 打 [WARN] 缺口清单，interactive 时审阅页多一节「Capture evidence gaps」。\nauto / 不在白名单：照常 --write-confirmed --confirmed-by auto，checkpoint 记 ui_status=evidence_gaps（不是 ok，也不是 failed），\n流水线继续，最终报告列出缺口。interactive：把缺口清单给用户，`确认` 同样记 evidence_gaps；`重跑` 先补抓再回来，修复步骤：\n  滚动记录假完成 / 缺失 → capture_fast.mjs（hybrid 页）或 explorer 扫屏补帧；\n  空白帧 → capture_verify.mjs <ui_info> --write 后重抓，或降为 source-only；\n  pages.json / manifest 缺行 → 重跑 build_conversion_set.mjs。\n部分滚动记录（truncated / not-swept / no-effect 等）只是 DEGRADED，照常记 ok。\n",
+  "vars": {
+    "ANDROID": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r04",
+    "HMOS": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04",
+    "APK_PATH": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r04/vpapp/build/outputs/apk/debug/vpapp-debug.apk",
+    "APP_MODULE": ":vpapp",
+    "DEVECO_HOME": "/Applications/DevEco-Studio.app/Contents",
+    "ADB_SERIAL": "emulator-5680",
+    "ADB_PATH": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/device-bin/adb",
+    "WORK": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate",
+    "SPECS_JSON": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/<run-id>/generation/pages/specs.json",
+    "SPECS_JSON_IS_DEFAULT": true,
+    "HMOS_MODE": "scaffold_new",
+    "SERIALIZE_DISCOVER": true,
+    "PROFILE": "full",
+    "SCOPE": "",
+    "SCOPE_ID": "",
+    "SCOPE_JSON": "",
+    "SCOPE_DOC": "",
+    "ANDROID_DIFF": "",
+    "REQ_HISTORY": "",
+    "SCOPE_FILE": "",
+    "FEATURE_SCOPE": false,
+    "SCOPE_PAGES": "",
+    "MIGRATED_PAGES": "",
+    "FROM_NODE": "bootstrap",
+    "RESUME_BASE_PROFILE": "",
+    "LAYERED_ARCHITECTURE": true,
+    "ARCH_SCOPE": "full",
+    "FOLLOW_SOURCE": true,
+    "SKIP_LOGIC": false,
+    "ENGINE_MODE": "auto",
+    "SPEC_ENGINE": "page-specgen",
+    "SPEC_ENGINE_GIVEN": false,
+    "DESIGN_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/spec_design",
+    "WAVE_WIDTH": 10,
+    "MAX_SCENARIOS_PER_CHUNK": 32,
+    "REUSE_ALL": "false",
+    "REUSE_DISCOVER_ARCH": false,
+    "REUSE_DISCOVER_UTG": false,
+    "SKIP_DISCOVER_ARCH": false,
+    "REUSE_SPEC_GENERATE": false,
+    "SKIP_SPEC_GENERATE": false,
+    "REUSE_UI_BATCH": false,
+    "REUSE_MODULE_DOCS": false,
+    "SKIP_MODULE_DOCS": false,
+    "REUSE_LOGIC_PIPELINE": false,
+    "SKIP_LOGIC_PIPELINE": false,
+    "INTERACTION_MODE": "auto",
+    "IMAGE_READ": true,
+    "INTERACTIVE_GATES": "",
+    "SPEC_CONCURRENCY": 8,
+    "RUN_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/<run-id>",
+    "RUN_DIR_GIVEN": false,
+    "UTG_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/utg_static",
+    "UI_UTG_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/utg_static",
+    "UTG_SNAPSHOT": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/utg_snapshot",
+    "UI_INFO_ROOT": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/ui_info",
+    "HOMETRANS_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans",
+    "SPEC_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/<run-id>/generation/pages",
+    "CHECKPOINT_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/checkpoints",
+    "MANIFEST": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/migrate-manifest.md",
+    "LEDGER": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/stage-ledger.jsonl",
+    "RESUME_SUMMARIES_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/resume_summaries",
+    "ARCH_ARTIFACTS": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/arch_generate",
+    "LOGIC_REPORT": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/logic-convert-report.md",
+    "SKILLS_ROOT": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills",
+    "DAG_RUN_DIR": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag",
+    "DAG_STATE": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag/dag-run-state.json",
+    "WORKFLOW": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-app-migrate/references/workflow.yaml",
+    "LOGIC_STATE": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/spec_pipeline_state.json",
+    "ENV_PREFLIGHT_PASSED": true
+  },
+  "paths": {
+    "dag_run_dir": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag",
+    "run_dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/reqgen/<run-id>",
+    "work": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate",
+    "hmos": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04",
+    "ledger": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/stage-ledger.jsonl",
+    "state_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag/dag-run-state.json",
+    "logic_report": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/logic-convert-report.md",
+    "logic_state": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/spec_pipeline_state.json"
+  },
+  "attempt_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a:review.ui_batch:1",
+  "attempt": {
+    "attempt_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a:review.ui_batch:1",
+    "file_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a-review.ui_batch-1",
+    "node": "review.ui_batch",
+    "index": 1,
+    "generation": 0,
+    "status": "running",
+    "started_at": "2026-11-30T14:01:27.045Z",
+    "request_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag/attempts/run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a-review.ui_batch-1.request.json",
+    "result_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag/attempts/run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a-review.ui_batch-1.result.json",
+    "attempt_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag/attempts/run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a-review.ui_batch-1.attempt.json",
+    "updated_at": "2026-11-30T14:01:27.045Z"
+  },
+  "request_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag/attempts/run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a-review.ui_batch-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-04/vp-dag/attempts/run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a-review.ui_batch-1.result.json"
+}

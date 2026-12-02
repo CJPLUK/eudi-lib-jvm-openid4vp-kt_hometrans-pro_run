@@ -1,0 +1,22 @@
+{
+  "attempt_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8:boot.workspace:1",
+  "file_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8-boot.workspace-1",
+  "node": "boot.workspace",
+  "index": 1,
+  "generation": 0,
+  "status": "done",
+  "started_at": "2026-11-27T17:15:59.436Z",
+  "request_path": "/Volumes/AndroidDev/Logs/eudi-vp-resident.QUlWPY/vp-dag/attempts/run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8-boot.workspace-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/eudi-vp-resident.QUlWPY/vp-dag/attempts/run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8-boot.workspace-1.result.json",
+  "attempt_path": "/Volumes/AndroidDev/Logs/eudi-vp-resident.QUlWPY/vp-dag/attempts/run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8-boot.workspace-1.attempt.json",
+  "updated_at": "2026-11-27T17:15:59.506Z",
+  "stdout": "",
+  "stderr": "",
+  "result": {
+    "attempt_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8:boot.workspace:1",
+    "status": "done",
+    "evidence": {
+      "workspace": true
+    }
+  }
+}

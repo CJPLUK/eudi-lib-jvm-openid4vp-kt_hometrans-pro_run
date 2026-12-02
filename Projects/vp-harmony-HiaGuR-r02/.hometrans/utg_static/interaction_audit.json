@@ -1,0 +1,42 @@
+{
+  "status": "reviewed",
+  "count": 2,
+  "unresolved": 0,
+  "ownerless": 0,
+  "by_category": {
+    "navigation": 1,
+    "action": 1
+  },
+  "prescreened": 0,
+  "limitations": [
+    "Inventory covers XML onClick and setOnClickListener, not every event API.",
+    "Bounded source windows are evidence candidates, not a call-graph proof.",
+    "Resolve includes, binding expressions, inherited handlers and shared factories manually when ambiguous."
+  ],
+  "items": [
+    {
+      "key": "2df9975bc282ed2ae9c7",
+      "trigger_at": "vpapp/src/main/kotlin/Activities.kt:58",
+      "category": "navigation",
+      "reason": "当前目录按钮显示 api.title 与 api.id，回调传入当前 api.id 并启动 ApiActivity。covered_by 已表达此跳转，确认该边而不重复添加。",
+      "evidence": [
+        "vpapp/src/main/kotlin/Activities.kt:56",
+        "vpapp/src/main/kotlin/Activities.kt:59"
+      ]
+    },
+    {
+      "key": "fd6865f862ac0ffddd0e",
+      "trigger_at": "vpapp/src/main/kotlin/Activities.kt:108",
+      "category": "action",
+      "reason": "当前运行按钮解析输入 JSON 并在 IO 协程调用真实 api.run，输出调用完成或异常，finally 恢复按钮。临时禁用和文本更新属于执行反馈，不产生新的独立交互界面或稳定模式。",
+      "evidence": [
+        "vpapp/src/main/kotlin/Activities.kt:109",
+        "vpapp/src/main/kotlin/Activities.kt:112",
+        "vpapp/src/main/kotlin/Activities.kt:115",
+        "vpapp/src/main/kotlin/Activities.kt:124",
+        "vpapp/src/main/kotlin/Activities.kt:127",
+        "vpapp/src/main/kotlin/Activities.kt:128"
+      ]
+    }
+  ]
+}

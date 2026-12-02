@@ -1,0 +1,74 @@
+{
+  "root": "01a22c7f-8642-7a81-862e-1a4fe3145426",
+  "threads": {
+    "01a22c7f-8642-7a81-862e-1a4fe3145426": {
+      "state": "idle",
+      "turn/started": "01a22c8c-5bd9-7e32-aa26-23135f5376ba",
+      "turn/completed": "01a22c8c-5bd9-7e32-aa26-23135f5376ba"
+    },
+    "01a22c7f-f55c-78d1-b415-4d87d43d689e": {
+      "state": "notLoaded",
+      "turn/started": "01a22c7f-f570-7e50-9882-bd1306347a21",
+      "turn/completed": "01a22c7f-f570-7e50-9882-bd1306347a21"
+    },
+    "01a22c81-7695-7e71-9cec-b4a2dc029bcb": {
+      "state": "notLoaded",
+      "turn/started": "01a22c81-76b2-7a91-8dff-46a57c05d484",
+      "turn/completed": "01a22c81-76b2-7a91-8dff-46a57c05d484"
+    },
+    "01a22c81-8968-7b02-a0f7-ff8bb0ad9ade": {
+      "state": "notLoaded",
+      "turn/started": "01a22c81-8975-74a2-a307-d8b0a469850d",
+      "turn/completed": "01a22c81-8975-74a2-a307-d8b0a469850d"
+    },
+    "01a22c81-9c8a-79f0-90ec-b920cef11d82": {
+      "state": "notLoaded",
+      "turn/started": "01a22c81-9ca1-7223-9ba3-66130cf1c204",
+      "turn/completed": "01a22c81-9ca1-7223-9ba3-66130cf1c204"
+    },
+    "01a22c87-2c68-7143-8959-05cb58227f6b": {
+      "state": "notLoaded",
+      "turn/started": "01a22c87-2c84-7731-bd35-8ecfc44fe910",
+      "turn/completed": "01a22c87-2c84-7731-bd35-8ecfc44fe910"
+    },
+    "01a22c87-6279-7cd1-aa57-df4986840085": {
+      "state": "idle",
+      "turn/started": "01a22c87-62a4-7ad3-8494-967aeeea62c5",
+      "turn/completed": "01a22c87-62a4-7ad3-8494-967aeeea62c5"
+    },
+    "01a22c88-db5a-7ce1-98d6-8b0687d8efd0": {
+      "state": "idle",
+      "turn/started": "01a22c88-db64-7c41-b4ed-1e670199c7de",
+      "turn/completed": "01a22c88-db64-7c41-b4ed-1e670199c7de"
+    },
+    "01a22c89-4c96-7040-8802-aea0dc2652a2": {
+      "state": "idle",
+      "turn/started": "01a22c89-4caf-74b3-a649-3af424b10320",
+      "turn/completed": "01a22c89-4caf-74b3-a649-3af424b10320"
+    }
+  },
+  "run_id": "run-1796042881148-baccdf5f-2e84-4e65-a13e-31ee34b3ab2b",
+  "runner_status": "waiting_external",
+  "runner_node": "ui.batch",
+  "host_result": "STOPPED_BY_HOST",
+  "host_reason": "D readiness check returned 1; run_cycle launched before a passing check. Native cleanup and shutdown completed. No G4, UI or protocol acceptance.",
+  "sourceReport": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/attempt-03/vp-host-stop-report.md",
+  "verified_at": "2026-11-30T13:03:17.266383+00:00",
+  "closed_at": "2026-11-30T13:03:17.581295+00:00",
+  "server_pid": 18256,
+  "host_pid": 17502,
+  "observer_pid": 17501,
+  "usage": {
+    "input_tokens": 29008595,
+    "cached_input_tokens": 28356096,
+    "output_tokens": 42306,
+    "reasoning_output_tokens": 5365,
+    "cache_write_input_tokens": 0,
+    "total_tokens": 29050901,
+    "uncached_input_tokens": 652499
+  },
+  "host_last_message": {
+    "time": "2026-11-30T13:03:17.273487+00:00",
+    "end": "app-server closed stdout"
+  }
+}

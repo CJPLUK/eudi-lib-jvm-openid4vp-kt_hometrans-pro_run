@@ -1,0 +1,121 @@
+{
+  "harmony_project_dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04",
+  "mode": "full",
+  "scope_id": null,
+  "updated_at": "2026-11-30T13:46:52.368Z",
+  "stages": {
+    "resources": {
+      "done": true,
+      "at": "2026-11-30T13:19:44.770Z",
+      "scope_id": null
+    },
+    "capture": {
+      "done": true,
+      "at": "2026-11-30T13:20:47.341Z",
+      "scope_id": null
+    }
+  },
+  "pages": {
+    "page_0001_MainActivity": {
+      "status": "done",
+      "group": "G001",
+      "verified_at": "2026-11-30T13:37:00.716Z",
+      "output": [
+        "features/apiconsole/src/main/ets/model/ApiCall.ets",
+        "features/apiconsole/src/main/ets/model/Catalog.ets",
+        "features/apiconsole/src/main/ets/model/Catalog0.ets",
+        "features/apiconsole/src/main/ets/model/Catalog1.ets",
+        "features/apiconsole/src/main/ets/model/Catalog10.ets",
+        "features/apiconsole/src/main/ets/model/Catalog11.ets",
+        "features/apiconsole/src/main/ets/model/Catalog2.ets",
+        "features/apiconsole/src/main/ets/model/Catalog3.ets",
+        "features/apiconsole/src/main/ets/model/Catalog4.ets",
+        "features/apiconsole/src/main/ets/model/Catalog5.ets",
+        "features/apiconsole/src/main/ets/model/Catalog6.ets",
+        "features/apiconsole/src/main/ets/model/Catalog7.ets",
+        "features/apiconsole/src/main/ets/model/Catalog8.ets",
+        "features/apiconsole/src/main/ets/model/Catalog9.ets",
+        "features/apiconsole/src/main/ets/pages/MainPage.ets",
+        "features/apiconsole/src/main/ets/viewmodel/MainViewModel.ets",
+        "products/apitest/src/main/ets/applicationability/ApplicationAbility.ets",
+        "products/apitest/src/main/ets/pages/Index.ets"
+      ],
+      "tier": "captured",
+      "summary": "目录界面与完整1210项真实元数据已生成；搜索和偏好恢复已接入；Phase5父级复核18文件blocking0，滚动truncated如实保留；详情路由和协议实现按台账后续接续。"
+    },
+    "page_0002_ApiActivity": {
+      "status": "done",
+      "group": "G002",
+      "verified_at": "2026-11-30T13:46:52.368Z",
+      "output": [
+        "features/apiconsole/src/main/ets/pages/ApiPage.ets",
+        "features/apiconsole/src/main/ets/viewmodel/ApiViewModel.ets"
+      ],
+      "tier": "captured",
+      "summary": "动态API详情、参数样本、运行状态与异常展示已生成；缺失和未知id按源区别处理；父级Phase5复核blocking0，真实协议执行与底层取消能力按台账留待逻辑阶段接入。"
+    }
+  },
+  "ui_module": "products/apitest",
+  "groups": [
+    {
+      "anchor": "activity:MainActivity",
+      "members": [
+        {
+          "node": "activity:MainActivity",
+          "tier": "captured",
+          "relation": "anchor"
+        }
+      ],
+      "page_dirs": [
+        "page_0001_MainActivity"
+      ],
+      "tier": "captured",
+      "mixed_tier": false,
+      "module": "features/apiconsole",
+      "predicted_writes": [
+        "ENTRY_PAGE",
+        "features/apiconsole/src/main/ets/pages/MainPage.ets",
+        "features/apiconsole/src/main/ets/viewmodel/MainViewModel.ets"
+      ],
+      "stage": 0,
+      "id": "G001",
+      "verify_only": false,
+      "class": "host-chain",
+      "lane": "entry",
+      "reuse_from": [],
+      "after": [],
+      "scroll_degraded": [
+        "page_0001_MainActivity"
+      ],
+      "template_groups": []
+    },
+    {
+      "anchor": "activity:ApiActivity",
+      "members": [
+        {
+          "node": "activity:ApiActivity",
+          "tier": "captured",
+          "relation": "anchor"
+        }
+      ],
+      "page_dirs": [
+        "page_0002_ApiActivity"
+      ],
+      "tier": "captured",
+      "mixed_tier": false,
+      "module": "features/apiconsole",
+      "predicted_writes": [
+        "features/apiconsole/src/main/ets/pages/ApiPage.ets",
+        "features/apiconsole/src/main/ets/viewmodel/ApiViewModel.ets"
+      ],
+      "stage": 1,
+      "id": "G002",
+      "verify_only": false,
+      "class": "self-contained",
+      "lane": null,
+      "reuse_from": [],
+      "after": [],
+      "template_groups": []
+    }
+  ]
+}

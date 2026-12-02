@@ -1,0 +1,8 @@
+{
+ "schema": "utg-recovery/1",
+ "class": "A-identity",
+ "project": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r02",
+ "question": "Each item is ONE static page the crawler expected to reach. For each example capture, decide from the screenshot and tree whether it shows that page. If it does, propose the smallest rule (resource ids and/or UI text visible in the tree) that identifies the page, and cite where each anchor is declared in the project (layout XML line, string resource line, source line). Never use runtime data (item titles, dates, counts) as an anchor. Each item is judged for its OWN `page` only: take anchors from that item's `static.files` (its declaration, layout, or the string resource those lines reference), never from a neighbouring item or the page that opens it -- a sheet opened by a settings row titled like the sheet shows the title in both, so cite the line in the sheet's own file and pick a text only the sheet's window shows (its options) as a second anchor. When the screenshot clearly shows the page but NO source-owned rule can separate it (a twin layout, a page whose only text is data), answer verdict 'attest' with the examples and a one-sentence visible reason: it is recorded as attested evidence, reported apart from mapped coverage. Prefer 'cannot-tell' over a guess.",
+ "count": 0,
+ "items": []
+}

@@ -1,0 +1,65 @@
+{
+  "root": "activity:MainActivity",
+  "paths": {
+    "activity:MainActivity": {
+      "clicks": 0,
+      "labels": [],
+      "steps": [
+        {
+          "action": "launch",
+          "label": null,
+          "target_id": "activity:MainActivity",
+          "target_kind": "activity",
+          "guard": null,
+          "launch": {
+            "type": "component",
+            "component_fqn": "bench.openid4vp.ui.MainActivity"
+          }
+        }
+      ],
+      "kind": "activity",
+      "path_text": "启动应用，进入首页(Main Activity)"
+    },
+    "activity:ApiActivity": {
+      "clicks": 1,
+      "labels": [
+        "Api"
+      ],
+      "labels_alt": [
+        "Api"
+      ],
+      "steps": [
+        {
+          "action": "launch",
+          "label": null,
+          "target_id": "activity:MainActivity",
+          "target_kind": "activity",
+          "guard": null,
+          "launch": {
+            "type": "component",
+            "component_fqn": "bench.openid4vp.ui.MainActivity"
+          }
+        },
+        {
+          "action": "tap",
+          "label": "Api",
+          "target_id": "activity:ApiActivity",
+          "target_kind": "activity",
+          "guard": null,
+          "label_source": "code-name",
+          "nl_hint": "Tap the first row."
+        }
+      ],
+      "kind": "activity",
+      "path_text": "启动应用，进入首页(Main Activity) → 点击[Api]，进入 Api Activity 页面",
+      "nl_path_text": "Tap the first row."
+    }
+  },
+  "unreachable": [],
+  "entries": {
+    "activity:MainActivity": {
+      "type": "component",
+      "component_fqn": "bench.openid4vp.ui.MainActivity"
+    }
+  }
+}

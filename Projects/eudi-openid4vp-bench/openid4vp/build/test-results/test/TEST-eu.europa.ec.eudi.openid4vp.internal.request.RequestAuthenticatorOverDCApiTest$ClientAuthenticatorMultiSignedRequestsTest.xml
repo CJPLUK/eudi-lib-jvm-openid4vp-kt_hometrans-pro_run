@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="when handling a multi-signed request" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-30T12:36:07.456Z" hostname="local-user" time="0.011">
+  <properties/>
+  <testcase name="if request expected scheme is not found in request fail()" classname="eu.europa.ec.eudi.openid4vp.internal.request.RequestAuthenticatorOverDCApiTest$ClientAuthenticatorMultiSignedRequestsTest" time="0.003"/>
+  <testcase name="can create a multi-signed request()" classname="eu.europa.ec.eudi.openid4vp.internal.request.RequestAuthenticatorOverDCApiTest$ClientAuthenticatorMultiSignedRequestsTest" time="0.004"/>
+  <testcase name="if expected scheme is found request client is properly authenticated()" classname="eu.europa.ec.eudi.openid4vp.internal.request.RequestAuthenticatorOverDCApiTest$ClientAuthenticatorMultiSignedRequestsTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

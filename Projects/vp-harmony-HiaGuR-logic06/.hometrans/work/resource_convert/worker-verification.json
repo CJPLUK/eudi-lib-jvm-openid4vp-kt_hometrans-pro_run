@@ -1,0 +1,46 @@
+{
+  "registered_ui_module": "products/apitest",
+  "registered_module_type": "entry",
+  "missing_mapped_files": [],
+  "counts": {
+    "valuesEntries": 2,
+    "mediaCopied": 0,
+    "ninePatchRenamed": 0,
+    "rawCopied": 0,
+    "fontCopied": 0,
+    "profileCopied": 0,
+    "unmappable": 0,
+    "skippedQualifierDirs": 0,
+    "failed": 0,
+    "svgConverted": 1,
+    "layeredImages": 1,
+    "solidLayersGenerated": 1,
+    "safeZoneLayers": 1,
+    "uncroppedBitmapIcons": 0,
+    "systemColorsResolved": 0,
+    "referencesResolved": 0,
+    "systemReferencesResolved": 0,
+    "fallbacksApplied": 0,
+    "unresolvedPaint": 0,
+    "mediaTargetCollisions": 0
+  },
+  "element_unresolved_refs": 0,
+  "string_quote_artifacts": 0,
+  "lottie_signature_matches": 0,
+  "hybrid_bundle_roots": 0,
+  "source_git_metadata": "absent",
+  "steps_exit_codes": {
+    "decode": 0,
+    "dependencies": 0,
+    "convert": 0,
+    "app_identity": 0,
+    "code_vector_icons": 0,
+    "svg_fidelity": 0,
+    "app_identity_check": 0,
+    "docs_only": 0
+  },
+  "incidental_inspection_errors": {
+    "code_vector_icons_help": 2,
+    "source_dot_git_stat": 1
+  }
+}

@@ -1,0 +1,91 @@
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "Text",
+        "text": "EUDI OpenID4VP API 测试",
+        "bounds": [
+          32,
+          157,
+          1248,
+          292
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "type": "Text",
+        "text": "每个按钮调用对应的真实公开 API。输入支持 JSON；前次调用产生的 @编号可通过 {\"$ref\":\"@1\"} 传入。网络请求只在点击相关 API 后执行。",
+        "bounds": [
+          32,
+          292,
+          1248,
+          642
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "id": "catalog_search",
+        "type": "TextInput",
+        "text": "openid4vp_246",
+        "bounds": [
+          32,
+          642,
+          1248,
+          807
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "scrollable": true,
+        "children": []
+      },
+      {
+        "id": "catalog_count",
+        "type": "Text",
+        "text": "公开可调用项：1210；当前显示：1",
+        "bounds": [
+          32,
+          807,
+          1248,
+          914
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "id": "openid4vp_246",
+        "type": "Button",
+        "bounds": [
+          64,
+          935,
+          1216,
+          1127
+        ],
+        "clickable": true,
+        "children": [
+          {
+            "type": "Text",
+            "text": "PreregisteredClient()\nopenid4vp_246",
+            "bounds": [
+              77,
+              955,
+              1203,
+              1107
+            ],
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+]

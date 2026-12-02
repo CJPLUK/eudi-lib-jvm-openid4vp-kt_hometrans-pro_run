@@ -1,0 +1,11 @@
+{
+ "items": [
+  {
+   "key": "Api|activity:ApiActivity",
+   "nl_hint": "Tap the first row.",
+   "action_override": "",
+   "evidence": "vpapp/src/main/kotlin/Activities.kt:50"
+  }
+ ],
+ "generated_by": "worklist_parts.mjs merge"
+}

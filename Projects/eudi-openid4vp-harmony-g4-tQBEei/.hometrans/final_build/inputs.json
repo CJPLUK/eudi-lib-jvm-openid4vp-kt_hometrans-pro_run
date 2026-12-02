@@ -1,0 +1,12 @@
+{
+  "harmony_project_dir": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei",
+  "deveco_studio_path": "/Applications/DevEco-Studio.app/Contents",
+  "signed": false,
+  "product": "default",
+  "modules": [
+    "bench"
+  ],
+  "mode_detected": "unsigned",
+  "reason": "app.signingConfigs is empty",
+  "profile_sha256_before": "3632981deda1613728beb09bfb6a59e9eddf2578b68d212916f164f752953608"
+}

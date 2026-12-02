@@ -1,0 +1,8 @@
+{
+  "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:enrich.module_docs:1",
+  "ok": true,
+  "set_vars": {},
+  "project_design": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/project_design.md",
+  "modules_updated": 24,
+  "note": "Scanner write plan fulfilled; HomeGraph init/sync and query evidence used; architecture baseline rows and planned paths preserved; commit_module_state state_committed=true."
+}

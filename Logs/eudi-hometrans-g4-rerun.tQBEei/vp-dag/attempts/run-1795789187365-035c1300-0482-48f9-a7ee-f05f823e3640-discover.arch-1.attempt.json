@@ -1,0 +1,29 @@
+{
+  "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:discover.arch:1",
+  "file_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-discover.arch-1",
+  "node": "discover.arch",
+  "index": 1,
+  "generation": 0,
+  "status": "done",
+  "started_at": "2026-11-27T14:21:13.748Z",
+  "request_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-discover.arch-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-discover.arch-1.result.json",
+  "attempt_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-discover.arch-1.attempt.json",
+  "updated_at": "2026-11-27T14:25:44.016Z",
+  "stdout": "",
+  "stderr": "",
+  "result": {
+    "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:discover.arch:1",
+    "status": "done",
+    "evidence": {
+      "host": {
+        "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:discover.arch:1",
+        "ok": true,
+        "set_vars": {},
+        "project_design": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/project_design.md",
+        "note": "Architecture and data validation passed; semantic review complete. Scaffold verified; G10 Smoke: PASS (.hometrans/smoke-g10.log). G11 cleanup completed; baseline retained."
+      }
+    }
+  },
+  "outbox_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/outbox/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-discover.arch-1.json"
+}

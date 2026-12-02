@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="bench.P1PresentationProtocolTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-30T11:15:20.736Z" hostname="local-user" time="0.21">
+  <properties/>
+  <testcase name="openid4vp_409 openid4vp_410 openid4vp_411 openid4vp_439 openid4vp_440 openid4vp_441 openid4vp_442 openid4vp_443 dispatches complete positive and error payloads" classname="bench.P1PresentationProtocolTest" time="0.158"/>
+  <testcase name="openid4vp_245 openid4vp_421 parses DC API and enforces configured formats" classname="bench.P1PresentationProtocolTest" time="0.009"/>
+  <testcase name="openid4vp_244_fetchesGetAndPostAndRejectsInvalidSignedRequest" classname="bench.P1PresentationProtocolTest" time="0.043"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+</testsuite>

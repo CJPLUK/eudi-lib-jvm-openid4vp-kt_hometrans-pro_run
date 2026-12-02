@@ -1,0 +1,38 @@
+{
+  "run_end": {
+    "event": "run_end",
+    "run_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640",
+    "status": "completed_with_failures",
+    "failed_nodes": [
+      "ui.batch",
+      "adopt.signing",
+      "logic.spec_pipeline"
+    ],
+    "at": "2026-11-27T15:11:40.219Z"
+  },
+  "host_session": "01a21d61-132e-7c63-b830-be61afb70a67",
+  "resident_transport": "Original thread was resumed. While all threads were idle the transport was rebound to relay real child completion events.",
+  "usage": {
+    "observed_at": "2026-11-27T15:11:57.791448+00:00",
+    "delta": {
+      "input_tokens": 15505349,
+      "cached_input_tokens": 15168384,
+      "output_tokens": 34493,
+      "reasoning_output_tokens": 4152,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 15539842,
+      "uncached_input_tokens": 336965
+    },
+    "cumulative": {
+      "input_tokens": 62065176,
+      "cached_input_tokens": 60742144,
+      "output_tokens": 111067,
+      "reasoning_output_tokens": 11864,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 62176243,
+      "uncached_input_tokens": 1323032
+    },
+    "session_count": 17
+  },
+  "report": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/app-migrate/logic-convert-report.md"
+}

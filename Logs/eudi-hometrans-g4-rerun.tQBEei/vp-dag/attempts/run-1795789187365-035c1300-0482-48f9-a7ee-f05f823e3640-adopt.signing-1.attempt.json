@@ -1,0 +1,29 @@
+{
+  "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:adopt.signing:1",
+  "file_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-adopt.signing-1",
+  "node": "adopt.signing",
+  "index": 1,
+  "generation": 0,
+  "status": "failed",
+  "started_at": "2026-11-27T14:42:25.602Z",
+  "request_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-adopt.signing-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-adopt.signing-1.result.json",
+  "attempt_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/attempts/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-adopt.signing-1.attempt.json",
+  "updated_at": "2026-11-27T14:42:57.235Z",
+  "stdout": "",
+  "stderr": "",
+  "result": {
+    "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:adopt.signing:1",
+    "status": "failed",
+    "reason": "仅模拟器，不要求 devecocli auth login；签名未生成",
+    "details": {
+      "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:adopt.signing:1",
+      "ok": false,
+      "set_vars": {},
+      "reason": "仅模拟器，不要求 devecocli auth login；签名未生成",
+      "note": "check_signing exit 1: configs=[]; hdc target 127.0.0.1:5555; auth status: Not logged in. No signature generation or file modification performed."
+    }
+  },
+  "outbox_path": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/vp-dag/outbox/run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640-adopt.signing-1.json",
+  "reason": "仅模拟器，不要求 devecocli auth login；签名未生成"
+}

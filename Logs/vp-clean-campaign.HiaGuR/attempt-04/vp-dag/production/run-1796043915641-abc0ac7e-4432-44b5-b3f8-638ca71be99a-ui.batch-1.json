@@ -1,0 +1,37 @@
+{
+  "schema": "a2h-production-attempt/v1",
+  "run_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a",
+  "node": "ui.batch",
+  "attempt_id": "run-1796043915641-abc0ac7e-4432-44b5-b3f8-638ca71be99a:ui.batch:1",
+  "cursor": 0,
+  "vars": {},
+  "history": [
+    {
+      "action": "before_run:clear_gate_checkpoint",
+      "index": 0,
+      "output": {
+        "script": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-app-migrate/scripts/human_review_gate.mjs",
+        "args": [
+          "--gate",
+          "ui_batch",
+          "--hmos",
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04",
+          "--checkpoint",
+          "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/checkpoints/ui-batch-reviewed.ok",
+          "--clear-checkpoint",
+          "--archive-stale-report"
+        ],
+        "exit_code": 0,
+        "stdout": "no old batch_report.md, nothing to archive: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/batch_report.md\ncheckpoint does not exist, nothing to delete: /Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/app-migrate/checkpoints/ui-batch-reviewed.ok\n",
+        "stderr": "",
+        "json": null
+      }
+    }
+  ],
+  "wait": null,
+  "phase": "actions",
+  "preflight_passed": false,
+  "updated_at": "2026-11-30T14:01:17.761Z",
+  "before_run_cursor": 1,
+  "before_run_done": true
+}

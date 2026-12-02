@@ -1,0 +1,213 @@
+HomeGraph project root: `/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r04`
+Paths below are repo-relative to that root. Pass them to Read/Grep as-is, or join as `<root>/<relative>` (use `/`). Do not invent experiment/result directory prefixes.
+
+**Exploration: Inputs Values OpenId4Vp DefaultAuthorizationRequestResolver**
+
+Found 19 symbols across 2 files.
+
+**Anchors**
+
+- `vpapp/src/main/kotlin/Runtime.kt` — `values`(method:51), `Inputs`(class:43), `decode`(function:53), `value`(method:44)
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/OpenId4Vp.kt` — `OpenId4Vp`(interface:37), `eu.europa.ec.eudi.openid4vp`(namespace:16), `overRedirects`(method:50), `resolveRequestUri`(function:61)
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt` — `Authorization`(interface:487), `Default`(constant:389), `Default`(constant:438), `Granted`(class:488)
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/DefaultRequestResolverOverHttp.kt` — `resolveRequestUri`(method:186), `DefaultRequestResolverOverHttp`(class:182), `resolveRequestUri`(method:191), `validateRequestObject`(method:223)
+- `vpapp/src/main/kotlin/Activities.kt` — `onCreate`(method:79)
+- `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/AuthorizationRequestResolver.kt` — `resolveRequestUri`(method:706), `AuthorizationRequestOverHttpResolver`(interface:702), `AuthorizationRequestOverDCApiResolver`(interface:715)
+
+> Body digests only for the top **2** file(s) below; remaining anchors are path-only.
+
+**Source digests**
+
+> The displayed source ranges are available as evidence. Inspect omitted ranges or changed files when needed; avoid repeating unchanged ranges.
+
+**`vpapp/src/main/kotlin/Runtime.kt`** — decode(calls), calls(calls), Values(references), Values(class), Inputs(class), +6 more
+> ⚠ Filename does not match primary declaration: file `Runtime` vs `Inputs` — prefer the declaration name for edits and follow-up queries.
+
+```kotlin
+26	object Values {
+27	    private val next = AtomicInteger()
+28	    val objects = ConcurrentHashMap<String, Any>()
+29	    fun store(value: Any?): String {
+30	        if (value == null) return "null"
+31	        if (value is Result<*>) return store(value.getOrThrow())
+32	        val id = "@${next.incrementAndGet()}"
+33	        objects[id] = value
+34	        val text = runCatching { value.toString() }.getOrDefault(value.javaClass.name)
+35	        val children = when(value) {
+36	            is Pair<*,*> -> "\nfirst = ${store(value.first)}\nsecond = ${store(value.second)}"
+37	            is List<*> -> value.take(20).mapIndexed { n,v -> "[$n] = ${store(v)}" }.joinToString("\n",prefix="\n")
+38	            else -> ""
+39	        }
+40	        return "$id : ${value.javaClass.name}\n$text$children"
+41	    }
+42	}
+43	class Inputs(val args: JsonObject) {
+44	    inline fun <reified T> value(name: String): T = decode(typeOf<T>(), args[name], name) as T
+45	    inline fun <reified T> callback(name: String): T = decode(typeOf<T>(), (args[name] as? JsonObject)?.get("\$return"), name) as T
+46	    @Suppress("UNCHECKED_CAST")
+47	    fun <F : Any> callbackOr(name: String, fixture: F): F {
+48	        val id = (args[name] as? JsonObject)?.get("\$ref")?.jsonPrimitive?.content ?: return fixture
+49	        return (Values.objects[id] ?: error("Unknown callback reference $id")) as F
+50	    }
+
+... (gap) ...
+
+73	        Double::class -> text?.toDoubleOrNull() ?: 1.0
+74	        Float::class -> text?.toFloatOrNull() ?: 1f
+75	        Unit::class -> Unit
+76	        Any::class -> json ?: JsonNull
+77	        JsonElement::class -> json ?: JsonNull
+78	        JsonObject::class -> json as? JsonObject ?: JsonObject(emptyMap())
+79	        JsonArray::class -> json as? JsonArray ?: JsonArray(emptyList())
+80	        JsonPrimitive::class -> json as? JsonPrimitive ?: JsonPrimitive("")
+81	        URI::class -> URI(text ?: "https://issuer.example")
+82	        URL::class -> URL(text ?: "https://issuer.example")
+83	        Instant::class -> if(text == null) Instant.now() else Instant.parse(text)
+84	        Duration::class -> Duration.parse(text ?: "PT5M")
+85	        Clock::class -> if(text == null) Clock.systemUTC() else Clock.fixed(Instant.parse(text), ZoneOffset.UTC)
+86	        SecureRandom::class -> SecureRandom()
+87	        ByteArray::class -> if(text == null) byteArrayOf() else java.util.Base64.getUrlDecoder().decode(text)
+88	        HttpClient::class -> {
+89	            val obj = json as? JsonObject
+90	            val responses = obj?.get("responses") as? JsonObject
+91	            if(responses == null) HttpClient(CIO) { install(ContentNegotiation) { json(Json { ignoreUnknownKeys=true }) }; expectSuccess=false }
+92	            else HttpClient(MockEngine { request ->
+93	                val response = responses[request.url.toString()]?.jsonObject ?: error("No mock response for ${request.url}")
+94	                respond(response["body"]?.jsonPrimitive?.content ?: "{}", HttpStatusCode.fromValue(response["status"]?.jsonPrimitive?.int ?: 200), headersOf(HttpHeaders.ContentType,"application/json"))
+95	            }) { install(ContentNegotiation) { json(Json { ignoreUnknownKeys=true }) } }
+96	        }
+97	        JWSAlgorithm::class -> JWSAlgorithm.parse(text ?: "ES256")
+```
+
+**`openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/OpenId4Vp.kt`** — OpenId4Vp(interface), eu.europa.ec.eudi.openid4vp(namespace), overRedirects(method), resolveRequestUri(function), OverRedirects(interface), +6 more
+
+```kotlin
+16	package eu.europa.ec.eudi.openid4vp
+17	
+18	import eu.europa.ec.eudi.openid4vp.internal.request.DefaultRequestResolverOverDCApi
+19	import eu.europa.ec.eudi.openid4vp.internal.request.DefaultRequestResolverOverHttp
+20	import eu.europa.ec.eudi.openid4vp.internal.request.RegistrationCertificatePolicyEvaluator
+21	import eu.europa.ec.eudi.openid4vp.internal.response.DefaultDCApiResponseBuilder
+22	import eu.europa.ec.eudi.openid4vp.internal.response.DefaultDispatcherOverHttp
+23	import io.ktor.client.*
+24	import kotlinx.serialization.json.JsonObject
+25	
+26	/**
+27	 * An interface providing support for handling an OAuth2.0 request that represents OpenId4VP authorization coming via the HTTP channel or
+28	 * the Digital Credentials API.
+29	 *
+30	 * To obtain an instance of [OpenId4Vp], either method [OpenId4Vp.overHttp()] or [OpenId4Vp.overDcApi()] can be used.
+31	 *
+32	 * @see AuthorizationRequestOverHttpResolver
+33	 * @see AuthorizationRequestOverDCApiResolver
+34	 * @see DispatcherOverHttp
+35	 * @see DCApiResponseBuilder
+36	 */
+37	sealed interface OpenId4Vp {
+38	    interface OverRedirects :
+39	        AuthorizationRequestOverHttpResolver,
+40	        DispatcherOverHttp,
+41	        ErrorDispatcher,
+42	        OpenId4Vp
+43	
+44	    interface OverDcAPI :
+45	        AuthorizationRequestOverDCApiResolver,
+46	        DCApiResponseBuilder,
+47	        OpenId4Vp
+48	
+49	    companion object {
+50	        fun overRedirects(
+51	            openId4VPConfig: OpenId4VPConfig,
+52	            httpClient: HttpClient,
+53	        ): OverRedirects {
+54	            val requestResolver = DefaultRequestResolverOverHttp(openId4VPConfig, httpClient)
+55	            val dispatcher = DefaultDispatcherOverHttp(httpClient)
+56	            return object :
+57	                AuthorizationRequestOverHttpResolver by requestResolver,
+58	                DispatcherOverHttp by dispatcher,
+59	                ErrorDispatcher by dispatcher,
+60	                OverRedirects {
+61	                override suspend fun resolveRequestUri(uri: String): Resolution {
+62	                    val policy = openId4VPConfig.registrationCertificatePolicy
+63	                    return when (policy) {
+64	                        null -> {
+65	                            requestResolver.resolveRequestUri(uri)
+66	                        }
+67	
+68	                        else -> {
+69	                            requestResolver.resolveRequestUri(uri).andThen { requestObject, _ ->
+70	                                requestObject.applyPolicy(policy)
+71	                            }
+72	                        }
+73	                    }
+74	                }
+75	            }
+76	        }
+77	
+78	        fun overDcApi(openId4VPConfig: OpenId4VPConfig): OverDcAPI {
+79	            val requestResolver = DefaultRequestResolverOverDCApi(openId4VPConfig)
+80	            val dispatcher = DefaultDCApiResponseBuilder()
+81	            return object :
+82	                AuthorizationRequestOverDCApiResolver by requestResolver,
+83	                DCApiResponseBuilder by dispatcher,
+84	                OverDcAPI {
+85	                override suspend fun resolveRequestObject(
+86	                    protocol: String,
+87	                    origin: String,
+88	                    requestData: JsonObject,
+89	                ): Resolution {
+90	                    val policy = openId4VPConfig.registrationCertificatePolicy
+91	                    return when (policy) {
+92	                        null -> {
+93	                            requestResolver.resolveRequestObject(protocol, origin, requestData)
+94	                        }
+95	
+96	                        else -> {
+97	                            requestResolver.resolveRequestObject(protocol, origin, requestData).andThen { requestObject, _ ->
+98	                                requestObject.applyPolicy(policy)
+99	                            }
+100	                        }
+101	                    }
+102	                }
+103	            }
+104	        }
+105	
+106	        private suspend fun ResolvedRequestObject.applyPolicy(policy: RegistrationCertificatePolicy): Resolution =
+107	            try {
+108	                val policyEvaluator = RegistrationCertificatePolicyEvaluator(policy)
+109	                val authorization = policyEvaluator.evaluate(this)
+110	                when (authorization) {
+111	                    is RegistrationCertificatePolicy.Authorization.Granted -> {
+112	                        Resolution.Success(this, authorization.warnings)
+113	                    }
+114	
+115	                    is RegistrationCertificatePolicy.Authorization.NotGranted -> {
+116	                        Resolution.Invalid(
+117	                            AuthorizationPolicyValidationError.AuthorizationPolicyNotMet(authorization.error),
+118	                            this.errorDispatchDetails(),
+119	                        )
+120	                    }
+121	                }
+122	            } catch (e: AuthorizationRequestException) {
+123	                Resolution.Invalid(e.error, this.errorDispatchDetails())
+124	            }
+125	
+126	        private fun ResolvedRequestObject.errorDispatchDetails(): ErrorDispatchDetails =
+127	            ErrorDispatchDetails(
+128	                responseMode = responseMode,
+129	                nonce = nonce,
+130	                state = state,
+131	                clientId = client.id,
+132	                responseEncryptionSpecification = responseEncryptionSpecification,
+133	            )
+134	    }
+135	}
+136	
+```
+
+
+> Some file sections were trimmed for size. For a specific symbol you still need, run another `homegraph_explore` with its exact name — line-numbered source, cheaper and more complete than Read.
+
+> Retrieval returned the evidence shown above. Check missing requirements, continue the requested edits, and verify the resulting code.
+
+HomeGraph status=full — complete and up to date.

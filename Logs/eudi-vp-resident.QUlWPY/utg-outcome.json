@@ -1,0 +1,13 @@
+{
+  "attempt_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8:discover.utg_static:1",
+  "ok": true,
+  "set_vars": {},
+  "utg_workspace": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-QUlWPY/.hometrans/app-migrate/utg_static",
+  "nodes": 2,
+  "edges": 1,
+  "view_interactions_answered": 2,
+  "nl_hints_answered": 1,
+  "state_guard_answered": 0,
+  "state_guard_abstained": 0,
+  "note": "Phase B check done=true; sanity=[]. audit: 2 activity nodes, 1 startActivity-explicit edge; non-entry orphans=0; structural edge lacks screen label but reviewed executable first-row nl_hint applied, hints_bad=0. Interaction review navigation=1 action=1 unresolved=0. Inventory limited to XML onClick/setOnClickListener and bounded windows, not complete event call graph; runtime-only widgets not verified."
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="eu.europa.ec.eudi.openid4vp.internal.request.RequestFetcherTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-30T12:36:07.467Z" hostname="local-user" time="0.105">
+  <properties/>
+  <testcase name="request uri method post - decryption fails when jar is not encrypted with jwk in jwks()" classname="eu.europa.ec.eudi.openid4vp.internal.request.RequestFetcherTest" time="0.085"/>
+  <testcase name="request uri method post - fetching fails on error()" classname="eu.europa.ec.eudi.openid4vp.internal.request.RequestFetcherTest" time="0.003"/>
+  <testcase name="request uri method post - fetch encrypted and signed request object()" classname="eu.europa.ec.eudi.openid4vp.internal.request.RequestFetcherTest" time="0.009"/>
+  <testcase name="request uri method post - fetch signed request object on audience mismatch with check disabled()" classname="eu.europa.ec.eudi.openid4vp.internal.request.RequestFetcherTest" time="0.002"/>
+  <testcase name="request uri method post - fails on audience mismatch()" classname="eu.europa.ec.eudi.openid4vp.internal.request.RequestFetcherTest" time="0.003"/>
+  <testcase name="request uri method post - fetch signed request object()" classname="eu.europa.ec.eudi.openid4vp.internal.request.RequestFetcherTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

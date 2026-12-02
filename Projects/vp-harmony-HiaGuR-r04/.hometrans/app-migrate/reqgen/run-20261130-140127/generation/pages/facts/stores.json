@@ -1,0 +1,9 @@
+[
+  {
+    "key": "search_query",
+    "kind": "sharedpreferences",
+    "type": "string",
+    "default": "\"\"",
+    "file": "vpapp/src/main/kotlin/Activities.kt"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:discover.arch:1",
+  "status": "done",
+  "evidence": {
+    "host": {
+      "attempt_id": "run-1795789187365-035c1300-0482-48f9-a7ee-f05f823e3640:discover.arch:1",
+      "ok": true,
+      "set_vars": {},
+      "project_design": "/Volumes/AndroidDev/Projects/eudi-openid4vp-harmony-g4-tQBEei/.hometrans/project_design.md",
+      "note": "Architecture and data validation passed; semantic review complete. Scaffold verified; G10 Smoke: PASS (.hometrans/smoke-g10.log). G11 cleanup completed; baseline retained."
+    }
+  }
+}

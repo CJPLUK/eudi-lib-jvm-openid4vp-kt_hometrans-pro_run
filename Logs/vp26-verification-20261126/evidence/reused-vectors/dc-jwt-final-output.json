@@ -1,0 +1,90 @@
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "Scroll",
+        "bounds": [
+          0,
+          137,
+          1280,
+          2734
+        ],
+        "scrollable": true,
+        "children": [
+          {
+            "id": "api-arguments",
+            "type": "TextArea",
+            "text": "{\"_receiver\": {\"$ref\": \"@8\"}, \"request\": {\"client\": {\"$type\": \"eu.europa.ec.eudi.openid4vp.Client.Preregistered\", \"clientId\": \"client_id\", \"legalName\": \"verifierExample\"}, \"responseMode\": {\"$type\": \"eu.europa.ec.eudi.openid4vp.ResponseMode.DCApiJwt\"}, \"state\": \"vp26-reuse\", \"nonce\": \"0S6_WzA2Mj\", \"responseEncryptionSpecification\": {\"$ref\": \"@3\"}, \"vpFormatsSupported\": null, \"query\": {\"credentials\": {\"value\": [{\"id\": {\"value\": \"query_for_identity\"}, \"format\": {\"value\": \"dc+sd-jwt\"}, \"meta\": {\"vct_values\": [\"identity_credential\"]}}]}}, \"transactionData\": null, \"verifierInfo\": null}, \"consensus\": {\"$type\": \"eu.europa.ec.eudi.openid4vp.Consensus.NegativeConsensus\"}, \"encryptionParameters\": {\"$type\": \"eu.europa.ec.eudi.openid4vp.EncryptionParameters.DiffieHellman\", \"apu\": \"ZHVtbXlfYXB1\"}}",
+            "bounds": [
+              32,
+              137,
+              1248,
+              1031
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Text",
+            "text": "复杂参数可填构造器字段；接口可填 {\"$type\":\"完整具体类型名\", ...字段} 或现有对象引用。省略的可选构造参数使用库默认值。HTTP 客户端默认使用真实网络；填写 responses 可指定可复现的模拟响应。",
+            "bounds": [
+              32,
+              1030,
+              1248,
+              1386
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          },
+          {
+            "type": "Button",
+            "bounds": [
+              32,
+              1386,
+              1248,
+              1554
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "type": "Text",
+                "text": "运行 DCApiResponseBuilder.assembleResponse()",
+                "bounds": [
+                  60,
+                  1442,
+                  1220,
+                  1499
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "Text",
+            "text": "调用失败：Error\neu.europa.ec.eudi.openid4vp.EncryptionParameters.DiffieHellman is not a EncryptionParameters?\n    at anonymous apibench (features/apibench/src/main/ets/invocation/ModelInvocation.ets:26:40)\n    at decodeArguments apibench (features/apibench/src/main/ets/invocation/ModelInvocation.ets:14:18)\n    at execute apibench (features/apibench/src/main/ets/invocation/PublicInvocation.ets:15:88)\n    at run apibench (features/apibench/src/main/ets/viewmodel/ApiViewModel.ets:75:25)\n    at anonymous entry (products/entry/src/main/ets/pages/ApiPage.ets:83:34)\n",
+            "bounds": [
+              32,
+              1554,
+              1248,
+              2702
+            ],
+            "clickable": true,
+            "longClickable": true,
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+]
+
+New cli version 1.3.13-alpha available, run `devecocli update` to update
+New docs version 1.3.13-alpha available, run `devecocli docs update` to upgrade

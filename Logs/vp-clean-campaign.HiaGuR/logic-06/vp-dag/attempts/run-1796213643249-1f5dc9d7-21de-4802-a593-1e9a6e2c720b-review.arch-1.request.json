@@ -1,0 +1,177 @@
+{
+  "run_id": "run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b",
+  "node": "review.arch",
+  "node_id": "review.arch",
+  "node_definition": {
+    "id": "review.arch",
+    "lane": "discover",
+    "type": "adopt",
+    "runner": {
+      "action": "production",
+      "kind": "gate",
+      "gate": "arch",
+      "checkpoint": "${CHECKPOINT_DIR}/arch-reviewed.ok",
+      "rewind_to": "discover.arch",
+      "rewind_clear_vars": [
+        "REUSE_DISCOVER_ARCH"
+      ]
+    },
+    "needs": [
+      "discover.arch",
+      "discover.utg_static"
+    ],
+    "also_needs_group": "discover_par",
+    "human_gate": true,
+    "user_facing": {
+      "announce": "always",
+      "name": "看一遍架构说明",
+      "ask": "请看工程结构、数据库和偏好设置这三份说明。回复「确认」后继续。回复「重跑」会按现有工程重新写这三份说明，已经建好的工程会保留。",
+      "auto": "架构说明已按自动模式确认，继续后面的步骤。",
+      "done": "架构说明已确认，继续后面的步骤。",
+      "failed": "架构说明还没确认：{reason}。没确认之前不会开始界面转换，也不会写功能清单。",
+      "skipped": "这轮不看架构说明。"
+    },
+    "gate_checkpoint": "${CHECKPOINT_DIR}/arch-reviewed.ok",
+    "writes": {
+      "checkpoint": "${CHECKPOINT_DIR}/arch-reviewed.ok"
+    },
+    "actions": [
+      {
+        "run_human_review_gate": {
+          "script": "${SKILLS_ROOT}/a2h-app-migrate/scripts/human_review_gate.mjs",
+          "runner": "node",
+          "args": "--gate arch --hmos ${HMOS} --checkpoint ${CHECKPOINT_DIR}/arch-reviewed.ok [--write-confirmed --confirmed-by auto 当 ${INTERACTION_MODE} == auto 或 ${INTERACTIVE_GATES} 不含 review.arch]"
+        }
+      }
+    ],
+    "success": [
+      {
+        "any": [
+          {
+            "file_exists": "${CHECKPOINT_DIR}/arch-reviewed.ok"
+          },
+          {
+            "skipped": true
+          }
+        ]
+      }
+    ],
+    "invoke": "按 policy.human_gate_protocol。即使 REUSE_DISCOVER_ARCH 也照常执行本节点（不要 skip_if）。\n可以附上这三份说明的路径：\n  - ${HOMETRANS_DIR}/project_design.md\n  - ${HOMETRANS_DIR}/database_design.md\n  - ${HOMETRANS_DIR}/preferences_design.md\n`重跑` → 先置 REUSE_DISCOVER_ARCH=false，回到 discover.arch（before_run 清 checkpoint 并把三份文档\n  归档到 ${HOMETRANS_DIR}/arch_archive/<ts>/；工程壳已在则 reconcile，不重新建壳）。\n"
+  },
+  "node_state": {
+    "status": "running",
+    "attempt_count": 1,
+    "current_attempt_id": "run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b:review.arch:1",
+    "reason": "",
+    "generation": 0
+  },
+  "runner": {
+    "action": "production",
+    "kind": "gate",
+    "gate": "arch",
+    "checkpoint": "${CHECKPOINT_DIR}/arch-reviewed.ok",
+    "rewind_to": "discover.arch",
+    "rewind_clear_vars": [
+      "REUSE_DISCOVER_ARCH"
+    ]
+  },
+  "invoke": "按 policy.human_gate_protocol。即使 REUSE_DISCOVER_ARCH 也照常执行本节点（不要 skip_if）。\n可以附上这三份说明的路径：\n  - ${HOMETRANS_DIR}/project_design.md\n  - ${HOMETRANS_DIR}/database_design.md\n  - ${HOMETRANS_DIR}/preferences_design.md\n`重跑` → 先置 REUSE_DISCOVER_ARCH=false，回到 discover.arch（before_run 清 checkpoint 并把三份文档\n  归档到 ${HOMETRANS_DIR}/arch_archive/<ts>/；工程壳已在则 reconcile，不重新建壳）。\n",
+  "vars": {
+    "ANDROID": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r04",
+    "HMOS": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06",
+    "APK_PATH": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r04/vpapp/build/outputs/apk/debug/vpapp-debug.apk",
+    "APP_MODULE": ":vpapp",
+    "DEVECO_HOME": "/Applications/DevEco-Studio.app/Contents",
+    "ADB_SERIAL": "emulator-5680",
+    "ADB_PATH": "",
+    "WORK": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/app-migrate",
+    "SPECS_JSON": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/app-migrate/reqgen/run-20261130-140127/generation/pages/specs.json",
+    "SPECS_JSON_IS_DEFAULT": true,
+    "HMOS_MODE": "existing_project",
+    "SERIALIZE_DISCOVER": false,
+    "PROFILE": "full",
+    "SCOPE": "",
+    "SCOPE_ID": "",
+    "SCOPE_JSON": "",
+    "SCOPE_DOC": "",
+    "ANDROID_DIFF": "",
+    "REQ_HISTORY": "",
+    "SCOPE_FILE": "",
+    "FEATURE_SCOPE": false,
+    "SCOPE_PAGES": "",
+    "MIGRATED_PAGES": "",
+    "FROM_NODE": "logic.spec_pipeline",
+    "RESUME_BASE_PROFILE": "",
+    "LAYERED_ARCHITECTURE": true,
+    "ARCH_SCOPE": "full",
+    "FOLLOW_SOURCE": true,
+    "SKIP_LOGIC": false,
+    "ENGINE_MODE": "auto",
+    "SPEC_ENGINE": "page-specgen",
+    "SPEC_ENGINE_GIVEN": false,
+    "DESIGN_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/spec_design",
+    "WAVE_WIDTH": 10,
+    "MAX_SCENARIOS_PER_CHUNK": 32,
+    "REUSE_ALL": "ask",
+    "REUSE_DISCOVER_ARCH": true,
+    "REUSE_DISCOVER_UTG": true,
+    "SKIP_DISCOVER_ARCH": false,
+    "REUSE_SPEC_GENERATE": true,
+    "SKIP_SPEC_GENERATE": false,
+    "REUSE_UI_BATCH": true,
+    "REUSE_MODULE_DOCS": true,
+    "SKIP_MODULE_DOCS": false,
+    "REUSE_LOGIC_PIPELINE": false,
+    "SKIP_LOGIC_PIPELINE": false,
+    "INTERACTION_MODE": "auto",
+    "IMAGE_READ": "probe",
+    "INTERACTIVE_GATES": "",
+    "SPEC_CONCURRENCY": 8,
+    "RUN_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/app-migrate/reqgen/run-20261130-140127",
+    "RUN_DIR_GIVEN": true,
+    "UTG_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/app-migrate/utg_static",
+    "UI_UTG_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/utg_static",
+    "UTG_SNAPSHOT": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/app-migrate/utg_snapshot",
+    "UI_INFO_ROOT": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/ui_info",
+    "HOMETRANS_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans",
+    "SPEC_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/app-migrate/reqgen/run-20261130-140127/generation/pages",
+    "CHECKPOINT_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/app-migrate/checkpoints",
+    "MANIFEST": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/app-migrate/migrate-manifest.md",
+    "LEDGER": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/app-migrate/stage-ledger.jsonl",
+    "RESUME_SUMMARIES_DIR": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/app-migrate/resume_summaries",
+    "ARCH_ARTIFACTS": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/arch_generate",
+    "LOGIC_REPORT": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/app-migrate/logic-convert-report.md",
+    "SKILLS_ROOT": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills",
+    "DAG_RUN_DIR": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-06/vp-dag",
+    "DAG_STATE": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-06/vp-dag/dag-run-state.json",
+    "WORKFLOW": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC/skills/a2h-app-migrate/references/workflow.yaml",
+    "LOGIC_STATE": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/spec_pipeline_state.json",
+    "ENV_PREFLIGHT_PASSED": true
+  },
+  "paths": {
+    "dag_run_dir": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-06/vp-dag",
+    "run_dir": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/app-migrate/reqgen/run-20261130-140127",
+    "work": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/app-migrate",
+    "hmos": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06",
+    "ledger": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/app-migrate/stage-ledger.jsonl",
+    "state_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-06/vp-dag/dag-run-state.json",
+    "logic_report": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/app-migrate/logic-convert-report.md",
+    "logic_state": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-logic06/.hometrans/spec_pipeline_state.json"
+  },
+  "attempt_id": "run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b:review.arch:1",
+  "attempt": {
+    "attempt_id": "run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b:review.arch:1",
+    "file_id": "run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b-review.arch-1",
+    "node": "review.arch",
+    "index": 1,
+    "generation": 0,
+    "status": "running",
+    "started_at": "2026-12-02T12:14:06.710Z",
+    "request_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-06/vp-dag/attempts/run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b-review.arch-1.request.json",
+    "result_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-06/vp-dag/attempts/run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b-review.arch-1.result.json",
+    "attempt_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-06/vp-dag/attempts/run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b-review.arch-1.attempt.json",
+    "updated_at": "2026-12-02T12:14:06.710Z"
+  },
+  "request_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-06/vp-dag/attempts/run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b-review.arch-1.request.json",
+  "result_path": "/Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/logic-06/vp-dag/attempts/run-1796213643249-1f5dc9d7-21de-4802-a593-1e9a6e2c720b-review.arch-1.result.json"
+}

@@ -1,0 +1,8 @@
+Before wipe, app and test packages: package:eu.eudi.bench.openid4vp.test
+package:eu.eudi.bench.openid4vp
+OK: killing emulator, bye bye
+OK
+List of devices attached
+emulator-5680          device product:sdk_gphone64_arm64 model:sdk_gphone64_arm64 device:emu64a transport_id:2
+AVD VP_HiaGuR_r02 API 35
+new cold boot with -wipe-data. No VP app/test packages nor instrumentation.

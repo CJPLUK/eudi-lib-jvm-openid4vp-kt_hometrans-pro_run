@@ -1,0 +1,78 @@
+{
+  "ok": true,
+  "source_order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "groups": [
+    {
+      "binding": 0,
+      "count": 448
+    },
+    {
+      "binding": 1,
+      "count": 241
+    },
+    {
+      "binding": 2,
+      "count": 3
+    },
+    {
+      "binding": 3,
+      "count": 10
+    },
+    {
+      "binding": 4,
+      "count": 3
+    },
+    {
+      "binding": 5,
+      "count": 37
+    },
+    {
+      "binding": 6,
+      "count": 77
+    },
+    {
+      "binding": 7,
+      "count": 173
+    },
+    {
+      "binding": 8,
+      "count": 39
+    },
+    {
+      "binding": 9,
+      "count": 172
+    },
+    {
+      "binding": 10,
+      "count": 2
+    },
+    {
+      "binding": 11,
+      "count": 5
+    }
+  ],
+  "metadata_fields_compared": [
+    "id",
+    "title",
+    "signature",
+    "source",
+    "parameters"
+  ],
+  "items": 1210,
+  "unique_ids": 1210,
+  "mismatches": 0,
+  "note": "data parity check only; no claim of target device interactions or protocol execution"
+}

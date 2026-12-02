@@ -1,0 +1,36 @@
+{
+  "schema": "a2h-production-attempt/v1",
+  "run_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8",
+  "node": "discover.android_index",
+  "attempt_id": "run-1795799376379-c6089e10-12d4-4459-ae5b-733c31fe20d8:discover.android_index:1",
+  "cursor": 1,
+  "vars": {},
+  "history": [
+    {
+      "action": "ensure_android_index",
+      "index": 0,
+      "output": {
+        "script": "/Volumes/AndroidDev/Logs/eudi-hometrans-g4-rerun.tQBEei/tool/skills/a2h-app-migrate/scripts/android_index.mjs",
+        "args": [
+          "--android",
+          "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench"
+        ],
+        "exit_code": 0,
+        "stdout": "{\"ok\":true,\"actions\":[\"sync\"],\"state\":\"complete\",\"files\":98}\n",
+        "stderr": "",
+        "json": {
+          "ok": true,
+          "actions": [
+            "sync"
+          ],
+          "state": "complete",
+          "files": 98
+        }
+      }
+    }
+  ],
+  "wait": null,
+  "phase": "actions",
+  "preflight_passed": false,
+  "updated_at": "2026-11-27T17:10:50.322Z"
+}

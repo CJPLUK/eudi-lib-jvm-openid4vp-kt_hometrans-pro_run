@@ -1,0 +1,74 @@
+[
+  {
+    "filePath": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/common/platform/src/main/ets/components/MainPage.ets",
+    "issues": [
+      {
+        "filePath": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/common/platform/src/main/ets/components/MainPage.ets",
+        "line": 8,
+        "colStart": 9,
+        "colEnd": 12,
+        "ruleId": "@correctness/accessibility-status-missing-check",
+        "message": "Missing accessibility control type, which may affect user experience.",
+        "severity": 1,
+        "ruleDocPath": "/Volumes/AndroidDev/Tooling/global/lib/node_modules/homecheck/document/checker/correctness/accessibility-status-missing-check-en.md",
+        "fixable": false,
+        "mergeKey": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/common/platform/src/main/ets/components/MainPage.ets%8%9%12%@correctness/accessibility-status-missing-check%Missing accessibility control type, which may affect user experience.",
+        "fixKey": "8%9%12%@correctness/accessibility-status-missing-check"
+      }
+    ]
+  },
+  {
+    "filePath": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/features/apiconsole/src/main/ets/components/MainPage.ets",
+    "issues": [
+      {
+        "filePath": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/features/apiconsole/src/main/ets/components/MainPage.ets",
+        "line": 8,
+        "colStart": 9,
+        "colEnd": 12,
+        "ruleId": "@correctness/accessibility-status-missing-check",
+        "message": "Missing accessibility control type, which may affect user experience.",
+        "severity": 1,
+        "ruleDocPath": "/Volumes/AndroidDev/Tooling/global/lib/node_modules/homecheck/document/checker/correctness/accessibility-status-missing-check-en.md",
+        "fixable": false,
+        "mergeKey": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/features/apiconsole/src/main/ets/components/MainPage.ets%8%9%12%@correctness/accessibility-status-missing-check%Missing accessibility control type, which may affect user experience.",
+        "fixKey": "8%9%12%@correctness/accessibility-status-missing-check"
+      }
+    ]
+  },
+  {
+    "filePath": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/features/apiconsole/src/main/ets/pages/MainPage.ets",
+    "issues": [
+      {
+        "filePath": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/features/apiconsole/src/main/ets/pages/MainPage.ets",
+        "line": 59,
+        "colStart": 13,
+        "colEnd": 18,
+        "ruleId": "@correctness/accessibility-label-check",
+        "message": "Focus reading must not announce \"unlabeled\" or garbled text, and must not contain only the control type and action hint.",
+        "severity": 1,
+        "ruleDocPath": "/Volumes/AndroidDev/Tooling/global/lib/node_modules/homecheck/document/checker/correctness/accessibility-label-check-en.md",
+        "fixable": false,
+        "mergeKey": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/features/apiconsole/src/main/ets/pages/MainPage.ets%59%13%18%@correctness/accessibility-label-check%Focus reading must not announce \"unlabeled\" or garbled text, and must not contain only the control type and action hint.",
+        "fixKey": "59%13%18%@correctness/accessibility-label-check"
+      }
+    ]
+  },
+  {
+    "filePath": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/features/presentation/src/main/ets/components/MainPage.ets",
+    "issues": [
+      {
+        "filePath": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/features/presentation/src/main/ets/components/MainPage.ets",
+        "line": 8,
+        "colStart": 9,
+        "colEnd": 12,
+        "ruleId": "@correctness/accessibility-status-missing-check",
+        "message": "Missing accessibility control type, which may affect user experience.",
+        "severity": 1,
+        "ruleDocPath": "/Volumes/AndroidDev/Tooling/global/lib/node_modules/homecheck/document/checker/correctness/accessibility-status-missing-check-en.md",
+        "fixable": false,
+        "mergeKey": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/features/presentation/src/main/ets/components/MainPage.ets%8%9%12%@correctness/accessibility-status-missing-check%Missing accessibility control type, which may affect user experience.",
+        "fixKey": "8%9%12%@correctness/accessibility-status-missing-check"
+      }
+    ]
+  }
+]

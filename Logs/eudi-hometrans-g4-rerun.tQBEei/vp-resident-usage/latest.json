@@ -1,0 +1,189 @@
+{
+  "observed_at": "2026-11-27T15:11:57.791448+00:00",
+  "baseline_at": "2026-11-27T14:47:37.804882+00:00",
+  "root": "01a21d61-132e-7c63-b830-be61afb70a67",
+  "baseline_sha256": "a059beda15d45f9a7d360e11fe64a523a89015e57f29845d1c9d454ac8a17528",
+  "delta": {
+    "input_tokens": 15505349,
+    "cached_input_tokens": 15168384,
+    "output_tokens": 34493,
+    "reasoning_output_tokens": 4152,
+    "cache_write_input_tokens": 0,
+    "total_tokens": 15539842,
+    "uncached_input_tokens": 336965
+  },
+  "cumulative": {
+    "input_tokens": 62065176,
+    "cached_input_tokens": 60742144,
+    "output_tokens": 111067,
+    "reasoning_output_tokens": 11864,
+    "cache_write_input_tokens": 0,
+    "total_tokens": 62176243,
+    "uncached_input_tokens": 1323032
+  },
+  "session_count": 17,
+  "new_session_ids": [
+    "01a21d86-bcf3-7102-88e0-b4640a06c756",
+    "01a21d8a-d35c-7bd0-aab9-6a4b336fb2db",
+    "01a21d8b-b903-7282-87fa-6c00b47814b9",
+    "01a21d8c-e8d0-7262-ac55-1fb35d968b9b",
+    "01a21d8e-7af0-7b70-8764-f196ab0e6994"
+  ],
+  "missing_rollout_ids": [],
+  "counter_reset_events": [],
+  "delta_by_session": {
+    "01a21d61-132e-7c63-b830-be61afb70a67": {
+      "input_tokens": 12733180,
+      "cached_input_tokens": 12555136,
+      "output_tokens": 16868,
+      "reasoning_output_tokens": 1693,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 12750048,
+      "uncached_input_tokens": 178044
+    },
+    "01a21d61-6a43-7b73-9b95-63ad77cd6508": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 0,
+      "uncached_input_tokens": 0
+    },
+    "01a21d62-a315-7100-91e3-9165e44ed290": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 0,
+      "uncached_input_tokens": 0
+    },
+    "01a21d62-c109-78a2-8034-fe84eaabdf59": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 0,
+      "uncached_input_tokens": 0
+    },
+    "01a21d62-d726-7aa1-98a5-8c055ba5471d": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 0,
+      "uncached_input_tokens": 0
+    },
+    "01a21d66-6fe6-7643-abeb-58eefba1922f": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 0,
+      "uncached_input_tokens": 0
+    },
+    "01a21d66-a2d7-7920-ba80-87a27ca11fa7": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 0,
+      "uncached_input_tokens": 0
+    },
+    "01a21d67-f351-7ff1-abc7-ca337d831e53": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 0,
+      "uncached_input_tokens": 0
+    },
+    "01a21d68-7903-79d0-9f53-9b2e3ad15e20": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 0,
+      "uncached_input_tokens": 0
+    },
+    "01a21d6c-a43a-7863-9676-8d71fed166dd": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 0,
+      "uncached_input_tokens": 0
+    },
+    "01a21d78-137a-7b70-ba24-c8929fd5f101": {
+      "input_tokens": 1056646,
+      "cached_input_tokens": 1033088,
+      "output_tokens": 6897,
+      "reasoning_output_tokens": 1224,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 1063543,
+      "uncached_input_tokens": 23558
+    },
+    "01a21d78-4b7b-7a82-bfd0-5c6dd6dc8d19": {
+      "input_tokens": 301114,
+      "cached_input_tokens": 297472,
+      "output_tokens": 613,
+      "reasoning_output_tokens": 11,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 301727,
+      "uncached_input_tokens": 3642
+    },
+    "01a21d86-bcf3-7102-88e0-b4640a06c756": {
+      "input_tokens": 649695,
+      "cached_input_tokens": 600320,
+      "output_tokens": 4812,
+      "reasoning_output_tokens": 1126,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 654507,
+      "uncached_input_tokens": 49375
+    },
+    "01a21d8a-d35c-7bd0-aab9-6a4b336fb2db": {
+      "input_tokens": 192966,
+      "cached_input_tokens": 171648,
+      "output_tokens": 1180,
+      "reasoning_output_tokens": 22,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 194146,
+      "uncached_input_tokens": 21318
+    },
+    "01a21d8b-b903-7282-87fa-6c00b47814b9": {
+      "input_tokens": 198733,
+      "cached_input_tokens": 175360,
+      "output_tokens": 1201,
+      "reasoning_output_tokens": 36,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 199934,
+      "uncached_input_tokens": 23373
+    },
+    "01a21d8c-e8d0-7262-ac55-1fb35d968b9b": {
+      "input_tokens": 187656,
+      "cached_input_tokens": 168192,
+      "output_tokens": 1499,
+      "reasoning_output_tokens": 40,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 189155,
+      "uncached_input_tokens": 19464
+    },
+    "01a21d8e-7af0-7b70-8764-f196ab0e6994": {
+      "input_tokens": 185359,
+      "cached_input_tokens": 167168,
+      "output_tokens": 1423,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "total_tokens": 186782,
+      "uncached_input_tokens": 18191
+    }
+  }
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="bench.RequestResolutionBindingTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-30T11:15:21.220Z" hostname="local-user" time="0.006">
+  <properties/>
+  <testcase name="openid4vp_521 openid4vp_522 openid4vp_523 openid4vp_524 openid4vp_526 openid4vp_528 scope contract" classname="bench.RequestResolutionBindingTest" time="0.002"/>
+  <testcase name="openid4vp_420 openid4vp_244 resolves local presentation request" classname="bench.RequestResolutionBindingTest" time="0.004"/>
+  <testcase name="openid4vp_421 openid4vp_245 rejects unsupported DC API protocol" classname="bench.RequestResolutionBindingTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

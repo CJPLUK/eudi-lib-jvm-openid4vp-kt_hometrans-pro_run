@@ -1,0 +1,157 @@
+[
+  {
+    "candidate_id": "cand_6fcf18eab082c3552b3656c9a75493f5f187c1e20f3b6cedb69a3ce9b95f52b6",
+    "subject": {
+      "page_id": "activity:ApiActivity"
+    },
+    "trigger": {
+      "kind": "interaction-signal",
+      "signal": "listener",
+      "registration": "addTextChangedListener",
+      "claim_token": "输入搜索",
+      "gesture_param": null,
+      "at": "vpapp/src/main/kotlin/Activities.kt:55"
+    },
+    "evidence_refs": [
+      {
+        "uri": "vpapp/src/main/kotlin/Activities.kt",
+        "span": {
+          "start": 55,
+          "end": 55
+        },
+        "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+        "profile_id": "static-source-v2"
+      }
+    ],
+    "review_status": "pending",
+    "provenance": {
+      "method": "structural",
+      "profile": "static-source-v2"
+    }
+  },
+  {
+    "candidate_id": "cand_4e89e49db447b3c51b24d0c995ae11a7c6dc2ccdb47d6271b341b810ebeb4dc5",
+    "subject": {
+      "page_id": "activity:ApiActivity",
+      "origin_page_id": "activity:ApiActivity"
+    },
+    "trigger": {
+      "kind": "entry",
+      "entry_type": "navigation",
+      "source": "activity:MainActivity",
+      "producer": "bench.tests",
+      "callsite": {
+        "file_path": "vpapp/src/androidTest/kotlin/bench/tests/ButtonInstrumentedTest.kt",
+        "line": 19
+      },
+      "producer_file": "vpapp/src/androidTest/kotlin/bench/tests/ButtonInstrumentedTest.kt",
+      "producer_line": 19,
+      "behavior_variant": {
+        "arguments": {
+          "source_resolved_by": "graph-node-class"
+        },
+        "guard": null,
+        "defaults": null,
+        "transform": null,
+        "branch": null
+      },
+      "source_origin": {
+        "page_id": "activity:ApiActivity",
+        "kind": "activity",
+        "label": "ApiActivity",
+        "declared_at": "vpapp/src/main/AndroidManifest.xml",
+        "is_launcher": false,
+        "deep_links": [],
+        "launch_hint": {
+          "is_launcher": false,
+          "exported": false,
+          "actions": [],
+          "deep_links": []
+        },
+        "fqn": "bench.openid4vp.ui.ApiActivity",
+        "exported": false
+      }
+    },
+    "evidence_refs": [
+      {
+        "uri": "vpapp/src/androidTest/kotlin/bench/tests/ButtonInstrumentedTest.kt",
+        "span": {
+          "start": 19,
+          "end": 19
+        },
+        "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+        "profile_id": "static-source-v2"
+      }
+    ],
+    "source_locators": [
+      "vpapp/src/androidTest/kotlin/bench/tests/ButtonInstrumentedTest.kt",
+      "vpapp/src/main/AndroidManifest.xml"
+    ],
+    "review_status": "pending",
+    "provenance": {
+      "method": "structural",
+      "profile": "static-source-v2"
+    }
+  },
+  {
+    "candidate_id": "cand_20200d8be0c14115b693457ee4e835a3dd4eaa8f96af71bb3ccdfe1c67288c3e",
+    "subject": {
+      "page_id": "activity:ApiActivity",
+      "origin_page_id": "activity:ApiActivity"
+    },
+    "trigger": {
+      "kind": "entry",
+      "entry_type": "navigation",
+      "source": "activity:MainActivity",
+      "producer": "onClick",
+      "callsite": "onClick@vpapp/src/main/kotlin/Activities.kt:50",
+      "producer_file": "vpapp/src/main/kotlin/Activities.kt",
+      "producer_line": 50,
+      "behavior_variant": {
+        "arguments": {
+          "source_resolved_by": "graph-node-class"
+        },
+        "guard": null,
+        "defaults": null,
+        "transform": null,
+        "branch": null
+      },
+      "source_origin": {
+        "page_id": "activity:ApiActivity",
+        "kind": "activity",
+        "label": "ApiActivity",
+        "declared_at": "vpapp/src/main/AndroidManifest.xml",
+        "is_launcher": false,
+        "deep_links": [],
+        "launch_hint": {
+          "is_launcher": false,
+          "exported": false,
+          "actions": [],
+          "deep_links": []
+        },
+        "fqn": "bench.openid4vp.ui.ApiActivity",
+        "exported": false
+      }
+    },
+    "evidence_refs": [
+      {
+        "uri": "vpapp/src/main/kotlin/Activities.kt",
+        "span": {
+          "start": 50,
+          "end": 50
+        },
+        "snapshot_digest": "fc49856eaa3121f03589f292479b145519c401288cc76a754298aa2b3aa3c903",
+        "profile_id": "static-source-v2"
+      }
+    ],
+    "source_locators": [
+      "vpapp/src/main/AndroidManifest.xml",
+      "vpapp/src/main/kotlin/Activities.kt"
+    ],
+    "review_status": "pending",
+    "provenance": {
+      "method": "structural",
+      "profile": "static-source-v2"
+    }
+  }
+]

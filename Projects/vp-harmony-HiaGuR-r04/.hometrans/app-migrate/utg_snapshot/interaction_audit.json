@@ -1,0 +1,43 @@
+{
+  "status": "reviewed",
+  "count": 2,
+  "unresolved": 0,
+  "ownerless": 0,
+  "by_category": {
+    "navigation": 1,
+    "action": 1
+  },
+  "prescreened": 0,
+  "limitations": [
+    "Inventory covers XML onClick and setOnClickListener, not every event API.",
+    "Bounded source windows are evidence candidates, not a call-graph proof.",
+    "Resolve includes, binding expressions, inherited handlers and shared factories manually when ambiguous."
+  ],
+  "items": [
+    {
+      "key": "2df9975bc282ed2ae9c7",
+      "trigger_at": "vpapp/src/main/kotlin/Activities.kt:58",
+      "category": "navigation",
+      "reason": "目录按钮监听器以当前 api.id 启动 ApiActivity；唯一页面效果已经由 covered_by 的 MainActivity 到 ApiActivity 边表达，不重复添加边。",
+      "evidence": [
+        "vpapp/src/main/kotlin/Activities.kt:59"
+      ]
+    },
+    {
+      "key": "fd6865f862ac0ffddd0e",
+      "trigger_at": "vpapp/src/main/kotlin/Activities.kt:108",
+      "category": "action",
+      "reason": "运行按钮解析 JSON 并在 IO 协程及 30 秒超时内调用真实 api.run；成功保存对象引用或完成序列化往返，失败显示异常，finally 重新启用同一按钮。临时禁用与输出文本更新未创建独立交互区域或稳定交互模式，因此作为普通动作记录，不枚举结果页面。",
+      "evidence": [
+        "vpapp/src/main/kotlin/Activities.kt:109",
+        "vpapp/src/main/kotlin/Activities.kt:112",
+        "vpapp/src/main/kotlin/Activities.kt:115",
+        "vpapp/src/main/kotlin/Activities.kt:118",
+        "vpapp/src/main/kotlin/Activities.kt:120",
+        "vpapp/src/main/kotlin/Activities.kt:124",
+        "vpapp/src/main/kotlin/Activities.kt:127",
+        "vpapp/src/main/kotlin/Activities.kt:128"
+      ]
+    }
+  ]
+}

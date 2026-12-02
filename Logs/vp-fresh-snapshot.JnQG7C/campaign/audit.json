@@ -1,0 +1,35 @@
+{
+  "static_nodes": 2,
+  "static_edges": 1,
+  "mapped_static_nodes": 2,
+  "verified_static_edges": 1,
+  "out_of_scope_nodes": {},
+  "all_static_nodes": 2,
+  "all_static_edges": 1,
+  "mapped_ids": [
+    "activity:ApiActivity",
+    "activity:MainActivity"
+  ],
+  "mapped_by_relation": {},
+  "attested_static_nodes": 0,
+  "attested": {},
+  "mapped_via_direct_launch": [],
+  "observations": 25,
+  "atomic_actions": 24,
+  "unique_tasks_attempted": 1,
+  "task_outcomes": {
+    "confirmed": 1
+  },
+  "failure_reasons": {},
+  "missing_nodes": [],
+  "invalid_mapping_events": [],
+  "missing_artifacts": [],
+  "phases": [
+    {
+      "id": "p0-fresh",
+      "requires": [],
+      "status": "completed",
+      "reason": "1/1 tasks confirmed; 0 skipped (target already covered or out of scope); 0 node obligations missing; 0 routes failed; discovery=disabled; coverage=nodes"
+    }
+  ]
+}

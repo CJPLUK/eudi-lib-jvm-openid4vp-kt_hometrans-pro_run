@@ -1,0 +1,8 @@
+{
+  "kind": "HarmonyOS foreground application UI evidence",
+  "bundle": "com.example.vpharmonyhiagurr04",
+  "device": "127.0.0.1:5555",
+  "vectors_sha256": "e033485a0085d5018315c65a815258e30c7430b744b918fc377ad87aa012d16b",
+  "android_test": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench/vpapp/src/androidTest/kotlin/bench/tests/ButtonInstrumentedTest.kt",
+  "android_test_sha256": "61e7fafc457d7412f98268127c8c22e3be8943f96c4f66b5ef72aa5713f5e6e4"
+}

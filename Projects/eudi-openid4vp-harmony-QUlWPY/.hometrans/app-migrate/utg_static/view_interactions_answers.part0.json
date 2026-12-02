@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "key": "bd6b4b09c806018367c7",
+      "category": "navigation",
+      "reason": "点击目录中的 API 按钮，通过显式 Intent 向 ApiActivity 传 api_id 并启动页面；covered_by 已包含此唯一页面跳转，不重复添加。",
+      "evidence": [
+        "vpapp/src/main/kotlin/Activities.kt:49",
+        "vpapp/src/main/kotlin/Activities.kt:50"
+      ]
+    },
+    {
+      "key": "cec319be65c5b9f58d32",
+      "category": "action",
+      "reason": "运行按钮读取 JSON 参数，异步执行 API（或序列化往返），把结果或异常写入现有 output 文本；执行期间临时禁用按钮并在 finally 恢复，没有装载独立交互区域、页面或稳定交互模式。",
+      "evidence": [
+        "vpapp/src/main/kotlin/Activities.kt:93",
+        "vpapp/src/main/kotlin/Activities.kt:96",
+        "vpapp/src/main/kotlin/Activities.kt:99",
+        "vpapp/src/main/kotlin/Activities.kt:108",
+        "vpapp/src/main/kotlin/Activities.kt:111",
+        "vpapp/src/main/kotlin/Activities.kt:112"
+      ]
+    }
+  ]
+}

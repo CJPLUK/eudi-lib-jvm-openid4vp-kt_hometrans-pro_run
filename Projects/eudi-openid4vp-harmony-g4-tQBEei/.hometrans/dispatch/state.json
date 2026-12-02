@@ -1,0 +1,101 @@
+{
+  "runId": "r-4bbefe",
+  "concurrency": 10,
+  "plan": {
+    "wave": 1,
+    "concurrency": 10,
+    "groups": [
+      "1"
+    ],
+    "units": [
+      "chunk:g1c1"
+    ]
+  },
+  "units": {
+    "resolver:g1": {
+      "unitId": "resolver:g1",
+      "group": "1",
+      "phase": "resolver",
+      "chunkIndex": null,
+      "planned": false,
+      "state": "closed",
+      "attempt": 0,
+      "claimGen": null,
+      "token": null,
+      "wtGen": 0,
+      "intent": false,
+      "session": null,
+      "claimedAt": null,
+      "lastBeat": null,
+      "lastProgress": null,
+      "submittedAt": null,
+      "lastOrphan": null,
+      "lastEventAt": "2026-11-27T15:05:25.811Z",
+      "contentAttempts": 0,
+      "dispatchAttempts": 0,
+      "baseHead": null,
+      "baseDirty": [],
+      "hasArtifact": false,
+      "lastArtifact": null,
+      "lateEvents": [],
+      "runId": null,
+      "closeReason": "group-failed",
+      "lastSubmitKey": null
+    },
+    "chunk:g1c1": {
+      "unitId": "chunk:g1c1",
+      "group": "1",
+      "phase": "chunk",
+      "chunkIndex": 1,
+      "planned": true,
+      "state": "closed",
+      "attempt": 2,
+      "claimGen": "2026-11-27T15:01:20.143Z-d327",
+      "token": "6df3c2",
+      "wtGen": 0,
+      "intent": true,
+      "session": "/root/vp_logic_content_retry",
+      "claimedAt": "2026-11-27T15:01:20.143Z",
+      "lastBeat": "2026-11-27T15:05:15.980Z",
+      "lastProgress": "2026-11-27T15:05:16.125Z",
+      "submittedAt": null,
+      "lastOrphan": null,
+      "lastEventAt": "2026-11-27T15:05:25.680Z",
+      "contentAttempts": 2,
+      "dispatchAttempts": 0,
+      "baseHead": "f27d335125e00325aa867f7e954e322947a3f394",
+      "baseDirty": [
+        "features/apiexercise/src/main/ets/catalog/ApiCatalog.ets",
+        "features/apiexercise/src/main/ets/viewmodel/CatalogViewModel.ets"
+      ],
+      "hasArtifact": false,
+      "lastArtifact": null,
+      "lateEvents": [],
+      "runId": "r-4bbefe",
+      "closeReason": "content-exhausted",
+      "lastSubmitKey": "2|2026-11-27T15:01:20.143Z-d327|6df3c2|failed"
+    }
+  },
+  "groups": {
+    "1": {
+      "id": "1",
+      "wtGen": 0,
+      "status": "failed",
+      "mergeQueued": false,
+      "landed": null,
+      "noop": false,
+      "provisioned": true,
+      "base": "f27d335125e00325aa867f7e954e322947a3f394",
+      "worktree": "/Volumes/AndroidDev/Projects/wt/eudi-openid4vp-harmony-g4-tQBEei/g1r0",
+      "branch": "specpipe/g1r0",
+      "history": [
+        {
+          "wtGen": 0,
+          "base": "f27d335125e00325aa867f7e954e322947a3f394",
+          "worktree": "/Volumes/AndroidDev/Projects/wt/eudi-openid4vp-harmony-g4-tQBEei/g1r0",
+          "branch": "specpipe/g1r0"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+Starting a Gradle Daemon (subsequent builds will be faster)
+
+> Configure project :openid4vp
+w: ⚠️ Deprecated Gradle Version
+The used Gradle version (Gradle 8.14.3) is deprecated and will not be supported in future Kotlin Gradle Plugin releases.
+The minimum supported Gradle version will become Gradle 8.14.4 in Kotlin 2.5.0.
+
+This warning can be suppressed in 'gradle.properties':
+    kotlin.suppressGradlePluginWarnings=DeprecatedGradleVersionWarning
+Solution: Please update the Gradle version to at least Gradle 8.14.4.
+
+
+> Task :openid4vp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :openid4vp:compileKotlin UP-TO-DATE
+> Task :openid4vp:compileJava NO-SOURCE
+> Task :openid4vp:processResources NO-SOURCE
+> Task :openid4vp:classes UP-TO-DATE
+> Task :openid4vp:jar UP-TO-DATE
+> Task :openid4vp:processTestResources
+
+> Task :openid4vp:compileTestKotlin
+w: file:///Volumes/AndroidDev/Projects/eudi-openid4vp-bench/openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:634:25 'fun generateNonce(): String' is deprecated. Use generateNonceBlocking in blocking contexts and generateNonceSuspend in non-blocking contexts.
+w: file:///Volumes/AndroidDev/Projects/eudi-openid4vp-bench/openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:659:25 'fun generateNonce(): String' is deprecated. Use generateNonceBlocking in blocking contexts and generateNonceSuspend in non-blocking contexts.
+w: file:///Volumes/AndroidDev/Projects/eudi-openid4vp-bench/openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:731:25 'fun generateNonce(): String' is deprecated. Use generateNonceBlocking in blocking contexts and generateNonceSuspend in non-blocking contexts.
+w: file:///Volumes/AndroidDev/Projects/eudi-openid4vp-bench/openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:784:25 'fun generateNonce(): String' is deprecated. Use generateNonceBlocking in blocking contexts and generateNonceSuspend in non-blocking contexts.
+w: file:///Volumes/AndroidDev/Projects/eudi-openid4vp-bench/openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:810:25 'fun generateNonce(): String' is deprecated. Use generateNonceBlocking in blocking contexts and generateNonceSuspend in non-blocking contexts.
+w: file:///Volumes/AndroidDev/Projects/eudi-openid4vp-bench/openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:883:25 'fun generateNonce(): String' is deprecated. Use generateNonceBlocking in blocking contexts and generateNonceSuspend in non-blocking contexts.
+
+> Task :openid4vp:compileTestJava NO-SOURCE
+> Task :openid4vp:testClasses
+> Task :openid4vp:test
+
+[Incubating] Problems report is available at: file:///Volumes/AndroidDev/Projects/eudi-openid4vp-bench/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 35s
+5 actionable tasks: 3 executed, 2 up-to-date

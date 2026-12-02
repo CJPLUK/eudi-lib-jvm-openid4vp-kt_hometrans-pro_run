@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "mode": "generate",
+  "project_design": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/project_design.md",
+  "smoke": {
+    "verdict": "PASS",
+    "rounds": 1,
+    "evidence": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r03/.hometrans/arch-smoke.log"
+  },
+  "warnings": [
+    "PresentationProtocol 331 qualifiedName 缺少精确图锚点，以本轮只读源码补充；核心协议链已恢复。",
+    "架构 validator 的 fragment 提示已语义核对：协议 URL fragment 模式。"
+  ],
+  "cleanup_consequences": [
+    "分析中间件清理后不能重新运行 data/homegraph validator；增量指纹基线保留。",
+    "架构检查仅覆盖本轮工程壳冷启动，不代表 UI 和协议行为验收。"
+  ]
+}

@@ -1,0 +1,93 @@
+
+> Configure project :openid4vp
+w: [33m[1m⚠️ Deprecated Gradle Version[0m[0m
+The used Gradle version (Gradle 8.14.3) is deprecated and will not be supported in future Kotlin Gradle Plugin releases.
+The minimum supported Gradle version will become Gradle 8.14.4 in Kotlin 2.5.0.
+
+This warning can be suppressed in 'gradle.properties':
+    kotlin.suppressGradlePluginWarnings=DeprecatedGradleVersionWarning
+[32m[1mSolution:[0m[0m
+[32m[3mPlease update the Gradle version to at least Gradle 8.14.4.[0m[0m
+
+
+> Task :openid4vp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :openid4vp:processResources NO-SOURCE
+> Task :vpapp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :vpapp:preBuild UP-TO-DATE
+> Task :vpapp:preDebugBuild UP-TO-DATE
+> Task :vpapp:checkDebugAarMetadata
+> Task :vpapp:generateDebugResValues
+> Task :vpapp:mapDebugSourceSetPaths
+> Task :vpapp:generateDebugResources
+> Task :vpapp:mergeDebugResources
+> Task :vpapp:packageDebugResources
+> Task :vpapp:createDebugCompatibleScreenManifests
+> Task :vpapp:extractDeepLinksDebug
+> Task :vpapp:parseDebugLocalResources
+> Task :vpapp:processDebugMainManifest
+> Task :vpapp:processDebugManifest
+> Task :vpapp:processDebugManifestForPackage
+> Task :vpapp:javaPreCompileDebug
+> Task :vpapp:preDebugUnitTestBuild UP-TO-DATE
+> Task :vpapp:javaPreCompileDebugUnitTest
+> Task :vpapp:processDebugResources
+
+> Task :openid4vp:compileKotlin
+w: file:///Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/source-diagnosis/signed-input-project/openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/Config.kt:597:26 'data class VPConfiguration : Any' is deprecated. Merged to top level OpenId4VPConfig.
+w: file:///Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/source-diagnosis/signed-input-project/openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestAuthenticator.kt:118:25 'when' is exhaustive so 'else' is redundant here.
+w: file:///Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/source-diagnosis/signed-input-project/openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt:274:17 Expression is unused.
+w: file:///Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/source-diagnosis/signed-input-project/openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt:284:17 Expression is unused.
+w: file:///Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/source-diagnosis/signed-input-project/openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/internal/request/RequestObjectValidator.kt:318:17 Expression is unused.
+
+> Task :openid4vp:compileJava NO-SOURCE
+> Task :openid4vp:classes UP-TO-DATE
+> Task :openid4vp:jar
+
+> Task :vpapp:compileDebugKotlin
+w: file:///Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/source-diagnosis/signed-input-project/vpapp/src/main/kotlin/Activities.kt:20:38 'val systemWindowInsetLeft: Int' is deprecated. Deprecated in Java.
+w: file:///Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/source-diagnosis/signed-input-project/vpapp/src/main/kotlin/Activities.kt:20:71 'val systemWindowInsetTop: Int' is deprecated. Deprecated in Java.
+w: file:///Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/source-diagnosis/signed-input-project/vpapp/src/main/kotlin/Activities.kt:20:105 'val systemWindowInsetRight: Int' is deprecated. Deprecated in Java.
+w: file:///Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/source-diagnosis/signed-input-project/vpapp/src/main/kotlin/Activities.kt:20:142 'val systemWindowInsetBottom: Int' is deprecated. Deprecated in Java.
+w: file:///Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/source-diagnosis/signed-input-project/vpapp/src/main/kotlin/Activities.kt:21:20 'fun consumeSystemWindowInsets(): WindowInsets' is deprecated. Deprecated in Java.
+w: file:///Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/source-diagnosis/signed-input-project/vpapp/src/main/kotlin/Runtime.kt:117:38 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Array<(out) CapturedType(*)!>?'.
+w: file:///Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/source-diagnosis/signed-input-project/vpapp/src/main/kotlin/Runtime.kt:117:107 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Array<(out) CapturedType(*)!>?'.
+w: file:///Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/source-diagnosis/signed-input-project/vpapp/src/main/kotlin/TypeCatalog.kt:102:78 'data class VPConfiguration : Any' is deprecated. Merged to top level OpenId4VPConfig.
+
+> Task :vpapp:compileDebugJavaWithJavac NO-SOURCE
+> Task :vpapp:processDebugJavaRes
+> Task :vpapp:bundleDebugClassesToCompileJar
+> Task :vpapp:bundleDebugClassesToRuntimeJar
+
+> Task :vpapp:compileDebugUnitTestKotlin
+w: file:///Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/source-diagnosis/signed-input-project/vpapp/src/test/kotlin/bench/FixtureContracts.kt:87:49 Java type mismatch: inferred type is 'Any?', but 'Any' was expected.
+w: file:///Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/source-diagnosis/signed-input-project/vpapp/src/test/kotlin/bench/FixtureContracts.kt:87:72 Java type mismatch: inferred type is 'Any?', but 'Any' was expected.
+
+> Task :vpapp:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :vpapp:processDebugUnitTestJavaRes
+
+> Task :vpapp:testDebugUnitTest FAILED
+
+SignedInputProbe > signedDcApiButtonsValidateTrustedAndUntrustedSignatures FAILED
+    java.lang.AssertionError at SignedInputProbe.kt:102
+
+1 test completed, 1 failed
+
+[Incubating] Problems report is available at: file:///Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/source-diagnosis/signed-input-project/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':vpapp:testDebugUnitTest'.
+> There were failing tests. See the report at: file:///Volumes/AndroidDev/Logs/vp-clean-campaign.HiaGuR/source-diagnosis/signed-input-project/vpapp/build/reports/tests/testDebugUnitTest/index.html
+
+* Try:
+> Run with --scan to get full insights.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 11s
+24 actionable tasks: 24 executed

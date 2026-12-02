@@ -1,0 +1,7 @@
+{"ev":"plan","ledger_version":2,"plan_version":"p-2aeb486c","groups":[{"group_id":"g01-vpapp","kind":"page","pages":["activity:ApiActivity","activity:MainActivity"],"spec_ids":["activity:MainActivity","activity:ApiActivity"]}],"t":"2026-11-27T14:32:38.495Z"}
+{"ev":"claim","group":"g01-vpapp","attempt":1,"token":"5bf4f1","t":"2026-11-27T14:32:53.757Z"}
+{"ev":"confirm","group":"g01-vpapp","attempt":1,"token":"5bf4f1","agent_id":"/root/page_specs_vp","t":"2026-11-27T14:33:14.529Z"}
+{"ev":"start","group":"g01-vpapp","attempt":1,"token":"5bf4f1","t":"2026-11-27T14:33:22.067Z"}
+{"ev":"beat","group":"g01-vpapp","attempt":1,"token":"5bf4f1","t":"2026-11-27T14:35:15.100Z"}
+{"ev":"submit","group":"g01-vpapp","attempt":1,"token":"5bf4f1","spec_id":"activity:MainActivity","page":"activity:MainActivity","t":"2026-11-27T14:40:34.300Z"}
+{"ev":"submit","group":"g01-vpapp","attempt":1,"token":"5bf4f1","spec_id":"activity:ApiActivity","page":"activity:ApiActivity","t":"2026-11-27T14:40:34.320Z"}

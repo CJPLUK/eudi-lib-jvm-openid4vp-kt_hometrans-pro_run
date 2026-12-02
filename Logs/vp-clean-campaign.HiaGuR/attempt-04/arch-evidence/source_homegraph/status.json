@@ -1,0 +1,11 @@
+{
+  "status": "generated",
+  "required": false,
+  "effective_android_repo": "/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r04",
+  "docs_root": "/Volumes/AndroidDev/Projects/vp-harmony-HiaGuR-r04/.hometrans/arch_generate/source_homegraph/docs",
+  "modules": [
+    "BenchConsole",
+    "RequestResolution",
+    "PresentationProtocol"
+  ]
+}

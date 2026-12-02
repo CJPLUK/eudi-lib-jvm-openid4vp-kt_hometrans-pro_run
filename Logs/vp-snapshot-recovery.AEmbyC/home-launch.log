@@ -1,0 +1,7 @@
+Starting: Intent { cmp=eu.eudi.bench.openid4vp/bench.openid4vp.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: eu.eudi.bench.openid4vp/bench.openid4vp.ui.MainActivity
+TotalTime: 1666
+WaitTime: 1679
+Complete

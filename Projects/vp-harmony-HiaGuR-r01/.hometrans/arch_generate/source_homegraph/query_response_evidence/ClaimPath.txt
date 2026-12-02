@@ -1,0 +1,110 @@
+HomeGraph project root: `/Volumes/AndroidDev/Projects/vp-android-HiaGuR-r01`
+Paths below are repo-relative to that root. Pass them to Read/Grep as-is, or join as `<root>/<relative>` (use `/`). Do not invent experiment/result directory prefixes.
+
+**Exploration: ClaimPath**
+
+> **Coarse locate complete.** Treat Source + trail as already Read for these symbols. Answer from them; Avoid duplicate reads of unchanged ranges; ONE narrow Grep is OK only for residual literals / unindexed wiring — not a repo-wide storm.
+
+Local-symbol focus: **1** seed(s), **6** caller/callee neighbor(s) — compact explore (definition + edge trail, no related-file dump).
+
+**Blast radius — what depends on these (update/verify before editing)**
+
+- `ClaimPath` (openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:40) — 13 callers in `openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt`, `vpapp/src/main/kotlin/BenchBindings8.kt`; tests: `vpapp/src/test/kotlin/bench/ClaimBindingTests.kt`, `openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt`, `vpapp/src/test/kotlin/bench/PresentationOperationsTest.kt`, `vpapp/src/test/kotlin/bench/SerializerFactoryTest.kt`
+
+**Call / use trail**
+
+- `ClaimPath` (class) — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:40
+  ← used by `plus` (method) — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:51
+  ← used by `plus` (method) — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:53
+  ← used by `parent` (method) — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:79
+  ← used by `tail` (method) — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:87
+  ← used by `claim` (method) — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:106
+  ← used by `claimPath` (method) — openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt:209
+  ← used by `testCredentialQuery` (function) — openid4vp/src/test/kotlin/eu/europa/ec/eudi/openid4vp/internal/response/DefaultDispatcherTest.kt:1118
+
+> Prefer these call/use sites + Source below. Avoid duplicate reads of unchanged ranges; ONE narrow Grep only for residual unindexed wiring.
+
+**Source digests**
+
+> The displayed source ranges are available as evidence. Inspect omitted ranges or changed files when needed; avoid repeating unchanged ranges.
+
+**`openid4vp/src/main/kotlin/eu/europa/ec/eudi/openid4vp/dcql/ClaimPath.kt`** — ClaimPath(class)
+```kotlin
+
+38	 * string, `null`, or integer elements
+39	 */
+40	@Serializable(with = ClaimPathSerializer::class)
+41	@JvmInline
+42	value class ClaimPath(
+43	    val value: List<ClaimPathElement>,
+44	) {
+45	    init {
+46	        require(value.isNotEmpty())
+47	    }
+48	
+49	    override fun toString(): String = value.toString()
+50	
+51	    operator fun plus(other: ClaimPathElement): ClaimPath = ClaimPath(this.value + other)
+52	
+53	    operator fun plus(other: ClaimPath): ClaimPath = ClaimPath(this.value + other.value)
+54	
+55	    operator fun contains(that: ClaimPath): Boolean =
+56	        value.foldIndexed(this.value.size <= that.value.size) { index, acc, thisElement ->
+57	            fun comp() = that.value.getOrNull(index)?.let { thatElement -> thatElement in thisElement } == true
+58	            acc and comp()
+59	        }
+60	
+61	    /**
+62	     * Appends a wild-card indicator [ClaimPathElement.AllArrayElements]
+63	     */
+64	    fun allArrayElements(): ClaimPath = this + ClaimPathElement.AllArrayElements
+65	
+66	    /**
+67	     * Appends an indexed path [ClaimPathElement.ArrayElement]
+68	     */
+69	    fun arrayElement(i: Int): ClaimPath = this + ClaimPathElement.ArrayElement(i)
+70	
+71	    /**
+72	     * Appends a named path [ClaimPathElement.Claim]
+73	     */
+74	    fun claim(name: String): ClaimPath = this + ClaimPathElement.Claim(name)
+75	
+76	    /**
+77	     * Gets the ClaimPath of the parent element. Returns `null` to indicate the root element.
+78	     */
+79	    fun parent(): ClaimPath? =
+80	        value
+81	            .dropLast(1)
+82	            .takeIf { it.isNotEmpty() }
+83	            ?.let { ClaimPath(it) }
+84	
+85	    fun head(): ClaimPathElement = value.first()
+86	
+87	    fun tail(): ClaimPath? {
+88	        val tailElements = value.drop(1)
+89	        return if (tailElements.isEmpty())
+90	            return null
+91	        else
+92	            ClaimPath(tailElements)
+93	    }
+94	
+95	    /**
+96	     * Gets the [head]
+97	     */
+98	    operator fun component1(): ClaimPathElement = head()
+99	
+100	    /**
+101	     * Gets the [tail]
+102	     */
+103	    operator fun component2(): ClaimPath? = tail()
+104	
+105	    companion object {
+106	        fun claim(name: String): ClaimPath = ClaimPath(listOf(ClaimPathElement.Claim(name)))
+107	    }
+```
+
+---
+> **Compact local explore complete — use the evidence shown.** Avoid duplicate reads of unchanged ranges;
+
+
+HomeGraph status=full — complete and up to date.

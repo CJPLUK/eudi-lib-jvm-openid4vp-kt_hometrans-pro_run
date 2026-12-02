@@ -1,0 +1,8 @@
+Launching com.example.eudiopenid4vpbenchharmony/ApplicationAbility...
+
+Application 'com.example.eudiopenid4vpbenchharmony': start ability successfully.
+Smoke: PASS
+
+New cli version 1.3.13-alpha available, run `devecocli update` to update
+New docs version 1.3.13-alpha available, run `devecocli docs update` to upgrade
+

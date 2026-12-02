@@ -1,0 +1,59 @@
+{
+  "scope": "VP Android device capture and native app-data snapshot restore",
+  "tool_copy": "/Volumes/AndroidDev/Projects/HomeTransPro-vp-restore-AEmbyC",
+  "apk": "/Volumes/AndroidDev/Projects/eudi-openid4vp-bench-fresh-JnQG7C/vpapp/build/outputs/apk/debug/vpapp-debug.apk",
+  "apk_sha256": "5f20b130121448d5f7a323549b7f21fff8ba24fe9b8853075c199885e5ef359d",
+  "baseline": [
+    {
+      "persistent": true,
+      "result": "FAIL",
+      "error": "restore_app_data failed before any app data was removed: tar did not finish the unpack"
+    },
+    {
+      "persistent": false,
+      "result": "FAIL",
+      "error": "restore_app_data failed before any app data was removed: tar did not finish the unpack"
+    }
+  ],
+  "regression_tests": {
+    "pass": 788,
+    "fail": 0,
+    "skipped": 0
+  },
+  "native_cycle": {
+    "finished": true,
+    "round": 2,
+    "covered": 2,
+    "skipped": [
+      "r2:A-D: later rounds run direct launch only"
+    ],
+    "snapshot_mode": "tar",
+    "notes": [],
+    "failed_phases": [],
+    "blocked_on": [],
+    "waiting": []
+  },
+  "restore_verification": {
+    "device": "emulator-5590",
+    "app": "eu.eudi.bench.openid4vp",
+    "filename": "files/catalog-count.txt",
+    "initial_launch_count": 1210,
+    "snapshot": "/Volumes/AndroidDev/Logs/vp-snapshot-recovery.AEmbyC/campaign/snapshots/fresh.tar",
+    "archive_count": 1210,
+    "file_absent_after_clear": true,
+    "native_restore_action": {
+      "type": "restore_app_data",
+      "archive": "/Volumes/AndroidDev/Logs/vp-snapshot-recovery.AEmbyC/campaign/snapshots/fresh.tar",
+      "clear_dirs": "all"
+    },
+    "app_process_running_at_restored_read": false,
+    "restored_before_launch": 1210,
+    "after_relaunch": 1210
+  },
+  "previously_failing_archive": {
+    "old": "/Volumes/AndroidDev/Logs/vp-fresh-snapshot.JnQG7C/campaign/snapshots/fresh.tar",
+    "restored_before_launch": 1210,
+    "truncated_archive_rejected": true,
+    "count_after_rejection": 1210
+  }
+}

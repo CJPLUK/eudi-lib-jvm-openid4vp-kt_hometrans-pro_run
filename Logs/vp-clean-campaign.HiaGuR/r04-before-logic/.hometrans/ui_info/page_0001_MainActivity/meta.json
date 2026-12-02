@@ -1,0 +1,2605 @@
+{
+ "page_id": "page_0001_MainActivity",
+ "static_node": "activity:MainActivity",
+ "kind": "activity",
+ "label": "MainActivity",
+ "declared_at": "vpapp/src/main/AndroidManifest.xml",
+ "activity_info": {
+  "activity": "bench.openid4vp.ui.MainActivity",
+  "window": "main"
+ },
+ "screenshot": "page_0001_MainActivity/screenshot.png",
+ "view_xml": "page_0001_MainActivity/view.xml",
+ "screenshots": [
+  "page_0001_MainActivity/screenshot.png",
+  "page_0001_MainActivity/screenshot_scroll_1.png",
+  "page_0001_MainActivity/screenshot_scroll_2.png",
+  "page_0001_MainActivity/screenshot_scroll_3.png",
+  "page_0001_MainActivity/screenshot_scroll_4.png",
+  "page_0001_MainActivity/screenshot_scroll_5.png",
+  "page_0001_MainActivity/screenshot_scroll_6.png",
+  "page_0001_MainActivity/screenshot_scroll_7.png",
+  "page_0001_MainActivity/screenshot_scroll_8.png",
+  "page_0001_MainActivity/screenshot_scroll_9.png",
+  "page_0001_MainActivity/screenshot_scroll_10.png",
+  "page_0001_MainActivity/screenshot_scroll_11.png",
+  "page_0001_MainActivity/screenshot_scroll_12.png",
+  "page_0001_MainActivity/screenshot_scroll_13.png",
+  "page_0001_MainActivity/screenshot_scroll_14.png",
+  "page_0001_MainActivity/screenshot_scroll_15.png",
+  "page_0001_MainActivity/screenshot_scroll_16.png",
+  "page_0001_MainActivity/screenshot_scroll_17.png",
+  "page_0001_MainActivity/screenshot_scroll_18.png",
+  "page_0001_MainActivity/screenshot_scroll_19.png",
+  "page_0001_MainActivity/screenshot_scroll_20.png"
+ ],
+ "view_xmls": [
+  "page_0001_MainActivity/view.xml",
+  "page_0001_MainActivity/view_scroll_1.xml",
+  "page_0001_MainActivity/view_scroll_2.xml",
+  "page_0001_MainActivity/view_scroll_3.xml",
+  "page_0001_MainActivity/view_scroll_4.xml",
+  "page_0001_MainActivity/view_scroll_5.xml",
+  "page_0001_MainActivity/view_scroll_6.xml",
+  "page_0001_MainActivity/view_scroll_7.xml",
+  "page_0001_MainActivity/view_scroll_8.xml",
+  "page_0001_MainActivity/view_scroll_9.xml",
+  "page_0001_MainActivity/view_scroll_10.xml",
+  "page_0001_MainActivity/view_scroll_11.xml",
+  "page_0001_MainActivity/view_scroll_12.xml",
+  "page_0001_MainActivity/view_scroll_13.xml",
+  "page_0001_MainActivity/view_scroll_14.xml",
+  "page_0001_MainActivity/view_scroll_15.xml",
+  "page_0001_MainActivity/view_scroll_16.xml",
+  "page_0001_MainActivity/view_scroll_17.xml",
+  "page_0001_MainActivity/view_scroll_18.xml",
+  "page_0001_MainActivity/view_scroll_19.xml",
+  "page_0001_MainActivity/view_scroll_20.xml"
+ ],
+ "clickable_count": 252,
+ "clickable_elements": [
+  {
+   "class": "android.widget.EditText",
+   "resource-id": "",
+   "text": "搜索类型、方法或 API 编号",
+   "content-desc": "",
+   "bounds": "[24,449][1056,573]",
+   "long-clickable": true,
+   "scroll_index": 0
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.Preregistered()\nopenid4vp_1",
+   "content-desc": "",
+   "bounds": "[48,670][1032,814]",
+   "long-clickable": false,
+   "scroll_index": 0
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.Preregistered.clientId\nopenid4vp_2",
+   "content-desc": "",
+   "bounds": "[48,814][1032,958]",
+   "long-clickable": false,
+   "scroll_index": 0
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.Preregistered.legalName\nopenid4vp_3",
+   "content-desc": "",
+   "bounds": "[48,958][1032,1102]",
+   "long-clickable": false,
+   "scroll_index": 0
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.Preregistered.copy()\nopenid4vp_4",
+   "content-desc": "",
+   "bounds": "[48,1102][1032,1246]",
+   "long-clickable": false,
+   "scroll_index": 0
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.Preregistered.component1()\nopenid4vp_5",
+   "content-desc": "",
+   "bounds": "[48,1246][1032,1390]",
+   "long-clickable": false,
+   "scroll_index": 0
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.Preregistered.component2()\nopenid4vp_6",
+   "content-desc": "",
+   "bounds": "[48,1390][1032,1534]",
+   "long-clickable": false,
+   "scroll_index": 0
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.RedirectUri()\nopenid4vp_7",
+   "content-desc": "",
+   "bounds": "[48,1534][1032,1678]",
+   "long-clickable": false,
+   "scroll_index": 0
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.RedirectUri.clientId\nopenid4vp_8",
+   "content-desc": "",
+   "bounds": "[48,1678][1032,1822]",
+   "long-clickable": false,
+   "scroll_index": 0
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.RedirectUri.copy()\nopenid4vp_9",
+   "content-desc": "",
+   "bounds": "[48,1822][1032,1966]",
+   "long-clickable": false,
+   "scroll_index": 0
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.RedirectUri.component1()\nopenid4vp_10",
+   "content-desc": "",
+   "bounds": "[48,1966][1032,2110]",
+   "long-clickable": false,
+   "scroll_index": 0
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.DecentralizedIdentifier()\nopenid4vp_11",
+   "content-desc": "",
+   "bounds": "[48,2110][1032,2254]",
+   "long-clickable": false,
+   "scroll_index": 0
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.DecentralizedIdentifier.clientId\nopenid4vp_12",
+   "content-desc": "",
+   "bounds": "[48,2254][1032,2313]",
+   "long-clickable": false,
+   "scroll_index": 0
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.RedirectUri()\nopenid4vp_7",
+   "content-desc": "",
+   "bounds": "[48,654][1032,672]",
+   "long-clickable": false,
+   "scroll_index": 1
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.RedirectUri.clientId\nopenid4vp_8",
+   "content-desc": "",
+   "bounds": "[48,672][1032,816]",
+   "long-clickable": false,
+   "scroll_index": 1
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.RedirectUri.copy()\nopenid4vp_9",
+   "content-desc": "",
+   "bounds": "[48,816][1032,960]",
+   "long-clickable": false,
+   "scroll_index": 1
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.RedirectUri.component1()\nopenid4vp_10",
+   "content-desc": "",
+   "bounds": "[48,960][1032,1104]",
+   "long-clickable": false,
+   "scroll_index": 1
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.DecentralizedIdentifier()\nopenid4vp_11",
+   "content-desc": "",
+   "bounds": "[48,1104][1032,1248]",
+   "long-clickable": false,
+   "scroll_index": 1
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.DecentralizedIdentifier.clientId\nopenid4vp_12",
+   "content-desc": "",
+   "bounds": "[48,1248][1032,1392]",
+   "long-clickable": false,
+   "scroll_index": 1
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.DecentralizedIdentifier.copy()\nopenid4vp_13",
+   "content-desc": "",
+   "bounds": "[48,1392][1032,1536]",
+   "long-clickable": false,
+   "scroll_index": 1
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.DecentralizedIdentifier.component1()\nopenid4vp_14",
+   "content-desc": "",
+   "bounds": "[48,1536][1032,1680]",
+   "long-clickable": false,
+   "scroll_index": 1
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.VerifierAttestation()\nopenid4vp_15",
+   "content-desc": "",
+   "bounds": "[48,1680][1032,1824]",
+   "long-clickable": false,
+   "scroll_index": 1
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.VerifierAttestation.clientId\nopenid4vp_16",
+   "content-desc": "",
+   "bounds": "[48,1824][1032,1968]",
+   "long-clickable": false,
+   "scroll_index": 1
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.VerifierAttestation.copy()\nopenid4vp_17",
+   "content-desc": "",
+   "bounds": "[48,1968][1032,2112]",
+   "long-clickable": false,
+   "scroll_index": 1
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.VerifierAttestation.component1()\nopenid4vp_18",
+   "content-desc": "",
+   "bounds": "[48,2112][1032,2256]",
+   "long-clickable": false,
+   "scroll_index": 1
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509SanDns()\nopenid4vp_19",
+   "content-desc": "",
+   "bounds": "[48,2256][1032,2313]",
+   "long-clickable": false,
+   "scroll_index": 1
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.DecentralizedIdentifier.component1()\nopenid4vp_14",
+   "content-desc": "",
+   "bounds": "[48,654][1032,674]",
+   "long-clickable": false,
+   "scroll_index": 2
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.VerifierAttestation()\nopenid4vp_15",
+   "content-desc": "",
+   "bounds": "[48,674][1032,818]",
+   "long-clickable": false,
+   "scroll_index": 2
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.VerifierAttestation.clientId\nopenid4vp_16",
+   "content-desc": "",
+   "bounds": "[48,818][1032,962]",
+   "long-clickable": false,
+   "scroll_index": 2
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.VerifierAttestation.copy()\nopenid4vp_17",
+   "content-desc": "",
+   "bounds": "[48,962][1032,1106]",
+   "long-clickable": false,
+   "scroll_index": 2
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.VerifierAttestation.component1()\nopenid4vp_18",
+   "content-desc": "",
+   "bounds": "[48,1106][1032,1250]",
+   "long-clickable": false,
+   "scroll_index": 2
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509SanDns()\nopenid4vp_19",
+   "content-desc": "",
+   "bounds": "[48,1250][1032,1394]",
+   "long-clickable": false,
+   "scroll_index": 2
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509SanDns.clientId\nopenid4vp_20",
+   "content-desc": "",
+   "bounds": "[48,1394][1032,1538]",
+   "long-clickable": false,
+   "scroll_index": 2
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509SanDns.cert\nopenid4vp_21",
+   "content-desc": "",
+   "bounds": "[48,1538][1032,1682]",
+   "long-clickable": false,
+   "scroll_index": 2
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509SanDns.copy()\nopenid4vp_22",
+   "content-desc": "",
+   "bounds": "[48,1682][1032,1826]",
+   "long-clickable": false,
+   "scroll_index": 2
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509SanDns.component1()\nopenid4vp_23",
+   "content-desc": "",
+   "bounds": "[48,1826][1032,1970]",
+   "long-clickable": false,
+   "scroll_index": 2
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509SanDns.component2()\nopenid4vp_24",
+   "content-desc": "",
+   "bounds": "[48,1970][1032,2114]",
+   "long-clickable": false,
+   "scroll_index": 2
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509Hash()\nopenid4vp_25",
+   "content-desc": "",
+   "bounds": "[48,2114][1032,2258]",
+   "long-clickable": false,
+   "scroll_index": 2
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509Hash.clientId\nopenid4vp_26",
+   "content-desc": "",
+   "bounds": "[48,2258][1032,2313]",
+   "long-clickable": false,
+   "scroll_index": 2
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509SanDns.cert\nopenid4vp_21",
+   "content-desc": "",
+   "bounds": "[48,654][1032,676]",
+   "long-clickable": false,
+   "scroll_index": 3
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509SanDns.copy()\nopenid4vp_22",
+   "content-desc": "",
+   "bounds": "[48,676][1032,820]",
+   "long-clickable": false,
+   "scroll_index": 3
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509SanDns.component1()\nopenid4vp_23",
+   "content-desc": "",
+   "bounds": "[48,820][1032,964]",
+   "long-clickable": false,
+   "scroll_index": 3
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509SanDns.component2()\nopenid4vp_24",
+   "content-desc": "",
+   "bounds": "[48,964][1032,1108]",
+   "long-clickable": false,
+   "scroll_index": 3
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509Hash()\nopenid4vp_25",
+   "content-desc": "",
+   "bounds": "[48,1108][1032,1252]",
+   "long-clickable": false,
+   "scroll_index": 3
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509Hash.clientId\nopenid4vp_26",
+   "content-desc": "",
+   "bounds": "[48,1252][1032,1396]",
+   "long-clickable": false,
+   "scroll_index": 3
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509Hash.cert\nopenid4vp_27",
+   "content-desc": "",
+   "bounds": "[48,1396][1032,1540]",
+   "long-clickable": false,
+   "scroll_index": 3
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509Hash.copy()\nopenid4vp_28",
+   "content-desc": "",
+   "bounds": "[48,1540][1032,1684]",
+   "long-clickable": false,
+   "scroll_index": 3
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509Hash.component1()\nopenid4vp_29",
+   "content-desc": "",
+   "bounds": "[48,1684][1032,1828]",
+   "long-clickable": false,
+   "scroll_index": 3
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509Hash.component2()\nopenid4vp_30",
+   "content-desc": "",
+   "bounds": "[48,1828][1032,1972]",
+   "long-clickable": false,
+   "scroll_index": 3
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.Origin()\nopenid4vp_31",
+   "content-desc": "",
+   "bounds": "[48,1972][1032,2116]",
+   "long-clickable": false,
+   "scroll_index": 3
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.Origin.clientId\nopenid4vp_32",
+   "content-desc": "",
+   "bounds": "[48,2116][1032,2260]",
+   "long-clickable": false,
+   "scroll_index": 3
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.Origin.copy()\nopenid4vp_33",
+   "content-desc": "",
+   "bounds": "[48,2260][1032,2313]",
+   "long-clickable": false,
+   "scroll_index": 3
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509Hash.copy()\nopenid4vp_28",
+   "content-desc": "",
+   "bounds": "[48,654][1032,664]",
+   "long-clickable": false,
+   "scroll_index": 4
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509Hash.component1()\nopenid4vp_29",
+   "content-desc": "",
+   "bounds": "[48,664][1032,808]",
+   "long-clickable": false,
+   "scroll_index": 4
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.X509Hash.component2()\nopenid4vp_30",
+   "content-desc": "",
+   "bounds": "[48,808][1032,952]",
+   "long-clickable": false,
+   "scroll_index": 4
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.Origin()\nopenid4vp_31",
+   "content-desc": "",
+   "bounds": "[48,952][1032,1096]",
+   "long-clickable": false,
+   "scroll_index": 4
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.Origin.clientId\nopenid4vp_32",
+   "content-desc": "",
+   "bounds": "[48,1096][1032,1240]",
+   "long-clickable": false,
+   "scroll_index": 4
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.Origin.copy()\nopenid4vp_33",
+   "content-desc": "",
+   "bounds": "[48,1240][1032,1384]",
+   "long-clickable": false,
+   "scroll_index": 4
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.Origin.component1()\nopenid4vp_34",
+   "content-desc": "",
+   "bounds": "[48,1384][1032,1528]",
+   "long-clickable": false,
+   "scroll_index": 4
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.id\nopenid4vp_35",
+   "content-desc": "",
+   "bounds": "[48,1528][1032,1672]",
+   "long-clickable": false,
+   "scroll_index": 4
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "legalName()\nopenid4vp_36",
+   "content-desc": "",
+   "bounds": "[48,1672][1032,1816]",
+   "long-clickable": false,
+   "scroll_index": 4
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "legalName()\nopenid4vp_37",
+   "content-desc": "",
+   "bounds": "[48,1816][1032,1960]",
+   "long-clickable": false,
+   "scroll_index": 4
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.value\nopenid4vp_38",
+   "content-desc": "",
+   "bounds": "[48,1960][1032,2104]",
+   "long-clickable": false,
+   "scroll_index": 4
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.json\nopenid4vp_39",
+   "content-desc": "",
+   "bounds": "[48,2104][1032,2248]",
+   "long-clickable": false,
+   "scroll_index": 4
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.type\nopenid4vp_40",
+   "content-desc": "",
+   "bounds": "[48,2248][1032,2313]",
+   "long-clickable": false,
+   "scroll_index": 4
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "Client.id\nopenid4vp_35",
+   "content-desc": "",
+   "bounds": "[48,654][1032,661]",
+   "long-clickable": false,
+   "scroll_index": 5
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "legalName()\nopenid4vp_36",
+   "content-desc": "",
+   "bounds": "[48,661][1032,805]",
+   "long-clickable": false,
+   "scroll_index": 5
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "legalName()\nopenid4vp_37",
+   "content-desc": "",
+   "bounds": "[48,805][1032,949]",
+   "long-clickable": false,
+   "scroll_index": 5
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.value\nopenid4vp_38",
+   "content-desc": "",
+   "bounds": "[48,949][1032,1093]",
+   "long-clickable": false,
+   "scroll_index": 5
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.json\nopenid4vp_39",
+   "content-desc": "",
+   "bounds": "[48,1093][1032,1237]",
+   "long-clickable": false,
+   "scroll_index": 5
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.type\nopenid4vp_40",
+   "content-desc": "",
+   "bounds": "[48,1237][1032,1381]",
+   "long-clickable": false,
+   "scroll_index": 5
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.credentialIds\nopenid4vp_41",
+   "content-desc": "",
+   "bounds": "[48,1381][1032,1525]",
+   "long-clickable": false,
+   "scroll_index": 5
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.Companion\nopenid4vp_42",
+   "content-desc": "",
+   "bounds": "[48,1525][1032,1669]",
+   "long-clickable": false,
+   "scroll_index": 5
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.Companion.parse()\nopenid4vp_43",
+   "content-desc": "",
+   "bounds": "[48,1669][1032,1813]",
+   "long-clickable": false,
+   "scroll_index": 5
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.Companion.sdJwtVc()\nopenid4vp_44",
+   "content-desc": "",
+   "bounds": "[48,1813][1032,1957]",
+   "long-clickable": false,
+   "scroll_index": 5
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.Companion.msoMdoc()\nopenid4vp_45",
+   "content-desc": "",
+   "bounds": "[48,1957][1032,2101]",
+   "long-clickable": false,
+   "scroll_index": 5
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.SdJwtVc.value\nopenid4vp_46",
+   "content-desc": "",
+   "bounds": "[48,2101][1032,2245]",
+   "long-clickable": false,
+   "scroll_index": 5
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.SdJwtVc.component1()\nopenid4vp_47",
+   "content-desc": "",
+   "bounds": "[48,2245][1032,2313]",
+   "long-clickable": false,
+   "scroll_index": 5
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.Companion.parse()\nopenid4vp_43",
+   "content-desc": "",
+   "bounds": "[48,654][1032,775]",
+   "long-clickable": false,
+   "scroll_index": 6
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.Companion.sdJwtVc()\nopenid4vp_44",
+   "content-desc": "",
+   "bounds": "[48,775][1032,919]",
+   "long-clickable": false,
+   "scroll_index": 6
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.Companion.msoMdoc()\nopenid4vp_45",
+   "content-desc": "",
+   "bounds": "[48,919][1032,1063]",
+   "long-clickable": false,
+   "scroll_index": 6
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.SdJwtVc.value\nopenid4vp_46",
+   "content-desc": "",
+   "bounds": "[48,1063][1032,1207]",
+   "long-clickable": false,
+   "scroll_index": 6
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.SdJwtVc.component1()\nopenid4vp_47",
+   "content-desc": "",
+   "bounds": "[48,1207][1032,1351]",
+   "long-clickable": false,
+   "scroll_index": 6
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.SdJwtVc.json\nopenid4vp_48",
+   "content-desc": "",
+   "bounds": "[48,1351][1032,1495]",
+   "long-clickable": false,
+   "scroll_index": 6
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.SdJwtVc.type\nopenid4vp_49",
+   "content-desc": "",
+   "bounds": "[48,1495][1032,1639]",
+   "long-clickable": false,
+   "scroll_index": 6
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.SdJwtVc.credentialIds\nopenid4vp_50",
+   "content-desc": "",
+   "bounds": "[48,1639][1032,1783]",
+   "long-clickable": false,
+   "scroll_index": 6
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.SdJwtVc.hashAlgorithms\nopenid4vp_51",
+   "content-desc": "",
+   "bounds": "[48,1783][1032,1927]",
+   "long-clickable": false,
+   "scroll_index": 6
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.SdJwtVc.hashAlgorithmsOrDefault\nopenid4vp_52",
+   "content-desc": "",
+   "bounds": "[48,1927][1032,2071]",
+   "long-clickable": false,
+   "scroll_index": 6
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.SdJwtVc.Companion\nopenid4vp_53",
+   "content-desc": "",
+   "bounds": "[48,2071][1032,2215]",
+   "long-clickable": false,
+   "scroll_index": 6
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.SdJwtVc.Companion.invoke()\nopenid4vp_54",
+   "content-desc": "",
+   "bounds": "[48,2215][1032,2313]",
+   "long-clickable": false,
+   "scroll_index": 6
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.SdJwtVc.credentialIds\nopenid4vp_50",
+   "content-desc": "",
+   "bounds": "[48,654][1032,747]",
+   "long-clickable": false,
+   "scroll_index": 7
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.SdJwtVc.hashAlgorithms\nopenid4vp_51",
+   "content-desc": "",
+   "bounds": "[48,747][1032,891]",
+   "long-clickable": false,
+   "scroll_index": 7
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.SdJwtVc.hashAlgorithmsOrDefault\nopenid4vp_52",
+   "content-desc": "",
+   "bounds": "[48,891][1032,1035]",
+   "long-clickable": false,
+   "scroll_index": 7
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.SdJwtVc.Companion\nopenid4vp_53",
+   "content-desc": "",
+   "bounds": "[48,1035][1032,1179]",
+   "long-clickable": false,
+   "scroll_index": 7
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.SdJwtVc.Companion.invoke()\nopenid4vp_54",
+   "content-desc": "",
+   "bounds": "[48,1179][1032,1323]",
+   "long-clickable": false,
+   "scroll_index": 7
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.MsoMdoc.value\nopenid4vp_55",
+   "content-desc": "",
+   "bounds": "[48,1323][1032,1467]",
+   "long-clickable": false,
+   "scroll_index": 7
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.MsoMdoc.component1()\nopenid4vp_56",
+   "content-desc": "",
+   "bounds": "[48,1467][1032,1611]",
+   "long-clickable": false,
+   "scroll_index": 7
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.MsoMdoc.json\nopenid4vp_57",
+   "content-desc": "",
+   "bounds": "[48,1611][1032,1755]",
+   "long-clickable": false,
+   "scroll_index": 7
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.MsoMdoc.type\nopenid4vp_58",
+   "content-desc": "",
+   "bounds": "[48,1755][1032,1899]",
+   "long-clickable": false,
+   "scroll_index": 7
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.MsoMdoc.credentialIds\nopenid4vp_59",
+   "content-desc": "",
+   "bounds": "[48,1899][1032,2043]",
+   "long-clickable": false,
+   "scroll_index": 7
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.MsoMdoc.Companion\nopenid4vp_60",
+   "content-desc": "",
+   "bounds": "[48,2043][1032,2187]",
+   "long-clickable": false,
+   "scroll_index": 7
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.MsoMdoc.Companion.invoke()\nopenid4vp_61",
+   "content-desc": "",
+   "bounds": "[48,2187][1032,2313]",
+   "long-clickable": false,
+   "scroll_index": 7
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.MsoMdoc.json\nopenid4vp_57",
+   "content-desc": "",
+   "bounds": "[48,654][1032,756]",
+   "long-clickable": false,
+   "scroll_index": 8
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.MsoMdoc.type\nopenid4vp_58",
+   "content-desc": "",
+   "bounds": "[48,756][1032,900]",
+   "long-clickable": false,
+   "scroll_index": 8
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.MsoMdoc.credentialIds\nopenid4vp_59",
+   "content-desc": "",
+   "bounds": "[48,900][1032,1044]",
+   "long-clickable": false,
+   "scroll_index": 8
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.MsoMdoc.Companion\nopenid4vp_60",
+   "content-desc": "",
+   "bounds": "[48,1044][1032,1188]",
+   "long-clickable": false,
+   "scroll_index": 8
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "TransactionData.MsoMdoc.Companion.invoke()\nopenid4vp_61",
+   "content-desc": "",
+   "bounds": "[48,1188][1032,1332]",
+   "long-clickable": false,
+   "scroll_index": 8
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo()\nopenid4vp_62",
+   "content-desc": "",
+   "bounds": "[48,1332][1032,1476]",
+   "long-clickable": false,
+   "scroll_index": 8
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.attestations\nopenid4vp_63",
+   "content-desc": "",
+   "bounds": "[48,1476][1032,1620]",
+   "long-clickable": false,
+   "scroll_index": 8
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.toString()\nopenid4vp_64",
+   "content-desc": "",
+   "bounds": "[48,1620][1032,1764]",
+   "long-clickable": false,
+   "scroll_index": 8
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation()\nopenid4vp_65",
+   "content-desc": "",
+   "bounds": "[48,1764][1032,1908]",
+   "long-clickable": false,
+   "scroll_index": 8
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.format\nopenid4vp_66",
+   "content-desc": "",
+   "bounds": "[48,1908][1032,2052]",
+   "long-clickable": false,
+   "scroll_index": 8
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.data\nopenid4vp_67",
+   "content-desc": "",
+   "bounds": "[48,2052][1032,2196]",
+   "long-clickable": false,
+   "scroll_index": 8
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.credentialIds\nopenid4vp_68",
+   "content-desc": "",
+   "bounds": "[48,2196][1032,2313]",
+   "long-clickable": false,
+   "scroll_index": 8
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.toString()\nopenid4vp_64",
+   "content-desc": "",
+   "bounds": "[48,654][1032,755]",
+   "long-clickable": false,
+   "scroll_index": 9
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation()\nopenid4vp_65",
+   "content-desc": "",
+   "bounds": "[48,755][1032,899]",
+   "long-clickable": false,
+   "scroll_index": 9
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.format\nopenid4vp_66",
+   "content-desc": "",
+   "bounds": "[48,899][1032,1043]",
+   "long-clickable": false,
+   "scroll_index": 9
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.data\nopenid4vp_67",
+   "content-desc": "",
+   "bounds": "[48,1043][1032,1187]",
+   "long-clickable": false,
+   "scroll_index": 9
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.credentialIds\nopenid4vp_68",
+   "content-desc": "",
+   "bounds": "[48,1187][1032,1331]",
+   "long-clickable": false,
+   "scroll_index": 9
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.copy()\nopenid4vp_69",
+   "content-desc": "",
+   "bounds": "[48,1331][1032,1475]",
+   "long-clickable": false,
+   "scroll_index": 9
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.component1()\nopenid4vp_70",
+   "content-desc": "",
+   "bounds": "[48,1475][1032,1619]",
+   "long-clickable": false,
+   "scroll_index": 9
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.component2()\nopenid4vp_71",
+   "content-desc": "",
+   "bounds": "[48,1619][1032,1763]",
+   "long-clickable": false,
+   "scroll_index": 9
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.component3()\nopenid4vp_72",
+   "content-desc": "",
+   "bounds": "[48,1763][1032,1907]",
+   "long-clickable": false,
+   "scroll_index": 9
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.Format()\nopenid4vp_73",
+   "content-desc": "",
+   "bounds": "[48,1907][1032,2051]",
+   "long-clickable": false,
+   "scroll_index": 9
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.Format.value\nopenid4vp_74",
+   "content-desc": "",
+   "bounds": "[48,2051][1032,2195]",
+   "long-clickable": false,
+   "scroll_index": 9
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.Format.toString()\nopenid4vp_75",
+   "content-desc": "",
+   "bounds": "[48,2195][1032,2313]",
+   "long-clickable": false,
+   "scroll_index": 9
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.component2()\nopenid4vp_71",
+   "content-desc": "",
+   "bounds": "[48,654][1032,757]",
+   "long-clickable": false,
+   "scroll_index": 10
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.component3()\nopenid4vp_72",
+   "content-desc": "",
+   "bounds": "[48,757][1032,901]",
+   "long-clickable": false,
+   "scroll_index": 10
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.Format()\nopenid4vp_73",
+   "content-desc": "",
+   "bounds": "[48,901][1032,1045]",
+   "long-clickable": false,
+   "scroll_index": 10
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.Format.value\nopenid4vp_74",
+   "content-desc": "",
+   "bounds": "[48,1045][1032,1189]",
+   "long-clickable": false,
+   "scroll_index": 10
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.Format.toString()\nopenid4vp_75",
+   "content-desc": "",
+   "bounds": "[48,1189][1032,1333]",
+   "long-clickable": false,
+   "scroll_index": 10
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.Format.Companion\nopenid4vp_76",
+   "content-desc": "",
+   "bounds": "[48,1333][1032,1477]",
+   "long-clickable": false,
+   "scroll_index": 10
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.Format.Companion.Jwt\nopenid4vp_77",
+   "content-desc": "",
+   "bounds": "[48,1477][1032,1621]",
+   "long-clickable": false,
+   "scroll_index": 10
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.Format.Companion.REGISTRATION_CERTIFICATE\nopenid4vp_78",
+   "content-desc": "",
+   "bounds": "[48,1621][1032,1808]",
+   "long-clickable": false,
+   "scroll_index": 10
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.Data()\nopenid4vp_79",
+   "content-desc": "",
+   "bounds": "[48,1808][1032,1952]",
+   "long-clickable": false,
+   "scroll_index": 10
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.Data.value\nopenid4vp_80",
+   "content-desc": "",
+   "bounds": "[48,1952][1032,2096]",
+   "long-clickable": false,
+   "scroll_index": 10
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.Data.toString()\nopenid4vp_81",
+   "content-desc": "",
+   "bounds": "[48,2096][1032,2240]",
+   "long-clickable": false,
+   "scroll_index": 10
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Companion\nopenid4vp_82",
+   "content-desc": "",
+   "bounds": "[48,2240][1032,2313]",
+   "long-clickable": false,
+   "scroll_index": 10
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.Format.Companion.REGISTRATION_CERTIFICATE\nopenid4vp_78",
+   "content-desc": "",
+   "bounds": "[48,654][1032,772]",
+   "long-clickable": false,
+   "scroll_index": 11
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.Data()\nopenid4vp_79",
+   "content-desc": "",
+   "bounds": "[48,772][1032,916]",
+   "long-clickable": false,
+   "scroll_index": 11
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.Data.value\nopenid4vp_80",
+   "content-desc": "",
+   "bounds": "[48,916][1032,1060]",
+   "long-clickable": false,
+   "scroll_index": 11
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Attestation.Data.toString()\nopenid4vp_81",
+   "content-desc": "",
+   "bounds": "[48,1060][1032,1204]",
+   "long-clickable": false,
+   "scroll_index": 11
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Companion\nopenid4vp_82",
+   "content-desc": "",
+   "bounds": "[48,1204][1032,1348]",
+   "long-clickable": false,
+   "scroll_index": 11
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "VerifierInfo.Companion.fromJson()\nopenid4vp_83",
+   "content-desc": "",
+   "bounds": "[48,1348][1032,1492]",
+   "long-clickable": false,
+   "scroll_index": 11
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject()\nopenid4vp_84",
+   "content-desc": "",
+   "bounds": "[48,1492][1032,1636]",
+   "long-clickable": false,
+   "scroll_index": 11
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.client\nopenid4vp_85",
+   "content-desc": "",
+   "bounds": "[48,1636][1032,1780]",
+   "long-clickable": false,
+   "scroll_index": 11
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.responseMode\nopenid4vp_86",
+   "content-desc": "",
+   "bounds": "[48,1780][1032,1924]",
+   "long-clickable": false,
+   "scroll_index": 11
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.state\nopenid4vp_87",
+   "content-desc": "",
+   "bounds": "[48,1924][1032,2068]",
+   "long-clickable": false,
+   "scroll_index": 11
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.nonce\nopenid4vp_88",
+   "content-desc": "",
+   "bounds": "[48,2068][1032,2212]",
+   "long-clickable": false,
+   "scroll_index": 11
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.responseEncryptionSpecification\nopenid4vp_89",
+   "content-desc": "",
+   "bounds": "[48,2212][1032,2313]",
+   "long-clickable": false,
+   "scroll_index": 11
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.client\nopenid4vp_85",
+   "content-desc": "",
+   "bounds": "[48,654][1032,741]",
+   "long-clickable": false,
+   "scroll_index": 12
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.responseMode\nopenid4vp_86",
+   "content-desc": "",
+   "bounds": "[48,741][1032,885]",
+   "long-clickable": false,
+   "scroll_index": 12
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.state\nopenid4vp_87",
+   "content-desc": "",
+   "bounds": "[48,885][1032,1029]",
+   "long-clickable": false,
+   "scroll_index": 12
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.nonce\nopenid4vp_88",
+   "content-desc": "",
+   "bounds": "[48,1029][1032,1173]",
+   "long-clickable": false,
+   "scroll_index": 12
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.responseEncryptionSpecification\nopenid4vp_89",
+   "content-desc": "",
+   "bounds": "[48,1173][1032,1360]",
+   "long-clickable": false,
+   "scroll_index": 12
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.vpFormatsSupported\nopenid4vp_90",
+   "content-desc": "",
+   "bounds": "[48,1360][1032,1504]",
+   "long-clickable": false,
+   "scroll_index": 12
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.query\nopenid4vp_91",
+   "content-desc": "",
+   "bounds": "[48,1504][1032,1648]",
+   "long-clickable": false,
+   "scroll_index": 12
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.transactionData\nopenid4vp_92",
+   "content-desc": "",
+   "bounds": "[48,1648][1032,1792]",
+   "long-clickable": false,
+   "scroll_index": 12
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.verifierInfo\nopenid4vp_93",
+   "content-desc": "",
+   "bounds": "[48,1792][1032,1936]",
+   "long-clickable": false,
+   "scroll_index": 12
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.copy()\nopenid4vp_94",
+   "content-desc": "",
+   "bounds": "[48,1936][1032,2080]",
+   "long-clickable": false,
+   "scroll_index": 12
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.component1()\nopenid4vp_95",
+   "content-desc": "",
+   "bounds": "[48,2080][1032,2224]",
+   "long-clickable": false,
+   "scroll_index": 12
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.component2()\nopenid4vp_96",
+   "content-desc": "",
+   "bounds": "[48,2224][1032,2313]",
+   "long-clickable": false,
+   "scroll_index": 12
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.transactionData\nopenid4vp_92",
+   "content-desc": "",
+   "bounds": "[48,654][1032,788]",
+   "long-clickable": false,
+   "scroll_index": 13
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.verifierInfo\nopenid4vp_93",
+   "content-desc": "",
+   "bounds": "[48,788][1032,932]",
+   "long-clickable": false,
+   "scroll_index": 13
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.copy()\nopenid4vp_94",
+   "content-desc": "",
+   "bounds": "[48,932][1032,1076]",
+   "long-clickable": false,
+   "scroll_index": 13
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.component1()\nopenid4vp_95",
+   "content-desc": "",
+   "bounds": "[48,1076][1032,1220]",
+   "long-clickable": false,
+   "scroll_index": 13
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.component2()\nopenid4vp_96",
+   "content-desc": "",
+   "bounds": "[48,1220][1032,1364]",
+   "long-clickable": false,
+   "scroll_index": 13
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.component3()\nopenid4vp_97",
+   "content-desc": "",
+   "bounds": "[48,1364][1032,1508]",
+   "long-clickable": false,
+   "scroll_index": 13
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.component4()\nopenid4vp_98",
+   "content-desc": "",
+   "bounds": "[48,1508][1032,1652]",
+   "long-clickable": false,
+   "scroll_index": 13
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.component5()\nopenid4vp_99",
+   "content-desc": "",
+   "bounds": "[48,1652][1032,1796]",
+   "long-clickable": false,
+   "scroll_index": 13
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.component6()\nopenid4vp_100",
+   "content-desc": "",
+   "bounds": "[48,1796][1032,1940]",
+   "long-clickable": false,
+   "scroll_index": 13
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.component7()\nopenid4vp_101",
+   "content-desc": "",
+   "bounds": "[48,1940][1032,2084]",
+   "long-clickable": false,
+   "scroll_index": 13
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.component8()\nopenid4vp_102",
+   "content-desc": "",
+   "bounds": "[48,2084][1032,2228]",
+   "long-clickable": false,
+   "scroll_index": 13
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.component9()\nopenid4vp_103",
+   "content-desc": "",
+   "bounds": "[48,2228][1032,2313]",
+   "long-clickable": false,
+   "scroll_index": 13
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.component5()\nopenid4vp_99",
+   "content-desc": "",
+   "bounds": "[48,654][1032,790]",
+   "long-clickable": false,
+   "scroll_index": 14
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.component6()\nopenid4vp_100",
+   "content-desc": "",
+   "bounds": "[48,790][1032,934]",
+   "long-clickable": false,
+   "scroll_index": 14
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.component7()\nopenid4vp_101",
+   "content-desc": "",
+   "bounds": "[48,934][1032,1078]",
+   "long-clickable": false,
+   "scroll_index": 14
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.component8()\nopenid4vp_102",
+   "content-desc": "",
+   "bounds": "[48,1078][1032,1222]",
+   "long-clickable": false,
+   "scroll_index": 14
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "ResolvedRequestObject.component9()\nopenid4vp_103",
+   "content-desc": "",
+   "bounds": "[48,1222][1032,1366]",
+   "long-clickable": false,
+   "scroll_index": 14
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "HttpError()\nopenid4vp_104",
+   "content-desc": "",
+   "bounds": "[48,1366][1032,1510]",
+   "long-clickable": false,
+   "scroll_index": 14
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "HttpError.cause\nopenid4vp_105",
+   "content-desc": "",
+   "bounds": "[48,1510][1032,1654]",
+   "long-clickable": false,
+   "scroll_index": 14
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "HttpError.copy()\nopenid4vp_106",
+   "content-desc": "",
+   "bounds": "[48,1654][1032,1798]",
+   "long-clickable": false,
+   "scroll_index": 14
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "HttpError.component1()\nopenid4vp_107",
+   "content-desc": "",
+   "bounds": "[48,1798][1032,1942]",
+   "long-clickable": false,
+   "scroll_index": 14
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.InvalidJarJwt()\nopenid4vp_108",
+   "content-desc": "",
+   "bounds": "[48,1942][1032,2086]",
+   "long-clickable": false,
+   "scroll_index": 14
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.InvalidJarJwt.cause\nopenid4vp_109",
+   "content-desc": "",
+   "bounds": "[48,2086][1032,2230]",
+   "long-clickable": false,
+   "scroll_index": 14
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.InvalidJarJwt.copy()\nopenid4vp_110",
+   "content-desc": "",
+   "bounds": "[48,2230][1032,2313]",
+   "long-clickable": false,
+   "scroll_index": 14
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "HttpError.copy()\nopenid4vp_106",
+   "content-desc": "",
+   "bounds": "[48,654][1032,762]",
+   "long-clickable": false,
+   "scroll_index": 15
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "HttpError.component1()\nopenid4vp_107",
+   "content-desc": "",
+   "bounds": "[48,762][1032,906]",
+   "long-clickable": false,
+   "scroll_index": 15
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.InvalidJarJwt()\nopenid4vp_108",
+   "content-desc": "",
+   "bounds": "[48,906][1032,1050]",
+   "long-clickable": false,
+   "scroll_index": 15
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.InvalidJarJwt.cause\nopenid4vp_109",
+   "content-desc": "",
+   "bounds": "[48,1050][1032,1194]",
+   "long-clickable": false,
+   "scroll_index": 15
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.InvalidJarJwt.copy()\nopenid4vp_110",
+   "content-desc": "",
+   "bounds": "[48,1194][1032,1338]",
+   "long-clickable": false,
+   "scroll_index": 15
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.InvalidJarJwt.component1()\nopenid4vp_111",
+   "content-desc": "",
+   "bounds": "[48,1338][1032,1482]",
+   "long-clickable": false,
+   "scroll_index": 15
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.InvalidUseOfBothRequestAndRequestUri\nopenid4vp_112",
+   "content-desc": "",
+   "bounds": "[48,1482][1032,1669]",
+   "long-clickable": false,
+   "scroll_index": 15
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedRequestUriMethod()\nopenid4vp_113",
+   "content-desc": "",
+   "bounds": "[48,1669][1032,1856]",
+   "long-clickable": false,
+   "scroll_index": 15
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedRequestUriMethod.method\nopenid4vp_114",
+   "content-desc": "",
+   "bounds": "[48,1856][1032,2043]",
+   "long-clickable": false,
+   "scroll_index": 15
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedRequestUriMethod.copy()\nopenid4vp_115",
+   "content-desc": "",
+   "bounds": "[48,2043][1032,2230]",
+   "long-clickable": false,
+   "scroll_index": 15
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedRequestUriMethod.component1()\nopenid4vp_116",
+   "content-desc": "",
+   "bounds": "[48,2230][1032,2313]",
+   "long-clickable": false,
+   "scroll_index": 15
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedRequestUriMethod()\nopenid4vp_113",
+   "content-desc": "",
+   "bounds": "[48,654][1032,817]",
+   "long-clickable": false,
+   "scroll_index": 16
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedRequestUriMethod.method\nopenid4vp_114",
+   "content-desc": "",
+   "bounds": "[48,817][1032,1004]",
+   "long-clickable": false,
+   "scroll_index": 16
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedRequestUriMethod.copy()\nopenid4vp_115",
+   "content-desc": "",
+   "bounds": "[48,1004][1032,1191]",
+   "long-clickable": false,
+   "scroll_index": 16
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedRequestUriMethod.component1()\nopenid4vp_116",
+   "content-desc": "",
+   "bounds": "[48,1191][1032,1378]",
+   "long-clickable": false,
+   "scroll_index": 16
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.InvalidRequestUriMethod\nopenid4vp_117",
+   "content-desc": "",
+   "bounds": "[48,1378][1032,1522]",
+   "long-clickable": false,
+   "scroll_index": 16
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedResponseType()\nopenid4vp_118",
+   "content-desc": "",
+   "bounds": "[48,1522][1032,1666]",
+   "long-clickable": false,
+   "scroll_index": 16
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedResponseType.value\nopenid4vp_119",
+   "content-desc": "",
+   "bounds": "[48,1666][1032,1853]",
+   "long-clickable": false,
+   "scroll_index": 16
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedResponseType.copy()\nopenid4vp_120",
+   "content-desc": "",
+   "bounds": "[48,1853][1032,2040]",
+   "long-clickable": false,
+   "scroll_index": 16
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedResponseType.component1()\nopenid4vp_121",
+   "content-desc": "",
+   "bounds": "[48,2040][1032,2227]",
+   "long-clickable": false,
+   "scroll_index": 16
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.MissingResponseType\nopenid4vp_122",
+   "content-desc": "",
+   "bounds": "[48,2227][1032,2313]",
+   "long-clickable": false,
+   "scroll_index": 16
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedResponseType()\nopenid4vp_118",
+   "content-desc": "",
+   "bounds": "[48,654][1032,662]",
+   "long-clickable": false,
+   "scroll_index": 17
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedResponseType.value\nopenid4vp_119",
+   "content-desc": "",
+   "bounds": "[48,662][1032,849]",
+   "long-clickable": false,
+   "scroll_index": 17
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedResponseType.copy()\nopenid4vp_120",
+   "content-desc": "",
+   "bounds": "[48,849][1032,1036]",
+   "long-clickable": false,
+   "scroll_index": 17
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedResponseType.component1()\nopenid4vp_121",
+   "content-desc": "",
+   "bounds": "[48,1036][1032,1223]",
+   "long-clickable": false,
+   "scroll_index": 17
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.MissingResponseType\nopenid4vp_122",
+   "content-desc": "",
+   "bounds": "[48,1223][1032,1367]",
+   "long-clickable": false,
+   "scroll_index": 17
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedResponseMode()\nopenid4vp_123",
+   "content-desc": "",
+   "bounds": "[48,1367][1032,1511]",
+   "long-clickable": false,
+   "scroll_index": 17
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedResponseMode.value\nopenid4vp_124",
+   "content-desc": "",
+   "bounds": "[48,1511][1032,1698]",
+   "long-clickable": false,
+   "scroll_index": 17
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedResponseMode.copy()\nopenid4vp_125",
+   "content-desc": "",
+   "bounds": "[48,1698][1032,1885]",
+   "long-clickable": false,
+   "scroll_index": 17
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedResponseMode.component1()\nopenid4vp_126",
+   "content-desc": "",
+   "bounds": "[48,1885][1032,2072]",
+   "long-clickable": false,
+   "scroll_index": 17
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.MissingQuerySource\nopenid4vp_127",
+   "content-desc": "",
+   "bounds": "[48,2072][1032,2216]",
+   "long-clickable": false,
+   "scroll_index": 17
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.MultipleQuerySources\nopenid4vp_128",
+   "content-desc": "",
+   "bounds": "[48,2216][1032,2313]",
+   "long-clickable": false,
+   "scroll_index": 17
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedResponseMode.value\nopenid4vp_124",
+   "content-desc": "",
+   "bounds": "[48,654][1032,684]",
+   "long-clickable": false,
+   "scroll_index": 18
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedResponseMode.copy()\nopenid4vp_125",
+   "content-desc": "",
+   "bounds": "[48,684][1032,871]",
+   "long-clickable": false,
+   "scroll_index": 18
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedResponseMode.component1()\nopenid4vp_126",
+   "content-desc": "",
+   "bounds": "[48,871][1032,1058]",
+   "long-clickable": false,
+   "scroll_index": 18
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.MissingQuerySource\nopenid4vp_127",
+   "content-desc": "",
+   "bounds": "[48,1058][1032,1202]",
+   "long-clickable": false,
+   "scroll_index": 18
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.MultipleQuerySources\nopenid4vp_128",
+   "content-desc": "",
+   "bounds": "[48,1202][1032,1346]",
+   "long-clickable": false,
+   "scroll_index": 18
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.InvalidClientId\nopenid4vp_129",
+   "content-desc": "",
+   "bounds": "[48,1346][1032,1490]",
+   "long-clickable": false,
+   "scroll_index": 18
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.InvalidDigitalCredentialsQuery()\nopenid4vp_130",
+   "content-desc": "",
+   "bounds": "[48,1490][1032,1634]",
+   "long-clickable": false,
+   "scroll_index": 18
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.InvalidDigitalCredentialsQuery.cause\nopenid4vp_131",
+   "content-desc": "",
+   "bounds": "[48,1634][1032,1821]",
+   "long-clickable": false,
+   "scroll_index": 18
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.InvalidDigitalCredentialsQuery.copy()\nopenid4vp_132",
+   "content-desc": "",
+   "bounds": "[48,1821][1032,2008]",
+   "long-clickable": false,
+   "scroll_index": 18
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.InvalidDigitalCredentialsQuery.component1()\nopenid4vp_133",
+   "content-desc": "",
+   "bounds": "[48,2008][1032,2195]",
+   "long-clickable": false,
+   "scroll_index": 18
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedQueryFormats\nopenid4vp_134",
+   "content-desc": "",
+   "bounds": "[48,2195][1032,2313]",
+   "long-clickable": false,
+   "scroll_index": 18
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.InvalidDigitalCredentialsQuery.cause\nopenid4vp_131",
+   "content-desc": "",
+   "bounds": "[48,654][1032,815]",
+   "long-clickable": false,
+   "scroll_index": 19
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.InvalidDigitalCredentialsQuery.copy()\nopenid4vp_132",
+   "content-desc": "",
+   "bounds": "[48,815][1032,1002]",
+   "long-clickable": false,
+   "scroll_index": 19
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.InvalidDigitalCredentialsQuery.component1()\nopenid4vp_133",
+   "content-desc": "",
+   "bounds": "[48,1002][1032,1189]",
+   "long-clickable": false,
+   "scroll_index": 19
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedQueryFormats\nopenid4vp_134",
+   "content-desc": "",
+   "bounds": "[48,1189][1032,1333]",
+   "long-clickable": false,
+   "scroll_index": 19
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.InvalidRedirectUri\nopenid4vp_135",
+   "content-desc": "",
+   "bounds": "[48,1333][1032,1477]",
+   "long-clickable": false,
+   "scroll_index": 19
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.MissingRedirectUri\nopenid4vp_136",
+   "content-desc": "",
+   "bounds": "[48,1477][1032,1621]",
+   "long-clickable": false,
+   "scroll_index": 19
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.MissingResponseUri\nopenid4vp_137",
+   "content-desc": "",
+   "bounds": "[48,1621][1032,1765]",
+   "long-clickable": false,
+   "scroll_index": 19
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.InvalidResponseUri\nopenid4vp_138",
+   "content-desc": "",
+   "bounds": "[48,1765][1032,1909]",
+   "long-clickable": false,
+   "scroll_index": 19
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.ResponseUriMustNotBeProvided\nopenid4vp_139",
+   "content-desc": "",
+   "bounds": "[48,1909][1032,2096]",
+   "long-clickable": false,
+   "scroll_index": 19
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.RedirectUriMustNotBeProvided\nopenid4vp_140",
+   "content-desc": "",
+   "bounds": "[48,2096][1032,2240]",
+   "long-clickable": false,
+   "scroll_index": 19
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.MissingNonce\nopenid4vp_141",
+   "content-desc": "",
+   "bounds": "[48,2240][1032,2313]",
+   "long-clickable": false,
+   "scroll_index": 19
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.MissingResponseUri\nopenid4vp_137",
+   "content-desc": "",
+   "bounds": "[48,654][1032,728]",
+   "long-clickable": false,
+   "scroll_index": 20
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.InvalidResponseUri\nopenid4vp_138",
+   "content-desc": "",
+   "bounds": "[48,728][1032,872]",
+   "long-clickable": false,
+   "scroll_index": 20
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.ResponseUriMustNotBeProvided\nopenid4vp_139",
+   "content-desc": "",
+   "bounds": "[48,872][1032,1059]",
+   "long-clickable": false,
+   "scroll_index": 20
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.RedirectUriMustNotBeProvided\nopenid4vp_140",
+   "content-desc": "",
+   "bounds": "[48,1059][1032,1203]",
+   "long-clickable": false,
+   "scroll_index": 20
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.MissingNonce\nopenid4vp_141",
+   "content-desc": "",
+   "bounds": "[48,1203][1032,1347]",
+   "long-clickable": false,
+   "scroll_index": 20
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.MissingScope\nopenid4vp_142",
+   "content-desc": "",
+   "bounds": "[48,1347][1032,1491]",
+   "long-clickable": false,
+   "scroll_index": 20
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.MissingClientId\nopenid4vp_143",
+   "content-desc": "",
+   "bounds": "[48,1491][1032,1635]",
+   "long-clickable": false,
+   "scroll_index": 20
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedClientIdPrefix\nopenid4vp_144",
+   "content-desc": "",
+   "bounds": "[48,1635][1032,1779]",
+   "long-clickable": false,
+   "scroll_index": 20
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedClientMetaData()\nopenid4vp_145",
+   "content-desc": "",
+   "bounds": "[48,1779][1032,1923]",
+   "long-clickable": false,
+   "scroll_index": 20
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedClientMetaData.value\nopenid4vp_146",
+   "content-desc": "",
+   "bounds": "[48,1923][1032,2110]",
+   "long-clickable": false,
+   "scroll_index": 20
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedClientMetaData.copy()\nopenid4vp_147",
+   "content-desc": "",
+   "bounds": "[48,2110][1032,2297]",
+   "long-clickable": false,
+   "scroll_index": 20
+  },
+  {
+   "class": "android.widget.Button",
+   "resource-id": "",
+   "text": "RequestValidationError.UnsupportedClientMetaData.component1()\nopenid4vp_148",
+   "content-desc": "",
+   "bounds": "[48,2297][1032,2313]",
+   "long-clickable": false,
+   "scroll_index": 20
+  }
+ ],
+ "click_path": [
+  {
+   "action": "launch",
+   "label": null,
+   "target_id": "activity:MainActivity",
+   "target_kind": "activity",
+   "guard": null,
+   "launch": {
+    "type": "component",
+    "component_fqn": "bench.openid4vp.ui.MainActivity"
+   }
+  }
+ ],
+ "breadcrumb": "",
+ "click_path_text": "启动应用，进入首页(Main Activity)",
+ "came_from": {
+  "type": "launch",
+  "component_fqn": "bench.openid4vp.ui.MainActivity",
+  "restart": true,
+  "launcher": true
+ },
+ "identity": {
+  "status": "verified",
+  "static_id": "activity:MainActivity",
+  "reason": "exact-activity",
+  "anchors": [
+   "bench.openid4vp.ui.MainActivity"
+  ]
+ },
+ "environment_id": "default",
+ "scroll_completeness": "truncated",
+ "source": {
+  "backend": "a2h-utg-explorer",
+  "observation_ids": [
+   "5e942d56af404b5d9ea84843e4e3922b",
+   "cb18009f84234a80bdf6c6c934f2d168",
+   "a2cd7f05bf744a2d87af9df2ebe2cb95",
+   "debe5bd2437d46d1944b6a2ac3d3e855",
+   "463174ed77fd454492c0b7cbccc5cdc7",
+   "2bd0bc37af044f4e91b14fb56dd28622",
+   "f026f4ad9bb64d0bb7a56359495b27af",
+   "d6e857968c3f44c4a1779e1d2e8f3bac",
+   "a8cd54f7d9a64eebae19a83ca2e06da4",
+   "491ebccb3a9e4d43bf579f5c887dedd8",
+   "337e1f7dc0684cf2812af26898ab9853",
+   "88cf0dff7284406f9a4cef7ece625513",
+   "f3410c494e114b18a681393c074bc0c3",
+   "b38652730ba040fb9e2caa46eaccefc9",
+   "257eb23fd13d47c390bf672003df4d2c",
+   "aa13756ae8a74f34bd2843cec610d05b",
+   "98eb24c12d394d6eb9501a81f4511ac2",
+   "5224f3c1290c4d39a126301a93bf223e",
+   "550b940e6da742389e94bbcbd08cea8f",
+   "f491cf5adae445ccb434774e113176f1",
+   "8b4cd0e47d2a418497cd311d45e44250"
+  ],
+  "scroll_completeness": "truncated",
+  "duplicate_observation_ids": [
+   "5e942d56af404b5d9ea84843e4e3922b",
+   "ba0c1b539bcd45b494885213e1d43316"
+  ]
+ },
+ "scroll": {
+  "outcome": "truncated",
+  "frames": 20,
+  "container": {
+   "selector": {
+    "class": "android.widget.ScrollView"
+   },
+   "class": "android.widget.ScrollView",
+   "resource_id": "",
+   "bounds": [
+    24,
+    654,
+    1056,
+    2313
+   ]
+  },
+  "unswept_containers": [],
+  "abort_reason": null
+ },
+ "device_info": {
+  "dpi": 420,
+  "density": 2.625,
+  "density_source": "wm density (physical)",
+  "width_px": 1080,
+  "height_px": 2400,
+  "raw": {
+   "wm_density": "Physical density: 420\n",
+   "wm_size": "Physical size: 1080x2400\n"
+  },
+  "status_bar_px": 63
+ },
+ "capture_quality": {
+  "page_id": "page_0001_MainActivity",
+  "verdict": "accepted",
+  "level": "rich",
+  "reasons": [],
+  "frame": "screenshot.png",
+  "ink_ratio": 0.55379,
+  "bg_ratio": 0.40689,
+  "frames": [
+   {
+    "file": "screenshot.png",
+    "verdict": "accepted",
+    "level": "rich",
+    "ink_ratio": 0.55379,
+    "dhash": "01250535011b6900"
+   },
+   {
+    "file": "screenshot_scroll_1.png",
+    "verdict": "accepted",
+    "level": "rich",
+    "ink_ratio": 0.56576,
+    "dhash": "0105152d011b6900"
+   },
+   {
+    "file": "screenshot_scroll_10.png",
+    "verdict": "accepted",
+    "level": "rich",
+    "ink_ratio": 0.57457,
+    "dhash": "01190911011b6900"
+   },
+   {
+    "file": "screenshot_scroll_11.png",
+    "verdict": "accepted",
+    "level": "rich",
+    "ink_ratio": 0.56058,
+    "dhash": "2d010909011b6900"
+   },
+   {
+    "file": "screenshot_scroll_12.png",
+    "verdict": "accepted",
+    "level": "rich",
+    "ink_ratio": 0.56111,
+    "dhash": "154b0101011b6900"
+   },
+   {
+    "file": "screenshot_scroll_13.png",
+    "verdict": "accepted",
+    "level": "rich",
+    "ink_ratio": 0.57463,
+    "dhash": "57276709091b6900"
+   },
+   {
+    "file": "screenshot_scroll_14.png",
+    "verdict": "accepted",
+    "level": "rich",
+    "ink_ratio": 0.55721,
+    "dhash": "23190909091b6900"
+   },
+   {
+    "file": "screenshot_scroll_15.png",
+    "verdict": "accepted",
+    "level": "rich",
+    "ink_ratio": 0.56827,
+    "dhash": "09ab0919011b6900"
+   },
+   {
+    "file": "screenshot_scroll_16.png",
+    "verdict": "accepted",
+    "level": "rich",
+    "ink_ratio": 0.5734,
+    "dhash": "09ab4711011b6900"
+   },
+   {
+    "file": "screenshot_scroll_17.png",
+    "verdict": "accepted",
+    "level": "rich",
+    "ink_ratio": 0.5726,
+    "dhash": "09015501eb1b6900"
+   },
+   {
+    "file": "screenshot_scroll_18.png",
+    "verdict": "accepted",
+    "level": "rich",
+    "ink_ratio": 0.59407,
+    "dhash": "01010909011b6900"
+   },
+   {
+    "file": "screenshot_scroll_19.png",
+    "verdict": "accepted",
+    "level": "rich",
+    "ink_ratio": 0.57938,
+    "dhash": "01090911811b6900"
+   },
+   {
+    "file": "screenshot_scroll_2.png",
+    "verdict": "accepted",
+    "level": "rich",
+    "ink_ratio": 0.56197,
+    "dhash": "01010917011b6900"
+   },
+   {
+    "file": "screenshot_scroll_20.png",
+    "verdict": "accepted",
+    "level": "rich",
+    "ink_ratio": 0.57933,
+    "dhash": "6d010909011b6900"
+   },
+   {
+    "file": "screenshot_scroll_3.png",
+    "verdict": "accepted",
+    "level": "rich",
+    "ink_ratio": 0.5508,
+    "dhash": "01012d19091b6900"
+   },
+   {
+    "file": "screenshot_scroll_4.png",
+    "verdict": "accepted",
+    "level": "rich",
+    "ink_ratio": 0.53611,
+    "dhash": "01092519091b6900"
+   },
+   {
+    "file": "screenshot_scroll_5.png",
+    "verdict": "accepted",
+    "level": "rich",
+    "ink_ratio": 0.55176,
+    "dhash": "01471d19091b6900"
+   },
+   {
+    "file": "screenshot_scroll_6.png",
+    "verdict": "accepted",
+    "level": "rich",
+    "ink_ratio": 0.57548,
+    "dhash": "4d010109111b6900"
+   },
+   {
+    "file": "screenshot_scroll_7.png",
+    "verdict": "accepted",
+    "level": "rich",
+    "ink_ratio": 0.58371,
+    "dhash": "09090901011b6900"
+   },
+   {
+    "file": "screenshot_scroll_8.png",
+    "verdict": "accepted",
+    "level": "rich",
+    "ink_ratio": 0.55652,
+    "dhash": "01090901011b6900"
+   },
+   {
+    "file": "screenshot_scroll_9.png",
+    "verdict": "accepted",
+    "level": "rich",
+    "ink_ratio": 0.57115,
+    "dhash": "01090901011b6900"
+   }
+  ],
+  "usable_frames": [
+   "screenshot.png",
+   "screenshot_scroll_1.png",
+   "screenshot_scroll_10.png",
+   "screenshot_scroll_11.png",
+   "screenshot_scroll_12.png",
+   "screenshot_scroll_13.png",
+   "screenshot_scroll_14.png",
+   "screenshot_scroll_15.png",
+   "screenshot_scroll_16.png",
+   "screenshot_scroll_17.png",
+   "screenshot_scroll_18.png",
+   "screenshot_scroll_19.png",
+   "screenshot_scroll_2.png",
+   "screenshot_scroll_20.png",
+   "screenshot_scroll_3.png",
+   "screenshot_scroll_4.png",
+   "screenshot_scroll_5.png",
+   "screenshot_scroll_6.png",
+   "screenshot_scroll_7.png",
+   "screenshot_scroll_8.png",
+   "screenshot_scroll_9.png"
+  ],
+  "written_at": "2026-11-30T13:20:31.936Z"
+ }
+}
